@@ -6,7 +6,7 @@
  * 1. text/html 文档的 XHTML namespace（自动加 x: 前缀重试）
  * 2. 子节点上下文下 // 开头的表达式转为相对路径（.//...）
  */
-import xpath from 'xpath';
+import * as xpath from 'xpath';
 import { DOMParser } from '@xmldom/xmldom';
 
 type DomElement = Node & {

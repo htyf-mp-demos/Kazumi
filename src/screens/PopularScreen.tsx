@@ -1,10 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import {
-  FlatList,
-  RefreshControl,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { FlatList, RefreshControl, StyleSheet, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import type { StackNavigationProp } from '@react-navigation/stack';
 
@@ -54,22 +49,37 @@ export function PopularScreen() {
         large
         right={
           <>
-            <HeaderAction label="搜索" onPress={() => navigation.navigate('Search')} />
-            <HeaderAction label="历史" onPress={() => navigation.navigate('History')} />
+            <HeaderAction
+              label="搜索"
+              onPress={() => navigation.navigate('Search')}
+            />
+            <HeaderAction
+              label="历史"
+              onPress={() => navigation.navigate('History')}
+            />
           </>
         }
       />
       {loading && items.length === 0 ? <LoadingView /> : null}
-      {!loading && error ? <EmptyState message={error} /> : null}
+      {!loading && error ? (
+        <EmptyState
+          message={error}
+          actionLabel="重新加载"
+          onAction={() => void load()}
+        />
+      ) : null}
       {!loading && !error && items.length === 0 ? (
         <EmptyState message="暂无推荐内容" />
       ) : null}
       <FlatList
         data={items}
-        keyExtractor={(item) => String(item.id)}
+        keyExtractor={item => String(item.id)}
         numColumns={3}
         refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={() => void load(true)} />
+          <RefreshControl
+            refreshing={refreshing}
+            onRefresh={() => void load(true)}
+          />
         }
         contentContainerStyle={styles.list}
         renderItem={({ item }) => (

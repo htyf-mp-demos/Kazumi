@@ -17,7 +17,6 @@ import { copyToClipboard } from '@/utils/copy-to-clipboard';
 
 import {
   buildKazumiRuleUrl,
-  CollectorProvider,
   DEFAULT_RULE_URL,
   fetchKazumiPluginList,
   fetchPluginRuleFromUrl,

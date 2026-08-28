@@ -1,65 +1,68 @@
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { Text } from 'react-native';
 
+import { AppIcon, type AppIconName } from '@/components/AppIcon';
+import type { TabParamList } from '@/navigation/types';
 import { CollectScreen } from '@/screens/CollectScreen';
 import { MyScreen } from '@/screens/MyScreen';
 import { PopularScreen } from '@/screens/PopularScreen';
 import { TimelineScreen } from '@/screens/TimelineScreen';
-import type { TabParamList } from '@/navigation/types';
 import { colors } from '@/theme/colors';
 
 const Tab = createBottomTabNavigator<TabParamList>();
 
-function TabLabel({ label, focused }: { label: string; focused: boolean }) {
-  return (
-    <Text
-      style={{
-        fontSize: 11,
-        fontWeight: focused ? '700' : '500',
-        color: focused ? colors.primary : colors.textSecondary,
-      }}>
-      {label}
-    </Text>
-  );
-}
+const tabIcons: Record<keyof TabParamList, AppIconName> = {
+  Popular: 'sparkles',
+  Timeline: 'calendar',
+  Collect: 'collection',
+  My: 'profile',
+};
 
 export function TabNavigator() {
   return (
     <Tab.Navigator
-      screenOptions={{
+      screenOptions={({ route }) => ({
         headerShown: false,
-        tabBarStyle: {
-          backgroundColor: colors.surface,
-          borderTopColor: colors.border,
+        tabBarActiveTintColor: colors.primary,
+        tabBarInactiveTintColor: colors.textTertiary,
+        tabBarHideOnKeyboard: true,
+        tabBarLabelStyle: {
+          fontSize: 12,
+          fontWeight: '600',
+          marginTop: 2,
         },
-      }}>
+        tabBarStyle: {
+          minHeight: 62,
+          paddingTop: 7,
+          paddingBottom: 6,
+          backgroundColor: colors.surface,
+          borderTopColor: colors.divider,
+          borderTopWidth: 1,
+          elevation: 0,
+        },
+        tabBarIcon: ({ color, size }) => (
+          <AppIcon name={tabIcons[route.name]} color={color} size={size} />
+        ),
+      })}
+    >
       <Tab.Screen
         name="Popular"
         component={PopularScreen}
-        options={{
-          tabBarLabel: ({ focused }) => <TabLabel label="推荐" focused={focused} />,
-        }}
+        options={{ tabBarLabel: '推荐' }}
       />
       <Tab.Screen
         name="Timeline"
         component={TimelineScreen}
-        options={{
-          tabBarLabel: ({ focused }) => <TabLabel label="时间表" focused={focused} />,
-        }}
+        options={{ tabBarLabel: '时间表' }}
       />
       <Tab.Screen
         name="Collect"
         component={CollectScreen}
-        options={{
-          tabBarLabel: ({ focused }) => <TabLabel label="追番" focused={focused} />,
-        }}
+        options={{ tabBarLabel: '追番' }}
       />
       <Tab.Screen
         name="My"
         component={MyScreen}
-        options={{
-          tabBarLabel: ({ focused }) => <TabLabel label="我的" focused={focused} />,
-        }}
+        options={{ tabBarLabel: '我的' }}
       />
     </Tab.Navigator>
   );

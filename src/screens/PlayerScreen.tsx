@@ -1,7 +1,5 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ActivityIndicator,
-  Alert,
   FlatList,
   Pressable,
   ScrollView,
@@ -25,35 +23,76 @@ export function PlayerScreen() {
   const navigation = useNavigation<StackNavigationProp<RootStackParamList>>();
   const route = useRoute<RouteProp<RootStackParamList, 'Player'>>();
   const { getRuleEngine } = useCollector();
-  const upsertHistory = useHistoryStore((s) => s.upsert);
+  const upsertHistory = useHistoryStore(s => s.upsert);
+  const updateProgress = useHistoryStore(s => s.updateProgress);
+  const historyItems = useHistoryStore(s => s.items);
 
   const { bangumi, rule, roads: initialRoads, pluginName } = route.params;
+  const initialHistory = historyItems.find(
+    item => item.bangumi.id === bangumi.id && item.pluginName === pluginName,
+  );
+  const initialResumeProgressMs =
+    initialHistory?.episodeHref === route.params.episodeHref
+      ? initialHistory.progressMs
+      : 0;
   const [roads] = useState(initialRoads);
   const [roadIndex, setRoadIndex] = useState(route.params.roadIndex);
   const [episodeIndex, setEpisodeIndex] = useState(route.params.episodeIndex);
   const [videoUrl, setVideoUrl] = useState(route.params.videoUrl ?? '');
+  const [playbackStartPositionMs, setPlaybackStartPositionMs] = useState(
+    initialResumeProgressMs,
+  );
   const [resolving, setResolving] = useState(false);
+  const [resolveError, setResolveError] = useState<string | null>(null);
+  const resolveSessionRef = useRef(0);
+  const lastProgressSaveRef = useRef(0);
 
   const currentRoad = roads[roadIndex];
-  const episodeHref = currentRoad?.data[episodeIndex] ?? route.params.episodeHref;
+  const episodeHref =
+    currentRoad?.data[episodeIndex] ?? route.params.episodeHref;
   const episodeName =
     currentRoad?.identifier[episodeIndex] ?? `第 ${episodeIndex + 1} 集`;
   const title = getDisplayName(bangumi);
+  const matchingHistory = historyItems.find(
+    item => item.bangumi.id === bangumi.id && item.pluginName === pluginName,
+  );
+  const playbackHeaders = useMemo(
+    () => ({
+      ...(rule.userAgent ? { 'User-Agent': rule.userAgent } : {}),
+      ...(rule.referer || rule.baseUrl
+        ? { Referer: rule.referer || rule.baseUrl }
+        : {}),
+    }),
+    [rule.baseUrl, rule.referer, rule.userAgent],
+  );
 
   const resolveCurrentEpisode = useCallback(
     async (href: string, epIndex: number, rdIndex: number) => {
       if (!href) {
+        setResolveError('当前集数缺少播放地址');
         return;
       }
+      const session = ++resolveSessionRef.current;
       setResolving(true);
+      setResolveError(null);
       setVideoUrl('');
       try {
-        console.error('href', href)
-        const source = await getRuleEngine().resolveVideo(rule, href, {
-          timeoutMs: 45_000,
-          debug: true,
-        });
-        setVideoUrl(source.url);
+        const engine = getRuleEngine();
+        const resolvedUrl = (
+          await engine.resolveVideo(rule, href, {
+            timeoutMs: 45_000,
+            debug: false,
+          })
+        ).url;
+        if (session !== resolveSessionRef.current) {
+          return;
+        }
+        setPlaybackStartPositionMs(
+          matchingHistory?.episodeHref === href
+            ? matchingHistory.progressMs
+            : 0,
+        );
+        setVideoUrl(resolvedUrl);
         upsertHistory({
           bangumi,
           pluginName,
@@ -62,22 +101,42 @@ export function PlayerScreen() {
           episodeName:
             roads[rdIndex]?.identifier[epIndex] ?? `第 ${epIndex + 1} 集`,
           episodeHref: href,
-          progressMs: 0,
+          progressMs:
+            matchingHistory?.episodeHref === href
+              ? matchingHistory.progressMs
+              : 0,
         });
       } catch (error) {
-        // Alert.alert('嗅探失败', String(error));
+        if (session !== resolveSessionRef.current) {
+          return;
+        }
+        setResolveError(error instanceof Error ? error.message : String(error));
       } finally {
-        setResolving(false);
+        if (session === resolveSessionRef.current) {
+          setResolving(false);
+        }
       }
     },
-    [bangumi, getRuleEngine, pluginName, roads, rule, upsertHistory],
+    [
+      bangumi,
+      getRuleEngine,
+      matchingHistory,
+      pluginName,
+      roads,
+      rule,
+      upsertHistory,
+    ],
   );
 
   useEffect(() => {
     if (route.params.videoUrl) {
       return;
     }
-    void resolveCurrentEpisode(episodeHref, episodeIndex, roadIndex);
+    resolveCurrentEpisode(episodeHref, episodeIndex, roadIndex).catch(
+      () => undefined,
+    );
+    // 仅在页面首次进入时解析；切集和切线路由各自的事件处理器触发。
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const episodes = useMemo(() => currentRoad?.data ?? [], [currentRoad?.data]);
@@ -87,7 +146,7 @@ export function PlayerScreen() {
       setEpisodeIndex(index);
       const href = currentRoad?.data[index];
       if (href) {
-        void resolveCurrentEpisode(href, index, roadIndex);
+        resolveCurrentEpisode(href, index, roadIndex).catch(() => undefined);
       }
     },
     [currentRoad?.data, resolveCurrentEpisode, roadIndex],
@@ -113,25 +172,67 @@ export function PlayerScreen() {
         showBack
         onBack={() => navigation.goBack()}
       />
+      <VideoPlayer
+        uri={videoUrl}
+        headers={playbackHeaders}
+        startPositionMs={playbackStartPositionMs}
+        resolving={resolving}
+        error={resolveError}
+        onRetry={() =>
+          resolveCurrentEpisode(episodeHref, episodeIndex, roadIndex).catch(
+            () => undefined,
+          )
+        }
+        onProgressMs={progressMs => {
+          const now = Date.now();
+          if (now - lastProgressSaveRef.current < 5000) {
+            return;
+          }
+          lastProgressSaveRef.current = now;
+          updateProgress(pluginName, bangumi.id, progressMs);
+        }}
+        onError={setResolveError}
+      />
       <ScrollView contentContainerStyle={styles.content}>
-        {resolving ? (
-          <View style={styles.resolving}>
-            <ActivityIndicator color={colors.primary} />
-            <Text style={styles.resolvingText}>正在嗅探播放地址…</Text>
+        <View style={styles.nowPlaying}>
+          <View style={styles.nowPlayingText}>
+            <Text style={styles.eyebrow}>正在播放</Text>
+            <Text style={styles.episodeTitle} numberOfLines={2}>
+              {episodeName}
+            </Text>
           </View>
-        ) : null}
-        {videoUrl ? <VideoPlayer uri={videoUrl} /> : null}
+          <View style={styles.sourceBadge}>
+            <Text style={styles.sourceBadgeText} numberOfLines={1}>
+              {pluginName}
+            </Text>
+          </View>
+        </View>
 
         {roads.length > 1 ? (
           <View style={styles.section}>
             <Text style={styles.sectionTitle}>播放线路</Text>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+            <ScrollView
+              horizontal
+              showsHorizontalScrollIndicator={false}
+              contentContainerStyle={styles.chipList}
+            >
               {roads.map((road, index) => (
                 <Pressable
                   key={`${road.name}-${index}`}
-                  style={[styles.chip, index === roadIndex && styles.chipActive]}
-                  onPress={() => void switchRoad(index)}>
-                  <Text style={[styles.chipText, index === roadIndex && styles.chipTextActive]}>
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: index === roadIndex }}
+                  style={[
+                    styles.chip,
+                    index === roadIndex && styles.chipActive,
+                  ]}
+                  onPress={() => switchRoad(index).catch(() => undefined)}
+                >
+                  <Text
+                    style={[
+                      styles.chipText,
+                      index === roadIndex && styles.chipTextActive,
+                    ]}
+                  >
                     {road.name}
                   </Text>
                 </Pressable>
@@ -147,16 +248,27 @@ export function PlayerScreen() {
             numColumns={4}
             scrollEnabled={false}
             keyExtractor={(href, index) => `${href}-${index}`}
-            renderItem={({ item, index }) => {
+            renderItem={({ index }) => {
               const active = index === episodeIndex;
               const label = currentRoad?.identifier[index] ?? `${index + 1}`;
               return (
                 <Pressable
-                  style={[styles.episodeCell, active && styles.episodeCellActive]}
-                  onPress={() => switchEpisode(index)}>
+                  accessibilityRole="button"
+                  accessibilityLabel={`播放${label}`}
+                  accessibilityState={{ selected: active }}
+                  style={[
+                    styles.episodeCell,
+                    active && styles.episodeCellActive,
+                  ]}
+                  onPress={() => switchEpisode(index)}
+                >
                   <Text
-                    style={[styles.episodeText, active && styles.episodeTextActive]}
-                    numberOfLines={2}>
+                    style={[
+                      styles.episodeText,
+                      active && styles.episodeTextActive,
+                    ]}
+                    numberOfLines={2}
+                  >
                     {label}
                   </Text>
                 </Pressable>
@@ -176,16 +288,42 @@ const styles = StyleSheet.create({
   },
   content: {
     padding: 16,
-    paddingBottom: 32,
+    paddingBottom: 40,
   },
-  resolving: {
+  nowPlaying: {
+    flexDirection: 'row',
     alignItems: 'center',
-    paddingVertical: 12,
-    gap: 8,
+    justifyContent: 'space-between',
+    gap: 12,
+    paddingBottom: 16,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.divider,
   },
-  resolvingText: {
-    fontSize: 13,
+  nowPlayingText: { flex: 1 },
+  eyebrow: {
+    color: colors.primary,
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  episodeTitle: {
+    marginTop: 4,
+    color: colors.text,
+    fontSize: 18,
+    lineHeight: 24,
+    fontWeight: '700',
+  },
+  sourceBadge: {
+    maxWidth: 120,
+    minHeight: 32,
+    justifyContent: 'center',
+    paddingHorizontal: 12,
+    borderRadius: 16,
+    backgroundColor: colors.surfaceMuted,
+  },
+  sourceBadgeText: {
     color: colors.textSecondary,
+    fontSize: 12,
+    fontWeight: '600',
   },
   section: {
     marginTop: 16,
@@ -197,14 +335,15 @@ const styles = StyleSheet.create({
     color: colors.text,
   },
   chip: {
+    minHeight: 44,
+    justifyContent: 'center',
     paddingHorizontal: 12,
-    paddingVertical: 8,
-    borderRadius: 16,
+    borderRadius: 22,
     backgroundColor: colors.surface,
     borderWidth: StyleSheet.hairlineWidth,
     borderColor: colors.border,
-    marginRight: 8,
   },
+  chipList: { gap: 8 },
   chipActive: {
     backgroundColor: colors.primary,
     borderColor: colors.primary,

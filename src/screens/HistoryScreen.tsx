@@ -21,10 +21,10 @@ import { getBangumiCover, getDisplayName } from '@/types/bangumi';
 
 export function HistoryScreen() {
   const navigation = useNavigation<StackNavigationProp<RootStackParamList>>();
-  const items = useHistoryStore((s) => s.items);
-  const remove = useHistoryStore((s) => s.remove);
-  const clearAll = useHistoryStore((s) => s.clearAll);
-  const activeRule = usePluginStore((s) => s.activeRule);
+  const items = useHistoryStore(s => s.items);
+  const remove = useHistoryStore(s => s.remove);
+  const clearAll = useHistoryStore(s => s.clearAll);
+  const installedRules = usePluginStore(s => s.installedRules);
 
   const confirmClear = useCallback(() => {
     Alert.alert('记录管理', '确认要清除所有历史记录吗？', [
@@ -50,7 +50,7 @@ export function HistoryScreen() {
       {items.length === 0 ? <EmptyState message="暂无播放历史" /> : null}
       <FlatList
         data={items}
-        keyExtractor={(item) => item.id}
+        keyExtractor={item => item.id}
         contentContainerStyle={styles.list}
         renderItem={({ item }) => {
           const cover = getBangumiCover(item.bangumi);
@@ -59,19 +59,27 @@ export function HistoryScreen() {
             <Pressable
               style={styles.row}
               onPress={() => {
-                if (!activeRule) {
-                  Alert.alert('提示', '请先在规则管理中加载视频源');
+                const historyRule = installedRules.find(
+                  rule => rule.name === item.pluginName,
+                );
+                if (!historyRule) {
+                  Alert.alert(
+                    '视频源已不可用',
+                    `历史记录使用的规则「${item.pluginName}」未安装，请先恢复该规则。`,
+                  );
                   navigation.navigate('PluginManage');
                   return;
                 }
                 navigation.navigate('Player', {
                   bangumi: item.bangumi,
-                  rule: activeRule,
+                  rule: historyRule,
                   roads: [
                     {
                       name: '历史线路',
                       data: [item.episodeHref],
-                      identifier: [item.episodeName || `第 ${item.episodeIndex + 1} 集`],
+                      identifier: [
+                        item.episodeName || `第 ${item.episodeIndex + 1} 集`,
+                      ],
                     },
                   ],
                   roadIndex: 0,
@@ -80,7 +88,8 @@ export function HistoryScreen() {
                   pluginName: item.pluginName,
                 });
               }}
-              onLongPress={() => remove(item.id)}>
+              onLongPress={() => remove(item.id)}
+            >
               {cover ? (
                 <Image source={{ uri: cover }} style={styles.cover} />
               ) : (
@@ -91,7 +100,8 @@ export function HistoryScreen() {
                   {title}
                 </Text>
                 <Text style={styles.subtitle} numberOfLines={1}>
-                  {item.episodeName || `第 ${item.episodeIndex + 1} 集`} · {item.pluginName}
+                  {item.episodeName || `第 ${item.episodeIndex + 1} 集`} ·{' '}
+                  {item.pluginName}
                 </Text>
               </View>
             </Pressable>

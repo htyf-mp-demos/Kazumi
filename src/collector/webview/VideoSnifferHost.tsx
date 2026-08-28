@@ -26,7 +26,11 @@ import {
   VideoSourceTimeoutError,
 } from '../models/errors';
 import type { ResolveVideoOptions, VideoSource } from '../models/video-source';
-import { decodeVideoSource, isAdUrl, isM3u8Url } from './decode-video-source';
+import {
+  decodeVideoSource,
+  isAdUrl,
+  normalizeVideoUrl,
+} from './decode-video-source';
 import {
   buildLegacyOnLoadStopScript,
   buildLegacyPollScript,
@@ -51,6 +55,8 @@ type PendingResolve = {
   offset: number;
   /** 是否使用 Legacy iframe 嗅探模式 */
   useLegacyParser: boolean;
+  /** 播放页请求头使用的来源页。 */
+  referer?: string;
   /** 嗅探成功时 resolve 的 Promise 回调 */
   resolve: (value: VideoSource) => void;
   /** 超时/取消/加载失败时 reject 的 Promise 回调 */
@@ -71,8 +77,8 @@ export const VideoSnifferHost = forwardRef<
   VideoSnifferHostRef,
   VideoSnifferHostProps
 >(function VideoSnifferHost({ active = false }, ref) {
-  const webViewRef = useRef<WebView>(null);
-  const iframeWebViewRefs = useRef<Map<string, WebView>>(new Map());
+  const webViewRef = useRef<WebView<any>>(null);
+  const iframeWebViewRefs = useRef<Map<string, WebView<any>>>(new Map());
   const seenIframeUrlsRef = useRef<Set<string>>(new Set());
   const pendingRef = useRef<PendingResolve | null>(null);
   const pollTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -116,7 +122,7 @@ export const VideoSnifferHost = forwardRef<
     );
   }, []);
 
-  const setIframeWebViewRef = useCallback((id: string, ref: WebView | null) => {
+  const setIframeWebViewRef = useCallback((id: string, ref: WebView<any> | null) => {
     if (ref) {
       iframeWebViewRefs.current.set(id, ref);
       return;
@@ -226,19 +232,20 @@ export const VideoSnifferHost = forwardRef<
         return;
       }
 
-      if (rawUrl.includes('http')) {
-        console.log('[VideoSniffer][candidate][accepted]', rawUrl);
-        finishPending(rawUrl);
+      const normalized = normalizeVideoUrl(rawUrl, currentUrl ?? rawUrl);
+      if (normalized) {
+        console.log('[VideoSniffer][candidate][accepted]', normalized);
+        finishPending(normalized);
       } else {
-        console.log('[VideoSniffer][candidate][ignored:not-http]', rawUrl);
+        console.log('[VideoSniffer][candidate][ignored:invalid]', rawUrl);
       }
     },
-    [finishPending],
+    [currentUrl, finishPending],
   );
 
   const injectScripts = useCallback(
-    (legacy: boolean, phase: 'start' | 'stop' | 'poll', target?: WebView) => {
-      const inject = (webView: WebView | null | undefined) => {
+    (legacy: boolean, phase: 'start' | 'stop' | 'poll', target?: WebView<any>) => {
+      const inject = (webView: WebView<any> | null | undefined) => {
         if (!webView) {
           return;
         }
@@ -317,6 +324,17 @@ export const VideoSnifferHost = forwardRef<
     setDebugVisible(false);
   }, []);
 
+  const handleNavigationRequest = useCallback(
+    (url: string) => {
+      if (/\.(m3u8|mp4)(?:$|[?#])/i.test(url)) {
+        handleCandidate(url, false);
+        return false;
+      }
+      return true;
+    },
+    [handleCandidate],
+  );
+
   /** 加载播放页并嗅探 m3u8/mp4；新 resolve 会 cancel 前一个进行中的任务 */
   const resolve = useCallback(
     (episodeUrl: string, options: ResolveVideoOptions = {}): Promise<VideoSource> => {
@@ -347,6 +365,7 @@ export const VideoSnifferHost = forwardRef<
         pendingRef.current = {
           offset,
           useLegacyParser,
+          referer: options.referer,
           resolve: resolvePromise,
           reject: rejectPromise,
           timeoutId,
@@ -405,7 +424,12 @@ export const VideoSnifferHost = forwardRef<
       ) : null}
       <WebView
         ref={webViewRef}
-        source={{ uri: currentUrl }}
+        source={{
+          uri: currentUrl,
+          headers: pendingRef.current?.referer
+            ? { Referer: pendingRef.current.referer }
+            : undefined,
+        }}
         userAgent={userAgent}
         onMessage={onMessage}
         javaScriptEnabled
@@ -422,6 +446,9 @@ export const VideoSnifferHost = forwardRef<
         allowsInlineMediaPlayback
         sharedCookiesEnabled
         originWhitelist={['*']}
+        onShouldStartLoadWithRequest={(request) =>
+          handleNavigationRequest(request.url)
+        }
         onLoadStart={(event) => {
           console.log(
             '[VideoSniffer][webview][load-start]',
@@ -491,6 +518,9 @@ export const VideoSnifferHost = forwardRef<
             allowsInlineMediaPlayback
             sharedCookiesEnabled
             originWhitelist={['*']}
+            onShouldStartLoadWithRequest={(request) =>
+              handleNavigationRequest(request.url)
+            }
             onLoadStart={() => {
               console.log('[VideoSniffer][iframe-webview][load-start]', target.url);
               injectScripts(false, 'start', iframeWebViewRefs.current.get(target.id));

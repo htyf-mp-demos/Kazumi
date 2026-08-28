@@ -22,6 +22,16 @@ export type BangumiProxyEntry = {
 
 export const DEFAULT_BANGUMI_PROXY_ENTRIES: BangumiProxyEntry[] = [
   {
+    id: 'kazumi-official',
+    label: 'Kazumi 官方反代',
+    nextBaseUrl: 'https://api.kazumi.fyi',
+    apiBaseUrl: 'https://api.kazumi.fyi',
+    headers: {
+      Accept: 'application/json',
+      'User-Agent': KAZUMI_UA,
+    },
+  },
+  {
     id: 'bangumi-lol',
     label: 'bangumi.lol',
     nextBaseUrl: 'https://next.bangumi.lol',
@@ -49,6 +59,10 @@ const BUILTIN_PROXY_IDS = new Set(
 
 export function isBuiltinBangumiProxyEntry(id: string): boolean {
   return BUILTIN_PROXY_IDS.has(id);
+}
+
+export function isKazumiOfficialProxyEntry(id: string): boolean {
+  return id === 'kazumi-official';
 }
 
 function normalizeEntries(entries: BangumiProxyEntry[]): BangumiProxyEntry[] {

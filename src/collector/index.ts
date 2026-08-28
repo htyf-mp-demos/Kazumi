@@ -44,7 +44,12 @@ export {
   type SearchAllResult,
 } from './engine/rule-engine';
 
-export { decodeVideoSource, isAdUrl, isM3u8Url } from './webview/decode-video-source';
+export {
+  decodeVideoSource,
+  isAdUrl,
+  isM3u8Url,
+  normalizeVideoUrl,
+} from './webview/decode-video-source';
 export type { VideoSniffer } from './webview/video-sniffer-types';
 export {
   VideoSnifferHost,

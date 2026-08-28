@@ -35,10 +35,36 @@ export function isAdUrl(url: string): boolean {
 }
 
 export function isM3u8Url(url: string): boolean {
+  const cleanUrl = url.split('#', 1)[0]?.split('?', 1)[0] ?? '';
+  if (cleanUrl.toLowerCase().endsWith('.m3u8')) {
+    return true;
+  }
   try {
     const uri = new URL(url);
     return uri.pathname.toLowerCase().endsWith('.m3u8');
   } catch {
     return url.toLowerCase().includes('.m3u8');
+  }
+}
+
+/** 将页面返回的绝对、协议相对或路径相对媒体地址统一为可播放 URL。 */
+export function normalizeVideoUrl(rawUrl: string, pageUrl: string): string | null {
+  const value = rawUrl.trim();
+  if (!value || value.startsWith('blob:') || isAdUrl(value)) {
+    return null;
+  }
+
+  try {
+    const pageProtocol = /^https:/i.test(pageUrl) ? 'https:' : 'http:';
+    const normalized = value.startsWith('//') ? `${pageProtocol}${value}` : value;
+    const resolved = /^https?:\/\//i.test(normalized)
+      ? new URL(normalized)
+      : new URL(normalized, pageUrl);
+    if (resolved.protocol !== 'http:' && resolved.protocol !== 'https:') {
+      return null;
+    }
+    return resolved.toString();
+  } catch {
+    return null;
   }
 }

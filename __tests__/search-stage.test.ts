@@ -1,4 +1,4 @@
-import { parsePluginRule } from '@/collector';
+import { parsePluginRule } from '@/collector/models/plugin-rule';
 import { defaultSearchStage } from '@/collector/engine/search-stage';
 
 const SAMPLE_HTML = `

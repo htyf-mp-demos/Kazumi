@@ -6,8 +6,6 @@
 import { PLUGIN_API_LEVEL } from '../constants';
 import type { CookieStore } from '../http/cookie-store';
 import { globalCookieStore } from '../http/cookie-store';
-import type { HttpClient } from '../http/http-client';
-import { defaultHttpClient } from '../http/http-client';
 import type { RoadStage } from './road-stage';
 import { defaultRoadStage } from './road-stage';
 import type { SearchStage } from './search-stage';
@@ -93,16 +91,23 @@ export class RuleEngine {
     return this.roadStage.buildFullUrl(rule, href);
   }
 
-  /** 通过 WebView 嗅探单集真实播放地址，需 CollectorProvider 注入 VideoSniffer */
+  /** 解析可播放地址；直链规则直接返回，其他规则通过 WebView 嗅探。 */
   async resolveVideo(
     rule: PluginRule,
     episodeUrl: string,
     options?: ResolveVideoOptions,
   ): Promise<VideoSource> {
+    const fullUrl = this.roadStage.buildFullUrl(rule, episodeUrl);
+    if (!rule.useWebview) {
+      return {
+        url: fullUrl,
+        offset: options?.offset ?? 0,
+        type: 'online',
+      };
+    }
     if (!this.videoSniffer) {
       throw new Error('VideoSniffer is not configured');
     }
-    const fullUrl = this.roadStage.buildFullUrl(rule, episodeUrl);
     return this.videoSniffer.resolve(fullUrl, {
       useLegacyParser: rule.useLegacyParser,
       referer: rule.referer || rule.baseUrl,

@@ -1,18 +1,12 @@
 import { useCallback, useEffect, useState } from 'react';
-import {
-  FlatList,
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  Text,
-  View,
-} from 'react-native';
+import { FlatList, StyleSheet, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import type { StackNavigationProp } from '@react-navigation/stack';
 
 import { BangumiCard } from '@/components/BangumiCard';
 import { EmptyState, LoadingView } from '@/components/LoadingView';
 import { ScreenHeader } from '@/components/ScreenHeader';
+import { SegmentedTabs } from '@/components/SegmentedTabs';
 import type { RootStackParamList } from '@/navigation/types';
 import { fetchCalendar } from '@/services/bangumi-api';
 import { colors } from '@/theme/colors';
@@ -51,41 +45,48 @@ export function TimelineScreen() {
   return (
     <View style={styles.root}>
       <ScreenHeader title="时间表" subtitle="每日放送" large />
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={styles.tabs}>
-        {WEEKDAY_LABELS.map((label, index) => {
-          const active = index === dayIndex;
-          return (
-            <Pressable
-              key={label}
-              style={[styles.tab, active && styles.tabActive]}
-              onPress={() => setDayIndex(index)}>
-              <Text style={[styles.tabText, active && styles.tabTextActive]}>{label}</Text>
-            </Pressable>
-          );
-        })}
-      </ScrollView>
-      {loading ? <LoadingView /> : null}
-      {!loading && error ? <EmptyState message={error} /> : null}
-      {!loading && !error && dayItems.length === 0 ? (
-        <EmptyState message="今日暂无番组" />
-      ) : null}
-      <FlatList
-        data={dayItems}
-        keyExtractor={(item) => String(item.id)}
-        numColumns={2}
-        contentContainerStyle={styles.list}
-        renderItem={({ item }) => (
-          <BangumiCard
-            item={item}
-            compact
-            subtitle={item.airDate ? `放送 ${item.airDate}` : undefined}
-            onPress={() => navigation.navigate('Info', { bangumi: item })}
-          />
-        )}
+      <SegmentedTabs
+        labels={WEEKDAY_LABELS}
+        selectedIndex={dayIndex}
+        onChange={setDayIndex}
+        accessibilityLabel="放送日期"
       />
+      {loading ? <LoadingView label="正在获取本周放送…" fill /> : null}
+      {!loading && error ? (
+        <EmptyState
+          message={error}
+          actionLabel="重新加载"
+          onAction={() => void load()}
+          description="请检查网络连接后重试"
+          icon="calendar"
+          fill
+        />
+      ) : null}
+      {!loading && !error && dayItems.length === 0 ? (
+        <EmptyState
+          message="今天暂无放送"
+          description="可以切换到其他日期查看本周番组"
+          icon="calendar"
+          fill
+        />
+      ) : null}
+      {!loading && !error && dayItems.length > 0 ? (
+        <FlatList
+          data={dayItems}
+          keyExtractor={item => String(item.id)}
+          numColumns={2}
+          contentContainerStyle={styles.list}
+          showsVerticalScrollIndicator={false}
+          renderItem={({ item }) => (
+            <BangumiCard
+              item={item}
+              compact
+              subtitle={item.airDate ? `放送 ${item.airDate}` : undefined}
+              onPress={() => navigation.navigate('Info', { bangumi: item })}
+            />
+          )}
+        />
+      ) : null}
     </View>
   );
 }
@@ -94,35 +95,6 @@ const styles = StyleSheet.create({
   root: {
     flex: 1,
     backgroundColor: colors.background,
-  },
-  tabs: {
-    paddingHorizontal: 12,
-    paddingBottom: 8,
-    gap: 8,
-    marginBottom: 10,
-  },
-  tab: {
-    paddingHorizontal: 14,
-    paddingVertical: 8,
-    borderRadius: 18,
-    height: 32,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: colors.surface,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: colors.border,
-  },
-  tabActive: {
-    backgroundColor: colors.primary,
-    borderColor: colors.primary,
-  },
-  tabText: {
-    fontSize: 13,
-    color: colors.textSecondary,
-    fontWeight: '600',
-  },
-  tabTextActive: {
-    color: '#fff',
   },
   list: {
     paddingHorizontal: 10,

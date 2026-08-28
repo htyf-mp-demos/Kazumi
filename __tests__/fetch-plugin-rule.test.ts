@@ -6,7 +6,7 @@ import {
 describe('normalizeRuleUrl', () => {
   it('unwraps gh-proxy github blob url to raw', () => {
     expect(normalizeRuleUrl(DEFAULT_RULE_URL)).toBe(
-      'https://raw.githubusercontent.com/Predidit/KazumiRules/main/AGE.json',
+      'https://raw.githubusercontent.com/Predidit/KazumiRules/main/xfdmneo.json',
     );
   });
 

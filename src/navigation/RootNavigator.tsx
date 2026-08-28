@@ -11,6 +11,7 @@ import { BangumiProxyScreen } from '@/screens/BangumiProxyScreen';
 import { PluginManageScreen } from '@/screens/PluginManageScreen';
 import { PluginTestScreen } from '@/screens/PluginTestScreen';
 import { SearchScreen } from '@/screens/SearchScreen';
+import { SourcePickerScreen } from '@/screens/SourcePickerScreen';
 import { colors } from '@/theme/colors';
 
 const Stack = createStackNavigator<RootStackParamList>();
@@ -27,6 +28,7 @@ export function RootNavigator() {
         <Stack.Screen name="Search" component={SearchScreen} />
         <Stack.Screen name="History" component={HistoryScreen} />
         <Stack.Screen name="Info" component={InfoScreen} />
+        <Stack.Screen name="SourcePicker" component={SourcePickerScreen} />
         <Stack.Screen name="PluginManage" component={PluginManageScreen} />
         <Stack.Screen name="BangumiProxy" component={BangumiProxyScreen} />
         <Stack.Screen name="PluginEditor" component={PluginEditorScreen} />

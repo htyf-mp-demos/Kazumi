@@ -16,7 +16,7 @@ import { EmptyState, LoadingView } from '@/components/LoadingView';
 import { ScreenHeader } from '@/components/ScreenHeader';
 import type { RootStackParamList } from '@/navigation/types';
 import { searchBangumiSubjects } from '@/services/bangumi-api';
-import { colors } from '@/theme/colors';
+import { colors, radii, spacing } from '@/theme/colors';
 import type { BangumiItem } from '@/types/bangumi';
 
 export function SearchScreen() {
@@ -54,33 +54,47 @@ export function SearchScreen() {
 
   return (
     <View style={styles.root}>
-      <ScreenHeader
-        title="搜索"
-        showBack
-        onBack={() => navigation.goBack()}
-      />
+      <ScreenHeader title="搜索" showBack onBack={() => navigation.goBack()} />
       <View style={styles.searchBar}>
         <TextInput
           style={styles.input}
           value={keyword}
           onChangeText={setKeyword}
           placeholder="输入番剧名、标签…"
+          placeholderTextColor={colors.textTertiary}
+          accessibilityLabel="搜索番剧"
           autoCapitalize="none"
           returnKeyType="search"
           onSubmitEditing={() => void runSearch()}
         />
-        <Pressable style={styles.searchBtn} onPress={() => void runSearch()}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="提交搜索"
+          disabled={loading || !keyword.trim()}
+          style={({ pressed }) => [
+            styles.searchBtn,
+            (loading || !keyword.trim()) && styles.searchBtnDisabled,
+            pressed && styles.searchBtnPressed,
+          ]}
+          onPress={() => void runSearch()}
+        >
           <Text style={styles.searchBtnText}>搜索</Text>
         </Pressable>
       </View>
       {loading ? <LoadingView label="搜索中…" /> : null}
-      {!loading && error ? <EmptyState message={error} /> : null}
+      {!loading && error ? (
+        <EmptyState
+          message={error}
+          actionLabel="重新搜索"
+          onAction={() => void runSearch()}
+        />
+      ) : null}
       {!loading && searched && !error && items.length === 0 ? (
         <EmptyState message="没有找到相关番剧" />
       ) : null}
       <FlatList
         data={items}
-        keyExtractor={(item) => String(item.id)}
+        keyExtractor={item => String(item.id)}
         numColumns={3}
         contentContainerStyle={styles.list}
         renderItem={({ item }) => (
@@ -101,29 +115,37 @@ const styles = StyleSheet.create({
   },
   searchBar: {
     flexDirection: 'row',
-    gap: 8,
-    paddingHorizontal: 16,
-    paddingBottom: 8,
+    gap: spacing.xs,
+    paddingHorizontal: spacing.md,
+    paddingBottom: spacing.sm,
   },
   input: {
     flex: 1,
     borderWidth: StyleSheet.hairlineWidth,
     borderColor: colors.border,
-    borderRadius: 10,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
+    borderRadius: radii.md,
+    paddingHorizontal: spacing.sm,
+    minHeight: 48,
     backgroundColor: colors.surface,
-    fontSize: 14,
+    fontSize: 15,
+    color: colors.text,
   },
   searchBtn: {
     justifyContent: 'center',
-    paddingHorizontal: 14,
-    borderRadius: 10,
+    minHeight: 48,
+    paddingHorizontal: spacing.md,
+    borderRadius: radii.md,
     backgroundColor: colors.primary,
   },
   searchBtnText: {
-    color: '#fff',
+    color: colors.onPrimary,
     fontWeight: '600',
+  },
+  searchBtnDisabled: {
+    opacity: 0.42,
+  },
+  searchBtnPressed: {
+    backgroundColor: colors.primaryPressed,
   },
   list: {
     paddingHorizontal: 10,

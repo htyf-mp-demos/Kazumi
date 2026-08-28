@@ -17,8 +17,9 @@ export function HeaderAction({ label, onPress }: HeaderActionProps) {
 
 const styles = StyleSheet.create({
   btn: {
+    minHeight: 44,
+    justifyContent: 'center',
     paddingHorizontal: 10,
-    paddingVertical: 6,
     borderRadius: 8,
     backgroundColor: colors.surface,
     borderWidth: StyleSheet.hairlineWidth,

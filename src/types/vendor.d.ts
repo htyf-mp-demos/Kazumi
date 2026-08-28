@@ -4,9 +4,9 @@ declare module 'xpath' {
     node: Node,
   ): Node[] | Node | string | number | boolean | null;
 
-  export function useNamespaces(arg0: { x: string; }) {
-    throw new Error('Function not implemented.');
-  }
+  export function useNamespaces(
+    namespaces: Record<string, string>,
+  ): typeof select;
 }
 
 declare module '@xmldom/xmldom' {

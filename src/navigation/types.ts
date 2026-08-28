@@ -15,6 +15,7 @@ export type RootStackParamList = {
   Search: { tag?: string } | undefined;
   History: undefined;
   Info: { bangumi: BangumiItem };
+  SourcePicker: { bangumi: BangumiItem };
   PluginManage: undefined;
   BangumiProxy: undefined;
   PluginEditor: { rule: PluginRule; previousName?: string };

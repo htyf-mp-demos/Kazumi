@@ -46,7 +46,6 @@ export function buildPluginHttpHeaders(
   const headers: Record<string, string> = {
     'user-agent': options?.userAgent?.trim() || getRandomUserAgent(),
     'Accept-Language': getRandomAcceptedLanguage(),
-    Connection: 'keep-alive',
   };
   if (options?.referer) {
     headers.referer = options.referer;
@@ -55,7 +54,15 @@ export function buildPluginHttpHeaders(
     headers.Cookie = options.cookie;
   }
   if (options?.extra) {
-    Object.assign(headers, options.extra);
+    for (const [name, value] of Object.entries(options.extra)) {
+      const duplicate = Object.keys(headers).find(
+        current => current.toLowerCase() === name.toLowerCase(),
+      );
+      if (duplicate) {
+        delete headers[duplicate];
+      }
+      headers[name] = value;
+    }
   }
   return headers;
 }

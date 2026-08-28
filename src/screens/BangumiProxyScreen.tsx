@@ -15,6 +15,7 @@ import { ScreenHeader } from '@/components/ScreenHeader';
 import type { RootStackParamList } from '@/navigation/types';
 import {
   isBuiltinBangumiProxyEntry,
+  isKazumiOfficialProxyEntry,
   useBangumiProxyStore,
 } from '@/stores/bangumi-proxy-store';
 import { colors } from '@/theme/colors';
@@ -26,9 +27,12 @@ const DEFAULT_HEADERS = {
 };
 
 function isValidUrl(value: string): boolean {
+  if (!/^https?:\/\//i.test(value)) {
+    return false;
+  }
   try {
-    new URL(value);
-    return true;
+    const parsed = new URL(value);
+    return Boolean(parsed.hostname);
   } catch {
     return false;
   }
@@ -160,12 +164,17 @@ export function BangumiProxyScreen() {
         ) : (
           entries.map((entry, index) => {
             const isBuiltin = isBuiltinBangumiProxyEntry(entry.id);
+            const isKazumiOfficial = isKazumiOfficialProxyEntry(entry.id);
             return (
               <View key={entry.id} style={styles.entryRow}>
                 <View style={styles.entryBody}>
                   <Text style={styles.entryTitle}>
                     {index + 1}. {entry.label}
-                    {isBuiltin ? ' · 官方' : ''}
+                    {isKazumiOfficial
+                      ? ' · 官方'
+                      : isBuiltin
+                        ? ' · 内置'
+                        : ''}
                   </Text>
                   <Text style={styles.entryMeta}>Next: {entry.nextBaseUrl}</Text>
                   <Text style={styles.entryMeta}>API: {entry.apiBaseUrl}</Text>

@@ -85,28 +85,6 @@ if (!window.__kazumiConsolePatched) {
     };
   });
 }
-(function () {
-  if (window.VConsole) {
-    if (!window.__vConsoleInstance) {
-      window.__vConsoleInstance = new window.VConsole();
-    }
-    return;
-  }
-
-  const script = document.createElement('script');
-  script.src = 'https://unpkg.com/vconsole@latest/dist/vconsole.min.js';
-  script.onload = function () {
-    if (!window.__vConsoleInstance) {
-      window.__vConsoleInstance = new window.VConsole();
-      console.log('vConsole loaded');
-    }
-  };
-  script.onerror = function () {
-    console.error('vConsole load failed');
-  };
-
-  document.head.appendChild(script);
-})();
 `;
 
 /** 现代模式：拦截 fetch Response / XHR，检测 #EXTM3U 内容 */
@@ -120,11 +98,14 @@ ${BRIDGE}
   try { __kazumiPost('log', 'BlobParser script loaded: ' + window.location.href); } catch(e) {}
   const originalFetch = window.fetch;
   window.fetch = function(...args) {
-    __kazumiPost('log', 'fetch: ' + args);
-    // 获取 url 并判断是否是 m3u8 或 mp4 文件
-    if (args[0] && /\.(m3u8|mp4)$/.test(args[0].trim())) {
-      __kazumiPost('log', 'M3U8 source found: ' + args[0]);
-      __kazumiPost('video', args[0]);
+    var input = args[0];
+    var requestUrl = typeof input === 'string'
+      ? input
+      : input && typeof input.url === 'string' ? input.url : '';
+    __kazumiPost('log', 'fetch: ' + requestUrl);
+    if (requestUrl && /[.](m3u8|mp4)(?:$|[?#])/i.test(requestUrl.trim())) {
+      __kazumiPost('log', 'Media source found: ' + requestUrl);
+      __kazumiPost('video', requestUrl);
     }
     return originalFetch.apply(this, args);
   };
@@ -153,26 +134,8 @@ ${BRIDGE}
         }
       } catch {}
     });
-    this.addEventListener('error', (err) => {
-      console.log("status:", xhr.status);
-      console.log("readyState:", xhr.readyState);
-      console.log("response:", xhr.response);
-      console.log("responseText:", xhr.responseText);
-      // alert(456 + 'xhr.status:' + xhr.status + 'xhr.readyState:' + xhr.readyState + 'xhr.response:' + xhr.response + 'xhr.responseText:' + xhr.responseText)
-    });
     return _open.apply(this, args);
   };
-
-  // const xhr = new XMLHttpRequest()
-  // xhr.open('GET', 'https://www.gugu3.com//index.php/vod/play/id/5002/sid/1/nid/1.html', true);
-  // xhr.send();
-
-  // // 测试用
-  // fetch('https://jsonplaceholder.typicode.com/todos/1').then(response => response.text()).then(text => {
-  //   __kazumiPost('log', 'fetch text: ' + text);
-  // }).catch(error => {
-  //   __kazumiPost('log', 'fetch error: ' + error);
-  // });
 
   setInterval(() => {
     try {
@@ -181,7 +144,7 @@ ${BRIDGE}
         var src = videos[i].getAttribute('src');
         if (src && src.trim() !== '' && !src.startsWith('blob:') && src.indexOf('googleads') === -1) {
           console.error('src', src)
-          window.top.__kazumiPost('video', src);
+          window.__kazumiPost('video', src);
           return;
         }
         var sources = videos[i].getElementsByTagName('source');
@@ -189,7 +152,7 @@ ${BRIDGE}
           src = sources[j].getAttribute('src');
           if (src && src.trim() !== '' && !src.startsWith('blob:') && src.indexOf('googleads') === -1) {
             console.error('src', src)
-            window.top.__kazumiPost('video', src);
+            window.__kazumiPost('video', src);
             return;
           }
         }
@@ -202,9 +165,7 @@ ${BRIDGE}
   function injectIntoIframe(iframe) {
     if (iframe.src && iframe.src.trim() !== 'about:blank'
      && iframe.src.indexOf('googleads') === -1 && iframe.src.indexOf('google.com') === -1
-     && !iframe.src.startsWith(window.location.origin)
     ) {
-      alert(123)
       window.__kazumiPost('iframe', {
         url: iframe.src,
         header: {
@@ -232,10 +193,12 @@ ${BRIDGE}
           if (mutation.type === 'childList') {
             mutation.addedNodes.forEach(node => {
               if (node.nodeName === 'IFRAME') {
+                injectIntoIframe(node);
                 node.addEventListener('load', () => injectIntoIframe(node));
               }
               if (node.querySelectorAll) {
                 node.querySelectorAll('iframe').forEach(iframe => {
+                  injectIntoIframe(iframe);
                   iframe.addEventListener('load', () => injectIntoIframe(iframe));
                 });
               }
