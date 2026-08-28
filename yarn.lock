@@ -1593,10 +1593,10 @@
     webpack "5.105.4"
     webpack-cli "7.0.2"
 
-"@htyf-mp/js-sdk@0.2.20":
-  version "0.2.20"
-  resolved "https://registry.npmjs.org/@htyf-mp/js-sdk/-/js-sdk-0.2.20.tgz"
-  integrity sha512-VDAPoBzYyjbPPMF905W0aFXJ4PP87JvecCQWuBAQbs74L4ldqL+zpoTxNJarEsB3xyYsNIVrkyH92OtIWFGS3A==
+"@htyf-mp/js-sdk@0.2.25":
+  version "0.2.25"
+  resolved "https://registry.yarnpkg.com/@htyf-mp/js-sdk/-/js-sdk-0.2.25.tgz#8ecffb3a7e1602b62e5b2f342362b38bef6ba9a5"
+  integrity sha512-W9Hsmeokmw3h5abccVEdlStJ0st1VA7BF/VGLl0cdiF9BkSgz3J/K0sBvf8fNpaSLUb8o4D0cMot8YHp6Gnw3A==
 
 "@humanwhocodes/config-array@^0.13.0":
   version "0.13.0"

@@ -50,18 +50,24 @@ export function getCapsuleHeaderLayout(
   if (!valid) {
     return {
       paddingTop: safeAreaTop + spacing.xxs,
-      toolbarMinHeight: 44,
-      toolbarPaddingRight: 0,
+      collisionMinHeight: 44,
+      collisionPaddingRight: 0,
+      collisionRightEdge: screenWidth - spacing.md,
+      fullWidthRightEdge: screenWidth - spacing.md,
     };
   }
 
+  const collisionPaddingRight = Math.max(
+    0,
+    screenWidth - normalized.left + spacing.sm - spacing.md,
+  );
+
   return {
     paddingTop: Math.max(safeAreaTop, normalized.top - spacing.xxs),
-    toolbarMinHeight: Math.max(44, normalized.height + spacing.xs),
-    toolbarPaddingRight: Math.max(
-      0,
-      screenWidth - normalized.left + spacing.sm - spacing.md,
-    ),
+    collisionMinHeight: Math.max(44, normalized.height + spacing.xs),
+    collisionPaddingRight,
+    collisionRightEdge: screenWidth - spacing.md - collisionPaddingRight,
+    fullWidthRightEdge: screenWidth - spacing.md,
   };
 }
 
@@ -82,71 +88,43 @@ export function ScreenHeader({
     menuButton,
     PixelRatio.get(),
   );
-  const hasToolbar = Boolean(showBack || right);
-
-  const titleBlock = (
-    <>
-      <Text
-        accessibilityRole="header"
-        style={[styles.title, large && styles.titleLarge]}
-      >
-        {title}
-      </Text>
-      {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
-    </>
-  );
-
   return (
-    <View
-      style={[
-        styles.wrap,
-        {
-          paddingTop: capsuleLayout.paddingTop,
-        },
-      ]}
-    >
-      {hasToolbar ? (
-        <>
-          <View
-            style={[
-              styles.row,
-              {
-                minHeight: capsuleLayout.toolbarMinHeight,
-                paddingRight: capsuleLayout.toolbarPaddingRight,
-              },
+    <View style={[styles.wrap, { paddingTop: capsuleLayout.paddingTop }]}>
+      <View
+        style={[
+          styles.collisionRow,
+          {
+            minHeight: capsuleLayout.collisionMinHeight,
+            paddingRight: capsuleLayout.collisionPaddingRight,
+          },
+        ]}
+      >
+        {showBack ? (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="返回"
+            hitSlop={8}
+            style={({ pressed }) => [
+              styles.backBtn,
+              pressed && styles.pressed,
             ]}
+            onPress={onBack}
           >
-            {showBack ? (
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="返回"
-                hitSlop={8}
-                style={({ pressed }) => [
-                  styles.backBtn,
-                  pressed && styles.pressed,
-                ]}
-                onPress={onBack}
-              >
-                <AppIcon name="back" color={colors.primary} size={24} />
-                <Text style={styles.backText}>返回</Text>
-              </Pressable>
-            ) : (
-              <View style={styles.backPlaceholder} />
-            )}
-            <View style={styles.right}>{right}</View>
-          </View>
-          {titleBlock}
-        </>
-      ) : (
-        <View
-          style={{
-            minHeight: capsuleLayout.toolbarMinHeight,
-            paddingRight: capsuleLayout.toolbarPaddingRight,
-          }}
+            <AppIcon name="back" color={colors.primary} size={24} />
+            <Text style={styles.backText}>返回</Text>
+          </Pressable>
+        ) : null}
+        <Text
+          accessibilityRole="header"
+          numberOfLines={1}
+          ellipsizeMode="tail"
+          style={[styles.title, styles.titleInRow, large && styles.titleLarge]}
         >
-          {titleBlock}
-        </View>
-      )}
+          {title}
+        </Text>
+        {right ? <View style={styles.right}>{right}</View> : null}
+      </View>
+      {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
     </View>
   );
 }
@@ -157,10 +135,10 @@ const styles = StyleSheet.create({
     paddingBottom: spacing.sm,
     backgroundColor: colors.background,
   },
-  row: {
+  collisionRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
+    gap: spacing.xs,
   },
   backBtn: {
     minHeight: 44,
@@ -174,9 +152,6 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: '600',
   },
-  backPlaceholder: {
-    width: 1,
-  },
   right: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -186,7 +161,10 @@ const styles = StyleSheet.create({
     fontSize: typography.title,
     fontWeight: '700',
     color: colors.text,
-    marginTop: spacing.xxs,
+  },
+  titleInRow: {
+    flex: 1,
+    minWidth: 0,
   },
   titleLarge: {
     fontSize: typography.largeTitle,
