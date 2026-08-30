@@ -32,10 +32,10 @@ export const DEFAULT_BANGUMI_PROXY_ENTRIES: BangumiProxyEntry[] = [
     },
   },
   {
-    id: 'bangumi-lol',
-    label: 'bangumi.lol',
-    nextBaseUrl: 'https://next.bangumi.lol',
-    apiBaseUrl: 'https://api.bangumi.lol',
+    id: 'bangumi-pro',
+    label: 'bangumi.pro',
+    nextBaseUrl: 'https://next.bangumi.pro',
+    apiBaseUrl: 'https://api.bangumi.pro',
     headers: {
       Accept: 'application/json',
       'User-Agent': SAFARI_UA,
