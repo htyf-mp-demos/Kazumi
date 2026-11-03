@@ -1,4 +1,3 @@
-import React from 'react';
 import Renderer from 'react-test-renderer';
 import { View as MockView } from 'react-native';
 import { PlayerScreen } from '@/screens/PlayerScreen';

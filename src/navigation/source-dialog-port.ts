@@ -21,7 +21,8 @@ export function createSourceDialogNavigationPort(
     push: id =>
       navigation.dispatch({
         ...StackActions.push(SOURCE_DIALOG_ROUTE, { dialogId: id }),
-        target: navigation.getRootState().key,
+        // React Navigation can expose no root state before the container is ready.
+        target: navigation.getRootState()?.key,
       }),
     remove: id =>
       navigation.dispatch(state => {

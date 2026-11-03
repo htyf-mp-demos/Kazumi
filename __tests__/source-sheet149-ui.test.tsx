@@ -1,4 +1,3 @@
-import React from 'react';
 import Renderer from 'react-test-renderer';
 import { View as MockView, Text as MockText, StyleSheet } from 'react-native';
 import {

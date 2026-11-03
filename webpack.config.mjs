@@ -22,7 +22,7 @@ const appExposesOptions = process.env.APP_EXPOSES_OPTIONS;
 // 读取package.json，获取应用基本信息
 const pkg = fse.readJsonSync(path.join(__dirname, './package.json'));
 // 读取依赖共享配置
-const dependencies = fse.readJsonSync(path.join(__dirname, 'node_modules/@htyf-mp/cli/src/shared-output.json'));
+const dependencies = fse.readJsonSync(require.resolve('@htyf-mp/cli/src/shared-output.json'));
 
 // 记录构建时间戳
 const time = Date.now();
@@ -55,7 +55,10 @@ export default (env = {}) => {
   const { entry = './index.js', platform = 'ios' } = env;
   const context = env.context || __dirname;
   // 获取Repack的resolve配置
-  const _options = Repack.getResolveOptions();
+  // RN 0.88 and Expo 58 expose runtime entry points through package exports.
+  const _options = Repack.getResolveOptions(platform, {
+    enablePackageExports: true,
+  });
 
   // 解析微前端相关配置
   let mpOptions = {};
@@ -79,8 +82,7 @@ export default (env = {}) => {
     entry,
     resolve: {
       ..._options,
-      // Repack 保留 RN 旧版解析语义并关闭 exportsFields；只为这个纯 JS
-      // 解析器解析其公开子路径，避免全局启用 exports 改变宿主依赖选择。
+      // 保留迁移中已验证的解析器子路径，避免导出条件改变其具体实现。
       alias: {
         ..._options.alias,
         'jsonpath-rfc9535/parser$': require.resolve('jsonpath-rfc9535/parser'),

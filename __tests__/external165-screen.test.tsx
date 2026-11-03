@@ -4,7 +4,6 @@ jest.mock('@/services/source-external-native', () => ({
 jest.mock('@/components/SourceSyncplaySheet', () => ({
   showSourceSyncplaySheet: jest.fn(async () => {}),
 }));
-import React from 'react';
 import Renderer from 'react-test-renderer';
 import { View as MockView } from 'react-native';
 import { PlayerScreen } from '@/screens/PlayerScreen';

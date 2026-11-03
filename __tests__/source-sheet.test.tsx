@@ -1,4 +1,3 @@
-import React from 'react';
 import Renderer from 'react-test-renderer';
 import { BackHandler } from 'react-native';
 import {

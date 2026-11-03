@@ -524,6 +524,10 @@ Timeline follows Flutter's quarter/week counts, cards, filters, staged history, 
 
 ## 开发与验证 / Development and Verification
 
+2026-11-04 已按官方 GitHub 模板 `8c6fc84` 同步 React Native 0.88.1、Expo 58、CLI 0.7.14 和 JS SDK 0.2.28；具体版本、兼容适配和验证记录见 [模板更新说明](docs/template-update-20261104.md)。
+
+The development template was synchronized with official GitHub revision `8c6fc84` on 2026-11-04, including React Native 0.88.1, Expo 58, CLI 0.7.14 and JS SDK 0.2.28. See the [template update notes](docs/template-update-20261104.md) for versions, compatibility adaptations and verification.
+
 ```bash
 npm ci --ignore-scripts --legacy-peer-deps
 npm run verify
@@ -532,9 +536,9 @@ npm run build:android
 node scripts/refresh-share.mjs ios
 ```
 
-Node.js 20+；工具与宿主依赖版本以锁文件及 CLI 0.7.9 共享清单为准。最后一步使用纯 JavaScript 的 pngjs/jsQR 解码并核对构建二维码，再复制到 `docs/assets/htyf-share-qr.png`，同时更新 README 分享地址。每次配置或版本变化后重新构建、刷新并核对。单测使用原生模块替身，不能代替真机验证。
+Node.js 22.13.0+；工具与宿主依赖版本以锁文件及 CLI 0.7.14 共享清单为准。最后一步使用纯 JavaScript 的 pngjs/jsQR 解码并核对构建二维码，再复制到 `docs/assets/htyf-share-qr.png`，同时更新 README 分享地址。每次配置或版本变化后重新构建、刷新并核对。单测使用原生模块替身，不能代替真机验证。
 
-Requires Node.js 20+. Tool/host versions are pinned by the lockfile and CLI 0.7.9 shared dependency manifest. The last command uses the pure JavaScript pngjs/jsQR tools to decode and verify the built QR before copying it to `docs/assets/htyf-share-qr.png` and updating the README link. Rebuild, refresh, and recheck after configuration/version changes. Native mocks in unit tests do not replace device tests.
+Requires Node.js 22.13.0+. Tool/host versions are pinned by the lockfile and CLI 0.7.14 shared dependency manifest. The last command uses the pure JavaScript pngjs/jsQR tools to decode and verify the built QR before copying it to `docs/assets/htyf-share-qr.png` and updating the README link. Rebuild, refresh, and recheck after configuration/version changes. Native mocks in unit tests do not replace device tests.
 
 严格打包脚本检查进程状态、编译日志和包内 bundle，防止 CLI 在编译失败后仍返回成功。证据位于 `.htyf-migration/evidence/`；构建包及输入/产物 SHA-256 位于 `artifacts/{ios,android}/verification.json`。
 

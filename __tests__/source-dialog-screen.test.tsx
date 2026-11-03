@@ -1,4 +1,3 @@
-import React from 'react';
 import Renderer from 'react-test-renderer';
 import { BackHandler, View as MockView } from 'react-native';
 import { SourceDialogScreen } from '@/navigation/SourceDialogScreen';
