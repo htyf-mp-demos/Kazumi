@@ -1,0 +1,775 @@
+[
+  {
+    "id": "valid",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 2
+  },
+  {
+    "id": "empty",
+    "kind": "parse",
+    "success": true,
+    "items": [],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "mixed",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 2,
+    "elapsedMs": 0
+  },
+  {
+    "id": "root-object",
+    "kind": "parse",
+    "success": false,
+    "errorType": "format",
+    "text": "FormatException: Rule catalog root must be a JSON array",
+    "elapsedMs": 0
+  },
+  {
+    "id": "root-null",
+    "kind": "parse",
+    "success": false,
+    "errorType": "format",
+    "text": "FormatException: Rule catalog root must be a JSON array",
+    "elapsedMs": 0
+  },
+  {
+    "id": "syntax",
+    "kind": "parse",
+    "success": false,
+    "errorType": "format",
+    "text": "FormatException: Unexpected end of input (at character 3)\n[{\n  ^\n",
+    "elapsedMs": 0
+  },
+  {
+    "id": "all-invalid",
+    "kind": "parse",
+    "success": false,
+    "errorType": "format",
+    "text": "FormatException: Rule catalog contains no valid items",
+    "elapsedMs": 0
+  },
+  {
+    "id": "name-None",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "name-12",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "version-None",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "version-12",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "author-None",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "author-12",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "useNativePlayer-None",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "useNativePlayer-12",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "anti-null",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "anti-missing",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "anti-false",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "anti-map-empty",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": false
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "anti-enabled-null",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": false
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "anti-enabled-string",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "anti-array",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-double",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-exponent",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-null",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "0",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-negative",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "-1",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-unsafe",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "9007199254740993",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-max",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "9223372036854775807",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-overflow",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "lastUpdate-string",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 1,
+    "elapsedMs": 0
+  },
+  {
+    "id": "mirror-direct-official",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json?x=1",
+    "requiresEch": false,
+    "elapsedMs": 27
+  },
+  {
+    "id": "mirror-direct-other",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://example.test/raw.json",
+    "requiresEch": false,
+    "elapsedMs": 0
+  },
+  {
+    "id": "mirror-ghProxy-official",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json?x=1",
+    "requiresEch": true,
+    "elapsedMs": 1
+  },
+  {
+    "id": "mirror-ghProxy-other",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://example.test/raw.json",
+    "requiresEch": false,
+    "elapsedMs": 0
+  },
+  {
+    "id": "mirror-ghfast-official",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://ghfast.top/https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json?x=1",
+    "requiresEch": false,
+    "elapsedMs": 0
+  },
+  {
+    "id": "mirror-ghfast-other",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://example.test/raw.json",
+    "requiresEch": false,
+    "elapsedMs": 0
+  },
+  {
+    "id": "mirror-gitcode-official",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://raw.gitcode.com/gh_mirrors/ka/KazumiRules/raw/main/index.json?x=1",
+    "requiresEch": false,
+    "elapsedMs": 0
+  },
+  {
+    "id": "mirror-gitcode-other",
+    "kind": "mirror",
+    "success": true,
+    "url": "https://example.test/raw.json",
+    "requiresEch": false,
+    "elapsedMs": 0
+  },
+  {
+    "id": "sort-unsafe-adjacent",
+    "kind": "parse",
+    "success": true,
+    "items": [
+      {
+        "name": "higher",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "9007199254740993",
+        "antiCrawlerEnabled": true
+      },
+      {
+        "name": "lower",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "9007199254740992",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "skippedItems": 0,
+    "elapsedMs": 0
+  },
+  {
+    "id": "catalog-good",
+    "kind": "wire",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "warnings": [],
+    "status": 200,
+    "elapsedMs": 65
+  },
+  {
+    "id": "catalog-mixed",
+    "kind": "wire",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "warnings": [
+      "Plugin: skipped 1 invalid rule catalog item(s)"
+    ],
+    "status": 200,
+    "elapsedMs": 64
+  },
+  {
+    "id": "catalog-invalid",
+    "kind": "wire",
+    "success": false,
+    "errorType": "format",
+    "text": "FormatException: Rule catalog contains no valid items",
+    "elapsedMs": 64
+  },
+  {
+    "id": "catalog-empty204",
+    "kind": "wire",
+    "success": false,
+    "errorType": "format",
+    "text": "FormatException: Unexpected end of input (at character 1)\n\n^\n",
+    "elapsedMs": 64
+  },
+  {
+    "id": "catalog-bad-status",
+    "kind": "wire",
+    "success": false,
+    "errorType": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "elapsedMs": 65
+  },
+  {
+    "id": "catalog-cancel",
+    "kind": "wire",
+    "success": false,
+    "errorType": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "elapsedMs": 103
+  },
+  {
+    "id": "catalog-first-body-gap",
+    "kind": "wire",
+    "success": false,
+    "errorType": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "elapsedMs": 12058
+  },
+  {
+    "id": "catalog-continuous",
+    "kind": "wire",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "warnings": [],
+    "status": 200,
+    "elapsedMs": 18044
+  },
+  {
+    "id": "catalog-slow-headers",
+    "kind": "wire",
+    "success": false,
+    "errorType": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "elapsedMs": 12044
+  },
+  {
+    "id": "catalog-utf8-charset",
+    "kind": "wire",
+    "success": true,
+    "items": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "作者",
+        "useNativePlayer": true,
+        "lastUpdate": "123",
+        "antiCrawlerEnabled": true
+      }
+    ],
+    "warnings": [],
+    "status": 200,
+    "elapsedMs": 65
+  },
+  {
+    "id": "catalog-bom",
+    "kind": "wire",
+    "success": true,
+    "items": [],
+    "warnings": [],
+    "status": 200,
+    "elapsedMs": 65
+  }
+]

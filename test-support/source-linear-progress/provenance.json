@@ -1,0 +1,11 @@
+{
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 54,
+  "framework": "flutter-reference/account106-framework-source.json",
+  "sourceSha256": "3227834938a84fcf50ba2f3989231d18a0fdf65d31775abe3ea98e6cf8f46daf",
+  "copies": {
+    "source-painter.dart": "84bdb92146c1ac8ed932aa69651726e98ed4f076f60f6a729d4c3c1e181e96c2",
+    "probe.dart": "9e43461cce6efe7c9641b0550f04965339364bcb0b940234ef519ef5d74c3f6c"
+  },
+  "scope": "Complete unchanged installed LinearProgressIndicator.paint method. Executes determinate LTR2024defaults only. Explicit Canvas/Rect/Color/Curve/Size adapters; no raster or native execution."
+}

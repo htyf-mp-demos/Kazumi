@@ -1,0 +1,11 @@
+# Source canvas/settings153 reference
+
+32 canvas/settings cases and13 offset cases execute unchanged extracted original PlayerItem.initState, its DanmakuOption expression and font getter, controller.updateDanmakuSpeed, sheet slider/type/follow callbacks, offset helpers/init/update, and the lock-pinned canvas_danmaku0.3.3 pure DanmakuOption. The exact dependency archive SHA is recorded in canvas153-dependency.json and matches pubspec.lock. Original source files stay read-only. Cases were declared before executing Dart; results are actual Dart output.
+
+Run with the bundled Dart binary: `dart test-support/source-canvas153/probe.dart test-support/source-canvas153/cases.json test-support/source-canvas153/results.json`.
+
+GStorage, compact context, font-family identity, setState, frame queue and canvas option bridge are explicit adapters. No full Flutter widget, actual canvas update invalidation/track metrics/TextPainter/native font/Skia raster/frame clock/gesture/timing/performance is exercised. The font getter has a supplied compact context and explicit stored size; large-window default font context remains unaccepted.
+
+Target tests render the actual dedicated sheet and compare current options, cached fields, persisted values and the local base-duration slider after each command. Offset checks compare normalization, formatting, persisted values and pre/post-frame invalidation counts. Three synthetic Source callback cases reselect an already-selected chip; since a physical FilterChip toggle only emits the opposite value, target tests leave that selected state unchanged and compare values, not redundant write events. Follow/type repeated persistence identity is not claimed from those cases.
+
+The additional JS motion tests prove functional old-state integration and pinned glyph-family invalidation semantics with explicit estimated system text widths. They are not actual original frame/paragraph/native geometry proof. Root sheet and connected-tab motion reuse prior149/earlier adapters;153 has not passed same-state native geometry/raster/gesture comparison. The whole original more-menu, seek, lifecycle, player controls, all UI/features/crawler and native acceptance remain active.

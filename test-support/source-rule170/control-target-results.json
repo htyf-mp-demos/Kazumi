@@ -1,0 +1,42 @@
+[
+  {
+    "id": "control-0",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Ab.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Ab.json"
+  },
+  {
+    "id": "control-1",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Db.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Db.json"
+  },
+  {
+    "id": "control-2",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%09b.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%09b.json"
+  },
+  {
+    "id": "control-3",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Ab.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Ab.json"
+  },
+  {
+    "id": "control-4",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%00b.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%00b.json"
+  },
+  {
+    "id": "control-5",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%00b.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%00b.json"
+  },
+  {
+    "id": "control-6",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/x%C2%85y.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/x%C2%85y.json"
+  },
+  {
+    "id": "control-7",
+    "source": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%E2%80%A8b.json",
+    "target": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%E2%80%A8b.json"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "declaredAt": "2026-10-29T14:42:56.305683+00:00",
+  "cases": 2,
+  "casesSha256": "bf14ba0e2ccfb2862722c2859363d102126d9675a95af9ad406f7f18e0198cd9",
+  "probeSha256": "14ef0f1606ddfe4d9a59f66b98e53c4e4930ee97e0b28493eeae8112d6a90969",
+  "scope": "SeparatelydeclaredSource-live-onlyresponses to distinguish targetparser capabilityfrominitialtransportfailure;actualoriginalfullengine/defaultDio vs targetFetch/RN-XHR-JSloopback.Not native/networkequivalence.",
+  "nativeAccepted": false
+}

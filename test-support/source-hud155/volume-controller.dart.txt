@@ -1,0 +1,26 @@
+void setVolumeDuringGesture(double value) {
+    _pendingGestureVolume = value.clamp(0.0, 100.0);
+    playback.updateVolume(_pendingGestureVolume!);
+    _volumeGestureSyncTimer?.cancel();
+    _volumeGestureSyncTimer = Timer(const Duration(milliseconds: 80), () {
+      final vol = _pendingGestureVolume;
+      if (vol == null) {
+        return;
+      }
+      unawaited(playback.syncVolumeToDevice(vol));
+    });
+  }
+Future<void> finishVolumeGesture() async {
+    _volumeGestureSyncTimer?.cancel();
+    _volumeGestureSyncTimer = null;
+    final vol = _pendingGestureVolume;
+    _pendingGestureVolume = null;
+    if (vol != null) {
+      playback.volume = vol;
+    }
+    playback.invalidatePreciseVolume();
+    await playback.syncVolumeToDevice(vol);
+    final resolved = vol ?? playback.volume;
+    _clearMuteIfNeeded(resolved);
+    _persistDesktopVolume(resolved);
+  }

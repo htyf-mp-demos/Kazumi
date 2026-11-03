@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-10-29T09:51:37.530305+00:00",
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "sources": {
+    "lib/services/player/external_playback_launcher.dart": "2db3a829abacc8f1447c8791912fb97dc1c594b6f95a2324612b2dfb7008cc61",
+    "lib/services/player/external_player.dart": "2d00721cb56dbb1602ea5719651133b3a71d1c40ddefa246d6ee102f21138563",
+    "lib/pages/player/player_controller.dart": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+    "lib/pages/player/player_item_panel.dart": "2390726c314e0b7c59bc2f714b25cde48f32c0481fb215c17292207616f43616",
+    "lib/pages/video/video_controller.dart": "209b368d6ee71a3a4f815b47668c3031b504b52de115ee382be7ca94a50cbd4a",
+    "ios/Runner/AppDelegate.swift": "71ffc4bf812cc32314962c6a6c978b6db1272fba1e337eef8c405f677f079174",
+    "android/app/src/main/kotlin/com/example/kazumi/MainActivity.kt": "4e6088be1a3de3cf0e547eaf35face3cba0e98670e364b1f46d3df0d853f4ecc"
+  },
+  "frameworkSources": {
+    "node_modules/react-native-video/src/Video.tsx": "1fec40ad8a96bf70f89049aac19eb6982f4ded00999ae26af8b448d151a6ddc9",
+    "node_modules/react-native-video/ios/Video/RCTVideo.swift": "9a75be68d4e34e5f5c091ee2a5d89cf52bd6887dcc6eac9965235493d42a5215",
+    "node_modules/react-native-video/src/specs/NativeVideoManager.ts": "c43bdaa136f4bca8d8d9ae086f8794631da037406458c877788be5ab2ede39d5",
+    "node_modules/react-native-video/src/types/video-ref.ts": "5c6544abae4aa97b4d78dd461d0581496d110c65bb6d21da44da9339895b34b1",
+    "node_modules/react-native/ReactAndroid/src/main/java/com/facebook/react/modules/intent/IntentModule.kt": "c03b04aa74178138d06b0eb46f115ef8ae78f67c3fa67324b2a91d69762427e6",
+    "node_modules/@htyf-mp/js-sdk/dist/types/types/options.d.ts": "8e6342bb9abb28015c33f8e513b1a061160aa1eaea5b6eff41e917901b4501b5",
+    "node_modules/@htyf-mp/cli/src/shared-output.json": "f1b1ee8c6e570b250537adf842376a0991ffee69152cd4608182ef3ab780e3cd"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "records": [
+    {
+      "name": "external",
+      "cases": 55,
+      "casesFile": "cases.json",
+      "declaration": "declared.json",
+      "probe": "probe.dart",
+      "result": "results.json",
+      "casesSha256": "546c79eed6b0c90f53d0b408bd1055181084a3cb3d43fcd24b77dc113118f147",
+      "probeSha256": "880aceed5edbfe988f33e689c2ec4a42f31797bb9f010310794d817abac4151e",
+      "resultSha256": "2a098f708c9c4d00dfe48bfd8dd5f56acbb2d71bd7097bb20603eaf6ad355933",
+      "replayMatches": true
+    }
+  ],
+  "totalActualDartCases": 55,
+  "scope": "Complete original ExternalPlaybackLauncher and ExternalPlayer platform-channel wrappers; explicit platform flags,getters,MethodChannel replies/errors,toast/log adapters. No OS intent,AVKit,document-viewer/native bridge,media,widgets or frames are executed/accepted.",
+  "nativeAccepted": false,
+  "fullWidgetRuntimeExecuted": false,
+  "files": {
+    "cases.json": "546c79eed6b0c90f53d0b408bd1055181084a3cb3d43fcd24b77dc113118f147",
+    "declared.json": "0428449733ea99eaf4b8712b4a55049b68275bce5e897a06bd232cdaecb53721",
+    "original/android/app/src/main/kotlin/com/example/kazumi/MainActivity.kt": "4e6088be1a3de3cf0e547eaf35face3cba0e98670e364b1f46d3df0d853f4ecc",
+    "original/ios/Runner/AppDelegate.swift": "71ffc4bf812cc32314962c6a6c978b6db1272fba1e337eef8c405f677f079174",
+    "original/lib/pages/player/player_controller.dart": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+    "original/lib/pages/player/player_item_panel.dart": "2390726c314e0b7c59bc2f714b25cde48f32c0481fb215c17292207616f43616",
+    "original/lib/pages/video/video_controller.dart": "209b368d6ee71a3a4f815b47668c3031b504b52de115ee382be7ca94a50cbd4a",
+    "original/lib/services/player/external_playback_launcher.dart": "2db3a829abacc8f1447c8791912fb97dc1c594b6f95a2324612b2dfb7008cc61",
+    "original/lib/services/player/external_player.dart": "2d00721cb56dbb1602ea5719651133b3a71d1c40ddefa246d6ee102f21138563",
+    "probe.dart": "880aceed5edbfe988f33e689c2ec4a42f31797bb9f010310794d817abac4151e",
+    "results.json": "2a098f708c9c4d00dfe48bfd8dd5f56acbb2d71bd7097bb20603eaf6ad355933"
+  }
+}

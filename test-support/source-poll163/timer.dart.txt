@@ -1,0 +1,57 @@
+  Timer getPlayerTimer() {
+    return Timer.periodic(const Duration(seconds: 1), (timer) {
+      playerController.syncPlaybackState();
+      unawaited(_updateAndroidPIPActions());
+      _syncAudioServiceState();
+      _emitDanmakusForCurrentPosition();
+      if (!playerController.panel.volumeSeeking) {
+        if (isDesktop()) {
+          playerController.playback
+              .applyExternalVolume(playerController.playback.playerVolume);
+        }
+      }
+      if (!isDesktop() && !playerController.panel.brightnessSeeking) {
+        ScreenBrightnessPlatform.instance.application.then((value) {
+          if (!mounted) return;
+          playerController.panel.brightness = value;
+        });
+      }
+      final historyIdentity = videoPageController.currentHistoryIdentity;
+      if (playerController.playback.playerPlaying &&
+          !videoPageController.loading &&
+          historyIdentity != null &&
+          historyIdentity.canRecord) {
+        historyController.updateHistory(
+          historyIdentity,
+          playerController.playback.playerPosition,
+          duration: playerController.playback.playerDuration,
+        );
+      }
+      final playingSelection = videoPageController.playbackEpisode;
+      final playingRoadData =
+          videoPageController.roadList[playingSelection.road];
+      if (playerController.playback.completed && !videoPageController.loading) {
+        if (playerController.playback.resumedNearEnd) {
+          // Replay stale near-end resumes instead of advancing to the next episode.
+          unawaited(playerController.playback.restartFromBeginning());
+        } else if (playingSelection.episode < playingRoadData.data.length &&
+            autoPlayNext) {
+          final nextSelection = VideoEpisodeSelection(
+            episode: playingSelection.episode + 1,
+            road: playingSelection.road,
+          );
+          // Let the controller report resolution failures without retrying every tick.
+          final nextRef = videoPageController.resolveEpisode(nextSelection);
+          if (nextRef != null) {
+            KazumiDialog.showToast(message: '正在加载${nextRef.displayTitle}');
+          }
+          try {
+            playerTimer!.cancel();
+          } catch (_) {}
+          widget.changeEpisode(playingSelection.episode + 1,
+              currentRoad: playingSelection.road);
+        }
+      }
+      playerController.setSyncPlayCurrentPosition();
+    });
+  }

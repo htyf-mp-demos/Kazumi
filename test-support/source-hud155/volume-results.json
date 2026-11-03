@@ -1,0 +1,372 @@
+[
+  {
+    "id": "subunit-debounce",
+    "snapshots": [
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 50.0,
+        "precise": 50.4,
+        "pending": 50.4,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 50.0,
+        "precise": 50.8,
+        "pending": 50.8,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 50.0,
+        "precise": 50.8,
+        "pending": 50.8,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 50.0,
+        "precise": 50.8,
+        "pending": 50.8,
+        "writes": [
+          0.508
+        ],
+        "finished": []
+      },
+      {
+        "volume": 50.8,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.508,
+          0.508
+        ],
+        "finished": [
+          50.8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "restart-debounce",
+    "snapshots": [
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 51.0,
+        "precise": 51.0,
+        "pending": 51.0,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 51.0,
+        "precise": 51.0,
+        "pending": 51.0,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 52.0,
+        "precise": 52.0,
+        "pending": 52.0,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 52.0,
+        "precise": 52.0,
+        "pending": 52.0,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 52.0,
+        "precise": 52.0,
+        "pending": 52.0,
+        "writes": [
+          0.52
+        ],
+        "finished": []
+      }
+    ]
+  },
+  {
+    "id": "finish-before-timer",
+    "snapshots": [
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 66.6,
+        "precise": 66.6,
+        "pending": 66.6,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 66.6,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.6659999999999999
+        ],
+        "finished": [
+          66.6
+        ]
+      },
+      {
+        "volume": 66.6,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.6659999999999999
+        ],
+        "finished": [
+          66.6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "finish-after-timer",
+    "snapshots": [
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 66.6,
+        "precise": 66.6,
+        "pending": 66.6,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 66.6,
+        "precise": 66.6,
+        "pending": 66.6,
+        "writes": [
+          0.6659999999999999
+        ],
+        "finished": []
+      },
+      {
+        "volume": 66.6,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.6659999999999999,
+          0.6659999999999999
+        ],
+        "finished": [
+          66.6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clamp-and-reverse",
+    "snapshots": [
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 100.0,
+        "precise": 100.0,
+        "pending": 100.0,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 99.8,
+        "precise": 99.8,
+        "pending": 99.8,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 0.0,
+        "precise": 0.0,
+        "pending": 0.0,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 0.0,
+        "precise": 0.2,
+        "pending": 0.2,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 0.2,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.002
+        ],
+        "finished": [
+          0.2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "external-change",
+    "snapshots": [
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 50.0,
+        "precise": 50.2,
+        "pending": 50.2,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 20.0,
+        "precise": -1.0,
+        "pending": 50.2,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 20.0,
+        "precise": 20.1,
+        "pending": 20.1,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 20.0,
+        "precise": 20.1,
+        "pending": 20.1,
+        "writes": [
+          0.201
+        ],
+        "finished": []
+      },
+      {
+        "volume": 20.1,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.201,
+          0.201
+        ],
+        "finished": [
+          20.1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "empty-finish",
+    "snapshots": [
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 50.0,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.5
+        ],
+        "finished": [
+          50.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "precise-restart",
+    "snapshots": [
+      {
+        "volume": 33.33,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 33.33,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 33.33,
+        "precise": 33.4,
+        "pending": 33.4,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 33.33,
+        "precise": 33.9,
+        "pending": 33.9,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 33.33,
+        "precise": -1.0,
+        "pending": 33.9,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 34.1,
+        "precise": 34.1,
+        "pending": 34.1,
+        "writes": [],
+        "finished": []
+      },
+      {
+        "volume": 34.1,
+        "precise": -1.0,
+        "pending": null,
+        "writes": [
+          0.341
+        ],
+        "finished": [
+          34.1
+        ]
+      }
+    ]
+  }
+]

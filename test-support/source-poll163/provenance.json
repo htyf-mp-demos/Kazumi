@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-10-29T08:28:33.158442+00:00",
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "sources": {
+    "lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1",
+    "lib/pages/player/player_keyboard_shortcuts.dart": "6363889cff4df934dd17cbd9ae08e341e7e3ef567ef53a2eb113fd81db901ca2",
+    "lib/pages/player/controller/player_playback_controller.dart": "b2de20845830e19a4d131a49707753f83737f6fc194995a2d4685a6a62cae97d",
+    "lib/pages/player/player_controller.dart": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+    "lib/pages/video/video_page.dart": "dbc259309786f6bd56a0b67734ddc9183f264e59342761186eb7c44d875d1d74",
+    "lib/pages/video/video_controller.dart": "209b368d6ee71a3a4f815b47668c3031b504b52de115ee382be7ca94a50cbd4a",
+    "lib/modules/history/history_module.dart": "e383f18b3b7a1b88d560dba24ca7630b376ec28b0496093af068d61a1a023f52",
+    "lib/repositories/history_repository.dart": "c53a7216c2951efd217e3bc985aa02ebc365cb05191558ada361ba9e44489c33",
+    "lib/services/player/audio_controller.dart": "e23d0eabed1d5fc06d0b4fd795c5a31a29cda593f548a977f18d1c907f84ff06",
+    "lib/utils/constants.dart": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507"
+  },
+  "frameworkSources": {},
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "records": [
+    {
+      "name": "poll",
+      "cases": 26,
+      "casesFile": "cases.json",
+      "declaration": "declared.json",
+      "probe": "probe.dart",
+      "result": "results.json",
+      "casesSha256": "d43f9d611b13fb662979cb5b6d73e5e3594cc42ae1c4d6ef0588c84ae8654bde",
+      "probeSha256": "8e8972164f719873968abe5f36dbdd25aa1aa445b2b01f7a2d6deb9d2ca91d80",
+      "resultSha256": "2675f7130ef02a446a65374c2fcdbeddfff8993ed17d7a2213ff110023380605",
+      "replayMatches": true
+    }
+  ],
+  "totalActualDartCases": 26,
+  "scope": "Complete original getPlayerTimer callback under explicit media/platform/brightness/history/danmaku/episode ports and manual delivered Timer callbacks. PIP/audio/Syncplay ports are reference adapters,not real target integrations. Original real native timer/player state,keyboard/focus/Flutter widgets/frames are not executed or accepted.",
+  "nativeAccepted": false,
+  "fullWidgetRuntimeExecuted": false,
+  "files": {
+    "cases.json": "d43f9d611b13fb662979cb5b6d73e5e3594cc42ae1c4d6ef0588c84ae8654bde",
+    "declared.json": "c22390a9e565ed106b171428e451df5024ebddd9aec4391362f41938a1833980",
+    "original/lib/modules/history/history_module.dart": "e383f18b3b7a1b88d560dba24ca7630b376ec28b0496093af068d61a1a023f52",
+    "original/lib/pages/player/controller/player_playback_controller.dart": "b2de20845830e19a4d131a49707753f83737f6fc194995a2d4685a6a62cae97d",
+    "original/lib/pages/player/player_controller.dart": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+    "original/lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1",
+    "original/lib/pages/player/player_keyboard_shortcuts.dart": "6363889cff4df934dd17cbd9ae08e341e7e3ef567ef53a2eb113fd81db901ca2",
+    "original/lib/pages/video/video_controller.dart": "209b368d6ee71a3a4f815b47668c3031b504b52de115ee382be7ca94a50cbd4a",
+    "original/lib/pages/video/video_page.dart": "dbc259309786f6bd56a0b67734ddc9183f264e59342761186eb7c44d875d1d74",
+    "original/lib/repositories/history_repository.dart": "c53a7216c2951efd217e3bc985aa02ebc365cb05191558ada361ba9e44489c33",
+    "original/lib/services/player/audio_controller.dart": "e23d0eabed1d5fc06d0b4fd795c5a31a29cda593f548a977f18d1c907f84ff06",
+    "original/lib/utils/constants.dart": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507",
+    "probe.dart": "8e8972164f719873968abe5f36dbdd25aa1aa445b2b01f7a2d6deb9d2ca91d80",
+    "results.json": "2675f7130ef02a446a65374c2fcdbeddfff8993ed17d7a2213ff110023380605",
+    "timer.dart.txt": "9b8f45cdb4a7f1589c50a0b82748643001d0d20a6268d584f74881c6da411d03"
+  }
+}

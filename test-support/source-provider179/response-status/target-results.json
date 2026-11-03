@@ -1,0 +1,100 @@
+{
+  "fetch": [
+    {
+      "id": "provider179-moonci-search",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":1,\"limit\":20,\"total\":1,\"list\":[{\"id\":2790,\"name\":\"海贼王女\",\"en\":\"vod-311310\",\"pic\":\"https:\\/\\/img2.xfmanga.top\\/pic\\/cover\\/l\\/2a\\/8e\\/311310_1NXnu.jpg\"}],\"url\":\"\\/search\\/mac_wd-------------.html\"}",
+      "response": {
+        "pluginName": "moonci",
+        "data": [
+          {
+            "name": "海贼王女",
+            "src": "https://www.moonci.com/anime/2790.html"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"id\":2790,\"name\":\"海贼王女\",\"en\":\"vod-311310\",\"pic\":\"https://img2.xfmanga.top/pic/cover/l/2a/8e/311310_1NXnu.jpg\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://www.moonci.com/index.php/ajax/suggest?mid=1&wd=%E6%B5%B7%E8%B4%BC%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "provider179-moonci-chapter",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: moonci chapter query failed (NetworkException.NetworkExceptionType.badResponse (403): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: moonci chapter request failed | NetworkException.NetworkExceptionType.badResponse (403): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://www.moonci.com/anime/2790.html",
+          "method": "GET"
+        }
+      ]
+    }
+  ],
+  "xhr-js": [
+    {
+      "id": "provider179-moonci-search",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":1,\"limit\":20,\"total\":1,\"list\":[{\"id\":2790,\"name\":\"海贼王女\",\"en\":\"vod-311310\",\"pic\":\"https:\\/\\/img2.xfmanga.top\\/pic\\/cover\\/l\\/2a\\/8e\\/311310_1NXnu.jpg\"}],\"url\":\"\\/search\\/mac_wd-------------.html\"}",
+      "response": {
+        "pluginName": "moonci",
+        "data": [
+          {
+            "name": "海贼王女",
+            "src": "https://www.moonci.com/anime/2790.html"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"id\":2790,\"name\":\"海贼王女\",\"en\":\"vod-311310\",\"pic\":\"https://img2.xfmanga.top/pic/cover/l/2a/8e/311310_1NXnu.jpg\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://www.moonci.com/index.php/ajax/suggest?mid=1&wd=%E6%B5%B7%E8%B4%BC%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "provider179-moonci-chapter",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: moonci chapter query failed (NetworkException.NetworkExceptionType.badResponse (403): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: moonci chapter request failed | NetworkException.NetworkExceptionType.badResponse (403): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://www.moonci.com/anime/2790.html"
+        }
+      ]
+    }
+  ]
+}

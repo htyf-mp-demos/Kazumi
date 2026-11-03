@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-10-28T14:42:00.026Z",
+  "cases": 22,
+  "motionCases": 14,
+  "backgroundCases": 8,
+  "snapshots": 139,
+  "sources": {
+    "lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "lib/bean/card/rule_card.dart": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "lib/app_widget.dart": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e"
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-task130/material-material.dart": "f6c58ae99ccf87bb76cca323eec89288fef6fc4f27ee95e2db837cb1c82874db",
+    ".htyf/vendor-reference/flutter-material103/button_style_button.dart": "528dc03be305b9ea12bcc1bcfde9d02b83a6c12c06b024a966a5e023ecdbf5dc",
+    ".htyf/vendor-reference/flutter-material103/filled_button.dart": "05989883e6ed9a663fdc16c17c3d1eb91ad0753d00c3571bd60b4b1f812b8b49",
+    ".htyf/vendor-reference/flutter-rule-card138/widgets-implicit_animations.dart": "19662e957701e3fc372e1c9e6ed423f4ddb7b180c1981e621d34ae03051e439b",
+    ".htyf/vendor-reference/flutter-rule-card138/animation-curves.dart": "01129ef26351bd289d7e123e5ef759145a44666dc496e9ae70e17e92a9f97059",
+    ".htyf/vendor-reference/flutter-rule-card138/animation-animation_controller.dart": "358edfbab33d6c1c1af5d1506b25d021b5fc2fa96b0947d6a3c56a72d0622660",
+    ".htyf/vendor-reference/flutter-button-foreground141/material-theme.dart": "002fa19db921b0d07d03791635e444092324c1972bcdc196d6025e6e22cd5e80",
+    ".htyf/vendor-reference/flutter-button-foreground141/widgets-icon_theme_data.dart": "7345637b53fb14b2ede7b9d903822998ec17bcbb292c409be820de061d4c3d1c",
+    ".htyf/vendor-reference/flutter-button-foreground141/painting-text_style.dart": "a4e7d90cc94bc49e61a4c5c22de6ff219791132f0900030c544e7a2e97a69116"
+  },
+  "copies": {
+    "test-support/source-button141/plugin_catalog_view.dart.txt": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "test-support/source-button141/rule_card.dart.txt": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "test-support/source-button141/app_widget.dart.txt": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e"
+  },
+  "files": {
+    "probe.dart": "48ade734e2f7132d99fc9626775cea1bba3edb5e8033347d4d3c1d5021da3c24",
+    "framework-blocks.json": "b5a07122455d71159a5af7791d169840d1b570fde4f5e83513b23f00d4b2819b",
+    "cases.json": "afb7c3aabef41f848de14592a2729758695c4094125beb728b3e1da226fa8b3a",
+    "results.json": "049c694b6b1c22abe46eabb9bc1cfc9e81aa2bcbe4a2e310029ffd932e76505e",
+    "boundaries.json": "5511c421a6cccbd1737ee85cb7df369861f47125d70e11881e1ce8e7234987e0",
+    "README.md": "40492dd7cb1daccc45eb3e8d6b613895a5d49ec4a81ad44c64c82e39877049c5"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "additionalSourceInspection": "lib/app_widget.dart read after initial141audit to verify no FilledButton/animation overrides. Original before-audit retained.",
+  "scope": "Unchanged Flutter implicit didUpdateWidget/_constructTweens/_createCurve/Cubic/_InterpolationSimulation and exact ButtonStyleButton background deferral block execute in Dart. Widget/target identity, TextStyle/ThemeData color projection, sRGB Color, tween/curved animation and controller/ticker lifecycle are explicit adapters. No actual full ThemeData/TextStyle/engine Color/native layout/paint/physical shadow/JSI or UI acceptance."
+}

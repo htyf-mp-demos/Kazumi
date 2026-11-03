@@ -1,3 +1,11 @@
+import {
+  isSourceRuleMap,
+  sourceRuleTypeError,
+  sourceRuleBool,
+  sourceRuleString,
+  sourceRuleIntField,
+  copySourceRuleNumericFields,
+} from '../parse/source-rule-values';
 /**
  * 反反爬虫配置，与 Kazumi `lib/plugins/anti_crawler_config.dart` 对齐。
  *
@@ -64,22 +72,47 @@ export function emptyAntiCrawlerConfig(): AntiCrawlerConfig {
 }
 
 /** 从规则 JSON 的 antiCrawlerConfig 字段解析，缺失时返回 emptyAntiCrawlerConfig() */
-export function parseAntiCrawlerConfig(
-  json: Record<string, unknown> | undefined,
-): AntiCrawlerConfig {
-  if (!json) {
-    return emptyAntiCrawlerConfig();
-  }
-  return {
-    enabled: Boolean(json.enabled),
-    captchaType: Number(json.captchaType ?? CaptchaType.imageCaptcha),
-    captchaImage: String(json.captchaImage ?? ''),
-    captchaInput: String(json.captchaInput ?? ''),
-    captchaButton: String(json.captchaButton ?? ''),
-    captchaDetectType: Number(
-      json.captchaDetectType ?? CaptchaDetectType.xpath,
-    ),
-    captchaDetectValue: String(json.captchaDetectValue ?? ''),
-    captchaScript: String(json.captchaScript ?? ''),
-  };
+export function parseAntiCrawlerConfig(json: unknown): AntiCrawlerConfig {
+  if (json == null) return emptyAntiCrawlerConfig();
+  if (!isSourceRuleMap(json))
+    return sourceRuleTypeError(json, 'Map<dynamic, dynamic>');
+  const result = emptyAntiCrawlerConfig();
+  result.enabled = sourceRuleBool(json.enabled, false);
+  result.captchaType = sourceRuleIntField(
+    json.captchaType,
+    1,
+    result,
+    'captchaType',
+  );
+  result.captchaImage = sourceRuleString(json.captchaImage, '', false);
+  result.captchaInput = sourceRuleString(json.captchaInput, '', false);
+  result.captchaButton = sourceRuleString(json.captchaButton, '', false);
+  result.captchaDetectType = sourceRuleIntField(
+    json.captchaDetectType,
+    1,
+    result,
+    'captchaDetectType',
+  );
+  result.captchaDetectValue = sourceRuleString(
+    json.captchaDetectValue,
+    '',
+    false,
+  );
+  result.captchaScript = sourceRuleString(json.captchaScript, '', false);
+  return result;
+}
+
+export function antiCrawlerConfigToJson(
+  config: AntiCrawlerConfig,
+): Record<string, unknown> {
+  return copySourceRuleNumericFields(config, {
+    enabled: config.enabled,
+    captchaType: config.captchaType,
+    captchaImage: config.captchaImage,
+    captchaInput: config.captchaInput,
+    captchaButton: config.captchaButton,
+    captchaDetectType: config.captchaDetectType,
+    captchaDetectValue: config.captchaDetectValue,
+    captchaScript: config.captchaScript,
+  });
 }

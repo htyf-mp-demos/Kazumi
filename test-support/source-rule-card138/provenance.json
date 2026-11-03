@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-10-28T12:52:30.770Z",
+  "cases": 20,
+  "snapshots": 136,
+  "sources": {
+    "lib/bean/card/rule_card.dart": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "lib/pages/plugin_editor/plugin_view_page.dart": "815ae337aae2fd2b2744b1d02301b7a960dc5b7ec6036617ef317ad77dd1680f",
+    "lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e"
+  },
+  "copies": {
+    "test-support/source-rule-card138/rule_card.dart.txt": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "test-support/source-rule-card138/plugin_view_page.dart.txt": "815ae337aae2fd2b2744b1d02301b7a960dc5b7ec6036617ef317ad77dd1680f",
+    "test-support/source-rule-card138/plugin_catalog_view.dart.txt": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e"
+  },
+  "framework": "flutter-reference/rule-card138-framework-source.json",
+  "frameworkArtifactSha256": "7461c2702d114f5b46a3fc3b237981957fef3ddc33f473320dcd0e4d73d08470",
+  "files": {
+    "probe.dart": "98b519be841447cdff9dfb296c7c1045e55cc37507009f21ee771527bcccb179",
+    "framework-blocks.json": "54f1a6ebf8572c897091e7f1fff7cdd85abd789deabd3d63830617c947f2d218",
+    "cases.json": "8d5457b35354dc20676a73e3d650e44ef36afdcdbbf1486de7547a0643a352ef",
+    "results.json": "3ba351b2df02bbf5ebfa1414b4442c788898f22ce804d1658ff8e1baf34d5699",
+    "boundaries.json": "f73c5b05e5fce0babee5b680f0e92af42d252172205868fe980a1e6610e0de05",
+    "README.md": "5d00845e93c6acbcf6c6d17d8b3643f1d1efd0e6ab1a680bbb595ff9ddb6923f"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "scope": "Actual unchanged Flutter didUpdateWidget/_constructTweens/_createCurve/Cubic/ThreePointCubic/_InterpolationSimulation methods from Source Kernel execute in Dart. Widget, tween decoration/color/radius equality and lerp, controller lifecycle and elapsed scheduling are explicit adapters. No actual BoxDecoration/Color implementation, native clock, Flutter layout/raster, Material ink/focus or 1:1 UI acceptance."
+}

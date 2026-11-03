@@ -1,0 +1,8 @@
+{
+  "declaredAt": "2026-10-29T05:45:17.365001+00:00",
+  "declaredBeforeExecution": true,
+  "caseCount": 32,
+  "casesSha256": "6f0759711e348916906510a2a5368850c9d386f529570a17489bb96dea1b7899",
+  "scope": "Whole original VideoPageLayout.build with recording widget constructors/layout constraints; widget tree topology/arguments only, no Flutter render/native viewport/focus proof.",
+  "nativeAccepted": false
+}

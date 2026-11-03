@@ -1,0 +1,21 @@
+{
+  "warp": {
+    "sha256": "7ca8edd66182ea65a56ea4bca435126979a4bcbdbed936525a925314ba7e3492",
+    "bytes": 2081
+  },
+  "changeProgress": {
+    "sha256": "dc9f4d8b8f17e3572665710235dedc44e1f5327cb0e33df19f35c8ca9d41aff4",
+    "bytes": 664
+  },
+  "dragProgress": {
+    "sha256": "0798e77e707da86bfb732039e087bdacffbbcc393e40757a8f20d11bedb2b6e8",
+    "bytes": 357
+  },
+  "fullSourceSha256": "dd144d27093235f4f4fe3906eef99860330b77c8e5417cbf21cc3c0ff6b0aa83",
+  "artifactEvidence": ".htyf-migration/evidence/flutter-reference/timeline96-framework-source.json",
+  "cubic": {
+    "fullSourceSha256": "01129ef26351bd289d7e123e5ef759145a44666dc496e9ae70e17e92a9f97059",
+    "sha256": "c9f61e45a9183b3d9aef04a868d83265b126b41c49d8a568a143a94ef12e4648",
+    "bytes": 753
+  }
+}

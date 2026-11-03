@@ -1,0 +1,7 @@
+{
+  "fullSourceSha256": "dd144d27093235f4f4fe3906eef99860330b77c8e5417cbf21cc3c0ff6b0aa83",
+  "excerptSha256": "30b0164f2b36229e229d697a2b280b7591b03178e3a95e8b11e4d7760c894cbd",
+  "excerptStartLine": 1795,
+  "excerptBytes": 2327,
+  "artifactEvidence": ".htyf-migration/evidence/flutter-reference/timeline96-framework-source.json"
+}

@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T07:06:14.646002+00:00",
+  "cases": 24,
+  "casesSha256": "91278fb32ab162014f890e39e81eff41131d32e201d55bd3ca3d53568d0d2897",
+  "scope": "Complete unchanged pinned DmUtils.recordDanmakuImage under explicit recording Paragraph/Paint/Canvas/Picture/Image adapters. Supplied intrinsic metrics; no actual font/raster/shader proof."
+}

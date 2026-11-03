@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-10-28T00:08:54.493Z",
+  "cases": 95,
+  "sourceFiles": {
+    "../lib/services/sync/webdav.dart": "598ff13f3be514b461f267cc90a7f51763298b1e6629acd2228b8ca4a14d21b1",
+    ".htyf/vendor-reference/webdav108/xml.dart": "574a42138611599be18929962b24cb2b5e99f2280bbb6cc5ea61bdcf20c7b74e",
+    ".htyf/vendor-reference/webdav108/file.dart": "240b7a3027af4196d28fd33d17ba609dd4f209b20d22865057eeca30967664a7",
+    ".htyf/vendor-reference/webdav107/utils.dart": "0cc5be68f85045956346199ed85debaaf691056f908b9acef3cbeb09f8db6515"
+  },
+  "copies": {
+    "source-xml.dart": "7567cf1a42f5703d0b4d0e2479a11fb5cbab53069bff22f1cd0ecc7870ab4ee9",
+    "source-file.dart": "240b7a3027af4196d28fd33d17ba609dd4f209b20d22865057eeca30967664a7",
+    "source-helpers.dart": "0c6fd6487ec2ee0bb62076fe1055f39252b64fc2b04b3250723c7ffa921ee88a",
+    "probe.dart": "21b4095a5c4ae49290ec5d9abd762271a2ac0afb901e972292d573c70a4870bd",
+    "adapters.dart": "09ed306b6877081e544fe17ff8054db59e613a2b6d22c314198086cdb46b1ac9"
+  },
+  "scope": "Complete installed WebdavXml.toFiles/File and unchanged path/time helpers. Explicit structural XML-tree adapter and error-class adapter; actual Dart core Uri/int/DateTime/RegExp. No raw XML parser/Dio/network/native claims."
+}

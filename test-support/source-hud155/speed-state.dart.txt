@@ -1,0 +1,20 @@
+class _PlayerSpeedHudState extends State<PlayerSpeedHud> {
+  late double _displaySpeed;
+
+  @override
+  void initState() {
+    super.initState();
+    _displaySpeed = widget.speed;
+  }
+
+  @override
+  void didUpdateWidget(covariant PlayerSpeedHud oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.visible) {
+      _displaySpeed = widget.speed;
+    }
+  }
+
+  String get _speedText => '${_displaySpeed.toStringAsFixed(1)}x';
+
+}

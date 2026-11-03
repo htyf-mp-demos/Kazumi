@@ -1,0 +1,58 @@
+[
+  {
+    "id": "control-0",
+    "kind": "url",
+    "mode": "direct",
+    "name": "a\nb",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  },
+  {
+    "id": "control-1",
+    "kind": "url",
+    "mode": "direct",
+    "name": "a\rb",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  },
+  {
+    "id": "control-2",
+    "kind": "url",
+    "mode": "direct",
+    "name": "a\tb",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  },
+  {
+    "id": "control-3",
+    "kind": "url",
+    "mode": "direct",
+    "name": "a%0Ab",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  },
+  {
+    "id": "control-4",
+    "kind": "url",
+    "mode": "direct",
+    "name": "a%00b",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  },
+  {
+    "id": "control-5",
+    "kind": "url",
+    "mode": "direct",
+    "name": "a\u0000b",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  },
+  {
+    "id": "control-6",
+    "kind": "url",
+    "mode": "direct",
+    "name": "x\u0085y",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  },
+  {
+    "id": "control-7",
+    "kind": "url",
+    "mode": "direct",
+    "name": "a\u2028b",
+    "raw": "{\"name\":\"payload\",\"api\":\"9\"}"
+  }
+]

@@ -1,0 +1,2648 @@
+{
+  "hud": [
+    {
+      "id": "brightness-0",
+      "snapshots": [
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": -1.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": -1.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": -1.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": -1.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "brightness-1",
+      "snapshots": [
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": 0.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": 0.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": 0.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "brightnessLow",
+          "value": 0.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "brightness-2",
+      "snapshots": [
+        {
+          "progress": 0.08,
+          "percent": 8,
+          "icon": "brightnessLow",
+          "value": 0.08
+        },
+        {
+          "progress": 0.08,
+          "percent": 8,
+          "icon": "brightnessLow",
+          "value": 0.08
+        },
+        {
+          "progress": 0.08,
+          "percent": 8,
+          "icon": "brightnessLow",
+          "value": 0.08
+        },
+        {
+          "progress": 0.08,
+          "percent": 8,
+          "icon": "brightnessLow",
+          "value": 0.08
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "brightness-3",
+      "snapshots": [
+        {
+          "progress": 0.085,
+          "percent": 9,
+          "icon": "brightnessMedium",
+          "value": 0.085
+        },
+        {
+          "progress": 0.085,
+          "percent": 9,
+          "icon": "brightnessMedium",
+          "value": 0.085
+        },
+        {
+          "progress": 0.085,
+          "percent": 9,
+          "icon": "brightnessMedium",
+          "value": 0.085
+        },
+        {
+          "progress": 0.085,
+          "percent": 9,
+          "icon": "brightnessMedium",
+          "value": 0.085
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "brightness-4",
+      "snapshots": [
+        {
+          "progress": 0.54,
+          "percent": 54,
+          "icon": "brightnessMedium",
+          "value": 0.54
+        },
+        {
+          "progress": 0.54,
+          "percent": 54,
+          "icon": "brightnessMedium",
+          "value": 0.54
+        },
+        {
+          "progress": 0.54,
+          "percent": 54,
+          "icon": "brightnessMedium",
+          "value": 0.54
+        },
+        {
+          "progress": 0.54,
+          "percent": 54,
+          "icon": "brightnessMedium",
+          "value": 0.54
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "brightness-5",
+      "snapshots": [
+        {
+          "progress": 0.55,
+          "percent": 55,
+          "icon": "brightnessHigh",
+          "value": 0.55
+        },
+        {
+          "progress": 0.55,
+          "percent": 55,
+          "icon": "brightnessHigh",
+          "value": 0.55
+        },
+        {
+          "progress": 0.55,
+          "percent": 55,
+          "icon": "brightnessHigh",
+          "value": 0.55
+        },
+        {
+          "progress": 0.55,
+          "percent": 55,
+          "icon": "brightnessHigh",
+          "value": 0.55
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "brightness-6",
+      "snapshots": [
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "brightness-7",
+      "snapshots": [
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 2.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 2.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 2.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 2.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "brightnessHigh",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-0",
+      "snapshots": [
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": -1.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": -1.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": -1.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": -1.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-1",
+      "snapshots": [
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": 0.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": 0.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": 0.0
+        },
+        {
+          "progress": 0.0,
+          "percent": 0,
+          "icon": "volumeOff",
+          "value": 0.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-2",
+      "snapshots": [
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-3",
+      "snapshots": [
+        {
+          "progress": 0.44,
+          "percent": 44,
+          "icon": "volumeDown",
+          "value": 44.0
+        },
+        {
+          "progress": 0.44,
+          "percent": 44,
+          "icon": "volumeDown",
+          "value": 44.0
+        },
+        {
+          "progress": 0.44,
+          "percent": 44,
+          "icon": "volumeDown",
+          "value": 44.0
+        },
+        {
+          "progress": 0.44,
+          "percent": 44,
+          "icon": "volumeDown",
+          "value": 44.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-4",
+      "snapshots": [
+        {
+          "progress": 0.445,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 44.5
+        },
+        {
+          "progress": 0.445,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 44.5
+        },
+        {
+          "progress": 0.445,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 44.5
+        },
+        {
+          "progress": 0.445,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 44.5
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-5",
+      "snapshots": [
+        {
+          "progress": 0.45,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 45.0
+        },
+        {
+          "progress": 0.45,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 45.0
+        },
+        {
+          "progress": 0.45,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 45.0
+        },
+        {
+          "progress": 0.45,
+          "percent": 45,
+          "icon": "volumeUp",
+          "value": 45.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-6",
+      "snapshots": [
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 100.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 100.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 100.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 100.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "volume-7",
+      "snapshots": [
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 150.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 150.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 150.0
+        },
+        {
+          "progress": 1.0,
+          "percent": 100,
+          "icon": "volumeUp",
+          "value": 150.0
+        },
+        {
+          "progress": 0.01,
+          "percent": 1,
+          "icon": "volumeDown",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "seek-0",
+      "snapshots": [
+        {
+          "current": 0,
+          "player": 0,
+          "duration": 0,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        },
+        {
+          "current": 0,
+          "player": 0,
+          "duration": 0,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        },
+        {
+          "current": 0,
+          "player": 0,
+          "duration": 0,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        },
+        {
+          "current": 0,
+          "player": 0,
+          "duration": 0,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seek-1",
+      "snapshots": [
+        {
+          "current": 5000,
+          "player": 4000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": false,
+          "progress": 0.5,
+          "forward": true,
+          "offset": "+00:01"
+        },
+        {
+          "current": 5000,
+          "player": 4000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": false,
+          "progress": 0.5,
+          "forward": true,
+          "offset": "+00:01"
+        },
+        {
+          "current": 5000,
+          "player": 4000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": false,
+          "progress": 0.5,
+          "forward": true,
+          "offset": "+00:01"
+        },
+        {
+          "current": 0,
+          "player": 4000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": false,
+          "offset": "-00:04"
+        }
+      ]
+    },
+    {
+      "id": "seek-2",
+      "snapshots": [
+        {
+          "current": 4000,
+          "player": 5000,
+          "duration": 10000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.4,
+          "forward": false,
+          "offset": "-00:01"
+        },
+        {
+          "current": 4000,
+          "player": 5000,
+          "duration": 10000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.4,
+          "forward": false,
+          "offset": "-00:01"
+        },
+        {
+          "current": 4000,
+          "player": 5000,
+          "duration": 10000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.4,
+          "forward": false,
+          "offset": "-00:01"
+        },
+        {
+          "current": 0,
+          "player": 5000,
+          "duration": 10000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": false,
+          "offset": "-00:05"
+        }
+      ]
+    },
+    {
+      "id": "seek-3",
+      "snapshots": [
+        {
+          "current": 5000,
+          "player": 5000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": true,
+          "progress": 0.5,
+          "forward": false,
+          "offset": "-00:00"
+        },
+        {
+          "current": 5000,
+          "player": 5000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": true,
+          "progress": 0.5,
+          "forward": false,
+          "offset": "-00:00"
+        },
+        {
+          "current": 5000,
+          "player": 5000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": true,
+          "progress": 0.5,
+          "forward": false,
+          "offset": "-00:00"
+        },
+        {
+          "current": 0,
+          "player": 5000,
+          "duration": 10000,
+          "direction": -1,
+          "cancel": true,
+          "progress": 0.0,
+          "forward": false,
+          "offset": "-00:05"
+        }
+      ]
+    },
+    {
+      "id": "seek-4",
+      "snapshots": [
+        {
+          "current": 3600000,
+          "player": 0,
+          "duration": 7200000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.5,
+          "forward": true,
+          "offset": "+01:00:00"
+        },
+        {
+          "current": 3600000,
+          "player": 0,
+          "duration": 7200000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.5,
+          "forward": true,
+          "offset": "+01:00:00"
+        },
+        {
+          "current": 3600000,
+          "player": 0,
+          "duration": 7200000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.5,
+          "forward": true,
+          "offset": "+01:00:00"
+        },
+        {
+          "current": 0,
+          "player": 0,
+          "duration": 7200000,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seek-5",
+      "snapshots": [
+        {
+          "current": 86401000,
+          "player": 0,
+          "duration": 86402000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.9999884261938381,
+          "forward": true,
+          "offset": "+00:01"
+        },
+        {
+          "current": 86401000,
+          "player": 0,
+          "duration": 86402000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.9999884261938381,
+          "forward": true,
+          "offset": "+00:01"
+        },
+        {
+          "current": 86401000,
+          "player": 0,
+          "duration": 86402000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.9999884261938381,
+          "forward": true,
+          "offset": "+00:01"
+        },
+        {
+          "current": 0,
+          "player": 0,
+          "duration": 86402000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seek-6",
+      "snapshots": [
+        {
+          "current": -1000,
+          "player": 0,
+          "duration": 10000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": false,
+          "offset": "-00:01"
+        },
+        {
+          "current": -1000,
+          "player": 0,
+          "duration": 10000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": false,
+          "offset": "-00:01"
+        },
+        {
+          "current": -1000,
+          "player": 0,
+          "duration": 10000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": false,
+          "offset": "-00:01"
+        },
+        {
+          "current": 0,
+          "player": 0,
+          "duration": 10000,
+          "direction": 0,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seek-7",
+      "snapshots": [
+        {
+          "current": 5000,
+          "player": 0,
+          "duration": -1,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:05"
+        },
+        {
+          "current": 5000,
+          "player": 0,
+          "duration": -1,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:05"
+        },
+        {
+          "current": 5000,
+          "player": 0,
+          "duration": -1,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:05"
+        },
+        {
+          "current": 0,
+          "player": 0,
+          "duration": -1,
+          "direction": 1,
+          "cancel": false,
+          "progress": 0.0,
+          "forward": true,
+          "offset": "+00:00"
+        }
+      ]
+    },
+    {
+      "id": "speed-0",
+      "snapshots": [
+        {
+          "text": "0.3x"
+        },
+        {
+          "text": "0.3x"
+        },
+        {
+          "text": "0.3x"
+        },
+        {
+          "text": "1.0x"
+        }
+      ]
+    },
+    {
+      "id": "speed-1",
+      "snapshots": [
+        {
+          "text": "1.0x"
+        },
+        {
+          "text": "1.0x"
+        },
+        {
+          "text": "1.0x"
+        },
+        {
+          "text": "1.0x"
+        }
+      ]
+    },
+    {
+      "id": "speed-2",
+      "snapshots": [
+        {
+          "text": "1.3x"
+        },
+        {
+          "text": "1.3x"
+        },
+        {
+          "text": "1.3x"
+        },
+        {
+          "text": "1.0x"
+        }
+      ]
+    },
+    {
+      "id": "speed-3",
+      "snapshots": [
+        {
+          "text": "2.8x"
+        },
+        {
+          "text": "2.8x"
+        },
+        {
+          "text": "2.8x"
+        },
+        {
+          "text": "1.0x"
+        }
+      ]
+    },
+    {
+      "id": "speed-4",
+      "snapshots": [
+        {
+          "text": "3.0x"
+        },
+        {
+          "text": "3.0x"
+        },
+        {
+          "text": "3.0x"
+        },
+        {
+          "text": "1.0x"
+        }
+      ]
+    },
+    {
+      "id": "speed-5",
+      "snapshots": [
+        {
+          "text": "100.0x"
+        },
+        {
+          "text": "100.0x"
+        },
+        {
+          "text": "100.0x"
+        },
+        {
+          "text": "1.0x"
+        }
+      ]
+    }
+  ],
+  "seek": [
+    {
+      "id": "direct-normalize",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 0,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:0",
+            "complete:true"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            }
+          ]
+        },
+        {
+          "position": 10000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:0",
+            "complete:true",
+            "clear",
+            "seek:1:10000",
+            "complete:true"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            },
+            {
+              "step": 1,
+              "kind": "seek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unknown-duration",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 15000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:15000",
+            "complete:true"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-player",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finish-False-False",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": false,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 8000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 8000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:8000",
+            "complete:true",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            }
+          ]
+        },
+        {
+          "position": 8000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:8000",
+            "complete:true",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            },
+            {
+              "step": 3,
+              "kind": "finish",
+              "value": false,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finish-False-True",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": false,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 8000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": false,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            }
+          ]
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": false,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            },
+            {
+              "step": 3,
+              "kind": "finish",
+              "value": false,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finish-True-False",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 8000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 8000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:8000",
+            "complete:true",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            }
+          ]
+        },
+        {
+          "position": 8000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:8000",
+            "complete:true",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            },
+            {
+              "step": 3,
+              "kind": "finish",
+              "value": false,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finish-True-True",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 8000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            }
+          ]
+        },
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            },
+            {
+              "step": 3,
+              "kind": "finish",
+              "value": false,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "overlap-original-playing",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 5000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 5000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 6000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 3,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 5000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "pause:false",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 3,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 4,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invalidate",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": false,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": false,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 3,
+              "kind": "finish",
+              "value": false,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "replace-during-pause",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": false,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": false,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "replace-during-seek",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:7000"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:7000"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:7000"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": false,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duplicate-pending",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:7000"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:7000"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:7000",
+            "complete:true",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            },
+            {
+              "step": 3,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serialized-direct",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000"
+          ],
+          "results": []
+        },
+        {
+          "position": 4000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "clear"
+          ],
+          "results": []
+        },
+        {
+          "position": 4000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "clear",
+            "complete:true",
+            "seek:1:4000"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            }
+          ]
+        },
+        {
+          "position": 4000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "clear",
+            "complete:true",
+            "seek:1:4000",
+            "complete:true"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            },
+            {
+              "step": 1,
+              "kind": "seek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seek-error-resumes",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 7000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 7000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:7000",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "completion-error-swallowed",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "complete:true",
+            "warn"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            }
+          ]
+        },
+        {
+          "position": 4000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "complete:true",
+            "warn",
+            "clear",
+            "seek:1:4000",
+            "complete:true",
+            "warn"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            },
+            {
+              "step": 1,
+              "kind": "seek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stale-queued-native",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000"
+          ],
+          "results": []
+        },
+        {
+          "position": 4000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "clear"
+          ],
+          "results": []
+        },
+        {
+          "position": 4000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "clear"
+          ],
+          "results": []
+        },
+        {
+          "position": 4000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "clear",
+            "seek:1:3000",
+            "clear"
+          ],
+          "results": [
+            {
+              "step": 0,
+              "kind": "seek"
+            },
+            {
+              "step": 1,
+              "kind": "seek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "update-after-finish",
+      "snapshots": [
+        {
+          "position": 3000,
+          "playing": true,
+          "active": false,
+          "events": [],
+          "results": []
+        },
+        {
+          "position": 3000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": []
+        },
+        {
+          "position": 6000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 6000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:6000"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            }
+          ]
+        },
+        {
+          "position": 6000,
+          "playing": false,
+          "active": true,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:6000"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 3,
+              "kind": "update",
+              "value": false
+            }
+          ]
+        },
+        {
+          "position": 6000,
+          "playing": true,
+          "active": false,
+          "events": [
+            "pause:false",
+            "clear",
+            "seek:1:6000",
+            "complete:true",
+            "play:false"
+          ],
+          "results": [
+            {
+              "step": 1,
+              "kind": "update",
+              "value": true
+            },
+            {
+              "step": 3,
+              "kind": "update",
+              "value": false
+            },
+            {
+              "step": 2,
+              "kind": "finish",
+              "value": true,
+              "samePrevious": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 8.0,
+      "paint": [
+        {
+          "clip": [
+            14.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "rect": [
+            14.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "radii": [
+            2.0,
+            12.0,
+            12.0,
+            2.0
+          ],
+          "color": "inactive"
+        }
+      ]
+    },
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 8.0,
+      "paint": [
+        {
+          "clip": [
+            14.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "rect": [
+            14.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "radii": [
+            2.0,
+            12.0,
+            12.0,
+            2.0
+          ],
+          "color": "inactive"
+        }
+      ]
+    },
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 9.24,
+      "paint": [
+        {
+          "clip": [
+            2.0,
+            4.0,
+            3.24,
+            36.0
+          ],
+          "rect": [
+            2.0,
+            4.0,
+            16.0,
+            36.0
+          ],
+          "radii": [
+            12.0,
+            2.0,
+            2.0,
+            12.0
+          ],
+          "color": "active"
+        },
+        {
+          "clip": [
+            15.24,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "rect": [
+            15.239999999999995,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "radii": [
+            2.0,
+            12.0,
+            12.0,
+            2.0
+          ],
+          "color": "inactive"
+        }
+      ]
+    },
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 70.0,
+      "paint": [
+        {
+          "clip": [
+            2.0,
+            4.0,
+            64.0,
+            36.0
+          ],
+          "rect": [
+            2.0,
+            4.0,
+            64.0,
+            36.0
+          ],
+          "radii": [
+            12.0,
+            2.0,
+            2.0,
+            12.0
+          ],
+          "color": "active"
+        },
+        {
+          "clip": [
+            76.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "rect": [
+            76.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "radii": [
+            2.0,
+            12.0,
+            12.0,
+            2.0
+          ],
+          "color": "inactive"
+        }
+      ]
+    },
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 130.76,
+      "paint": [
+        {
+          "clip": [
+            2.0,
+            4.0,
+            124.75999999999999,
+            36.0
+          ],
+          "rect": [
+            2.0,
+            4.0,
+            124.75999999999999,
+            36.0
+          ],
+          "radii": [
+            12.0,
+            2.0,
+            2.0,
+            12.0
+          ],
+          "color": "active"
+        },
+        {
+          "clip": [
+            136.76,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "rect": [
+            124.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "radii": [
+            2.0,
+            12.0,
+            12.0,
+            2.0
+          ],
+          "color": "inactive"
+        }
+      ]
+    },
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 132.0,
+      "paint": [
+        {
+          "clip": [
+            2.0,
+            4.0,
+            126.0,
+            36.0
+          ],
+          "rect": [
+            2.0,
+            4.0,
+            126.0,
+            36.0
+          ],
+          "radii": [
+            12.0,
+            2.0,
+            2.0,
+            12.0
+          ],
+          "color": "active"
+        }
+      ]
+    },
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 132.0,
+      "paint": [
+        {
+          "clip": [
+            2.0,
+            4.0,
+            126.0,
+            36.0
+          ],
+          "rect": [
+            2.0,
+            4.0,
+            126.0,
+            36.0
+          ],
+          "radii": [
+            12.0,
+            2.0,
+            2.0,
+            12.0
+          ],
+          "color": "active"
+        }
+      ]
+    },
+    {
+      "preferred": [
+        5.0,
+        4.0,
+        5.0,
+        36.0
+      ],
+      "thumb": 5.0,
+      "paint": []
+    },
+    {
+      "preferred": [
+        8.0,
+        4.0,
+        132.0,
+        36.0
+      ],
+      "thumb": 101.0,
+      "paint": [
+        {
+          "clip": [
+            2.0,
+            4.0,
+            95.0,
+            36.0
+          ],
+          "rect": [
+            2.0,
+            4.0,
+            95.0,
+            36.0
+          ],
+          "radii": [
+            12.0,
+            2.0,
+            2.0,
+            12.0
+          ],
+          "color": "inactive"
+        },
+        {
+          "clip": [
+            107.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "rect": [
+            107.0,
+            4.0,
+            138.0,
+            36.0
+          ],
+          "radii": [
+            2.0,
+            12.0,
+            12.0,
+            2.0
+          ],
+          "color": "active"
+        }
+      ]
+    }
+  ]
+}

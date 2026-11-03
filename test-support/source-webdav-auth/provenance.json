@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-10-28T00:31:35.401Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 584,
+  "counts": {
+    "parts": 18,
+    "authorize": 528,
+    "request": 38
+  },
+  "sourceFiles": {
+    ".htyf/vendor-reference/webdav108/auth.dart": "062a246c9aedec125a8e989c4973238a59a5e4ba95379d86e30bb41da86f9e69",
+    ".htyf/vendor-reference/webdav109/md5.dart": "698a628ec3ae4eb154c9cf8f4eafa26a242482a575dab088c63810b340c7a72e",
+    ".htyf/vendor-reference/webdav107/utils.dart": "0cc5be68f85045956346199ed85debaaf691056f908b9acef3cbeb09f8db6515",
+    ".htyf/vendor-reference/webdav107/webdav_dio.dart": "12ce9b63b1f1db6ac8abbb9a3b41a497231054eb2d0c62ba39d79c798788b662"
+  },
+  "copies": {
+    "source-auth.dart": "8cc58c58ad5be53c577ed4b91e091dce7f7d1fe25674e78d355b5925424e5e80",
+    "source-md5.dart": "698a628ec3ae4eb154c9cf8f4eafa26a242482a575dab088c63810b340c7a72e",
+    "source-helpers.dart": "b72db4672aee3fb7adc347987b5faacdbbd507f90e49e750f2c0f1bcab0d6c9a",
+    "source-request.dart": "ca869735489a52573a30b7e05fe2a27cf385deaef9ae62a23ed76663da3f08d0",
+    "adapters.dart": "599ceed1cd1c675e7acf3083f198a9f02e52ecd803f6433cdd8d9825dd05fcf0",
+    "probe.dart": "19f0ce744c44fb264c2c6820c24fdeb52b862e77d0c8beb6d7a1ad6c8e6dcac5"
+  },
+  "scope": "Complete installed Auth/DigestParts/MD5 and WdDio.req bodies with unchanged helper bodies. Explicit fixed-nonce, request/response/options/header/default-content-type and error-class adapters; actual Dart UTF8/Base64/Uri. No native randomness, Expo MD5, Dio sockets/streams/timeout engine, Flutter widget or server execution."
+}

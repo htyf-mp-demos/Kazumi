@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T06:06:36.274057+00:00",
+  "count": 36,
+  "numericTolerance": 1e-12,
+  "casesSha256": "8791a953053da0adf8d124bd30536e8d0281ac2d9ca07a0ab3a7489a6386acef",
+  "limitations": "Complete original _Track and _ProgressPainter with recording Canvas/Color. labels=null explicitly: no actual TextPainter, native font metrics or preview/hover acceptance."
+}

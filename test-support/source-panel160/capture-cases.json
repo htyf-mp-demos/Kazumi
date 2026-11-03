@@ -1,0 +1,52 @@
+[
+  {
+    "id": "success"
+  },
+  {
+    "id": "null",
+    "capture": "null"
+  },
+  {
+    "id": "empty",
+    "capture": "empty"
+  },
+  {
+    "id": "capture-error",
+    "capture": "error"
+  },
+  {
+    "id": "save-error",
+    "save": "error"
+  },
+  {
+    "id": "save-false",
+    "save": "false",
+    "message": "denied"
+  },
+  {
+    "id": "save-null-error",
+    "save": "false"
+  },
+  {
+    "id": "replace-during-capture",
+    "unmount": "capture"
+  },
+  {
+    "id": "replace-during-save",
+    "unmount": "save",
+    "save": "false",
+    "message": "denied"
+  },
+  {
+    "id": "disable",
+    "disabled": true
+  },
+  {
+    "id": "os-reduce",
+    "reduced": true
+  },
+  {
+    "id": "already-disposed",
+    "mounted": false
+  }
+]

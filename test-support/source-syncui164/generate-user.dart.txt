@@ -1,0 +1,12 @@
+  static String _generateUserName() {
+    const String consonants = 'bcdfghjklmnpqrstvwxyz';
+    const String vowels = 'aeiou';
+    final int syllables = 3 + _random.nextInt(2);
+    final StringBuffer buffer = StringBuffer();
+    for (int i = 0; i < syllables; i++) {
+      buffer.write(consonants[_random.nextInt(consonants.length)]);
+      buffer.write(vowels[_random.nextInt(vowels.length)]);
+    }
+    final String name = buffer.toString();
+    return name[0].toUpperCase() + name.substring(1);
+  }

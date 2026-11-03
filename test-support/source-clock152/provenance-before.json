@@ -1,0 +1,21 @@
+{
+  "declaredAt": "2026-10-28T22:10:00.710517+00:00",
+  "declaredBeforeExecution": true,
+  "sourceFiles": {
+    "lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1",
+    "lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    "lib/pages/my/my_controller.dart": "5ed545b188741acf2522597f90dc94f875009233cf0a05596bcd41779c2294df"
+  },
+  "cases": {
+    "timeline": 156,
+    "stagger": 15,
+    "scheduler": 17
+  },
+  "boundaries": [
+    "Virtual Zone timers preserve requested periodic/delayed ordering,not native deadlines/frames",
+    "Player/nativeposition/model/panel/history/audio/PiP/brightness/widget shells;non-emission periodic work no-op",
+    "Actual Source controller+MobX/Timeline/rawEntry execute;canvascontent admission/logger areexplicit adapters",
+    "PlayerItem source/color fields provided bydriver,not fullinitState/settings lifecycle;completewidget/nativecanvasnot executed",
+    "Original shieldmethod executes withdeclared rules;repositorysubscription/transportunused"
+  ]
+}

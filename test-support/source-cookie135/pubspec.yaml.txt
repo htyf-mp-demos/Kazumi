@@ -1,0 +1,5 @@
+name: kazumi
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+dependencies:
+  cookie_jar: 4.0.9

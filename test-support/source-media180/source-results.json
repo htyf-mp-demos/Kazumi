@@ -1,0 +1,43 @@
+[
+  {
+    "id": "simple",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "last-match",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "duplicate-key",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "protocol-relative",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "relative",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "unmatched-escaped",
+    "success": true,
+    "value": "https://player.test/embed?q=a%2520b"
+  },
+  {
+    "id": "nested-plus",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b"
+  },
+  {
+    "id": "malformed-percent",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Truncated URI"
+  }
+]

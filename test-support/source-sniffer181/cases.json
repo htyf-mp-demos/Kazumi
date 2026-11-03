@@ -1,0 +1,996 @@
+[
+  {
+    "id": "ios-fetch-unread",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "<html>404</html>",
+        "consume": "none",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "android-fetch-unread",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "<html>404</html>",
+        "consume": "none",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "ios-fetch-not-hls",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "<html>404</html>",
+        "consume": "text",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "android-fetch-not-hls",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "<html>404</html>",
+        "consume": "text",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "ios-fetch-hls",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": " #EXTM3U\n#EXT-X-ENDLIST",
+        "consume": "text",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "android-fetch-hls",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": " #EXTM3U\n#EXT-X-ENDLIST",
+        "consume": "text",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "ios-fetch-clone",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "\ufeff#EXTM3U\n",
+        "consume": "clone",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "android-fetch-clone",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "\ufeff#EXTM3U\n",
+        "consume": "clone",
+        "reject": false
+      }
+    ]
+  },
+  {
+    "id": "ios-fetch-rejected",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "",
+        "consume": "none",
+        "reject": true
+      }
+    ]
+  },
+  {
+    "id": "android-fetch-rejected",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.m3u8",
+        "responseUrl": "https://cdn.test/redirected.m3u8",
+        "body": "",
+        "consume": "none",
+        "reject": true
+      }
+    ]
+  },
+  {
+    "id": "ios-extensionless-response",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/stream?id=1",
+        "responseUrl": "https://cdn.test/stream?id=1",
+        "body": "#EXTM3U\n",
+        "consume": "clone",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "android-extensionless-response",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/stream?id=1",
+        "responseUrl": "https://cdn.test/stream?id=1",
+        "body": "#EXTM3U\n",
+        "consume": "clone",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ios-text-rejection",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.mp4",
+        "responseUrl": "https://cdn.test/video.mp4",
+        "body": "",
+        "consume": "text",
+        "textReject": true
+      }
+    ]
+  },
+  {
+    "id": "android-text-rejection",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/video.mp4",
+        "responseUrl": "https://cdn.test/video.mp4",
+        "body": "",
+        "consume": "text",
+        "textReject": true
+      }
+    ]
+  },
+  {
+    "id": "ios-xhr-14",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/stream?id=1",
+        "body": "#EXTM3U\n",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "android-xhr-14",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/stream?id=1",
+        "body": "#EXTM3U\n",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ios-xhr-16",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/stream?id=1",
+        "body": " plain text ",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "android-xhr-16",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/stream?id=1",
+        "body": " plain text ",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ios-xhr-18",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/stream?id=1",
+        "body": "\n#EXTM3U\n",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "android-xhr-18",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/stream?id=1",
+        "body": "\n#EXTM3U\n",
+        "headers": {
+          "X-Media-Key": "fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ios-xhr-reopen",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/one",
+        "body": "plain"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/two",
+        "body": "#EXTM3U\n",
+        "reuse": true
+      }
+    ]
+  },
+  {
+    "id": "android-xhr-reopen",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/one",
+        "body": "plain"
+      },
+      {
+        "action": "xhr",
+        "url": "https://cdn.test/two",
+        "body": "#EXTM3U\n",
+        "reuse": true
+      }
+    ]
+  },
+  {
+    "id": "ios-empty-video-plan",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "android-empty-video-plan",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "ios-two-videos",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video src=\"https://cdn.test/one.mp4\"></video><video src=\"https://cdn.test/two.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "android-two-videos",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video src=\"https://cdn.test/one.mp4\"></video><video src=\"https://cdn.test/two.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "ios-source-child",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video><source src=\"https://cdn.test/one.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "android-source-child",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video><source src=\"https://cdn.test/one.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "ios-video-rejections",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video src=\"blob:https://site.test/1\"></video><video src=\"https://googleads.test/ad.mp4\"><source src=\"https://cdn.test/fallback.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "android-video-rejections",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video src=\"blob:https://site.test/1\"></video><video src=\"https://googleads.test/ad.mp4\"><source src=\"https://cdn.test/fallback.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "ios-video-attribute",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video id=\"v\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "attributes",
+        "target": "#v",
+        "src": "https://cdn.test/mutated.mp4"
+      }
+    ]
+  },
+  {
+    "id": "android-video-attribute",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video id=\"v\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "attributes",
+        "target": "#v",
+        "src": "https://cdn.test/mutated.mp4"
+      }
+    ]
+  },
+  {
+    "id": "ios-video-added",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "childList",
+        "html": "<div><video src=\"https://cdn.test/added.mp4\"></video></div>"
+      }
+    ]
+  },
+  {
+    "id": "android-video-added",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "childList",
+        "html": "<div><video src=\"https://cdn.test/added.mp4\"></video></div>"
+      }
+    ]
+  },
+  {
+    "id": "ios-source-attribute-only",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video><source id=\"s\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "attributes",
+        "target": "#s",
+        "src": "https://cdn.test/late.mp4"
+      },
+      {
+        "action": "tick"
+      }
+    ]
+  },
+  {
+    "id": "android-source-attribute-only",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<video><source id=\"s\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "attributes",
+        "target": "#s",
+        "src": "https://cdn.test/late.mp4"
+      },
+      {
+        "action": "tick"
+      }
+    ]
+  },
+  {
+    "id": "ios-iframe-only",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<iframe src=\"https://iframe.test/embed\" loading=\"lazy\"></iframe>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "tick"
+      }
+    ]
+  },
+  {
+    "id": "android-iframe-only",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<iframe src=\"https://iframe.test/embed\" loading=\"lazy\"></iframe>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "tick"
+      }
+    ]
+  },
+  {
+    "id": "ios-loading-ready",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "ready",
+        "state": "loading"
+      },
+      {
+        "action": "html",
+        "html": "<video src=\"https://cdn.test/one.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "domReady"
+      }
+    ]
+  },
+  {
+    "id": "android-loading-ready",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "ready",
+        "state": "loading"
+      },
+      {
+        "action": "html",
+        "html": "<video src=\"https://cdn.test/one.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "domReady"
+      }
+    ]
+  },
+  {
+    "id": "ios-legacy-existing",
+    "platform": "ios",
+    "legacy": true,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<iframe src=\"https://iframe.test/embed?url=https://cdn.test/video.mp4\"></iframe>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "android-legacy-existing",
+    "platform": "android",
+    "legacy": true,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<iframe src=\"https://iframe.test/embed?url=https://cdn.test/video.mp4\"></iframe>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "ios-legacy-mutation",
+    "platform": "ios",
+    "legacy": true,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<iframe id=\"f\"></iframe>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "attributes",
+        "target": "#f",
+        "src": "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+      },
+      {
+        "action": "tick"
+      }
+    ]
+  },
+  {
+    "id": "android-legacy-mutation",
+    "platform": "android",
+    "legacy": true,
+    "steps": [
+      {
+        "action": "html",
+        "html": "<iframe id=\"f\"></iframe>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "attributes",
+        "target": "#f",
+        "src": "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+      },
+      {
+        "action": "tick"
+      }
+    ]
+  },
+  {
+    "id": "ios-legacy-added",
+    "platform": "ios",
+    "legacy": true,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "childList",
+        "html": "<div><iframe src=\"https://iframe.test/new\"></iframe></div>"
+      }
+    ]
+  },
+  {
+    "id": "android-legacy-added",
+    "platform": "android",
+    "legacy": true,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "mutation",
+        "kind": "childList",
+        "html": "<div><iframe src=\"https://iframe.test/new\"></iframe></div>"
+      }
+    ]
+  },
+  {
+    "id": "ios-start-end-repeat",
+    "platform": "ios",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  },
+  {
+    "id": "android-start-end-repeat",
+    "platform": "android",
+    "legacy": false,
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  }
+]

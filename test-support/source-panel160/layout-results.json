@@ -1,0 +1,2045 @@
+[
+  {
+    "id": "0",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 0
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": null,
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": false,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Expanded",
+                  "props": {},
+                  "children": [
+                    {
+                      "type": "tabs",
+                      "props": {},
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "1",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 0
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": null,
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": false,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Expanded",
+                  "props": {},
+                  "children": [
+                    {
+                      "type": "tabs",
+                      "props": {},
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "4",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "5",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": true
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "side",
+              "props": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "6",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "7",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "8",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "9",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": true
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "side",
+              "props": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "10",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "11",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "12",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "13",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": true
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "side",
+              "props": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "14",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "15",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "16",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 0
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": null,
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": false,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Expanded",
+                  "props": {},
+                  "children": [
+                    {
+                      "type": "tabs",
+                      "props": {},
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "17",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 0
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": null,
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": false,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Expanded",
+                  "props": {},
+                  "children": [
+                    {
+                      "type": "tabs",
+                      "props": {},
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "18",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "19",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "20",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "21",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": true
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "side",
+              "props": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "22",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "23",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "24",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 0
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": null,
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": false,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Expanded",
+                  "props": {},
+                  "children": [
+                    {
+                      "type": "tabs",
+                      "props": {},
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "25",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 0
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": null,
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": false,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Expanded",
+                  "props": {},
+                  "children": [
+                    {
+                      "type": "tabs",
+                      "props": {},
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "26",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "27",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "28",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "29",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": true
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "side",
+              "props": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "30",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "31",
+    "tree": {
+      "type": "SafeArea",
+      "props": {
+        "top": false,
+        "bottom": false,
+        "left": false,
+        "right": false
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "alignment": "centerRight"
+          },
+          "children": [
+            {
+              "type": "Column",
+              "props": {},
+              "children": [
+                {
+                  "type": "Flexible",
+                  "props": {
+                    "flex": 1
+                  },
+                  "children": [
+                    {
+                      "type": "SizedBox",
+                      "props": {
+                        "height": "Infinity",
+                        "width": "Infinity"
+                      },
+                      "children": [
+                        {
+                          "type": "AspectRatio",
+                          "props": {
+                            "aspectRatio": 1.7777777777777777
+                          },
+                          "children": [
+                            {
+                              "type": "player",
+                              "props": {
+                                "fillsWindow": true,
+                                "hasSidePanel": false
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

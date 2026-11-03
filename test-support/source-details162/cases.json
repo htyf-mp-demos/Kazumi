@@ -1,0 +1,315 @@
+[
+  {
+    "id": "entry-0",
+    "kind": "entry",
+    "raw": ""
+  },
+  {
+    "id": "entry-1",
+    "kind": "entry",
+    "raw": "plain"
+  },
+  {
+    "id": "entry-2",
+    "kind": "entry",
+    "raw": "  plain\n"
+  },
+  {
+    "id": "entry-3",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: , level: , text: )"
+  },
+  {
+    "id": "entry-4",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: video, level: error, text: fail)"
+  },
+  {
+    "id": "entry-5",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: fatal, text: f)"
+  },
+  {
+    "id": "entry-6",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: warn, text: w)"
+  },
+  {
+    "id": "entry-7",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: info, text: i)"
+  },
+  {
+    "id": "entry-8",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: status, text: s)"
+  },
+  {
+    "id": "entry-9",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: debug, text: d)"
+  },
+  {
+    "id": "entry-10",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: Error, text: e)"
+  },
+  {
+    "id": "entry-11",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: warning, text: w)"
+  },
+  {
+    "id": "entry-12",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix:  p  , level:  warn , text: \n m\n )"
+  },
+  {
+    "id": "entry-13",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: a, level: b, level: warn, text: c)"
+  },
+  {
+    "id": "entry-14",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: a, level: warn, text: a, text: b)"
+  },
+  {
+    "id": "entry-15",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: a\nb, level: info, text: line1\nline2)"
+  },
+  {
+    "id": "entry-16",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: a, level: warn, text: a)b))"
+  },
+  {
+    "id": "entry-17",
+    "kind": "entry",
+    "raw": "before PlayerLog(prefix: x, level: error, text: x)"
+  },
+  {
+    "id": "entry-18",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: error, text: x) after"
+  },
+  {
+    "id": "entry-19",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: error, text: x)\n"
+  },
+  {
+    "id": "entry-20",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix:x, level: error, text: x)"
+  },
+  {
+    "id": "entry-21",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x,level: error, text: x)"
+  },
+  {
+    "id": "entry-22",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: x, level: error,text: x)"
+  },
+  {
+    "id": "entry-23",
+    "kind": "entry",
+    "raw": "PlayerLog(prefix: ﻿p﻿, level: ﻿fatal﻿, text: ﻿m﻿)"
+  },
+  {
+    "id": "scroll-0",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 0,
+        "clients": false
+      },
+      {
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "scroll-1",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 0
+      },
+      {
+        "count": 1,
+        "pixels": 0,
+        "max": 119
+      }
+    ]
+  },
+  {
+    "id": "scroll-2",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 1
+      },
+      {
+        "count": 2,
+        "pixels": 0,
+        "max": 120
+      }
+    ]
+  },
+  {
+    "id": "scroll-3",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 1
+      },
+      {
+        "count": 2,
+        "pixels": 0,
+        "max": 120.00001
+      }
+    ]
+  },
+  {
+    "id": "scroll-4",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 1
+      },
+      {
+        "count": 2,
+        "pixels": 0,
+        "max": 119.99999
+      }
+    ]
+  },
+  {
+    "id": "scroll-5",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 1
+      },
+      {
+        "count": 1,
+        "pixels": 0,
+        "max": 100
+      }
+    ]
+  },
+  {
+    "id": "scroll-6",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 1
+      },
+      {
+        "count": 4,
+        "pixels": 0,
+        "max": 400
+      },
+      {
+        "count": 4,
+        "pixels": 390,
+        "max": 400
+      }
+    ]
+  },
+  {
+    "id": "scroll-7",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 5
+      },
+      {
+        "count": 1,
+        "pixels": 100,
+        "max": 150
+      }
+    ]
+  },
+  {
+    "id": "scroll-8",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 0,
+        "mounted": false
+      },
+      {
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": "scroll-9",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 0,
+        "max": 0
+      },
+      {
+        "count": 1,
+        "max": 0
+      }
+    ]
+  },
+  {
+    "id": "scroll-10",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 0
+      },
+      {
+        "count": 9,
+        "pixels": 350,
+        "max": 300
+      }
+    ]
+  },
+  {
+    "id": "scroll-11",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 0
+      },
+      {
+        "count": 1,
+        "clients": false
+      },
+      {
+        "count": 1,
+        "max": 100
+      }
+    ]
+  },
+  {
+    "id": "scroll-12",
+    "kind": "scroll",
+    "frames": [
+      {
+        "count": 0
+      },
+      {
+        "count": 7,
+        "pixels": 400,
+        "max": 1000
+      },
+      {
+        "count": 8,
+        "pixels": 900,
+        "max": 1000
+      }
+    ]
+  }
+]

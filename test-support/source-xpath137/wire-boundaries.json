@@ -1,0 +1,5 @@
+{
+  "lib/request/core/dio_factory.dart": "import 'package:dio/dio.dart';class DioFactory {static late Dio pluginDio;}\n",
+  "lib/utils/http_headers.dart": "String getRandomUA()=>'SourceFixtureUA/137';String getRandomAcceptedLanguage()=>'zh-CN';\n",
+  "connectivity/lib/connectivity_plus.dart": "enum ConnectivityResult {mobile,wifi,ethernet,vpn,other,none,bluetooth} class Connectivity {Future<List<ConnectivityResult>>checkConnectivity()async=>[];}\n"
+}

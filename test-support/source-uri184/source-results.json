@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "dio-0-0",
+    "success": true,
+    "value": "https://fixture.test",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-0-1",
+    "success": true,
+    "value": "https://fixture.test?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-0-2",
+    "success": true,
+    "value": "https://fixture.test?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-0-3",
+    "success": true,
+    "value": "https://fixture.test?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-0",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-0",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-1-0",
+    "success": true,
+    "value": "https://fixture.test/",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-1-1",
+    "success": true,
+    "value": "https://fixture.test/?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-1-2",
+    "success": true,
+    "value": "https://fixture.test/?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-1-3",
+    "success": true,
+    "value": "https://fixture.test/?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-1",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-1",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-2-0",
+    "success": true,
+    "value": "https://fixture.test/search",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-2-1",
+    "success": true,
+    "value": "https://fixture.test/search?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-2-2",
+    "success": true,
+    "value": "https://fixture.test/search?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-2-3",
+    "success": true,
+    "value": "https://fixture.test/search?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-2",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-2",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-3-0",
+    "success": true,
+    "value": "https://fixture.test/a//search?x=1#frag",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-3-1",
+    "success": true,
+    "value": "https://fixture.test/a//search?x=1#frag&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-3-2",
+    "success": true,
+    "value": "https://fixture.test/a//search?x=1#frag&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-3-3",
+    "success": true,
+    "value": "https://fixture.test/a//search?x=1#frag&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-3",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-3",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-4-0",
+    "success": true,
+    "value": "https://fixture.test/search?q=A%2F",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-4-1",
+    "success": true,
+    "value": "https://fixture.test/search?q=A%2F&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-4-2",
+    "success": true,
+    "value": "https://fixture.test/search?q=A%2F&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-4-3",
+    "success": true,
+    "value": "https://fixture.test/search?q=A%2F&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-4",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-4",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-5-0",
+    "success": true,
+    "value": "https://fixture.test/a%5Bb%5D?q=%5Bx%5D#a%5Bb%5D",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-5-1",
+    "success": true,
+    "value": "https://fixture.test/a%5Bb%5D?q=%5Bx%5D#a%5Bb%5D&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-5-2",
+    "success": true,
+    "value": "https://fixture.test/a%5Bb%5D?q=%5Bx%5D#a%5Bb%5D&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-5-3",
+    "success": true,
+    "value": "https://fixture.test/a%5Bb%5D?q=%5Bx%5D#a%5Bb%5D&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-5",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-5",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-6-0",
+    "success": true,
+    "value": "https://fixture.test/a/b?x=/c",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-6-1",
+    "success": true,
+    "value": "https://fixture.test/a/b?x=/c&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-6-2",
+    "success": true,
+    "value": "https://fixture.test/a/b?x=/c&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-6-3",
+    "success": true,
+    "value": "https://fixture.test/a/b?x=/c&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-6",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-6",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-7-0",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87?q=%E8%8A%99%E8%8E%89%E8%8E%B2",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-7-1",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87?q=%E8%8A%99%E8%8E%89%E8%8E%B2&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-7-2",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87?q=%E8%8A%99%E8%8E%89%E8%8E%B2&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-7-3",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87?q=%E8%8A%99%E8%8E%89%E8%8E%B2&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-7",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-7",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-8-0",
+    "success": true,
+    "value": "https://fixture.test/%F0%9F%98%80?q=%F0%9F%98%80",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-8-1",
+    "success": true,
+    "value": "https://fixture.test/%F0%9F%98%80?q=%F0%9F%98%80&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-8-2",
+    "success": true,
+    "value": "https://fixture.test/%F0%9F%98%80?q=%F0%9F%98%80&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-8-3",
+    "success": true,
+    "value": "https://fixture.test/%F0%9F%98%80?q=%F0%9F%98%80&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-8",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-8",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-9-0",
+    "success": true,
+    "value": "https://fixture.test/a%09b%0Ac%0Dd",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-9-1",
+    "success": true,
+    "value": "https://fixture.test/a%09b%0Ac%0Dd?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-9-2",
+    "success": true,
+    "value": "https://fixture.test/a%09b%0Ac%0Dd?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-9-3",
+    "success": true,
+    "value": "https://fixture.test/a%09b%0Ac%0Dd?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-9",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-9",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-10-0",
+    "success": true,
+    "value": "https://name:pass@fixture.test/p",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-10-1",
+    "success": true,
+    "value": "https://name:pass@fixture.test/p?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-10-2",
+    "success": true,
+    "value": "https://name:pass@fixture.test/p?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-10-3",
+    "success": true,
+    "value": "https://name:pass@fixture.test/p?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-10",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-10",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-11-0",
+    "success": true,
+    "value": "https://[::1]:8080/b",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-11-1",
+    "success": true,
+    "value": "https://[::1]:8080/b?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-11-2",
+    "success": true,
+    "value": "https://[::1]:8080/b?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-11-3",
+    "success": true,
+    "value": "https://[::1]:8080/b?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-11",
+    "success": true,
+    "value": "::1"
+  },
+  {
+    "id": "http-11",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-12-0",
+    "success": true,
+    "value": "https://fixture.test:99999/path",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-12-1",
+    "success": true,
+    "value": "https://fixture.test:99999/path?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-12-2",
+    "success": true,
+    "value": "https://fixture.test:99999/path?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-12-3",
+    "success": true,
+    "value": "https://fixture.test:99999/path?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-12",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-12",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-13-0",
+    "success": true,
+    "value": "https://fixture.test/?2=two&1=one&2=last&empty=&bare",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-13-1",
+    "success": true,
+    "value": "https://fixture.test/?2=two&1=one&2=last&empty=&bare&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-13-2",
+    "success": true,
+    "value": "https://fixture.test/?2=two&1=one&2=last&empty=&bare&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-13-3",
+    "success": true,
+    "value": "https://fixture.test/?2=two&1=one&2=last&empty=&bare&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-13",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-13",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-14-0",
+    "success": true,
+    "value": "https://fixture.test/#frag?not=query",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-14-1",
+    "success": true,
+    "value": "https://fixture.test/#frag?not=query&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-14-2",
+    "success": true,
+    "value": "https://fixture.test/#frag?not=query&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-14-3",
+    "success": true,
+    "value": "https://fixture.test/#frag?not=query&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-14",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-14",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-15-0",
+    "success": true,
+    "value": "https://fixture.test/path?x=%FF",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-15-1",
+    "success": true,
+    "value": "https://fixture.test/path?x=%FF&q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-15-2",
+    "success": true,
+    "value": "https://fixture.test/path?x=%FF&q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-15-3",
+    "success": true,
+    "value": "https://fixture.test/path?x=%FF&a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-15",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-15",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-16-0",
+    "success": true,
+    "value": "https://fixture.test/path%25",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-16-1",
+    "success": true,
+    "value": "https://fixture.test/path%25?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-16-2",
+    "success": true,
+    "value": "https://fixture.test/path%25?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-16-3",
+    "success": true,
+    "value": "https://fixture.test/path%25?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-16",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-16",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-17-0",
+    "success": true,
+    "value": "https://fixture.test/path%25GG",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-17-1",
+    "success": true,
+    "value": "https://fixture.test/path%25GG?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-17-2",
+    "success": true,
+    "value": "https://fixture.test/path%25GG?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-17-3",
+    "success": true,
+    "value": "https://fixture.test/path%25GG?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-17",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-17",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-18-0",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/path",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-18-1",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/path?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-18-2",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/path?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-18-3",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/path?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-18",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-18",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "dio-19-0",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/path",
+    "encodedQuery": ""
+  },
+  {
+    "id": "dio-19-1",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/path?q=two+words",
+    "encodedQuery": "q=two+words"
+  },
+  {
+    "id": "dio-19-2",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/path?q=a%5Bb%5D&nil&flag=true&blank=",
+    "encodedQuery": "q=a%5Bb%5D&nil&flag=true&blank="
+  },
+  {
+    "id": "dio-19-3",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/path?a=one&a=two&obj%5Bx%5D=%E4%B8%AD&obj%5By%5D=a&obj%5By%5D=b",
+    "encodedQuery": "a=one&a=two&obj[x]=%E4%B8%AD&obj[y]=a&obj[y]=b"
+  },
+  {
+    "id": "host-19",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "http-19",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "resolve-0-0",
+    "success": true,
+    "value": "https://fixture.test/play/one/"
+  },
+  {
+    "id": "episode-0-0",
+    "success": true,
+    "value": "https://fixture.test/play/one"
+  },
+  {
+    "id": "resolve-0-1",
+    "success": true,
+    "value": "https://fixture.test/play/?#"
+  },
+  {
+    "id": "episode-0-1",
+    "success": true,
+    "value": "https://fixture.test/play"
+  },
+  {
+    "id": "resolve-0-2",
+    "success": true,
+    "value": "http://fixture.test/a///?x=1#frag"
+  },
+  {
+    "id": "episode-0-2",
+    "success": true,
+    "value": "https://fixture.test/a?x=1#frag"
+  },
+  {
+    "id": "resolve-0-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "episode-0-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "resolve-0-4",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87/%F0%9F%98%80/?q=a+b"
+  },
+  {
+    "id": "episode-0-4",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87/%F0%9F%98%80?q=a+b"
+  },
+  {
+    "id": "resolve-0-5",
+    "success": true,
+    "value": "https://fixture.test/root/sub?x=a%20b"
+  },
+  {
+    "id": "episode-0-5",
+    "success": true,
+    "value": "https://fixture.test/root/sub?x=a%20b"
+  },
+  {
+    "id": "resolve-0-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/"
+  },
+  {
+    "id": "episode-0-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play"
+  },
+  {
+    "id": "resolve-0-7",
+    "success": true,
+    "value": "https://fixture.test/root/sub"
+  },
+  {
+    "id": "episode-0-7",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "resolve-1-0",
+    "success": true,
+    "value": "http://fixture.test/play/one/"
+  },
+  {
+    "id": "episode-1-0",
+    "success": true,
+    "value": "http://fixture.test/play/one"
+  },
+  {
+    "id": "resolve-1-1",
+    "success": true,
+    "value": "http://fixture.test/play/?#"
+  },
+  {
+    "id": "episode-1-1",
+    "success": true,
+    "value": "http://fixture.test/play"
+  },
+  {
+    "id": "resolve-1-2",
+    "success": true,
+    "value": "http://fixture.test/a///?x=1#frag"
+  },
+  {
+    "id": "episode-1-2",
+    "success": true,
+    "value": "http://fixture.test/a?x=1#frag"
+  },
+  {
+    "id": "resolve-1-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "episode-1-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "resolve-1-4",
+    "success": true,
+    "value": "http://fixture.test/%E4%B8%AD%E6%96%87/%F0%9F%98%80/?q=a+b"
+  },
+  {
+    "id": "episode-1-4",
+    "success": true,
+    "value": "http://fixture.test/%E4%B8%AD%E6%96%87/%F0%9F%98%80?q=a+b"
+  },
+  {
+    "id": "resolve-1-5",
+    "success": true,
+    "value": "http://fixture.test/root/?x=a%20b"
+  },
+  {
+    "id": "episode-1-5",
+    "success": true,
+    "value": "http://fixture.test/root?x=a%20b"
+  },
+  {
+    "id": "resolve-1-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/"
+  },
+  {
+    "id": "episode-1-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play"
+  },
+  {
+    "id": "resolve-1-7",
+    "success": true,
+    "value": "http://fixture.test/root/"
+  },
+  {
+    "id": "episode-1-7",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "resolve-2-0",
+    "success": true,
+    "value": "https://fixture.test/play/one/"
+  },
+  {
+    "id": "episode-2-0",
+    "success": true,
+    "value": "https://fixture.test/play/one"
+  },
+  {
+    "id": "resolve-2-1",
+    "success": true,
+    "value": "https://fixture.test/play/?#"
+  },
+  {
+    "id": "episode-2-1",
+    "success": true,
+    "value": "https://fixture.test/play"
+  },
+  {
+    "id": "resolve-2-2",
+    "success": true,
+    "value": "http://fixture.test/a///?x=1#frag"
+  },
+  {
+    "id": "episode-2-2",
+    "success": true,
+    "value": "https://fixture.test/a?x=1#frag"
+  },
+  {
+    "id": "resolve-2-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "episode-2-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "resolve-2-4",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87/%F0%9F%98%80/?q=a+b"
+  },
+  {
+    "id": "episode-2-4",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87/%F0%9F%98%80?q=a+b"
+  },
+  {
+    "id": "resolve-2-5",
+    "success": true,
+    "value": "https://fixture.test/root/?x=a%20b"
+  },
+  {
+    "id": "episode-2-5",
+    "success": true,
+    "value": "https://fixture.test/root?x=a%20b"
+  },
+  {
+    "id": "resolve-2-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/"
+  },
+  {
+    "id": "episode-2-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play"
+  },
+  {
+    "id": "resolve-2-7",
+    "success": true,
+    "value": "https://fixture.test/root/"
+  },
+  {
+    "id": "episode-2-7",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "resolve-3-0",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/one/"
+  },
+  {
+    "id": "episode-3-0",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/one"
+  },
+  {
+    "id": "resolve-3-1",
+    "success": true,
+    "value": "https://fixture.test/play/?#"
+  },
+  {
+    "id": "episode-3-1",
+    "success": true,
+    "value": "https://fixture.test/play"
+  },
+  {
+    "id": "resolve-3-2",
+    "success": true,
+    "value": "http://fixture.test/a///?x=1#frag"
+  },
+  {
+    "id": "episode-3-2",
+    "success": true,
+    "value": "http://fixture.test/a?x=1#frag"
+  },
+  {
+    "id": "resolve-3-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "episode-3-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "resolve-3-4",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87/%F0%9F%98%80/?q=a+b"
+  },
+  {
+    "id": "episode-3-4",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87/%F0%9F%98%80?q=a+b"
+  },
+  {
+    "id": "resolve-3-5",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/root/?x=a%20b"
+  },
+  {
+    "id": "episode-3-5",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/root?x=a%20b"
+  },
+  {
+    "id": "resolve-3-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/"
+  },
+  {
+    "id": "episode-3-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play"
+  },
+  {
+    "id": "resolve-3-7",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/root/"
+  },
+  {
+    "id": "episode-3-7",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "resolve-4-0",
+    "success": true,
+    "value": "../play/one/"
+  },
+  {
+    "id": "episode-4-0",
+    "success": true,
+    "value": "../play/one/"
+  },
+  {
+    "id": "resolve-4-1",
+    "success": true,
+    "value": "//fixture.test/play/?#"
+  },
+  {
+    "id": "episode-4-1",
+    "success": true,
+    "value": "//fixture.test/play/?#"
+  },
+  {
+    "id": "resolve-4-2",
+    "success": true,
+    "value": "http://fixture.test/a///?x=1#frag"
+  },
+  {
+    "id": "episode-4-2",
+    "success": true,
+    "value": "http://fixture.test/a?x=1#frag"
+  },
+  {
+    "id": "resolve-4-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "episode-4-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "resolve-4-4",
+    "success": true,
+    "value": "/%E4%B8%AD%E6%96%87/%F0%9F%98%80/?q=a+b"
+  },
+  {
+    "id": "episode-4-4",
+    "success": true,
+    "value": "/中文/😀/?q=a+b"
+  },
+  {
+    "id": "resolve-4-5",
+    "success": true,
+    "value": "invalid-base?x=a%20b"
+  },
+  {
+    "id": "episode-4-5",
+    "success": true,
+    "value": "?x=a%20b"
+  },
+  {
+    "id": "resolve-4-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/"
+  },
+  {
+    "id": "episode-4-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play"
+  },
+  {
+    "id": "resolve-4-7",
+    "success": true,
+    "value": "invalid-base"
+  },
+  {
+    "id": "episode-4-7",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "resolve-5-0",
+    "success": true,
+    "value": "../play/one/"
+  },
+  {
+    "id": "episode-5-0",
+    "success": true,
+    "value": "../play/one/"
+  },
+  {
+    "id": "resolve-5-1",
+    "success": true,
+    "value": "//fixture.test/play/?#"
+  },
+  {
+    "id": "episode-5-1",
+    "success": true,
+    "value": "//fixture.test/play/?#"
+  },
+  {
+    "id": "resolve-5-2",
+    "success": true,
+    "value": "http://fixture.test/a///?x=1#frag"
+  },
+  {
+    "id": "episode-5-2",
+    "success": true,
+    "value": "http://fixture.test/a?x=1#frag"
+  },
+  {
+    "id": "resolve-5-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "episode-5-3",
+    "success": true,
+    "value": "https://other.test/b"
+  },
+  {
+    "id": "resolve-5-4",
+    "success": true,
+    "value": "/%E4%B8%AD%E6%96%87/%F0%9F%98%80/?q=a+b"
+  },
+  {
+    "id": "episode-5-4",
+    "success": true,
+    "value": "/中文/😀/?q=a+b"
+  },
+  {
+    "id": "resolve-5-5",
+    "success": true,
+    "value": "?x=a%20b"
+  },
+  {
+    "id": "episode-5-5",
+    "success": true,
+    "value": "?x=a%20b"
+  },
+  {
+    "id": "resolve-5-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play/"
+  },
+  {
+    "id": "episode-5-6",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/play"
+  },
+  {
+    "id": "resolve-5-7",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "episode-5-7",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "replace-0",
+    "success": true,
+    "value": "https://fixture.test?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-1",
+    "success": true,
+    "value": "https://fixture.test/?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-2",
+    "success": true,
+    "value": "https://fixture.test/search?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-3",
+    "success": true,
+    "value": "https://fixture.test/a//search?x=1&q=two+words&2=last&blank&nested=%5Bx%5D#frag"
+  },
+  {
+    "id": "replace-4",
+    "success": true,
+    "value": "https://fixture.test/search?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-5",
+    "success": true,
+    "value": "https://fixture.test/a%5Bb%5D?q=two+words&2=last&blank&nested=%5Bx%5D#a%5Bb%5D"
+  },
+  {
+    "id": "replace-6",
+    "success": true,
+    "value": "https://fixture.test/a//b?x=%2F%2Fc&q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-7",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD%E6%96%87?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-8",
+    "success": true,
+    "value": "https://fixture.test/%F0%9F%98%80?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-9",
+    "success": true,
+    "value": "https://fixture.test/a%09b%0Ac%0Dd?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-10",
+    "success": true,
+    "value": "https://name:pass@fixture.test/p?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-11",
+    "success": true,
+    "value": "https://[::1]:8080/b?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-12",
+    "success": true,
+    "value": "https://fixture.test:99999/path?q=two+words&2=last&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-13",
+    "success": true,
+    "value": "https://fixture.test/?2=last&1=one&empty&bare&q=two+words&blank&nested=%5Bx%5D"
+  },
+  {
+    "id": "replace-14",
+    "success": true,
+    "value": "https://fixture.test/?q=two+words&2=last&blank&nested=%5Bx%5D#frag?not=query"
+  },
+  {
+    "id": "replace-15",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 0)"
+  }
+]

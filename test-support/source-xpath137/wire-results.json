@@ -1,0 +1,261 @@
+[
+  {
+    "id": "wire-00",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=two+words#frag",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-01",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=two+words#frag",
+      "method": "POST",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok",
+        "content-type": "application/x-www-form-urlencoded",
+        "content-length": "37"
+      },
+      "body": "2=last&1=one&empty=&bare=&q=two+words"
+    }
+  },
+  {
+    "id": "wire-02",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=%21%27%28%29%2A~#frag",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-03",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=%21%27%28%29%2A~#frag",
+      "method": "POST",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok",
+        "content-type": "application/x-www-form-urlencoded",
+        "content-length": "44"
+      },
+      "body": "2=last&1=one&empty=&bare=&q=%21%27%28%29%2A~"
+    }
+  },
+  {
+    "id": "wire-04",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC#frag",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-05",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC#frag",
+      "method": "POST",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok",
+        "content-type": "application/x-www-form-urlencoded",
+        "content-length": "65"
+      },
+      "body": "2=last&1=one&empty=&bare=&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC"
+    }
+  },
+  {
+    "id": "wire-06",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=%EF%BF%BD#frag",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-07",
+    "request": {
+      "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=%EF%BF%BD#frag",
+      "method": "POST",
+      "headers": {
+        "user-agent": "Verified/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//",
+        "cookie": "clearance=ok",
+        "content-type": "application/x-www-form-urlencoded",
+        "content-length": "37"
+      },
+      "body": "2=last&1=one&empty=&bare=&q=%EF%BF%BD"
+    }
+  },
+  {
+    "id": "wire-08",
+    "request": {
+      "url": "https://fixture.test/a/1",
+      "method": "GET",
+      "headers": {
+        "user-agent": "SourceFixtureUA/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test/"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-09",
+    "request": {
+      "url": "https://fixture.test/play/1",
+      "method": "GET",
+      "headers": {
+        "user-agent": "SourceFixtureUA/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test/"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-10",
+    "request": {
+      "url": "https://other.test/x",
+      "method": "GET",
+      "headers": {
+        "user-agent": "SourceFixtureUA/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test/"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-11",
+    "request": {
+      "url": "https://fixture.test/search?q=word",
+      "method": "GET",
+      "headers": {
+        "user-agent": "SourceFixtureUA/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test/"
+      },
+      "body": ""
+    },
+    "error": {
+      "text": "NetworkException.NetworkExceptionType.badResponse (403): 服务器异常，请稍后重试！",
+      "type": "badResponse",
+      "statusCode": 403,
+      "body": "verify please"
+    }
+  },
+  {
+    "id": "wire-12",
+    "request": {
+      "url": "https://fixture.test/search?q=word",
+      "method": "GET",
+      "headers": {
+        "user-agent": "SourceFixtureUA/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test/"
+      },
+      "body": ""
+    },
+    "error": {
+      "text": "NetworkException.NetworkExceptionType.badResponse (429): 服务器异常，请稍后重试！",
+      "type": "badResponse",
+      "statusCode": 429,
+      "body": "verify please"
+    }
+  },
+  {
+    "id": "wire-13",
+    "request": {
+      "url": "https://fixture.test/search?q=word",
+      "method": "GET",
+      "headers": {
+        "user-agent": "SourceFixtureUA/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test/"
+      },
+      "body": ""
+    },
+    "error": {
+      "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+      "type": "badResponse",
+      "statusCode": 503,
+      "body": "verify please"
+    }
+  },
+  {
+    "id": "wire-14",
+    "request": {
+      "url": "https://fixture.test/api",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Rule/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://fixture.test//"
+      },
+      "body": ""
+    }
+  },
+  {
+    "id": "wire-15",
+    "request": {
+      "url": "https://fixture.test/api",
+      "method": "GET",
+      "headers": {
+        "user-agent": "SourceFixtureUA/137",
+        "accept-language": "zh-CN",
+        "connection": "keep-alive",
+        "referer": "https://explicit.test",
+        "x-header": "one, two"
+      },
+      "body": ""
+    }
+  }
+]

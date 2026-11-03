@@ -1,33 +1,38 @@
-import { Pressable, StyleSheet, Text } from 'react-native';
-
-import { colors } from '@/theme/colors';
-
-type HeaderActionProps = {
+import { Pressable } from 'react-native';
+import { AppIcon, type AppIconName } from '@/components/AppIcon';
+import { colors, useThemeColors } from '@/theme/colors';
+/** Flutter IconButton：44点触控区和语义标签，无文字边框按钮。 */
+export function HeaderAction({
+  label,
+  icon,
+  onPress,
+  disabled,
+}: {
   label: string;
+  icon: AppIconName;
   onPress: () => void;
-};
-
-export function HeaderAction({ label, onPress }: HeaderActionProps) {
+  disabled?: boolean;
+}) {
+  useThemeColors();
   return (
-    <Pressable style={styles.btn} onPress={onPress}>
-      <Text style={styles.text}>{label}</Text>
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      onPress={onPress}
+      disabled={disabled}
+      accessibilityState={{ disabled }}
+      android_ripple={{ color: colors.surfaceMuted, borderless: true }}
+      style={({ pressed }) => ({
+        width: 44,
+        height: 44,
+        borderRadius: 24,
+        alignItems: 'center',
+        justifyContent: 'center',
+        backgroundColor: pressed ? colors.surfaceMuted : 'transparent',
+        opacity: disabled ? 0.38 : 1,
+      })}
+    >
+      <AppIcon name={icon} size={24} color={colors.text} />
     </Pressable>
   );
 }
-
-const styles = StyleSheet.create({
-  btn: {
-    minHeight: 44,
-    justifyContent: 'center',
-    paddingHorizontal: 10,
-    borderRadius: 8,
-    backgroundColor: colors.surface,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: colors.border,
-  },
-  text: {
-    fontSize: 13,
-    fontWeight: '600',
-    color: colors.primary,
-  },
-});

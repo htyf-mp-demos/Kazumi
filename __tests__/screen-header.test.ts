@@ -1,101 +1,95 @@
 import { getCapsuleHeaderLayout } from '@/components/ScreenHeader';
-
-describe('getCapsuleHeaderLayout', () => {
-  it('keeps header actions to the left of the jssdk capsule', () => {
-    expect(
-      getCapsuleHeaderLayout(390, 47, {
-        top: 54,
-        bottom: 86,
-        left: 278,
-        right: 374,
-        width: 96,
-        height: 32,
-      }),
-    ).toEqual({
-      paddingTop: 50,
-      collisionMinHeight: 44,
-      collisionPaddingRight: 108,
-      collisionRightEdge: 266,
-      fullWidthRightEdge: 374,
-    });
+const capsule = {
+  top: 54,
+  bottom: 86,
+  left: 278,
+  right: 374,
+  width: 96,
+  height: 32,
+};
+describe('local capsule avoidance', () => {
+  it('preserves local clearance when Source edge actions remove the outer inset', () => {
+    const rect = {
+      left: 287,
+      right: 385,
+      top: 70,
+      bottom: 112,
+      width: 98,
+      height: 42,
+    };
+    const edge = getCapsuleHeaderLayout(402, 58, rect, 1, 56, 0);
+    const inset = getCapsuleHeaderLayout(402, 58, rect, 1, 56, 16);
+    expect(edge.collisionRightEdge).toBe(279);
+    expect(inset.collisionRightEdge).toBe(279);
+    expect(edge.fullWidthRightEdge).toBe(402);
+    expect(edge.collisionPaddingRight - inset.collisionPaddingRight).toBe(16);
   });
-
-  it('uses the safe area when the host has no capsule layout', () => {
-    expect(
-      getCapsuleHeaderLayout(390, 47, {
-        top: 0,
-        bottom: 0,
-        left: 0,
-        right: 0,
-        width: 0,
-        height: 0,
-      }),
-    ).toEqual({
-      paddingTop: 51,
-      collisionMinHeight: 44,
-      collisionPaddingRight: 0,
-      collisionRightEdge: 374,
-      fullWidthRightEdge: 374,
-    });
-  });
-
-  it('normalizes physical-pixel capsule coordinates on a 3x iPhone', () => {
-    expect(
-      getCapsuleHeaderLayout(
-        428,
-        47,
-        {
-          top: 162,
-          bottom: 258,
-          left: 966,
-          right: 1254,
-          width: 288,
-          height: 96,
-        },
-        3,
-      ),
-    ).toEqual({
-      paddingTop: 50,
-      collisionMinHeight: 44,
-      collisionPaddingRight: 102,
-      collisionRightEdge: 310,
-      fullWidthRightEdge: 412,
-    });
-  });
-
-  it('normalizes physical-pixel capsule coordinates on a 2x iPhone', () => {
-    const layout = getCapsuleHeaderLayout(
-      390,
-      47,
-      {
-        top: 108,
-        bottom: 172,
-        left: 556,
-        right: 748,
-        width: 192,
-        height: 64,
-      },
-      2,
-    );
-    expect(layout.collisionRightEdge).toBe(266);
+  it('constrains only the colliding header row', () => {
+    const layout = getCapsuleHeaderLayout(390, 47, capsule);
+    expect(layout.paddingTop).toBe(51);
+    expect(layout.collisionRightEdge).toBe(270);
     expect(layout.fullWidthRightEdge).toBe(374);
+    expect(layout.collisionMinHeight).toBe(44);
   });
-
-  it('leaves room for two actions and truncates a long title before the capsule', () => {
-    const layout = getCapsuleHeaderLayout(428, 47, {
-      top: 54,
-      bottom: 86,
-      left: 322,
-      right: 418,
-      width: 96,
-      height: 32,
+  it.each([1, 2, 3])(
+    'keeps SDK logical points unchanged on %ix displays',
+    scale => {
+      expect(getCapsuleHeaderLayout(390, 47, capsule, scale)).toEqual(
+        getCapsuleHeaderLayout(390, 47, capsule, 1),
+      );
+    },
+  );
+  it('accepts SDK rectangles with optional non-geometric metadata', () => {
+    const rect = {
+      ...capsule,
+      windowWidth: undefined,
+      orientation: 'portrait',
+    };
+    expect(getCapsuleHeaderLayout(390, 47, rect).collisionRightEdge).toBe(270);
+  });
+  it.each([
+    null,
+    undefined,
+    { ...capsule, width: 0 },
+    { ...capsule, left: NaN },
+    { ...capsule, right: 1200 },
+  ])('uses safe area for unavailable/invalid capsule', rect => {
+    const l = getCapsuleHeaderLayout(390, 47, rect);
+    expect(l.paddingTop).toBe(51);
+    expect(l.collisionPaddingRight).toBe(0);
+  });
+  it('leaves non-overlapping UI below the capsule full width', () => {
+    expect(
+      getCapsuleHeaderLayout(390, 150, capsule).collisionPaddingRight,
+    ).toBe(0);
+  });
+  it('recalculates for orientation and wider fonts without shrinking the page', () => {
+    const rotated = getCapsuleHeaderLayout(844, 0, {
+      ...capsule,
+      left: 732,
+      right: 828,
+      top: 4,
+      bottom: 36,
     });
-    const twoActionWidth = 44 * 2 + 8;
-    const titleBudget = layout.collisionRightEdge - 16 - twoActionWidth;
-
-    expect(layout.collisionRightEdge).toBe(310);
-    expect(layout.collisionRightEdge).toBeLessThan(322);
-    expect(titleBudget).toBeGreaterThan(0);
-    expect(layout.fullWidthRightEdge).toBe(412);
+    expect(rotated.collisionRightEdge).toBe(724);
+    expect(rotated.fullWidthRightEdge).toBe(828);
+    const twoActions = 88 + 8,
+      back = 44,
+      title =
+        getCapsuleHeaderLayout(390, 47, capsule).collisionRightEdge -
+        16 -
+        back -
+        twoActions -
+        16;
+    expect(title).toBeGreaterThan(0);
+  });
+  it('does not invent a full-width exclusion strip', () => {
+    const l = getCapsuleHeaderLayout(390, 47, {
+      ...capsule,
+      top: 200,
+      bottom: 232,
+    });
+    expect(l.collisionPaddingRight).toBe(0);
+    expect(l.paddingTop).toBe(51);
   });
 });

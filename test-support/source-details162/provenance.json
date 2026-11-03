@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-10-29T07:59:27.524107+00:00",
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "sources": {
+    "lib/pages/player/video_details_sheet.dart": "ea5b8ce160df3e9f9c282bcac4828c326c984b1b68518a0e3746f2d4de92322b",
+    "lib/pages/player/controller/player_debug_controller.dart": "c4d2ab79d55a039a8c0898d2c6b7bb2b91a48f30bf27ab51943e2453e8cbd31b",
+    "lib/pages/player/player_controller.dart": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+    "lib/pages/video/video_page.dart": "dbc259309786f6bd56a0b67734ddc9183f264e59342761186eb7c44d875d1d74",
+    "lib/pages/video/video_controller.dart": "209b368d6ee71a3a4f815b47668c3031b504b52de115ee382be7ca94a50cbd4a",
+    "lib/bean/widget/content_section.dart": "9689a768120b0d268d5de6b0276036068976d1ba48956531d5bc4e9c97137e30",
+    "lib/bean/widget/tonal_card.dart": "a8fe536473e47e0d075f522bab6be90a8f4fd916d46cdc9c8016f51acb30a635",
+    "lib/bean/widget/connected_tabs.dart": "5193efb8467d48e1f16dc16c7acd727022b0d2038d33b16dea1c307b2ea1e1ad",
+    "lib/bean/widget/empty_state_widget.dart": "7f356b624b7a36ff276292906eed2df73ad3e784634ec5a5427551db4706aa65",
+    "lib/bean/widget/state_presentation.dart": "8f5ecc81960ab8f173ae1405ce3bedb62e5b7450a580c81df308266ba28f79aa",
+    "lib/bean/widget/split_list_row.dart": "c6a6d12822fd3817baec4e6ea1e057daff74560204038c25a1e63c063286e68d",
+    "lib/bean/dialog/adaptive_bottom_sheet.dart": "b1b4fb8c73a5502d4961cf15921331688069e6309d29f0a7a13080655c4e6451",
+    "lib/bean/dialog/material_bottom_sheet.dart": "f3547412213bcd674f76a2f343fa269f8d83c96bdf0ea02a8f76a3b3ea862a1b"
+  },
+  "frameworkSources": {
+    ".htyf/vendor-reference/flutter-material106/expansion_tile.dart": "6c49e5fc2f566c6d3d7fe22a69c90b483eb402cea31ebaf9bf355bcaff645cb4",
+    ".htyf/vendor-reference/flutter-rule-listtile125/material-list_tile.dart": "6c5fc3ce062a971d2e17e278dc1de8a723a4cd68ed54cd877ec79cbde67228ab",
+    ".htyf/vendor-reference/flutter-rule-listtile125/material-icons.dart": "44fa76fc1acbf26416b3ef9d6276b054ed9d2b9a83ba08ba637539143aa0f7c3",
+    ".htyf/vendor-reference/flutter-material106/expansible.dart": "7e5be09980f54b6e457fc68579c51e508e0b087edfd99754fe393b6d0bf1fc41"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "records": [
+    {
+      "name": "details",
+      "cases": 37,
+      "casesFile": "cases.json",
+      "declaration": "declared.json",
+      "probe": "probe.dart",
+      "result": "results.json",
+      "casesSha256": "16987da59bda507313d3db4ed70c2ef3732f55e6aec077dea07c21ec65eab972",
+      "probeSha256": "0bb2827203239a02b8f34a888b12b007b382c99f5f861bb15f95c462df3f9f73",
+      "resultSha256": "701a0411e9b667e82d1fe59f169d21476dbc7ac969081a7fd450453a9be6e3a5",
+      "replayMatches": true
+    }
+  ],
+  "totalActualDartCases": 37,
+  "scope": "Complete original LogEntry and complete scheduled auto-scroll method, with explicit post-frame and scroll-controller adapters. Real original Flutter widgets/native events/paragraphs/raster not executed or accepted.",
+  "nativeAccepted": false,
+  "fullWidgetRuntimeExecuted": false,
+  "files": {
+    "auto-scroll.dart.txt": "b129a53b927e5ddb4c226b034f84f69f9d5662e54ae36e3d86258417584b721c",
+    "cases.json": "16987da59bda507313d3db4ed70c2ef3732f55e6aec077dea07c21ec65eab972",
+    "declared.json": "0b41c33a79027649fcb023c700bbccd9e4f2c098cc41daed8b4b0c075aad8560",
+    "log-entry.dart.txt": "2bf911b0405835e926da83f04d9f2c14bf044c4900245db6bf615f36a02d9f64",
+    "original/lib/bean/dialog/adaptive_bottom_sheet.dart": "b1b4fb8c73a5502d4961cf15921331688069e6309d29f0a7a13080655c4e6451",
+    "original/lib/bean/dialog/material_bottom_sheet.dart": "f3547412213bcd674f76a2f343fa269f8d83c96bdf0ea02a8f76a3b3ea862a1b",
+    "original/lib/bean/widget/connected_tabs.dart": "5193efb8467d48e1f16dc16c7acd727022b0d2038d33b16dea1c307b2ea1e1ad",
+    "original/lib/bean/widget/content_section.dart": "9689a768120b0d268d5de6b0276036068976d1ba48956531d5bc4e9c97137e30",
+    "original/lib/bean/widget/empty_state_widget.dart": "7f356b624b7a36ff276292906eed2df73ad3e784634ec5a5427551db4706aa65",
+    "original/lib/bean/widget/split_list_row.dart": "c6a6d12822fd3817baec4e6ea1e057daff74560204038c25a1e63c063286e68d",
+    "original/lib/bean/widget/state_presentation.dart": "8f5ecc81960ab8f173ae1405ce3bedb62e5b7450a580c81df308266ba28f79aa",
+    "original/lib/bean/widget/tonal_card.dart": "a8fe536473e47e0d075f522bab6be90a8f4fd916d46cdc9c8016f51acb30a635",
+    "original/lib/pages/player/controller/player_debug_controller.dart": "c4d2ab79d55a039a8c0898d2c6b7bb2b91a48f30bf27ab51943e2453e8cbd31b",
+    "original/lib/pages/player/player_controller.dart": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+    "original/lib/pages/player/video_details_sheet.dart": "ea5b8ce160df3e9f9c282bcac4828c326c984b1b68518a0e3746f2d4de92322b",
+    "original/lib/pages/video/video_controller.dart": "209b368d6ee71a3a4f815b47668c3031b504b52de115ee382be7ca94a50cbd4a",
+    "original/lib/pages/video/video_page.dart": "dbc259309786f6bd56a0b67734ddc9183f264e59342761186eb7c44d875d1d74",
+    "probe.dart": "0bb2827203239a02b8f34a888b12b007b382c99f5f861bb15f95c462df3f9f73",
+    "results.json": "701a0411e9b667e82d1fe59f169d21476dbc7ac969081a7fd450453a9be6e3a5"
+  }
+}

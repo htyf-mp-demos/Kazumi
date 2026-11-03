@@ -1,0 +1,2570 @@
+{
+  "fetch": [
+    {
+      "id": "xpath-success",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-xpath-success",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-partial",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li><li><a>bad</a></li>",
+      "response": {
+        "pluginName": "R-xpath-partial",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [
+        "搜索节点 1 缺少名称或来源，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-partial search skipped 1 node(s): 搜索节点 1 缺少名称或来源，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-empty",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-xpath-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-bad-status",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-bad-status search failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-bad-status search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-invalid-url",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-invalid-url search failed (XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-invalid-url search request preparation failed | XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "xpath-empty-selector",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-empty-selector search failed (XPathRuleFormatException.invalidSelector: 搜索结果列表 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-empty-selector search response parsing failed | XPathRuleFormatException.invalidSelector: 搜索结果列表 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-invalid-selector",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-xpath-invalid-selector",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<html><head></head><body><li><a href=\"/show\">Alpha</a></li></body></html>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-captcha-body",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-captcha-body requires captcha verification",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-captcha-badbody",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-captcha-badbody requires captcha verification",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-captcha-badbody search request failed | NetworkException.NetworkExceptionType.badResponse (403): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-captcha-header",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-captcha-header requires captcha verification",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-captcha-header search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-search",
+      "op": "search",
+      "mode": "fetch",
+      "success": true,
+      "response": {
+        "pluginName": "R-xpath-search",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-quiet-network",
+      "op": "search",
+      "mode": "fetch",
+      "success": true,
+      "response": {
+        "pluginName": "R-xpath-quiet-network",
+        "data": []
+      },
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-quiet-network search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-quiet-empty",
+      "op": "search",
+      "mode": "fetch",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-xpath-quiet-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-quiet-captcha",
+      "op": "search",
+      "mode": "fetch",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-quiet-captcha requires captcha verification",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-cancel-before",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "xpath-cancel-during",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-next-line-title",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-xpath-next-line-title returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-success",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-partial",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul><ul><a>missing</a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [
+        "线路 1 的剧集节点 0 缺少 URL，已跳过",
+        "线路 1 没有有效剧集，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-partial chapter skipped 2 node(s): 线路 1 的剧集节点 0 缺少 URL，已跳过; 线路 1 没有有效剧集，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-empty",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-empty chapter query failed",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-status",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-status chapter query failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-status chapter request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-bad-url",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-bad-url chapter query failed (XPathRuleFormatException.invalidUrl: 章节 URL 无效: relative)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-bad-url chapter request preparation failed | XPathRuleFormatException.invalidUrl: 章节 URL 无效: relative"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "xpath-chapter-empty-selector",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-empty-selector chapter query failed (XPathRuleFormatException.invalidSelector: 播放线路列表 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-empty-selector chapter response parsing failed | XPathRuleFormatException.invalidSelector: 播放线路列表 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-invalid-selector",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-public",
+      "op": "chapter",
+      "mode": "fetch",
+      "success": true,
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-cancel-before",
+      "op": "chapter",
+      "mode": "fetch",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-valid",
+      "op": "harvest",
+      "mode": "fetch",
+      "success": true,
+      "response": {
+        "pluginName": "R-harvest-valid",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-empty",
+      "op": "harvest",
+      "mode": "fetch",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-captcha",
+      "op": "harvest",
+      "mode": "fetch",
+      "success": true,
+      "response": null,
+      "logs": [
+        {
+          "level": "info",
+          "message": "Plugin: R-harvest-captcha harvested page not parseable, falling back to re-search (CaptchaRequiredException: R-harvest-captcha requires captcha verification)"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "harvest-api",
+      "op": "harvest",
+      "mode": "fetch",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-post",
+      "op": "harvest",
+      "mode": "fetch",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-next-line",
+      "op": "harvest",
+      "mode": "fetch",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "api-search-success",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-api-search-success",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-search-partial",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/s\"},{}]}",
+      "response": {
+        "pluginName": "R-api-search-partial",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/s"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/s\"}"
+      ],
+      "diagnostics": [
+        "搜索节点 1 缺少名称或来源，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-partial search skipped 1 node(s): 搜索节点 1 缺少名称或来源，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-search-empty",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-search-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-search-json",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-json search failed (ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-json search response parsing failed | ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-search-status",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-status search failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-status search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-search-method",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-method search failed (ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-method search request preparation failed | ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-search-variable",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-variable search failed (ApiRuleFormatException: 缺少模板变量 @missing)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-variable search request preparation failed | ApiRuleFormatException: 缺少模板变量 @missing"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-search-blank-url",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-blank-url search failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-blank-url search request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-search-bad-path",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-bad-path search failed (ApiRuleFormatException: JSONPath 必须以 $ 开头: bad)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-bad-path search response parsing failed | ApiRuleFormatException: JSONPath 必须以 $ 开头: bad"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-search-next-line-title",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-search-next-line-title returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-search-cancel-before",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "api-search-cancel-during",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-quiet-network",
+      "op": "search",
+      "mode": "fetch",
+      "success": true,
+      "response": {
+        "pluginName": "R-api-quiet-network",
+        "data": []
+      },
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-quiet-network search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-quiet-empty",
+      "op": "search",
+      "mode": "fetch",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-quiet-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-success",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Line\",\"episodes\":[{\"name\":\"1\",\"url\":\"/ep/1\"}]}]}",
+      "roads": [
+        {
+          "name": "Line",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "1"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/chapter?src=%2Fshow",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-partial",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"L\",\"episodes\":[{\"name\":\"1\",\"url\":\"/1\"},{}]}]}",
+      "roads": [
+        {
+          "name": "L",
+          "data": [
+            "https://fixture.test/1"
+          ],
+          "identifier": [
+            "1"
+          ]
+        }
+      ],
+      "diagnostics": [
+        "线路 0 的剧集节点 1 缺少 URL，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-chapter-partial chapter skipped 1 node(s): 线路 0 的剧集节点 1 缺少 URL，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/chapter?src=%2Fshow",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-empty",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-api-chapter-empty chapter query failed",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/chapter?src=%2Fshow",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-json",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-api-chapter-json chapter query failed (ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-chapter-json chapter response parsing failed | ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/chapter?src=%2Fshow",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-status",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-api-chapter-status chapter query failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-chapter-status chapter request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/chapter?src=%2Fshow",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-cancel",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/chapter?src=%2Fshow",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "cookies-xpath",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-cookies-xpath",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "cookies-chapter",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "cookies-api",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-cookies-api",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/api",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-post-form",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-xpath-post-form",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/post?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B&x=first&x=last#part",
+          "method": "POST"
+        }
+      ]
+    },
+    {
+      "id": "xpath-empty-name",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-empty-name search failed (XPathRuleFormatException.invalidSelector: 条目名称 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-empty-name search response parsing failed | XPathRuleFormatException.invalidSelector: 条目名称 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-empty-result",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-empty-result search failed (XPathRuleFormatException.invalidSelector: 条目链接 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-empty-result search response parsing failed | XPathRuleFormatException.invalidSelector: 条目链接 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "xpath-prep-before-cancel",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-prep-before-cancel search failed (XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-prep-before-cancel search request preparation failed | XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-prep-before-cancel",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-prep-before-cancel search failed (ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-prep-before-cancel search request preparation failed | ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-default-config",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-default-config search failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-default-config search request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-post-json",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-api-post-json",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/post",
+          "method": "POST"
+        }
+      ]
+    },
+    {
+      "id": "api-post-form",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-api-post-form",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/post",
+          "method": "POST"
+        }
+      ]
+    },
+    {
+      "id": "chapter-empty-inner-selector",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-chapter-empty-inner-selector chapter query failed (XPathRuleFormatException.invalidSelector: 剧集列表 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-chapter-empty-inner-selector chapter response parsing failed | XPathRuleFormatException.invalidSelector: 剧集列表 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "chapter-api-prep-before-cancel",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-chapter-api-prep-before-cancel chapter query failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-chapter-api-prep-before-cancel chapter request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-next-line-source",
+      "op": "traceSearch",
+      "mode": "fetch",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-next-line-source returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "id": "chapter-next-line-href",
+      "op": "traceRoads",
+      "mode": "fetch",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-chapter-next-line-href chapter query failed",
+      "logs": [],
+      "requests": [
+        {
+          "url": "https://fixture.test/show",
+          "method": "GET"
+        }
+      ]
+    }
+  ],
+  "xhr-js": [
+    {
+      "id": "xpath-success",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-xpath-success",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-partial",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li><li><a>bad</a></li>",
+      "response": {
+        "pluginName": "R-xpath-partial",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [
+        "搜索节点 1 缺少名称或来源，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-partial search skipped 1 node(s): 搜索节点 1 缺少名称或来源，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-empty",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-xpath-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-bad-status",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-bad-status search failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-bad-status search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-invalid-url",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-invalid-url search failed (XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-invalid-url search request preparation failed | XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "xpath-empty-selector",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-empty-selector search failed (XPathRuleFormatException.invalidSelector: 搜索结果列表 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-empty-selector search response parsing failed | XPathRuleFormatException.invalidSelector: 搜索结果列表 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-invalid-selector",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-xpath-invalid-selector",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<html><head></head><body><li><a href=\"/show\">Alpha</a></li></body></html>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-captcha-body",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-captcha-body requires captcha verification",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-captcha-badbody",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-captcha-badbody requires captcha verification",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-captcha-badbody search request failed | NetworkException.NetworkExceptionType.badResponse (403): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-captcha-header",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-captcha-header requires captcha verification",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-captcha-header search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-search",
+      "op": "search",
+      "mode": "xhr-js",
+      "success": true,
+      "response": {
+        "pluginName": "R-xpath-search",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-quiet-network",
+      "op": "search",
+      "mode": "xhr-js",
+      "success": true,
+      "response": {
+        "pluginName": "R-xpath-quiet-network",
+        "data": []
+      },
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-quiet-network search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-quiet-empty",
+      "op": "search",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-xpath-quiet-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-quiet-captcha",
+      "op": "search",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "captcha",
+      "text": "CaptchaRequiredException: R-xpath-quiet-captcha requires captcha verification",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-cancel-before",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "xpath-cancel-during",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-next-line-title",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-xpath-next-line-title returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-success",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-partial",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul><ul><a>missing</a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [
+        "线路 1 的剧集节点 0 缺少 URL，已跳过",
+        "线路 1 没有有效剧集，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-partial chapter skipped 2 node(s): 线路 1 的剧集节点 0 缺少 URL，已跳过; 线路 1 没有有效剧集，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-empty",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-empty chapter query failed",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-status",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-status chapter query failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-status chapter request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-bad-url",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-bad-url chapter query failed (XPathRuleFormatException.invalidUrl: 章节 URL 无效: relative)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-bad-url chapter request preparation failed | XPathRuleFormatException.invalidUrl: 章节 URL 无效: relative"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "xpath-chapter-empty-selector",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-xpath-chapter-empty-selector chapter query failed (XPathRuleFormatException.invalidSelector: 播放线路列表 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-chapter-empty-selector chapter response parsing failed | XPathRuleFormatException.invalidSelector: 播放线路列表 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-invalid-selector",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-public",
+      "op": "chapter",
+      "mode": "xhr-js",
+      "success": true,
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "xpath-chapter-cancel-before",
+      "op": "chapter",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-valid",
+      "op": "harvest",
+      "mode": "xhr-js",
+      "success": true,
+      "response": {
+        "pluginName": "R-harvest-valid",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-empty",
+      "op": "harvest",
+      "mode": "xhr-js",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-captcha",
+      "op": "harvest",
+      "mode": "xhr-js",
+      "success": true,
+      "response": null,
+      "logs": [
+        {
+          "level": "info",
+          "message": "Plugin: R-harvest-captcha harvested page not parseable, falling back to re-search (CaptchaRequiredException: R-harvest-captcha requires captcha verification)"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "harvest-api",
+      "op": "harvest",
+      "mode": "xhr-js",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-post",
+      "op": "harvest",
+      "mode": "xhr-js",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "harvest-next-line",
+      "op": "harvest",
+      "mode": "xhr-js",
+      "success": true,
+      "response": null,
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "api-search-success",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-api-search-success",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-search-partial",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/s\"},{}]}",
+      "response": {
+        "pluginName": "R-api-search-partial",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/s"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/s\"}"
+      ],
+      "diagnostics": [
+        "搜索节点 1 缺少名称或来源，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-partial search skipped 1 node(s): 搜索节点 1 缺少名称或来源，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-search-empty",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-search-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-search-json",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-json search failed (ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-json search response parsing failed | ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-search-status",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-status search failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-status search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-search-method",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-method search failed (ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-method search request preparation failed | ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-search-variable",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-variable search failed (ApiRuleFormatException: 缺少模板变量 @missing)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-variable search request preparation failed | ApiRuleFormatException: 缺少模板变量 @missing"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-search-blank-url",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-blank-url search failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-blank-url search request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-search-bad-path",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-search-bad-path search failed (ApiRuleFormatException: JSONPath 必须以 $ 开头: bad)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-search-bad-path search response parsing failed | ApiRuleFormatException: JSONPath 必须以 $ 开头: bad"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-search-next-line-title",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-search-next-line-title returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-search-cancel-before",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": []
+    },
+    {
+      "id": "api-search-cancel-during",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-quiet-network",
+      "op": "search",
+      "mode": "xhr-js",
+      "success": true,
+      "response": {
+        "pluginName": "R-api-quiet-network",
+        "data": []
+      },
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-quiet-network search request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-quiet-empty",
+      "op": "search",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-quiet-empty returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-success",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Line\",\"episodes\":[{\"name\":\"1\",\"url\":\"/ep/1\"}]}]}",
+      "roads": [
+        {
+          "name": "Line",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "1"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/chapter?src=%2Fshow"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-partial",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"L\",\"episodes\":[{\"name\":\"1\",\"url\":\"/1\"},{}]}]}",
+      "roads": [
+        {
+          "name": "L",
+          "data": [
+            "https://fixture.test/1"
+          ],
+          "identifier": [
+            "1"
+          ]
+        }
+      ],
+      "diagnostics": [
+        "线路 0 的剧集节点 1 缺少 URL，已跳过"
+      ],
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-chapter-partial chapter skipped 1 node(s): 线路 0 的剧集节点 1 缺少 URL，已跳过"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/chapter?src=%2Fshow"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-empty",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-api-chapter-empty chapter query failed",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/chapter?src=%2Fshow"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-json",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-api-chapter-json chapter query failed (ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-chapter-json chapter response parsing failed | ApiRuleFormatException: API 响应不是有效 JSON: Unexpected end of input"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/chapter?src=%2Fshow"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-status",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-api-chapter-status chapter query failed (NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-chapter-status chapter request failed | NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/chapter?src=%2Fshow"
+        }
+      ]
+    },
+    {
+      "id": "api-chapter-cancel",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "cancel",
+      "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/chapter?src=%2Fshow"
+        }
+      ]
+    },
+    {
+      "id": "cookies-xpath",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-cookies-xpath",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "cookies-chapter",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+      "roads": [
+        {
+          "name": "播放线路1",
+          "data": [
+            "https://fixture.test/ep/1"
+          ],
+          "identifier": [
+            "第1集"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "cookies-api",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-cookies-api",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api"
+        }
+      ]
+    },
+    {
+      "id": "xpath-post-form",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "<li><a href=\"/show\">Alpha</a></li>",
+      "response": {
+        "pluginName": "R-xpath-post-form",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "<li><a href=\"/show\">Alpha</a></li>"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://fixture.test/post?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B&x=first&x=last#part"
+        }
+      ]
+    },
+    {
+      "id": "xpath-empty-name",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-empty-name search failed (XPathRuleFormatException.invalidSelector: 条目名称 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-empty-name search response parsing failed | XPathRuleFormatException.invalidSelector: 条目名称 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-empty-result",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-empty-result search failed (XPathRuleFormatException.invalidSelector: 条目链接 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-empty-result search response parsing failed | XPathRuleFormatException.invalidSelector: 条目链接 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "xpath-prep-before-cancel",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-xpath-prep-before-cancel search failed (XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-xpath-prep-before-cancel search request preparation failed | XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-prep-before-cancel",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-prep-before-cancel search failed (ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-prep-before-cancel search request preparation failed | ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-default-config",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "search",
+      "text": "SearchErrorException: R-api-default-config search failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-api-default-config search request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-post-json",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-api-post-json",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://fixture.test/post"
+        }
+      ]
+    },
+    {
+      "id": "api-post-form",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": true,
+      "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+      "response": {
+        "pluginName": "R-api-post-form",
+        "data": [
+          {
+            "name": "Alpha",
+            "src": "/show"
+          }
+        ]
+      },
+      "fragments": [
+        "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+      ],
+      "diagnostics": [],
+      "logs": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://fixture.test/post"
+        }
+      ]
+    },
+    {
+      "id": "chapter-empty-inner-selector",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-chapter-empty-inner-selector chapter query failed (XPathRuleFormatException.invalidSelector: 剧集列表 XPath 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-chapter-empty-inner-selector chapter response parsing failed | XPathRuleFormatException.invalidSelector: 剧集列表 XPath 不能为空"
+        }
+      ],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    },
+    {
+      "id": "chapter-api-prep-before-cancel",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-chapter-api-prep-before-cancel chapter query failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+      "logs": [
+        {
+          "level": "warning",
+          "message": "Plugin: R-chapter-api-prep-before-cancel chapter request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+        }
+      ],
+      "requests": []
+    },
+    {
+      "id": "api-next-line-source",
+      "op": "traceSearch",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "noResult",
+      "text": "NoResultException: R-api-next-line-source returned no search results",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "chapter-next-line-href",
+      "op": "traceRoads",
+      "mode": "xhr-js",
+      "success": false,
+      "kind": "chapter",
+      "text": "ChapterErrorException: R-chapter-next-line-href chapter query failed",
+      "logs": [],
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://fixture.test/show"
+        }
+      ]
+    }
+  ]
+}

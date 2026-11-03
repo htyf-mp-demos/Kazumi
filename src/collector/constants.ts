@@ -1,5 +1,5 @@
 /** 与 Kazumi `ApiEndpoints.apiLevel` 对齐，用于判断规则是否兼容当前客户端 */
-export const PLUGIN_API_LEVEL = 7;
+export const PLUGIN_API_LEVEL = 9;
 
 /** 搜索/详情请求默认附加的 HTTP 头 */
 export const DEFAULT_SEARCH_HEADERS = {

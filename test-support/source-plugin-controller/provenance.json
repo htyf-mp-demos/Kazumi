@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-10-28T04:19:57.225Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 692,
+  "lowercase": {
+    "scalarsChecked": 1112064,
+    "changed": 1023,
+    "contextChecks": 1023,
+    "sha256": "f66ee3144530cee39834f6091ed9ff1ef6af0762c1570925d4cb83f3f2971791"
+  },
+  "counts": {
+    "version": 625,
+    "name": 9,
+    "message": 24,
+    "scenario": 34
+  },
+  "sourceFiles": {
+    "../lib/plugins/plugins_controller.dart": "9ef3ca40fa1cfcf4fbbc55c459acac79889442434163fcdd46674b8c7492865e",
+    "../lib/plugins/plugins.dart": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
+    "../lib/modules/plugin/plugin_http_module.dart": "1e6c34b01ad459de1dc7367f543b28520033ec32861889f3fe0ec002d899be30",
+    "../lib/utils/version.dart": "abd238b7622b4f11ec0bdd3a32b3ba002a6be0483fa2d5d78ec855334f7d5ccd",
+    "../lib/utils/async_serial_queue.dart": "b52e003aaab2f396b144681df2ab6aeb498d2b4b60b23776424de415bcf6b70c",
+    "../lib/utils/async_single_flight.dart": "8c69ff3219df6470f4cc7f9d504911b6c011b603d96adbaad76fe708a1b28e72",
+    "../lib/pages/plugin_editor/plugin_update_actions.dart": "d5de68dd95a557bd1d7c19ff6f9661d8d5535ddefaf85b466cf3c040d6f1bbe4"
+  },
+  "copies": {
+    "adapters.dart": "6763237d074665d3ae3a62d92e887d938fd63822224196823f89a0c7103121a0",
+    "lowercase-probe.dart": "53bebe071b4b6c66efcfe2f0d666e5ce10e961dc62ec3a3b691aed56b5a23367",
+    "probe.dart": "854a4cab7db541e6e139fced3e8f804de2782cffaada875d4534414c60d8f5ed",
+    "source-catalog-item.dart": "e891a237549391e5e2446d99050536b274b7eb778a4aec96db0ebb3d9c8f0cba",
+    "source-controller.dart": "f626f414a41d699093e86044ee9061f7f969fac7c214c4820eb94edf081db62e",
+    "source-feedback.dart": "ff88df8b15092139763f64b91130954918e0cd8e5c32be908e34352fb5a62735",
+    "source-queue.dart": "b347f02ce2736426707977bbc6117d6025d863f0245b4a5f26a9e88703fdcf27",
+    "source-single-flight.dart": "5273c07c348490c59e03906f89edead4419d2c6ca9dae45e940a581b01f3a090",
+    "source-version.dart": "7134f1c488625b7eebdc4040258f84be9cde9b2913060650e8c698e79d1ea1c5"
+  },
+  "scope": "Actual complete PluginsController class, AsyncSerialQueue/SingleFlight, needUpdate, PluginHTTPItem and feedback functions. Only imports/generated MobX alias/annotation boundaries replaced. Explicit ObservableList/Plugin-field model, file/provider/logger/dialog adapters; injected loaders/writer are used. No network, full Plugin DTO, native MMKV/UI/frame validation."
+}

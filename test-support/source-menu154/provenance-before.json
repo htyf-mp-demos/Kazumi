@@ -1,0 +1,22 @@
+{
+  "declaredAt": "2026-10-28T23:32:55.553344+00:00",
+  "declaredBeforeExecution": true,
+  "cases": {
+    "timer": 13,
+    "menu": 12
+  },
+  "sourceFiles": {
+    "lib/services/player/timed_shutdown_service.dart": "8c6b6364e3306947cb086988a08cbc76213608d20136f8c4657b87ed1e944ce0",
+    "lib/pages/player/player_item_panel.dart": "2390726c314e0b7c59bc2f714b25cde48f32c0481fb215c17292207616f43616",
+    "lib/pages/player/controller/player_aspect_ratio.dart": "31b8810e192b5e2b103b1ffd388ce7dde64a8a069abd9f5173a9857819dcbe73",
+    "lib/pages/player/controller/player_super_resolution.dart": "77db823185890b3faa32368524661792cffa925b41397b5175c11bdc3c2f5e33",
+    "lib/utils/constants.dart": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507"
+  },
+  "adapters": [
+    "Zone virtual timers/notifier counts/dialog widgets/logger/remote completer explicitly replace platform/Flutter boundaries.",
+    "Unchanged complete Source timer service, exact custom confirm and more-menu expression/choice methods/enums/list execute.",
+    "Menu destination callbacks merely record requests; not actual Syncplay/DLNA/external/GPU/video-info implementations.",
+    "No real Flutter widgets, native popup/wheel/geometry/frame/gesture/physical clock acceptance."
+  ],
+  "virtualTimerAdapterSha256": "e54623f91200e72bb8e8289194c4a0ca713c4e31a98c5f1e82652150edf419c0"
+}

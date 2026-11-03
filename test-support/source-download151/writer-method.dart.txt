@@ -1,0 +1,10 @@
+  Future<void> _writeDanmakuToFile(String downloadDirectory,
+      List<DanmakuEntry> danmakus, int danDanBangumiID) async {
+    if (downloadDirectory.isEmpty) return;
+    final file = File(_danmakuFilePath(downloadDirectory));
+    final wrapper = {
+      'danDanBangumiID': danDanBangumiID,
+      'danmakus': danmakus.map((d) => d.toJson()).toList(),
+    };
+    await file.writeAsString(jsonEncode(wrapper));
+  }

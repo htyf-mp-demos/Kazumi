@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "hold-release",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 75
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "time",
+        "at": 5000
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 6499
+      },
+      {
+        "op": "time",
+        "at": 6500
+      },
+      {
+        "op": "frame",
+        "at": 6575
+      },
+      {
+        "op": "frame",
+        "at": 6576
+      }
+    ]
+  },
+  {
+    "id": "release-during-enter",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 30
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 1530
+      },
+      {
+        "op": "frame",
+        "at": 1546
+      }
+    ]
+  },
+  {
+    "id": "short-tap-cancel",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "primary",
+        "owner": "a",
+        "pointer": 2
+      },
+      {
+        "op": "global",
+        "pointer": 2
+      },
+      {
+        "op": "cancel",
+        "owner": "a"
+      },
+      {
+        "op": "primary",
+        "owner": "a",
+        "pointer": null
+      }
+    ]
+  },
+  {
+    "id": "outside-dismiss",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "global",
+        "pointer": 9
+      },
+      {
+        "op": "frame",
+        "at": 227
+      }
+    ]
+  },
+  {
+    "id": "own-pointer-retains",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "primary",
+        "owner": "a",
+        "pointer": 2
+      },
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "global",
+        "pointer": 2
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 1651
+      },
+      {
+        "op": "frame",
+        "at": 1727
+      }
+    ]
+  },
+  {
+    "id": "global-up-retains",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "global",
+        "pointer": 9,
+        "down": false
+      },
+      {
+        "op": "frame",
+        "at": 151
+      }
+    ]
+  },
+  {
+    "id": "dismiss-disabled",
+    "kind": "controller",
+    "owners": {
+      "a": {
+        "dismiss": false
+      }
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "cancel",
+        "owner": "a"
+      },
+      {
+        "op": "global"
+      },
+      {
+        "op": "frame",
+        "at": 5000
+      }
+    ]
+  },
+  {
+    "id": "hover-exit",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "exit",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 99
+      },
+      {
+        "op": "time",
+        "at": 100
+      },
+      {
+        "op": "frame",
+        "at": 176
+      }
+    ]
+  },
+  {
+    "id": "hover-wait-cancel",
+    "kind": "controller",
+    "owners": {
+      "a": {
+        "hoverDelay": 200
+      }
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 99
+      },
+      {
+        "op": "exit",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 1000
+      }
+    ]
+  },
+  {
+    "id": "hover-reenter",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "exit",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 50
+      },
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 1000
+      }
+    ]
+  },
+  {
+    "id": "multiple-mice",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a",
+        "device": 1
+      },
+      {
+        "op": "enter",
+        "owner": "a",
+        "device": 2
+      },
+      {
+        "op": "exit",
+        "owner": "a",
+        "device": 1
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 5000
+      },
+      {
+        "op": "exit",
+        "owner": "a",
+        "device": 2
+      },
+      {
+        "op": "time",
+        "at": 5100
+      },
+      {
+        "op": "frame",
+        "at": 5176
+      }
+    ]
+  },
+  {
+    "id": "hover-holds-release",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 5000
+      },
+      {
+        "op": "exit",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 5100
+      },
+      {
+        "op": "frame",
+        "at": 5176
+      }
+    ]
+  },
+  {
+    "id": "feedback-once",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      }
+    ]
+  },
+  {
+    "id": "feedback-disabled",
+    "kind": "controller",
+    "owners": {
+      "a": {
+        "feedback": false
+      }
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 1500
+      },
+      {
+        "op": "frame",
+        "at": 1576
+      }
+    ]
+  },
+  {
+    "id": "tap-timeout",
+    "kind": "controller",
+    "owners": {
+      "a": {
+        "mode": "tap"
+      }
+    },
+    "steps": [
+      {
+        "op": "tap",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "time",
+        "at": 1500
+      },
+      {
+        "op": "frame",
+        "at": 1576
+      }
+    ]
+  },
+  {
+    "id": "tap-hover-hold",
+    "kind": "controller",
+    "owners": {
+      "a": {
+        "mode": "tap"
+      }
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "tap",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 3000
+      },
+      {
+        "op": "exit",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 3100
+      },
+      {
+        "op": "frame",
+        "at": 3176
+      }
+    ]
+  },
+  {
+    "id": "manual-repeat",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "ensure",
+        "owner": "a"
+      },
+      {
+        "op": "ensure",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "ensure",
+        "owner": "a"
+      },
+      {
+        "op": "cancel",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 227
+      },
+      {
+        "op": "ensure",
+        "owner": "a"
+      }
+    ]
+  },
+  {
+    "id": "reverse-retrigger",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "cancel",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 175
+      },
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 300
+      }
+    ]
+  },
+  {
+    "id": "zero-touch-delay",
+    "kind": "controller",
+    "owners": {
+      "a": {
+        "touchDelay": 0
+      }
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "up",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 151
+      },
+      {
+        "op": "frame",
+        "at": 227
+      }
+    ]
+  },
+  {
+    "id": "dispose-pending",
+    "kind": "controller",
+    "owners": {
+      "a": {
+        "hoverDelay": 200
+      }
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "dispose",
+        "owner": "a"
+      },
+      {
+        "op": "time",
+        "at": 1000
+      }
+    ]
+  },
+  {
+    "id": "dispose-open",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "long",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 75
+      },
+      {
+        "op": "dispose",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 5000
+      },
+      {
+        "op": "dismissAll"
+      }
+    ]
+  },
+  {
+    "id": "hover-handoff",
+    "kind": "controller",
+    "owners": {
+      "a": {},
+      "b": {
+        "hoverDelay": 500
+      }
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a"
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "exit",
+        "owner": "a"
+      },
+      {
+        "op": "enter",
+        "owner": "b"
+      },
+      {
+        "op": "frame",
+        "at": 302
+      },
+      {
+        "op": "dismissAll"
+      },
+      {
+        "op": "frame",
+        "at": 378
+      }
+    ]
+  },
+  {
+    "id": "hover-two-devices-two-owners",
+    "kind": "controller",
+    "owners": {
+      "a": {},
+      "b": {}
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a",
+        "device": 1
+      },
+      {
+        "op": "enter",
+        "owner": "b",
+        "device": 2
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "exit",
+        "owner": "a",
+        "device": 1
+      },
+      {
+        "op": "dismissAll"
+      },
+      {
+        "op": "frame",
+        "at": 227
+      }
+    ]
+  },
+  {
+    "id": "global-clears-mice",
+    "kind": "controller",
+    "owners": {
+      "a": {}
+    },
+    "steps": [
+      {
+        "op": "enter",
+        "owner": "a",
+        "device": 1
+      },
+      {
+        "op": "frame",
+        "at": 151
+      },
+      {
+        "op": "global",
+        "pointer": 7
+      },
+      {
+        "op": "exit",
+        "owner": "a",
+        "device": 1
+      },
+      {
+        "op": "frame",
+        "at": 227
+      }
+    ]
+  },
+  {
+    "id": "position-0-0-0-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      201.0,
+      400.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-0-0-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      201.0,
+      400.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-0-1-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-0-1-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-0-2-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      401,
+      799
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-0-2-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      401,
+      799
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-1-0-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      201.0,
+      400.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-1-0-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      201.0,
+      400.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-1-1-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-1-1-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-1-2-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      401,
+      799
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-1-2-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      401,
+      799
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-2-0-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      201.0,
+      400.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-2-0-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      201.0,
+      400.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-2-1-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-2-1-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-0-2-2-True",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      401,
+      799
+    ],
+    "below": true
+  },
+  {
+    "id": "position-0-2-2-False",
+    "kind": "position",
+    "size": [
+      402,
+      800
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      401,
+      799
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-0-0-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      400.0,
+      201.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-0-0-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      400.0,
+      201.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-0-1-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-0-1-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-0-2-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      799,
+      401
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-0-2-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      799,
+      401
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-1-0-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      400.0,
+      201.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-1-0-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      400.0,
+      201.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-1-1-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-1-1-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-1-2-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      799,
+      401
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-1-2-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      799,
+      401
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-2-0-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      400.0,
+      201.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-2-0-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      400.0,
+      201.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-2-1-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-2-1-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-1-2-2-True",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      799,
+      401
+    ],
+    "below": true
+  },
+  {
+    "id": "position-1-2-2-False",
+    "kind": "position",
+    "size": [
+      800,
+      402
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      799,
+      401
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-0-0-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      40.0,
+      20.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-0-0-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      40.0,
+      20.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-0-1-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-0-1-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-0-2-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      79,
+      39
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-0-2-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      56,
+      32
+    ],
+    "target": [
+      79,
+      39
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-1-0-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      40.0,
+      20.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-1-0-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      40.0,
+      20.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-1-1-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-1-1-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-1-2-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      79,
+      39
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-1-2-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      300,
+      32
+    ],
+    "target": [
+      79,
+      39
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-2-0-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      40.0,
+      20.0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-2-0-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      40.0,
+      20.0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-2-1-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-2-1-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      0,
+      0
+    ],
+    "below": false
+  },
+  {
+    "id": "position-2-2-2-True",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      79,
+      39
+    ],
+    "below": true
+  },
+  {
+    "id": "position-2-2-2-False",
+    "kind": "position",
+    "size": [
+      80,
+      40
+    ],
+    "child": [
+      500,
+      80
+    ],
+    "target": [
+      79,
+      39
+    ],
+    "below": false
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 750,
+  "sourceFiles": {
+    "lib/modules/collect/collect_sync_merger.dart": "7df8eb430e1d5a064b5c4ddd5f33bb7806a4a2b33cc1b4dc9bf5f38304ae3f99",
+    "lib/modules/collect/collect_type.dart": "90fc9c5b6f602d4bb1b6d941d0badbd2aa16a9abeeab14aff8626c17f917b752",
+    "lib/modules/bangumi/bangumi_collection_type.dart": "a523499081c83495f6b937c0dc06e7c2902c8aa3187bf4e38477f650eda90a5d",
+    "lib/modules/collect/collect_type_mapper.dart": "fc50d4be366d5f7b1ed06f799ca6c7300d4d2cdece8f4d02b7d2ffce9197afe7",
+    "lib/modules/bangumi/sync_priority.dart": "af6d11bc41b05006ea04702d208fb2a2f38c172befd7fd1f0cc0fd9e88276e80"
+  },
+  "copies": {
+    "merger.dart": "91a78f39b257430fbbd879bc24e45c2c8dd73becf5da99886007f149ee2d7622",
+    "type.dart": "1f4fa44b3a49d776e6d0e6cafe3dfdbd85d3c5b9caf203c7a1eab9dc7d97eba7",
+    "remote-type.dart": "bc1f2366d7d9fe4174bee7e8546146e09d1d3aeab82e3fa8f447720bb49d30db",
+    "mapper.dart": "961d534fbb45d5790fa89828bebc2c995abb9acc17dd0f10887adf2b31e4d953",
+    "priority.dart": "ceccc3e4d115b646545bb03773ec526c871423d9a7b867c83d4e6f498bf512cc",
+    "probe.dart": "fd434e1bc567e828e9c7ad8dc5e55912bc67ec6cd12a33a75df18a8d9113e565"
+  },
+  "scope": "Unchanged complete Source CollectSyncMerger body, types, mapping and priority. Executes planBangumi with explicit identity/date/storage DTO adapters only. No network, Hive, widget, rate limiter or native execution."
+}

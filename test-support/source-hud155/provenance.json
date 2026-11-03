@@ -1,0 +1,109 @@
+{
+  "declaredAt": "2026-10-29T00:45:03.240217+00:00",
+  "declaredBeforeExecution": true,
+  "cases": {
+    "hud": 30,
+    "seek": 17,
+    "geometry": 9
+  },
+  "sourceSha256": "74f5b9a7c49c2b50674e54410da8cc6ec8bd3fe7fbc7727e400992d04a9ba49c",
+  "nativeAccepted": false,
+  "checkedAt": "2026-10-29T04:38:46.651831+00:00",
+  "actualCases": 67,
+  "caseCounts": {
+    "hud": 30,
+    "seek": 17,
+    "geometry": 9,
+    "volume": 8,
+    "restart": 3
+  },
+  "sourceFiles": {
+    "lib/pages/player/player_adjustment_hud.dart": "74f5b9a7c49c2b50674e54410da8cc6ec8bd3fe7fbc7727e400992d04a9ba49c",
+    "lib/pages/player/player_gesture_detector.dart": "bd9b8dd2242bad970275c99785e32fbcac0455895dfe5390cb2fb7b11bf01e1c",
+    "lib/pages/player/controller/player_seek_controller.dart": "a6169e91df131ee0fda35c874405b6b05762b71ab97c5d822b28b3257c0e50a8",
+    "lib/pages/player/controller/player_playback_controller.dart": "b2de20845830e19a4d131a49707753f83737f6fc194995a2d4685a6a62cae97d",
+    "lib/pages/player/controller/player_panel_controller.dart": "e06dbea0084a96cf1c816c538bbe619e5b7545f56a20f30245e079909fe982ee",
+    "lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1",
+    "lib/pages/player/player_item_panel.dart": "2390726c314e0b7c59bc2f714b25cde48f32c0481fb215c17292207616f43616",
+    "lib/utils/async_serial_queue.dart": "b52e003aaab2f396b144681df2ab6aeb498d2b4b60b23776424de415bcf6b70c",
+    "lib/utils/format.dart": "76d9bbc4ebcda7d6dc1260abadce5bdd1d20144af3994bed0a2f12380835db46",
+    "lib/pages/player/player_progress_bar.dart": "f593cd83e3f0e8bd388da1526d6feace2429f0dd5c030de1c5bc5aaa59047243",
+    "lib/pages/player/player_controller.dart": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "adapters": [
+    "Complete original seek/queue; exact original HUD state fields/init/update/getters and recording SliderTrack painter. HUD build/AnimatedSwitcher not executed.",
+    "Media identity/seek/pause/play/completion, logging, widget state/IconData, Canvas/Rect/RRect/slider theme are explicit adapters.",
+    "Exact original volume-controller/playback method bodies with prior Zone virtual timers and mobile device-write recording.",
+    "Native gesture arena, MediaKit/native acknowledgement/physical volume/brightness, full Flutter UI/font/frames/raster/performance are not accepted."
+  ],
+  "gestureReferenceExecuted": false,
+  "volumePreparationRepair": "Initial virtualized Future.delayed drain exited without output; complete eight-case output accepted only after replacing the drain with completed futures, with case values unchanged. Preparation metadata refreshed before that complete run.",
+  "files": {
+    "README.md": "7673ad73a4a4a22c48ae05ee3e06aef4a5616e4ab0bf7d1343b92c3870a571c8",
+    "adjustment-state.dart.txt": "22c2718a15dc6f13e723df49f2f2a19f51e6f7ff61c2e1155c5186be5d5bef3d",
+    "cases.json": "8f7715862eee38aee1926c1e6ea09ad60dc5238b47741c11073e87b146cc02c7",
+    "duration.dart.txt": "bcacbff999ecf97618be5ad98788fa6acd08a69fbbc6e2162ca7c021b0925e5d",
+    "gesture.dart.txt": "1f1c5de52315b48e25a50dc11d78cbe8308d8a09ddfbb49e48712a8100a94c8f",
+    "native-seek/declared.json": "b4a20065d3195d1a2ac1bd08ca72bd58535d864bde515861f542ba8e9cf9b224",
+    "native-seek/probe.swift": "efb95a6062c52d4446526ec48782bd2a67bd7491e9b0ffa37871f1acbdb99c19",
+    "native-seek/provenance.json": "25131bfcc9bb69fba4589e25a9f496334d5bca851fe00c48ea35e5fd2754df2b",
+    "native-seek/results.json": "47f4f55c0a8435d95ff5ed649d0fd5d0982444c750281f1b14fed269bc312491",
+    "probe.dart": "a28c3f167859187f99f65e2439aabafbc497e3841641b8040394002159a72063",
+    "provenance-before.json": "511c980507cfb7079b1066477195cf1862c1b8a8426afebf2c638d1fee24c237",
+    "queue.dart.txt": "bf5bdc5e06fa8f68acb64f791a14d9a9491822e1b06c2e8d9af824d352063881",
+    "restart-cases.json": "fef1c08ffbca3189abc2b123008f2969bba9b2e5406c366969a63c6693dbe8f7",
+    "restart-method.dart.txt": "6da132fb42072653e70967ec483637772872f9eacb16547522f106709d6596ad",
+    "restart-probe.dart": "54f1a2b2ae9d5c09de6d49de9b2b8ec5ddf9f1bd94ed9084eea03fd37aca1a93",
+    "restart-provenance-before.json": "0c5f0fa72b0ec22de415bbd64a4021e026f496bf321d74a8d300d7d1114222ca",
+    "restart-results.json": "f0a6de68a99461c72a011b4da7965f8d99f026cef87e8a1ca0e35dcfa1868012",
+    "results.json": "7ab0efe9a3c94d981631a921684c6ae6de275649b24094ce88e46007bb78a23b",
+    "rtl-binding-before.json": "96dbf38960bf7fcb5d58f03560f106a74a1a3ddc9ef7406ce17239bfe1f923fa",
+    "seek-state.dart.txt": "5b083650a994d1cece15dd8c442f716bdce7ce8f2a0647a3b319723b0312ef67",
+    "seek.dart.txt": "76c4d43734460fe82773d04c87346e28f61d87f3ec95da720e2136e05d8303a3",
+    "slider-visual-binding.dart.txt": "9610b7dd1935080fcfd6be213c8be24042d893aea87119578de27aa922c42b7c",
+    "speed-state.dart.txt": "35bbb2139a9d1a827e582a94c6eba146df356cb8af86c1505c8819a78b153422",
+    "track.dart.txt": "1bcc269238b9a2aa25c2c8167eefe262e9ab8d81bc61745cfc9d8fd655db9d64",
+    "volume-cases.json": "f2b3db188a29aebe57dda82efc8144e7966bba4c0092ed70c0e016c0ec02b96c",
+    "volume-controller.dart.txt": "8dfb06a46e7bab9117b016288406e7c5af6b315acbbca2cf3c274a99352739aa",
+    "volume-playback.dart.txt": "e32a672ea136c1d0857a8c39365ed479a0cc412a707a87a16cbe8939122178c0",
+    "volume-probe.dart": "dbe891e51cdb1f6e2dee6997a22340896a5d156e88d0dfabd0e368e051fafeea",
+    "volume-provenance-before.json": "115f70b78064805ddd1457708023bf808da27de43943f807be8939a423640807",
+    "volume-results.json": "7ed2fb50843c010e900e3375e3ba67ca7cdc37bd1768021311d92125dada46d2"
+  },
+  "fullMigrationComplete": false,
+  "replay": {
+    "at": "2026-10-29T01:13:05.257195+00:00",
+    "exitCodes": [
+      0,
+      0
+    ],
+    "byteIdentical": true,
+    "sha256": [
+      "d5d66a1993c20922f5499730b54bec1db296e08b4a3124009df56df7f89379c5",
+      "7ed2fb50843c010e900e3375e3ba67ca7cdc37bd1768021311d92125dada46d2"
+    ]
+  },
+  "restartScope": "Original restart method executes against original one-second periodic constructor plus recording callback. Full getPlayerTimer native/media/PiP/audio/history/brightness/episode/sync callback body is not executed or declared migrated.",
+  "restartReplay": {
+    "at": "2026-10-29T02:27:18.090865+00:00",
+    "exitCode": 0,
+    "byteIdentical": true,
+    "sha256": "f0a6de68a99461c72a011b4da7965f8d99f026cef87e8a1ca0e35dcfa1868012"
+  },
+  "rtlBindingCorrection": {
+    "before": "rtl-binding-before.json",
+    "oldOutputs": ".htyf-migration/evidence/hud155-reference-before-rtl-binding",
+    "binding": "slider-visual-binding.dart.txt",
+    "casesUnchanged": true,
+    "frameworkSourceSha256": "4d52bfb5b453c9dbba63849ab4611d95ab6f56e72d639196d7575c49ef862838",
+    "wholeSliderExecuted": false
+  },
+  "nativeReference": {
+    "path": "native-seek/provenance.json",
+    "actualCoreMediaCases": 12,
+    "actualDartCases": 67,
+    "nativeAccepted": false
+  }
+}

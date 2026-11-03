@@ -1,0 +1,5 @@
+{
+  "lib/request/core/dio_factory.dart": "import 'package:dio/dio.dart';\nclass DioFactory {static late Dio pluginDio;}\n",
+  "lib/request/core/network_error_mapper.dart": "import 'package:dio/dio.dart';\nclass NetworkErrorMapper {static Future<Object> mapException(DioException e)async=>e;}\n",
+  "lib/utils/http_headers.dart": "String getRandomUA()=>'SourceFixtureUA/132';String getRandomAcceptedLanguage()=>'zh-CN';\n"
+}

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "sparkle-0-full",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      7,
+      12
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 1
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 80.21
+      },
+      {
+        "kind": "sample",
+        "time": 89.12222222222222
+      },
+      {
+        "kind": "sample",
+        "time": 150
+      },
+      {
+        "kind": "sample",
+        "time": 246.8
+      },
+      {
+        "kind": "sample",
+        "time": 274.22222222222223
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 462.75
+      },
+      {
+        "kind": "sample",
+        "time": 600
+      },
+      {
+        "kind": "sample",
+        "time": 617
+      },
+      {
+        "kind": "sample",
+        "time": 617.01
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-0-confirm-cancel",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      7,
+      12
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "cancel"
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "confirm"
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-0-resize-color",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      7,
+      12
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "resize",
+        "size": [
+          208,
+          96
+        ]
+      },
+      {
+        "kind": "color",
+        "color": "#ff0000"
+      },
+      {
+        "kind": "sample",
+        "time": 25
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-0-cold-shader",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      7,
+      12
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": false,
+    "shaderReady": false,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "ready"
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-1-full",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      101,
+      36
+    ],
+    "color": "#e8def81a",
+    "seed": 0,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 1
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 80.21
+      },
+      {
+        "kind": "sample",
+        "time": 89.12222222222222
+      },
+      {
+        "kind": "sample",
+        "time": 150
+      },
+      {
+        "kind": "sample",
+        "time": 246.8
+      },
+      {
+        "kind": "sample",
+        "time": 274.22222222222223
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 462.75
+      },
+      {
+        "kind": "sample",
+        "time": 600
+      },
+      {
+        "kind": "sample",
+        "time": 617
+      },
+      {
+        "kind": "sample",
+        "time": 617.01
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-1-confirm-cancel",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      101,
+      36
+    ],
+    "color": "#e8def81a",
+    "seed": 0,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "cancel"
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "confirm"
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-1-resize-color",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      101,
+      36
+    ],
+    "color": "#e8def81a",
+    "seed": 0,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "resize",
+        "size": [
+          208,
+          96
+        ]
+      },
+      {
+        "kind": "color",
+        "color": "#ff0000"
+      },
+      {
+        "kind": "sample",
+        "time": 25
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-1-cold-shader",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      101,
+      36
+    ],
+    "color": "#e8def81a",
+    "seed": 0,
+    "reduced": false,
+    "shaderReady": false,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "ready"
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-2-full",
+    "size": [
+      150,
+      84
+    ],
+    "position": [
+      10,
+      73
+    ],
+    "color": "#6750a480",
+    "seed": 999.999,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 1
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 80.21
+      },
+      {
+        "kind": "sample",
+        "time": 89.12222222222222
+      },
+      {
+        "kind": "sample",
+        "time": 150
+      },
+      {
+        "kind": "sample",
+        "time": 246.8
+      },
+      {
+        "kind": "sample",
+        "time": 274.22222222222223
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 462.75
+      },
+      {
+        "kind": "sample",
+        "time": 600
+      },
+      {
+        "kind": "sample",
+        "time": 617
+      },
+      {
+        "kind": "sample",
+        "time": 617.01
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-2-confirm-cancel",
+    "size": [
+      150,
+      84
+    ],
+    "position": [
+      10,
+      73
+    ],
+    "color": "#6750a480",
+    "seed": 999.999,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "cancel"
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "confirm"
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-2-resize-color",
+    "size": [
+      150,
+      84
+    ],
+    "position": [
+      10,
+      73
+    ],
+    "color": "#6750a480",
+    "seed": 999.999,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "resize",
+        "size": [
+          208,
+          96
+        ]
+      },
+      {
+        "kind": "color",
+        "color": "#ff0000"
+      },
+      {
+        "kind": "sample",
+        "time": 25
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-2-cold-shader",
+    "size": [
+      150,
+      84
+    ],
+    "position": [
+      10,
+      73
+    ],
+    "color": "#6750a480",
+    "seed": 999.999,
+    "reduced": false,
+    "shaderReady": false,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "ready"
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-3-full",
+    "size": [
+      48,
+      108
+    ],
+    "position": [
+      24,
+      54
+    ],
+    "color": "#ffffff00",
+    "seed": 250.25,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 1
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 80.21
+      },
+      {
+        "kind": "sample",
+        "time": 89.12222222222222
+      },
+      {
+        "kind": "sample",
+        "time": 150
+      },
+      {
+        "kind": "sample",
+        "time": 246.8
+      },
+      {
+        "kind": "sample",
+        "time": 274.22222222222223
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 462.75
+      },
+      {
+        "kind": "sample",
+        "time": 600
+      },
+      {
+        "kind": "sample",
+        "time": 617
+      },
+      {
+        "kind": "sample",
+        "time": 617.01
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-3-confirm-cancel",
+    "size": [
+      48,
+      108
+    ],
+    "position": [
+      24,
+      54
+    ],
+    "color": "#ffffff00",
+    "seed": 250.25,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "cancel"
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "confirm"
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-3-resize-color",
+    "size": [
+      48,
+      108
+    ],
+    "position": [
+      24,
+      54
+    ],
+    "color": "#ffffff00",
+    "seed": 250.25,
+    "reduced": false,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "resize",
+        "size": [
+          208,
+          96
+        ]
+      },
+      {
+        "kind": "color",
+        "color": "#ff0000"
+      },
+      {
+        "kind": "sample",
+        "time": 25
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-3-cold-shader",
+    "size": [
+      48,
+      108
+    ],
+    "position": [
+      24,
+      54
+    ],
+    "color": "#ffffff00",
+    "seed": 250.25,
+    "reduced": false,
+    "shaderReady": false,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "ready"
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-4-full",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      17,
+      23
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": true,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 1
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 80.21
+      },
+      {
+        "kind": "sample",
+        "time": 89.12222222222222
+      },
+      {
+        "kind": "sample",
+        "time": 150
+      },
+      {
+        "kind": "sample",
+        "time": 246.8
+      },
+      {
+        "kind": "sample",
+        "time": 274.22222222222223
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 462.75
+      },
+      {
+        "kind": "sample",
+        "time": 600
+      },
+      {
+        "kind": "sample",
+        "time": 617
+      },
+      {
+        "kind": "sample",
+        "time": 617.01
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-4-confirm-cancel",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      17,
+      23
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": true,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "cancel"
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "confirm"
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-4-resize-color",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      17,
+      23
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": true,
+    "shaderReady": true,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "resize",
+        "size": [
+          208,
+          96
+        ]
+      },
+      {
+        "kind": "color",
+        "color": "#ff0000"
+      },
+      {
+        "kind": "sample",
+        "time": 25
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  },
+  {
+    "id": "sparkle-4-cold-shader",
+    "size": [
+      108,
+      48
+    ],
+    "position": [
+      17,
+      23
+    ],
+    "color": "#1d192b1a",
+    "seed": 1337,
+    "reduced": true,
+    "shaderReady": false,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 20
+      },
+      {
+        "kind": "ready"
+      },
+      {
+        "kind": "sample",
+        "time": 30
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      },
+      {
+        "kind": "sample",
+        "time": 618
+      }
+    ]
+  }
+]

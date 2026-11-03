@@ -1,0 +1,52 @@
+{
+  "declaredAt": "2026-10-28T20:39:54.562171+00:00",
+  "sourceFiles": {
+    "lib/modules/danmaku/danmaku_module.dart": "5026225ecb9abc024dc632baa34df316e32ecea684597e153a8f112bb82010d1",
+    "lib/utils/danmaku.dart": "920fad8459555122a36646638a583136816a4b286a1fbf342c22a631562d65ec",
+    "lib/request/apis/danmaku_api.dart": "03a2b880a57ed6b05b9bcd7044f5ef1930c9d312d618c0d7741f102167bdf2a7",
+    "lib/modules/danmaku/danmaku_episode_response.dart": "01c9242f5d89478fd624a7fd16f59b6534202563b8f26eea10733082afbdcf04",
+    "lib/modules/danmaku/danmaku_search_response.dart": "f092ff38187b9d072be2c08a8c3df48680e20b976ddb62391833fe5dbfe2ecc6",
+    "lib/modules/danmaku/danmaku_ch_convert.dart": "6e98025058f4f5f0baba0837f2ebefb74d92a940d94a70c201bc1a328ee74060",
+    "lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    "lib/pages/player/controller/player_danmaku_controller.g.dart": "926a221d65be3358f260c48e83b3e0cca7bed5bb0ed968b24f8a47d49d450ebc",
+    "lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c",
+    "lib/pages/video/video_controller.dart": "209b368d6ee71a3a4f815b47668c3031b504b52de115ee382be7ca94a50cbd4a",
+    "lib/utils/media.dart": "298cf96eb1579f4f57102b45ee85a26dfc4ed847c99625d34a8683f42977099a",
+    "lib/pages/download/download_controller.dart": "c6eef512cbcfea4c1e8219162df4d0f16abc4c3573fb19e816c1681f206e7017",
+    "pubspec.lock": "7f14f3c58bb4165a6d38bb84d5988f16bc8a610bbb2a09d3eb3f06a0baacaa66"
+  },
+  "copies": {
+    ".htyf/danmaku150-reference/lib/modules/danmaku/danmaku_module.dart": "5026225ecb9abc024dc632baa34df316e32ecea684597e153a8f112bb82010d1",
+    ".htyf/danmaku150-reference/lib/utils/danmaku.dart": "920fad8459555122a36646638a583136816a4b286a1fbf342c22a631562d65ec",
+    ".htyf/danmaku150-reference/lib/request/apis/danmaku_api.dart": "03a2b880a57ed6b05b9bcd7044f5ef1930c9d312d618c0d7741f102167bdf2a7",
+    ".htyf/danmaku150-reference/lib/modules/danmaku/danmaku_episode_response.dart": "01c9242f5d89478fd624a7fd16f59b6534202563b8f26eea10733082afbdcf04",
+    ".htyf/danmaku150-reference/lib/modules/danmaku/danmaku_search_response.dart": "f092ff38187b9d072be2c08a8c3df48680e20b976ddb62391833fe5dbfe2ecc6",
+    ".htyf/danmaku150-reference/lib/modules/danmaku/danmaku_ch_convert.dart": "6e98025058f4f5f0baba0837f2ebefb74d92a940d94a70c201bc1a328ee74060",
+    ".htyf/danmaku150-reference/lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    ".htyf/danmaku150-reference/lib/pages/player/controller/player_danmaku_controller.g.dart": "926a221d65be3358f260c48e83b3e0cca7bed5bb0ed968b24f8a47d49d450ebc",
+    ".htyf/danmaku150-reference/lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c"
+  },
+  "extractedEpisodeRef": {
+    "source": "lib/pages/video/video_controller.dart",
+    "start": 25745,
+    "sha256": "bbb01e7386368092c5aca8a6393be1f4cddab45dd66e7a4ce5a21edfabfb95c4"
+  },
+  "extractEpisodeNumber": {
+    "source": "lib/utils/media.dart",
+    "sha256": "1e2e24d262a4e478e567c3d7fe11bb7313ead7fcd18ad84405b5bd70b1d8e298"
+  },
+  "colorSource": ".htyf/vendor-reference/flutter-text142/ui-painting.dart",
+  "colorConstructionSha256": "cd0cd8c780060579c0fe56243974255ac290986e4074e81715ab03fe620dcb1a",
+  "cacheMethodsSha256": "52bd5abc4f6a80aa14638c74868fbd20ffd91fd28f2c9aed5ad9ec491a15a8b0",
+  "mobxVersion": "2.6.0",
+  "boundaries": {
+    ".htyf/danmaku150-reference/lib/request/clients/danmaku_client.dart": "ccec60e1d4fe4bb7d297f251ccdcbae4c81495439232b93ca36a0490918c2774",
+    ".htyf/danmaku150-reference/lib/services/logging/logger.dart": "8195bf5690ebca458138f2430dd8c54d9738efc4e5d08990b867460e93a334c1",
+    ".htyf/danmaku150-reference/lib/services/storage/storage.dart": "ea5ed360348f165bc994a0504d6980b6a00f588031f34e88648e531c054dfdeb",
+    ".htyf/danmaku150-reference/lib/pages/download/download_controller.dart": "fd879c93de03e79799447332758053fdccd6ddcb1aac4f54940702c40babb1ca",
+    ".htyf/danmaku150-reference/boundaries/flutter/lib/material.dart": "cd0cd8c780060579c0fe56243974255ac290986e4074e81715ab03fe620dcb1a",
+    ".htyf/danmaku150-reference/boundaries/flutter/lib/services.dart": "cf820ce99a0764e5964ddb75c79b35106ac62d6897589bc03e353f09abe02f59",
+    ".htyf/danmaku150-reference/boundaries/canvas_danmaku/lib/canvas_danmaku.dart": "bee10ba1fbc93488cccbe7712cbfb29ddaf29d40570f3ba7d519f3ff5a2a3bc3"
+  },
+  "scope": "Actual unchanged Source API/DTO/entry/color helper/dedup and player controller+generated mixin execute with pinned MobX;actual extracted EpisodeRef/media and cache FileIO methods. Transport responses,logger,settings,download repository/canvas and Color class identity/type shell are explicit adapters. No Dio/real authorization/native UI/canvas/timers acceptance."
+}

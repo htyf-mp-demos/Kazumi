@@ -1,0 +1,5017 @@
+[
+  {
+    "kind": "version",
+    "local": "",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "0",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.0",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.0.0",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.2",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.10",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "2.bad",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.bad",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "bad",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "-1",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "+1",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": " 1 ",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1..2",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "0x10",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "+0xffffffffffffffff",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "-0x8000000000000000",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775807",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "9223372036854775808",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "18446744073709551616",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740993",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.9007199254740992",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1.0x10000000000000000",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": ""
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "0"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.0"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.0.0"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.2"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.10"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "2.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.bad"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "bad"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "-1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "+1"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": " 1 "
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1."
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1..2"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "0x10"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "+0xffffffffffffffff"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "-0x8000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "9223372036854775807"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "9223372036854775808"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "18446744073709551616"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.9007199254740993"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.9007199254740992"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1.0x10000000000000000"
+  },
+  {
+    "kind": "version",
+    "local": "1",
+    "remote": "1"
+  },
+  {
+    "kind": "name",
+    "value": "ABC"
+  },
+  {
+    "kind": "name",
+    "value": " A "
+  },
+  {
+    "kind": "name",
+    "value": "İ"
+  },
+  {
+    "kind": "name",
+    "value": "ΟΣ"
+  },
+  {
+    "kind": "name",
+    "value": "Σ"
+  },
+  {
+    "kind": "name",
+    "value": "ẞ"
+  },
+  {
+    "kind": "name",
+    "value": "𝔄"
+  },
+  {
+    "kind": "name",
+    "value": "Ruleİ"
+  },
+  {
+    "kind": "name",
+    "value": "中文"
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 0,
+      "updated": 0,
+      "requiresNewerClient": 0,
+      "failed": 0,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 1,
+      "updated": 0,
+      "requiresNewerClient": 0,
+      "failed": 0,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 1,
+      "updated": 0,
+      "requiresNewerClient": 0,
+      "failed": 1,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 2,
+      "updated": 0,
+      "requiresNewerClient": 0,
+      "failed": 1,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 1,
+      "updated": 0,
+      "requiresNewerClient": 1,
+      "failed": 0,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 2,
+      "updated": 0,
+      "requiresNewerClient": 1,
+      "failed": 0,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 2,
+      "updated": 0,
+      "requiresNewerClient": 1,
+      "failed": 1,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 3,
+      "updated": 0,
+      "requiresNewerClient": 1,
+      "failed": 1,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 1,
+      "updated": 1,
+      "requiresNewerClient": 0,
+      "failed": 0,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 2,
+      "updated": 1,
+      "requiresNewerClient": 0,
+      "failed": 0,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 2,
+      "updated": 1,
+      "requiresNewerClient": 0,
+      "failed": 1,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 3,
+      "updated": 1,
+      "requiresNewerClient": 0,
+      "failed": 1,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 2,
+      "updated": 1,
+      "requiresNewerClient": 1,
+      "failed": 0,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 3,
+      "updated": 1,
+      "requiresNewerClient": 1,
+      "failed": 0,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 3,
+      "updated": 1,
+      "requiresNewerClient": 1,
+      "failed": 1,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 4,
+      "updated": 1,
+      "requiresNewerClient": 1,
+      "failed": 1,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 2,
+      "updated": 2,
+      "requiresNewerClient": 0,
+      "failed": 0,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 3,
+      "updated": 2,
+      "requiresNewerClient": 0,
+      "failed": 0,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 3,
+      "updated": 2,
+      "requiresNewerClient": 0,
+      "failed": 1,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 4,
+      "updated": 2,
+      "requiresNewerClient": 0,
+      "failed": 1,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 3,
+      "updated": 2,
+      "requiresNewerClient": 1,
+      "failed": 0,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 4,
+      "updated": 2,
+      "requiresNewerClient": 1,
+      "failed": 0,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 4,
+      "updated": 2,
+      "requiresNewerClient": 1,
+      "failed": 1,
+      "notNewer": 0
+    }
+  },
+  {
+    "kind": "message",
+    "value": {
+      "candidates": 5,
+      "updated": 2,
+      "requiresNewerClient": 1,
+      "failed": 1,
+      "notNewer": 1
+    }
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "1",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "10",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "9.0",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "invalid",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "+9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": " 9 ",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "0x9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "0xffffffffffffffff",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "-1",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "9223372036854775808",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "A",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "Other",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": " a ",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "A",
+        "version": "0",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "A",
+        "version": "2.bad",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "A",
+        "version": "1.bad",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "single",
+        "name": "A"
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [],
+    "catalog": [],
+    "payloads": {},
+    "operations": [
+      {
+        "kind": "startup",
+        "enabled": false
+      },
+      {
+        "kind": "status",
+        "rule": {
+          "name": "A",
+          "version": "1",
+          "api": "9",
+          "baseUrl": "https://owned.test"
+        }
+      },
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "a",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "catalog": [
+      {
+        "name": "A",
+        "version": "0",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "a",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "a": {
+        "name": "a",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "startup",
+        "enabled": true
+      },
+      {
+        "kind": "status",
+        "rule": {
+          "name": "A",
+          "version": "1",
+          "api": "9",
+          "baseUrl": "https://owned.test"
+        }
+      },
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "B",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "B",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "A",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "B": {
+        "name": "B",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "failWrites": [],
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      },
+      {
+        "kind": "import",
+        "rules": [
+          {
+            "name": "c",
+            "version": "1",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          }
+        ]
+      },
+      {
+        "kind": "remove",
+        "names": [
+          "A"
+        ]
+      },
+      {
+        "kind": "reorder",
+        "from": 0,
+        "to": 1
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "B",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "B",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "A",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "B": {
+        "name": "B",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "failWrites": [
+      1
+    ],
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      },
+      {
+        "kind": "import",
+        "rules": [
+          {
+            "name": "c",
+            "version": "1",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          }
+        ]
+      },
+      {
+        "kind": "remove",
+        "names": [
+          "A"
+        ]
+      },
+      {
+        "kind": "reorder",
+        "from": 0,
+        "to": 1
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "B",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "A",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "B",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "A": {
+        "name": "A",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "B": {
+        "name": "B",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "failWrites": [
+      2
+    ],
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      },
+      {
+        "kind": "import",
+        "rules": [
+          {
+            "name": "c",
+            "version": "1",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          }
+        ]
+      },
+      {
+        "kind": "remove",
+        "names": [
+          "A"
+        ]
+      },
+      {
+        "kind": "reorder",
+        "from": 0,
+        "to": 1
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [],
+    "refresh": true,
+    "catalog": [],
+    "payloads": {},
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "R0",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "R0",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "R0": {
+        "name": "R0",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "R0",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R1",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "R0",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R1",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "R0": {
+        "name": "R0",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R1": {
+        "name": "R1",
+        "version": "2",
+        "api": "10",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "R0",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R1",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R2",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "R0",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R1",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R2",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "R0": {
+        "name": "R0",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R1": {
+        "name": "R1",
+        "version": "2",
+        "api": "10",
+        "baseUrl": "https://owned.test"
+      },
+      "R2": "error"
+    },
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "R0",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R1",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R2",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R3",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "R0",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R1",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R2",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R3",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "R0": {
+        "name": "R0",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R1": {
+        "name": "R1",
+        "version": "2",
+        "api": "10",
+        "baseUrl": "https://owned.test"
+      },
+      "R2": "error",
+      "R3": {
+        "name": "R3",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "R0",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R1",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R2",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R3",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R4",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "R0",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R1",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R2",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R3",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R4",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "R0": {
+        "name": "R0",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R1": {
+        "name": "R1",
+        "version": "2",
+        "api": "10",
+        "baseUrl": "https://owned.test"
+      },
+      "R2": "error",
+      "R3": {
+        "name": "R3",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R4": {
+        "name": "R4",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "R0",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R1",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R2",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R3",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R4",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "R5",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "refresh": true,
+    "catalog": [
+      {
+        "name": "R0",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R1",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R2",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R3",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R4",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      },
+      {
+        "name": "R5",
+        "version": "2",
+        "author": "fixture",
+        "useNativePlayer": true,
+        "lastUpdate": 0
+      }
+    ],
+    "payloads": {
+      "R0": {
+        "name": "R0",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R1": {
+        "name": "R1",
+        "version": "2",
+        "api": "10",
+        "baseUrl": "https://owned.test"
+      },
+      "R2": "error",
+      "R3": {
+        "name": "R3",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R4": {
+        "name": "R4",
+        "version": "2",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      "R5": {
+        "name": "R5",
+        "version": "2",
+        "api": "10",
+        "baseUrl": "https://owned.test"
+      }
+    },
+    "operations": [
+      {
+        "kind": "batch",
+        "ensure": false
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "B",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "catalog": [],
+    "payloads": {},
+    "operations": [
+      {
+        "kind": "import",
+        "rules": [
+          {
+            "name": "A",
+            "version": "2",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          },
+          {
+            "name": "C",
+            "version": "1",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          }
+        ]
+      },
+      {
+        "kind": "remove",
+        "names": [
+          "a"
+        ]
+      },
+      {
+        "kind": "reorder",
+        "from": 0,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "B",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "catalog": [],
+    "payloads": {},
+    "operations": [
+      {
+        "kind": "import",
+        "rules": [
+          {
+            "name": "a",
+            "version": "2",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          },
+          {
+            "name": "C",
+            "version": "1",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          }
+        ]
+      },
+      {
+        "kind": "remove",
+        "names": [
+          "a"
+        ]
+      },
+      {
+        "kind": "reorder",
+        "from": 0,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "kind": "scenario",
+    "rules": [
+      {
+        "name": "A",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      },
+      {
+        "name": "B",
+        "version": "1",
+        "api": "9",
+        "baseUrl": "https://owned.test"
+      }
+    ],
+    "catalog": [],
+    "payloads": {},
+    "operations": [
+      {
+        "kind": "import",
+        "rules": [
+          {
+            "name": " A ",
+            "version": "2",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          },
+          {
+            "name": "C",
+            "version": "1",
+            "api": "9",
+            "baseUrl": "https://owned.test"
+          }
+        ]
+      },
+      {
+        "kind": "remove",
+        "names": [
+          "a"
+        ]
+      },
+      {
+        "kind": "reorder",
+        "from": 0,
+        "to": 2
+      }
+    ]
+  }
+]

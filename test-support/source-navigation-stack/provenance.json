@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-10-28T06:53:46.707Z",
+  "package": "@react-navigation/stack",
+  "version": "7.10.5",
+  "cases": 4,
+  "sourceFiles": {
+    "node_modules/@react-navigation/stack/src/views/Stack/StackView.tsx": "ba2cfb513b5c05e053c6650dd0d6b50e96c965c7c85b387128d1d7cff8c82453",
+    "node_modules/@react-navigation/stack/src/views/Stack/CardStack.tsx": "0727427e4d48ab8fe4778de90d5b71cb36ae2f53a636b7903922f9a6cd15fa46"
+  },
+  "copies": {
+    "installed-method.cjs": "3209c15abf55029d1b1278318039608a76a458acef22de579a04dca5eca17122",
+    "source-method.ts.txt": "437286ffb783beb1b4b40f9e803e95f452e359ccde19c654d5f1ee83773f8abd",
+    "cases.json": "9b759ce5e6a1ca14a020b38242e66b2f747ee786a9cbbba9f04332f25a452298"
+  },
+  "scope": "Complete unchanged installed StackView static state method plus its actual helpers, executed with explicit iOS platform, route and descriptor adapters. Source expected overlay order comes from audited root route ownership; this is not an actual Flutter or native-navigation execution."
+}

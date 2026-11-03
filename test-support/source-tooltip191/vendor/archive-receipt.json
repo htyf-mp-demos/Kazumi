@@ -1,0 +1,8 @@
+{
+  "url": "https://pub.dev/api/archives/vector_math-2.4.2.tar.gz",
+  "archiveSha256": "f36f9f3be64c6198714492bb455c11056e33e2f85d9a0b676a48301e44fdcf47",
+  "matchesSourceLock": true,
+  "all24EmbeddedVectorMathFilesMatchArchive": true,
+  "licenseSha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d",
+  "role": "Read-only reference/license verification, not installed dependency"
+}

@@ -1,0 +1,1 @@
+{"pass":true,"result":{"pluginName":"escaped350","data":[{"name":"one|sub:child|function","src":"ok"}]},"requests":["https://fixture.test/dir/parent.js","https://fixture.test/value.js","https://fixture.test/dir/child.js"]}

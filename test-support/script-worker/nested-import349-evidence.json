@@ -1,0 +1,1 @@
+{"pass":true,"result":{"pluginName":"nested349","data":[{"name":"value:one|two|sub:child","src":"ok"}]},"requests":["https://fixture.test/dir/parent.js","https://fixture.test/value.js","https://fixture.test/name.js","https://fixture.test/result.js","https://fixture.test/dir/child.js"]}

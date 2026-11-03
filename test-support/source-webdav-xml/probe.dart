@@ -1,0 +1,2 @@
+import 'dart:convert';import 'dart:io';import 'source-xml.dart';
+void main(List<String>args){final rows=jsonDecode(File(args.single).readAsStringSync())as List;stdout.write(jsonEncode(rows.map((row){try{final files=WebdavXml.toFiles('/root/',jsonEncode(row['tree']));return {'ok':true,'files':[for(final f in files){'name':f.name,'isDir':f.isDir}],'selected':[for(final f in files)if(f.isDir!=true&&RegExp(r'^[0-9a-f]{32}\.json$').hasMatch(f.name??''))f.name]};}catch(_){return {'ok':false};}}).toList()));}

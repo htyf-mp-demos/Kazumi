@@ -1,0 +1,86 @@
+[
+  {
+    "id": "0",
+    "raw": "",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "1",
+    "raw": "0",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "2",
+    "raw": "00080",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "3",
+    "raw": "15",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "4",
+    "raw": "1e2",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "5",
+    "raw": "-8",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "6",
+    "raw": "12.5",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "7",
+    "raw": "１２３",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "8",
+    "raw": "9007199254740993",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "9",
+    "raw": "9223372036854775807",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "10",
+    "raw": "9223372036854775808",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  },
+  {
+    "id": "11",
+    "raw": "00000000000000000000000000000001",
+    "initial": 80,
+    "currentMs": 3000,
+    "durationMs": 120000
+  }
+]

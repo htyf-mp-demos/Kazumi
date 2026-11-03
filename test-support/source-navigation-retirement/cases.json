@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "replace-current-modal-with-page",
+    "props": {
+      "state": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "previous": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [],
+      "closingRouteKeys": [],
+      "replacingRouteKeys": [],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        }
+      }
+    },
+    "installed": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        },
+        {
+          "key": "next",
+          "name": "Info"
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [
+        "next"
+      ],
+      "closingRouteKeys": [],
+      "replacingRouteKeys": [
+        "modal"
+      ],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "expectedRoutes": [
+      "page",
+      "modal",
+      "next"
+    ],
+    "expectedReplacing": [
+      "modal"
+    ],
+    "expectedClosing": []
+  },
+  {
+    "id": "stable-replacement-update",
+    "props": {
+      "state": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "previous": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        },
+        {
+          "key": "next",
+          "name": "Info"
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [
+        "next"
+      ],
+      "closingRouteKeys": [],
+      "replacingRouteKeys": [
+        "modal"
+      ],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "installed": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        },
+        {
+          "key": "next",
+          "name": "Info"
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "expectedRoutes": [
+      "page",
+      "modal",
+      "next"
+    ],
+    "expectedReplacing": [
+      "modal"
+    ],
+    "expectedClosing": []
+  },
+  {
+    "id": "push-above-unfinished-replacement",
+    "props": {
+      "state": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 2,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          },
+          {
+            "key": "newer",
+            "name": "Search"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "newer": {
+          "route": {
+            "key": "newer",
+            "name": "Search"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "previous": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        },
+        {
+          "key": "next",
+          "name": "Info"
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [
+        "next"
+      ],
+      "closingRouteKeys": [],
+      "replacingRouteKeys": [
+        "modal"
+      ],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "installed": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "next",
+          "name": "Info"
+        },
+        {
+          "key": "newer",
+          "name": "Search"
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 2,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          },
+          {
+            "key": "newer",
+            "name": "Search"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [
+        "next",
+        "newer"
+      ],
+      "closingRouteKeys": [],
+      "replacingRouteKeys": [
+        "modal"
+      ],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "newer": {
+          "route": {
+            "key": "newer",
+            "name": "Search"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "expectedRoutes": [
+      "page",
+      "modal",
+      "next",
+      "newer"
+    ],
+    "expectedReplacing": [
+      "modal"
+    ],
+    "expectedClosing": []
+  },
+  {
+    "id": "pop-replacement-before-presentation",
+    "props": {
+      "state": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 0,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "previous": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        },
+        {
+          "key": "next",
+          "name": "Info"
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "next",
+            "name": "Info"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [
+        "next"
+      ],
+      "closingRouteKeys": [],
+      "replacingRouteKeys": [
+        "modal"
+      ],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "installed": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "next",
+          "name": "Info"
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 0,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [],
+      "closingRouteKeys": [
+        "next"
+      ],
+      "replacingRouteKeys": [
+        "modal"
+      ],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "next": {
+          "route": {
+            "key": "next",
+            "name": "Info"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "expectedRoutes": [
+      "page",
+      "next"
+    ],
+    "expectedReplacing": [],
+    "expectedClosing": [
+      "next"
+    ]
+  },
+  {
+    "id": "reset-removes-modal-to-existing-page",
+    "props": {
+      "state": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 0,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        }
+      }
+    },
+    "previous": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [],
+      "closingRouteKeys": [],
+      "replacingRouteKeys": [],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        }
+      }
+    },
+    "installed": {
+      "routes": [
+        {
+          "key": "page",
+          "name": "MainTabs"
+        },
+        {
+          "key": "modal",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 1
+          }
+        }
+      ],
+      "previousState": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 0,
+        "routes": [
+          {
+            "key": "page",
+            "name": "MainTabs"
+          }
+        ],
+        "preloadedRoutes": [],
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "Info",
+          "Search"
+        ]
+      },
+      "openingRouteKeys": [],
+      "closingRouteKeys": [
+        "modal"
+      ],
+      "replacingRouteKeys": [],
+      "descriptors": {
+        "page": {
+          "route": {
+            "key": "page",
+            "name": "MainTabs"
+          },
+          "options": {
+            "animation": "default"
+          }
+        },
+        "modal": {
+          "route": {
+            "key": "modal",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 1
+            }
+          },
+          "options": {
+            "animation": "fade"
+          }
+        }
+      }
+    },
+    "expectedRoutes": [
+      "page"
+    ],
+    "expectedReplacing": [],
+    "expectedClosing": []
+  }
+]

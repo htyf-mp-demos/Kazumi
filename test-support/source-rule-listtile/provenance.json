@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-10-28T06:03:02.488Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 2208,
+  "counts": {
+    "subtitle": 2160,
+    "singleLine": 48
+  },
+  "framework": "flutter-reference/rule-listtile125-framework-source.json",
+  "sourceFiles": {
+    ".htyf/vendor-reference/flutter-rule-listtile125/material-list_tile.dart": "6c5fc3ce062a971d2e17e278dc1de8a723a4cd68ed54cd877ec79cbde67228ab"
+  },
+  "copies": {
+    "source-listtile.dart": "c07f9499c29c77b2d26369e9310157de77a2adca5dcd04897e7d075532c03c36",
+    "source-alignment.dart": "2bbd0e5f0193cad37a6e0afc5c0ee7de6938d905136df68d0a164e05c3096561",
+    "probe.dart": "774318118f424268320a2ef13d52b7f5b1d85060b81916053a11ce9e8c9222aa"
+  },
+  "scope": "Complete unchanged installed ListTile title alignment, default/target/icon constraints, computeSizes, dry and perform layout. Explicit RenderBox/paragraph/baseline/constraints/density adapters, no native glyphs/input/ink/semantics/raster/frames.",
+  "resultFiles": {
+    "cases.json": "5a64c8cc7fc9efd2c2ddab773b28bf4c6a57e8350562963dc725f8b1e8fc14ea",
+    "results.json": "ed9ae1349b93af1c669fa8f1ecd3868ee2971fbd815eed575e3778bf3887f831"
+  }
+}

@@ -1,4 +1,4 @@
-import AsyncStorage from '@react-native-async-storage/async-storage';
+import { appStorage } from '@/services/storage';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 
@@ -54,7 +54,7 @@ export const DEFAULT_BANGUMI_PROXY_ENTRIES: BangumiProxyEntry[] = [
 ];
 
 const BUILTIN_PROXY_IDS = new Set(
-  DEFAULT_BANGUMI_PROXY_ENTRIES.map((entry) => entry.id),
+  DEFAULT_BANGUMI_PROXY_ENTRIES.map(entry => entry.id),
 );
 
 export function isBuiltinBangumiProxyEntry(id: string): boolean {
@@ -66,7 +66,7 @@ export function isKazumiOfficialProxyEntry(id: string): boolean {
 }
 
 function normalizeEntries(entries: BangumiProxyEntry[]): BangumiProxyEntry[] {
-  const custom = entries.filter((entry) => !isBuiltinBangumiProxyEntry(entry.id));
+  const custom = entries.filter(entry => !isBuiltinBangumiProxyEntry(entry.id));
   return [...DEFAULT_BANGUMI_PROXY_ENTRIES, ...custom];
 }
 
@@ -83,7 +83,10 @@ function normalizeBaseUrl(url: string): string {
   return url.trim().replace(/\/+$/, '');
 }
 
-function toMirror(baseUrl: string, headers: Record<string, string>): BangumiMirror {
+function toMirror(
+  baseUrl: string,
+  headers: Record<string, string>,
+): BangumiMirror {
   return {
     url: normalizeBaseUrl(baseUrl),
     headers,
@@ -94,42 +97,45 @@ export const useBangumiProxyStore = create<BangumiProxyState>()(
   persist(
     (set, get) => ({
       entries: [...DEFAULT_BANGUMI_PROXY_ENTRIES],
-      addEntry: (entry) => {
+      addEntry: entry => {
         const id = `custom-${Date.now()}`;
-        set((state) => ({
+        set(state => ({
           entries: [
             ...state.entries,
             {
               ...entry,
               id,
               nextBaseUrl: normalizeBaseUrl(entry.nextBaseUrl),
-              apiBaseUrl: normalizeBaseUrl(entry.apiBaseUrl || entry.nextBaseUrl),
+              apiBaseUrl: normalizeBaseUrl(
+                entry.apiBaseUrl || entry.nextBaseUrl,
+              ),
             },
           ],
         }));
       },
-      removeEntry: (id) => {
+      removeEntry: id => {
         if (isBuiltinBangumiProxyEntry(id)) {
           return;
         }
-        set((state) => ({
-          entries: state.entries.filter((item) => item.id !== id),
+        set(state => ({
+          entries: state.entries.filter(item => item.id !== id),
         }));
       },
-      resetToDefaults: () => set({ entries: [...DEFAULT_BANGUMI_PROXY_ENTRIES] }),
+      resetToDefaults: () =>
+        set({ entries: [...DEFAULT_BANGUMI_PROXY_ENTRIES] }),
       getNextMirrors: () =>
-        normalizeEntries(get().entries).map((entry) =>
+        normalizeEntries(get().entries).map(entry =>
           toMirror(entry.nextBaseUrl, entry.headers),
         ),
       getApiMirrors: () =>
-        normalizeEntries(get().entries).map((entry) =>
+        normalizeEntries(get().entries).map(entry =>
           toMirror(entry.apiBaseUrl, entry.headers),
         ),
     }),
     {
       name: 'kazumi-bangumi-proxy',
-      storage: createJSONStorage(() => AsyncStorage),
-      partialize: (state) => ({ entries: state.entries }),
+      storage: createJSONStorage(() => appStorage),
+      partialize: state => ({ entries: state.entries }),
       merge: (persisted, current) => {
         const saved = persisted as Partial<BangumiProxyState> | undefined;
         return {

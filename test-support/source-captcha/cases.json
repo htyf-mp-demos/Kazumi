@@ -1,0 +1,117 @@
+[
+  {
+    "id": "image-0",
+    "kind": "image",
+    "xpath": "__XPATH__",
+    "input": "__INPUT__"
+  },
+  {
+    "id": "image-1",
+    "kind": "image",
+    "xpath": "//img[@alt='验证']",
+    "input": "//input[@name='q']\\field"
+  },
+  {
+    "id": "image-2",
+    "kind": "image",
+    "xpath": "\\x\nline",
+    "input": "//input[@name='q']\\field"
+  },
+  {
+    "id": "image-3",
+    "kind": "image",
+    "xpath": "{INPUT_XPATH}",
+    "input": "//input[@name='q']\\field"
+  },
+  {
+    "id": "image-4",
+    "kind": "image",
+    "xpath": "//img",
+    "input": "//input[@name='q']\\field"
+  },
+  {
+    "id": "button-0",
+    "kind": "button",
+    "xpath": "__XPATH__"
+  },
+  {
+    "id": "button-1",
+    "kind": "button",
+    "xpath": "//button[@title='验证']"
+  },
+  {
+    "id": "button-2",
+    "kind": "button",
+    "xpath": "\\path\nline"
+  },
+  {
+    "id": "button-3",
+    "kind": "button",
+    "xpath": "//a"
+  },
+  {
+    "id": "custom-0",
+    "kind": "custom",
+    "script": "__SCRIPT__"
+  },
+  {
+    "id": "custom-1",
+    "kind": "custom",
+    "script": ""
+  },
+  {
+    "id": "custom-2",
+    "kind": "custom",
+    "script": " \t\n"
+  },
+  {
+    "id": "custom-3",
+    "kind": "custom",
+    "script": "return true;"
+  },
+  {
+    "id": "custom-4",
+    "kind": "custom",
+    "script": "window.KazumiCaptcha.done();"
+  },
+  {
+    "id": "custom-5",
+    "kind": "custom",
+    "script": "throw Error('oops');"
+  },
+  {
+    "id": "submit-0",
+    "kind": "submit",
+    "code": "__CODE__",
+    "input": "__INPUT__",
+    "button": "__BUTTON__"
+  },
+  {
+    "id": "submit-1",
+    "kind": "submit",
+    "code": "a'\\b",
+    "input": "//input[@name='code']",
+    "button": "//button[@id='go']"
+  },
+  {
+    "id": "submit-2",
+    "kind": "submit",
+    "code": "__INPUT__ __BUTTON__",
+    "input": "//input[@name='code']",
+    "button": "//button[@id='go']"
+  },
+  {
+    "id": "submit-3",
+    "kind": "submit",
+    "code": "中文 / +",
+    "input": "//input[@name='code']",
+    "button": "//button[@id='go']"
+  },
+  {
+    "id": "submit-4",
+    "kind": "submit",
+    "code": "line\nnext",
+    "input": "//input[@name='code']",
+    "button": "//button[@id='go']"
+  }
+]

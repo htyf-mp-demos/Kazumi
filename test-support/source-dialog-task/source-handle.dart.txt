@@ -1,0 +1,25 @@
+class KazumiDialogHandle<T> {
+  Route<T>? _route;
+  bool _used = false;
+  bool _dismissed = false;
+
+  bool get isActive => !_dismissed && (_route?.isActive ?? false);
+
+  void dismiss({T? popWith}) {
+    if (_dismissed) return;
+    _dismissed = true;
+    final route = _route;
+    if (route != null) KazumiDialog._dismissRoute(route, popWith);
+  }
+
+  void _attach(Route<T> route) {
+    _used = true;
+    _route = route;
+  }
+
+  void _finish() {
+    _dismissed = true;
+    _route = null;
+  }
+}
+

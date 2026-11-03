@@ -1,105 +1,100 @@
-/**
- * HTML XPath 解析器（React Native 可用）。
- *
- * 使用 xmldom + xpath 纯 JS 实现，无 Node cheerio / canvas 依赖。
- * 针对 Kazumi 规则做了两处兼容：
- * 1. text/html 文档的 XHTML namespace（自动加 x: 前缀重试）
- * 2. 子节点上下文下 // 开头的表达式转为相对路径（.//...）
- */
-import * as xpath from 'xpath';
-import { DOMParser } from '@xmldom/xmldom';
-
+/** HTML5 tree + the original Source XPath selector dialect. */
+import { DOMImplementation } from '@xmldom/xmldom';
+import type { DefaultTreeAdapterMap } from 'parse5';
+import { parseSourceHtml5, sourceHtmlOuter } from './source-html5';
+import { sourceTrim } from '@/utils/source-string';
+import { querySourceXPath } from './source-xpath-select';
 type DomElement = Node & {
   textContent?: string | null;
   nodeValue?: string | null;
   getAttribute?: (name: string) => string | null;
 };
 
-const selectWithXhtmlNs = xpath.useNamespaces({
-  x: 'http://www.w3.org/1999/xhtml',
-});
-
-/** 将 //div/div[2]/a 转为 //x:div/x:div[2]/x:a，兼容 HTML5 namespace */
-function toXhtmlExpression(expression: string): string {
-  return expression.replace(
-    /(^|\/{1,2}|\.\/{1,2})([A-Za-z_][\w-]*)(?=(?:\[[^\]]*\])?(?:\/|$))/g,
-    (full, prefix: string, name: string) => {
-      if (
-        name === 'text' ||
-        name === 'node' ||
-        name === 'comment' ||
-        name === 'processing-instruction' ||
-        name.includes(':')
-      ) {
-        return full;
-      }
-      return `${prefix}x:${name}`;
-    },
-  );
-}
-
-/** 在非 document 节点上查询时，将 // 改为 .// 避免跨文档全局匹配 */
-function toScopedExpression(context: Node, expression: string): string {
-  const trimmed = expression.trim();
-  if (!trimmed) {
-    return trimmed;
-  }
-  if (
-    context.nodeType !== 9 &&
-    (trimmed.startsWith('//') || trimmed.startsWith('/'))
+export class XPathRuleFormatError extends Error {
+  constructor(
+    readonly expression: string,
+    readonly kind = 'invalidSelector',
+    message = `XPath 无效或为空: ${expression}`,
+    readonly cause?: unknown,
   ) {
-    return `.${trimmed}`;
+    super(message);
+    this.name = 'XPathRuleFormatError';
   }
-  return trimmed;
+  toString() {
+    return `XPathRuleFormatException.${this.kind}: ${this.message}${this.cause != null ? ` (${String(this.cause)})` : ''}`;
+  }
 }
 
-export function parseHtmlDocument(html: string): Document {
-  const doc = new DOMParser().parseFromString(html, 'text/html');
-  return doc as unknown as Document;
-}
-
-/** 执行 XPath 查询，失败或无匹配时返回空数组 */
-export function queryXPathNodes(context: Node, expression: string): Node[] {
-  const scopedExpression = toScopedExpression(context, expression);
-  if (!scopedExpression) {
-    return [];
-  }
-
-  const toNodeArray = (selected: unknown): Node[] => {
-    if (Array.isArray(selected)) {
-      return selected.filter(
-        (node): node is Node =>
-          typeof node === 'object' &&
-          node !== null &&
-          'nodeType' in node &&
-          typeof (node as Node).nodeType === 'number',
-      );
-    }
-    return selected &&
-      typeof selected === 'object' &&
-      'nodeType' in selected
-      ? [selected as Node]
-      : [];
-  };
-
+/** Add the Source field context without discarding the parser's actual cause. */
+export function runXPathSelector<T>(
+  label: string,
+  expression: string,
+  query: () => T,
+): T {
+  if (!sourceTrim(expression))
+    throw new XPathRuleFormatError(
+      expression,
+      'invalidSelector',
+      `${label} XPath 不能为空`,
+    );
   try {
-    const direct = toNodeArray(xpath.select(scopedExpression, context));
-    if (direct.length > 0) {
-      return direct;
-    }
-
-    const xhtmlExpression = toXhtmlExpression(scopedExpression);
-    if (xhtmlExpression !== scopedExpression) {
-      const namespaced = toNodeArray(selectWithXhtmlNs(xhtmlExpression, context));
-      if (namespaced.length > 0) {
-        return namespaced;
-      }
-    }
-
-    return [];
-  } catch {
-    return [];
+    return query();
+  } catch (error) {
+    throw new XPathRuleFormatError(
+      expression,
+      'invalidSelector',
+      `${label} XPath 无效: ${expression}`,
+      error,
+    );
   }
+}
+/** 使用与 Flutter html/parser 一致的 HTML5 树修复，再构造 XPath 可查询的 DOM。 */
+export function parseHtmlDocument(html: string): Element {
+  const doc = new DOMImplementation().createDocument(null, 'html', null);
+  doc.removeChild(doc.documentElement);
+  // Source non-element fragments use node.text,which is empty for Document.
+  doc.toString = () => '';
+  function append(
+    parent: globalThis.Node,
+    node: DefaultTreeAdapterMap['node'],
+  ) {
+    if (node.nodeName === '#text') {
+      parent.appendChild(
+        doc.createTextNode(
+          (node as DefaultTreeAdapterMap['textNode']).value,
+        ) as unknown as Node,
+      );
+      return;
+    }
+    if (node.nodeName === '#comment') {
+      parent.appendChild(
+        doc.createComment(
+          (node as DefaultTreeAdapterMap['commentNode']).data,
+        ) as unknown as Node,
+      );
+      return;
+    }
+    if ('tagName' in node) {
+      const element = doc.createElement(node.tagName);
+      element.toString = () => sourceHtmlOuter(node);
+      for (const attr of node.attrs)
+        element.setAttribute(
+          attr.prefix ? `${attr.prefix}:${attr.name}` : attr.name,
+          attr.value,
+        );
+      parent.appendChild(element as unknown as Node);
+      for (const child of node.childNodes)
+        append(element as unknown as Node, child);
+    }
+  }
+  for (const child of parseSourceHtml5(html).childNodes)
+    append(doc as unknown as Node, child);
+  return doc.documentElement as unknown as Element;
+}
+
+/** Source's full selector result keeps elements behind attribute/function outputs. */
+export function queryXPathNodes(context: Node, expression: string): Node[] {
+  return querySourceXPath(context, expression).nodes;
 }
 
 export function queryXPathText(context: Node, expression: string): string {
@@ -108,7 +103,7 @@ export function queryXPathText(context: Node, expression: string): string {
   if (!first) {
     return '';
   }
-  return (first.textContent ?? first.nodeValue ?? '').trim();
+  return sourceTrim(first.textContent ?? first.nodeValue ?? '');
 }
 
 export function queryXPathAttribute(
@@ -134,7 +129,7 @@ export function queryXPathAttribute(
  * 单条解析失败时跳过，与 Kazumi Plugin.queryBangumi 行为一致。
  */
 export function queryXPathList(
-  document: Document,
+  document: Node,
   listExpression: string,
   nameExpression: string,
   resultExpression: string,
@@ -144,11 +139,11 @@ export function queryXPathList(
     try {
       const name = queryXPathText(node, nameExpression);
       const src = queryXPathAttribute(node, resultExpression, 'href');
-      if (name || src) {
+      if (name && src) {
         items.push({ name, src });
       }
-    } catch {
-      // 单条失败跳过
+    } catch (error) {
+      if (error instanceof XPathRuleFormatError) throw error;
     }
   }
   return items;

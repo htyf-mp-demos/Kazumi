@@ -1,0 +1,146 @@
+[
+  {
+    "id": "extra-html-00",
+    "op": "query",
+    "html": "<template><li><a href=\"/a\">Hidden</a></li></template>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-00",
+    "op": "query",
+    "html": "<template><li><a href=\"/a\">Hidden</a></li></template>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-01",
+    "op": "query",
+    "html": "<head><template><b>x</b></template></head><p>y",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-01",
+    "op": "query",
+    "html": "<head><template><b>x</b></template></head><p>y",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-02",
+    "op": "query",
+    "html": "<body><template><li>x</li></template><p>y",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-02",
+    "op": "query",
+    "html": "<body><template><li>x</li></template><p>y",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-03",
+    "op": "query",
+    "html": "<template><template><li>x</li></template></template>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-03",
+    "op": "query",
+    "html": "<template><template><li>x</li></template></template>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-04",
+    "op": "query",
+    "html": "<table><template><tr><td>x</td></tr></template></table>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-04",
+    "op": "query",
+    "html": "<table><template><tr><td>x</td></tr></template></table>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-05",
+    "op": "query",
+    "html": "<svg><template><a href=\"/a\">x</a></template></svg>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-05",
+    "op": "query",
+    "html": "<svg><template><a href=\"/a\">x</a></template></svg>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-06",
+    "op": "query",
+    "html": "<script>\"<template>literal</template>\"</script>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-06",
+    "op": "query",
+    "html": "<script>\"<template>literal</template>\"</script>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-07",
+    "op": "query",
+    "html": "<div title=\"<template>\">x</div>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-07",
+    "op": "query",
+    "html": "<div title=\"<template>\">x</div>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-08",
+    "op": "query",
+    "html": "<noscript><li><a href=\"/a\">x</a></li></noscript>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-08",
+    "op": "query",
+    "html": "<noscript><li><a href=\"/a\">x</a></li></noscript>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-09",
+    "op": "query",
+    "html": "<head><noscript><b>x</b></noscript></head><p>y",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-09",
+    "op": "query",
+    "html": "<head><noscript><b>x</b></noscript></head><p>y",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-10",
+    "op": "query",
+    "html": "<template id=\"t\"><input disabled><br>x</template>",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-10",
+    "op": "query",
+    "html": "<template id=\"t\"><input disabled><br>x</template>",
+    "expression": "//template//li"
+  },
+  {
+    "id": "extra-html-11",
+    "op": "query",
+    "html": "<template><p>x</template><p>y",
+    "expression": "["
+  },
+  {
+    "id": "extra-select-11",
+    "op": "query",
+    "html": "<template><p>x</template><p>y",
+    "expression": "//template//li"
+  }
+]

@@ -1,0 +1,13 @@
+  void _confirm() {
+    final totalMinutes = _selectedHours * 60 + _selectedMinutes;
+    if (totalMinutes <= 0) {
+      KazumiDialog.showToast(message: '请选择有效的时间');
+      return;
+    }
+    KazumiDialog.dismiss(context: context);
+    TimedShutdownService().start(totalMinutes, onExpired: widget.onExpired);
+    KazumiDialog.showToast(
+      message:
+          '已设置 ${TimedShutdownService().formatMinutesToDisplay(totalMinutes)} 后定时关闭',
+    );
+  }

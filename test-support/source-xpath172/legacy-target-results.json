@@ -1,0 +1,2347 @@
+[
+  {
+    "id": "query-000",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "query-001",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: ] (Error: XPath parse error)"
+  },
+  {
+    "id": "query-002",
+    "success": true,
+    "nodes": [
+      {
+        "type": 9,
+        "name": null,
+        "text": "",
+        "html": "<html><head/><body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body></html>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-003",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-004",
+    "success": true,
+    "nodes": [
+      {
+        "type": 9,
+        "name": null,
+        "text": "",
+        "html": "<html><head/><body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body></html>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-005",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: // (Error: XPath parse error)"
+  },
+  {
+    "id": "query-006",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-007",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-008",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-009",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-010",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<html><head/><body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body></html>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-011",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-012",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "body",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-013",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-014",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-015",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-016",
+    "success": true,
+    "nodes": [
+      {
+        "type": 2,
+        "name": null,
+        "text": "a",
+        "html": " id=\"a\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "b",
+        "html": " id=\"b\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "c",
+        "html": " id=\"c\"",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-017",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-018",
+    "success": true,
+    "nodes": [
+      {
+        "type": 2,
+        "name": null,
+        "text": "a",
+        "html": " id=\"a\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "red hot",
+        "html": " class=\"red hot\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "Ab",
+        "html": " data-x=\"Ab\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "b",
+        "html": " id=\"b\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "blue",
+        "html": " class=\"blue\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "c",
+        "html": " id=\"c\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "red",
+        "html": " class=\"red\"",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-019",
+    "success": true,
+    "nodes": [
+      {
+        "type": 2,
+        "name": null,
+        "text": "a",
+        "html": " id=\"a\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "red hot",
+        "html": " class=\"red hot\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "Ab",
+        "html": " data-x=\"Ab\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "b",
+        "html": " id=\"b\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "blue",
+        "html": " class=\"blue\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "c",
+        "html": " id=\"c\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "red",
+        "html": " class=\"red\"",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-020",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-021",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/string() (Error: XPath parse error)"
+  },
+  {
+    "id": "query-022",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/name() (Error: XPath parse error)"
+  },
+  {
+    "id": "query-023",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/qualified() (Error: XPath parse error)"
+  },
+  {
+    "id": "query-024",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/local-name() (Error: XPath parse error)"
+  },
+  {
+    "id": "query-025",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/namespace() (Error: XPath parse error)"
+  },
+  {
+    "id": "query-026",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/prefix() (Error: XPath parse error)"
+  },
+  {
+    "id": "query-027",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "2",
+        "html": "<n>2</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "9007199254740993",
+        "html": "<n>9007199254740993</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "0x10",
+        "html": "<n>0x10</n>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-028",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-029",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/unknown() (Error: XPath parse error)"
+  },
+  {
+    "id": "query-030",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-031",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-032",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-033",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-034",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-035",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-036",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-037",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-038",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-039",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-040",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-041",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-042",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-043",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-044",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[@class~='red'] (Error: Unexpected character ~)"
+  },
+  {
+    "id": "query-045",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[@class^='red'] (Error: Unexpected character ^)"
+  },
+  {
+    "id": "query-046",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[@class$='hot'] (Error: XPath parse error)"
+  },
+  {
+    "id": "query-047",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[@class*='red'] (Error: XPath parse error)"
+  },
+  {
+    "id": "query-048",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[@class|='red'] (Error: XPath parse error)"
+  },
+  {
+    "id": "query-049",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-050",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-051",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-052",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-053",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-054",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[ends-with(@class, 'e')] (Error: Unknown function ends-with)"
+  },
+  {
+    "id": "query-055",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-056",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[CONTAINS(@CLASS, 'red')] (Error: Unknown function CONTAINS)"
+  },
+  {
+    "id": "query-057",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[unknown(@class, 'red')] (Error: Unknown function unknown)"
+  },
+  {
+    "id": "query-058",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-059",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-060",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-061",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-062",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-063",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-064",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-065",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-066",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-067",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-068",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-069",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-070",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-071",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-072",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-073",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-074",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-075",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-076",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[true or unknown()] (Error: Unknown function unknown)"
+  },
+  {
+    "id": "query-077",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-078",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-079",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-080",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-081",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li | [ (Error: XPath parse error)"
+  },
+  {
+    "id": "query-082",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-083",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[ (Error: XPath parse error)"
+  },
+  {
+    "id": "query-084",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[] (Error: XPath parse error)"
+  },
+  {
+    "id": "query-085",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-086",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li[foo()] (Error: Unknown function foo)"
+  },
+  {
+    "id": "query-087",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-088",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-089",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li// (Error: XPath parse error)"
+  },
+  {
+    "id": "query-090",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "2",
+        "html": "<n>2</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "9007199254740993",
+        "html": "<n>9007199254740993</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "0x10",
+        "html": "<n>0x10</n>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-091",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-092",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "ul",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10",
+        "html": "<ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul>",
+        "attributes": {
+          "id": "u"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-093",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<html><head/><body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body></html>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "body",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "main",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+        "attributes": {
+          "id": "m"
+        }
+      },
+      {
+        "type": 1,
+        "name": "ul",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10",
+        "html": "<ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul>",
+        "attributes": {
+          "id": "u"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-094",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<html><head/><body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body></html>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "body",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<body><main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main></body>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "main",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10Tail",
+        "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+        "attributes": {
+          "id": "m"
+        }
+      },
+      {
+        "type": 1,
+        "name": "ul",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10",
+        "html": "<ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul>",
+        "attributes": {
+          "id": "u"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-095",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "b",
+        "text": "Bold",
+        "html": "<b>Bold</b>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "2",
+        "html": "<n>2</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "9007199254740993",
+        "html": "<n>9007199254740993</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "0x10",
+        "html": "<n>0x10</n>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-096",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "b",
+        "text": "Bold",
+        "html": "<b>Bold</b>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "2",
+        "html": "<n>2</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "9007199254740993",
+        "html": "<n>9007199254740993</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "0x10",
+        "html": "<n>0x10</n>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-097",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "b",
+        "text": "Bold",
+        "html": "<b>Bold</b>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "2",
+        "html": "<n>2</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "9007199254740993",
+        "html": "<n>9007199254740993</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "0x10",
+        "html": "<n>0x10</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "p",
+        "text": "Tail",
+        "html": "<p id=\"p\">Tail</p>",
+        "attributes": {
+          "id": "p"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-098",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-099",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-100",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "2",
+        "html": "<n>2</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Beta",
+        "html": "<a href=\"/b\">Beta</a>",
+        "attributes": {
+          "href": "/b"
+        }
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "9007199254740993",
+        "html": "<n>9007199254740993</n>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "a",
+        "text": "Gamma",
+        "html": "<a>Gamma</a>",
+        "attributes": {}
+      },
+      {
+        "type": 1,
+        "name": "n",
+        "text": "0x10",
+        "html": "<n>0x10</n>",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-101",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-102",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: //li/ancestor::child::* (Error: XPath parse error)"
+  },
+  {
+    "id": "query-103",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "ul",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10",
+        "html": "<ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul>",
+        "attributes": {
+          "id": "u"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-104",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-105",
+    "success": true,
+    "nodes": [
+      {
+        "type": 2,
+        "name": null,
+        "text": "a",
+        "html": " id=\"a\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "b",
+        "html": " id=\"b\"",
+        "attributes": {}
+      },
+      {
+        "type": 2,
+        "name": null,
+        "text": "c",
+        "html": " id=\"c\"",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "query-106",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "query-107",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-108",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-109",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-110",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "query-111",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "context-00",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      }
+    ]
+  },
+  {
+    "id": "context-01",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      }
+    ]
+  },
+  {
+    "id": "context-02",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": " Alpha Bold",
+        "html": "<a href=\"/a\"> Alpha <b>Bold</b></a>",
+        "attributes": {
+          "href": "/a"
+        }
+      }
+    ]
+  },
+  {
+    "id": "context-03",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "context-04",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "ul",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10",
+        "html": "<ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul>",
+        "attributes": {
+          "id": "u"
+        }
+      }
+    ]
+  },
+  {
+    "id": "context-05",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "ul",
+        "text": " Alpha Bold2Beta9007199254740993Gamma0x10",
+        "html": "<ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul>",
+        "attributes": {
+          "id": "u"
+        }
+      }
+    ]
+  },
+  {
+    "id": "context-06",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ]
+  },
+  {
+    "id": "context-07",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "context-08",
+    "success": true,
+    "nodes": []
+  },
+  {
+    "id": "context-09",
+    "success": true,
+    "nodes": [
+      {
+        "type": 2,
+        "name": null,
+        "text": "a",
+        "html": " id=\"a\"",
+        "attributes": {}
+      }
+    ]
+  },
+  {
+    "id": "html-00",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-01",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-02",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-03",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-04",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-05",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-06",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-07",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-08",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "html-09",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error)"
+  },
+  {
+    "id": "search-00",
+    "success": true,
+    "items": [
+      {
+        "name": "Alpha",
+        "src": "/a"
+      }
+    ],
+    "fragments": [
+      "<li><a href=\"/a\">Alpha</a></li>"
+    ],
+    "diagnostics": [
+      "搜索节点 1 缺少名称或来源，已跳过"
+    ]
+  },
+  {
+    "id": "search-01",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 搜索结果列表 XPath 无效: [ (XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error))"
+  },
+  {
+    "id": "search-02",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 条目名称 XPath 无效: //a[ (XPathRuleFormatException.invalidSelector: XPath 无效或为空: //a[ (Error: XPath parse error))"
+  },
+  {
+    "id": "search-03",
+    "success": true,
+    "items": [
+      {
+        "name": "Alpha",
+        "src": "/a"
+      }
+    ],
+    "fragments": [
+      "<li><a href=\"/a\">Alpha</a></li>"
+    ],
+    "diagnostics": [
+      "搜索节点 1 缺少名称或来源，已跳过"
+    ]
+  },
+  {
+    "id": "search-04",
+    "success": true,
+    "items": [],
+    "fragments": [],
+    "diagnostics": []
+  },
+  {
+    "id": "search-05",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 搜索结果列表 XPath 不能为空"
+  },
+  {
+    "id": "search-06",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 条目名称 XPath 不能为空"
+  },
+  {
+    "id": "search-07",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 条目链接 XPath 不能为空"
+  },
+  {
+    "id": "search-08",
+    "success": true,
+    "items": [],
+    "fragments": [],
+    "diagnostics": []
+  },
+  {
+    "id": "search-09",
+    "success": true,
+    "items": [
+      {
+        "name": "Alpha",
+        "src": "/a"
+      }
+    ],
+    "fragments": [
+      "<li><a href=\"/a\">Alpha</a></li>"
+    ],
+    "diagnostics": [
+      "搜索节点 1 缺少名称或来源，已跳过"
+    ]
+  },
+  {
+    "id": "search-10",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 条目名称 XPath 无效: /a/unknown() (XPathRuleFormatException.invalidSelector: XPath 无效或为空: /a/unknown() (Error: XPath parse error))"
+  },
+  {
+    "id": "chapter-00",
+    "success": true,
+    "roads": [
+      {
+        "name": "播放线路1",
+        "data": [
+          "https://fixture.test/a"
+        ],
+        "identifier": [
+          "A"
+        ]
+      }
+    ],
+    "diagnostics": [
+      "线路 0 的剧集节点 1 缺少 URL，已跳过"
+    ]
+  },
+  {
+    "id": "chapter-01",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 播放线路列表 XPath 无效: [ (XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error))"
+  },
+  {
+    "id": "chapter-02",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 剧集列表 XPath 无效: //a[ (XPathRuleFormatException.invalidSelector: XPath 无效或为空: //a[ (Error: XPath parse error))"
+  },
+  {
+    "id": "chapter-03",
+    "success": true,
+    "roads": [],
+    "diagnostics": [
+      "线路 0 的剧集节点 0 缺少 URL，已跳过",
+      "线路 0 没有有效剧集，已跳过"
+    ]
+  },
+  {
+    "id": "chapter-04",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 播放线路列表 XPath 不能为空"
+  },
+  {
+    "id": "chapter-05",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 剧集列表 XPath 不能为空"
+  },
+  {
+    "id": "chapter-06",
+    "success": true,
+    "roads": [],
+    "diagnostics": []
+  },
+  {
+    "id": "captcha-00",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "captcha-01",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 验证页检测 XPath 无效: [ (XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error))"
+  },
+  {
+    "id": "captcha-02",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "captcha-03",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "captcha-04",
+    "success": false,
+    "error": "XPathRuleFormatException.invalidSelector: 验证按钮 XPath 无效: [ (XPathRuleFormatException.invalidSelector: XPath 无效或为空: [ (Error: XPath parse error))"
+  },
+  {
+    "id": "captcha-05",
+    "success": true,
+    "value": false
+  }
+]

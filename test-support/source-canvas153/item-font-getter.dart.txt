@@ -1,0 +1,6 @@
+  double get _fontSize => GStorage.getSetting(
+        SettingsKeys.danmakuFontSize,
+        context: SettingContext(
+          compactLayout: MediaQuery.sizeOf(context).shortestSide < 600,
+        ),
+      );

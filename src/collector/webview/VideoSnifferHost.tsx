@@ -1,8 +1,10 @@
+import { useThemeColors } from '@/theme/colors';
+import { AppText as Text } from '@/components/AppText';
 /**
  * Headless WebView 视频嗅探宿主。
  *
  * 对应 Kazumi `lib/webview/video` 系列实现：
- * - 现代模式：拦截 XHR/Response + 监听 video 标签 + 导航拦截 m3u8
+ * - 现代模式：按原版移动端时机拦截 XHR/Response 并监听 video 标签
  * - Legacy 模式：监听 iframe src，RN 侧 decodeVideoSource 解码
  *
  * 默认以 1×1 透明 View 挂载；resolve({ debug: true }) 时全屏显示 WebView 便于调试。
@@ -16,9 +18,8 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import WebView, { type WebViewMessageEvent } from 'react-native-webview';
-
 import { DEFAULT_RESOLVE_TIMEOUT_MS } from '../constants';
 import {
   VideoSourceCancelledError,
@@ -27,36 +28,36 @@ import {
 } from '../models/errors';
 import type { ResolveVideoOptions, VideoSource } from '../models/video-source';
 import {
-  decodeVideoSource,
-  isAdUrl,
-  normalizeVideoUrl,
+  isEligibleLegacyVideoSource,
+  legacyVideoSourceCandidate,
 } from './decode-video-source';
 import {
   buildLegacyOnLoadStopScript,
-  buildLegacyPollScript,
+  buildLegacyOnLoadStartScript,
   buildModernOnLoadStartScript,
   buildModernOnLoadStopScript,
-  buildModernPollScript,
   parseSnifferMessage,
 } from './sniffer-scripts';
 import type { VideoSniffer } from './video-sniffer-types';
 import { copyToClipboard } from '../utils';
-
-/** iframe 子 WebView 嗅探目标 */
-type IframeSnifferTarget = {
-  id: string;
-  url: string;
-  headers: Record<string, string>;
-};
-
+import { getRandomUserAgent } from '../http/headers';
+// The Apple controller blocks these document URLs using WK content rules.
+// RN WebView exposes navigation decisions, but not image/script content rules.
+const appleBlockedDocument = /^https?:\/\/.+?(?:googleads|googlesyndication\.com|prestrain\.html|prestrain%2Ehtml|adtrafficquality)/i;
+// This exact asset is the provider's three-second “视频加载失败” placeholder,
+// observed across multiple episodes. Do not reject other files by duration or
+// by storage domain: either can also belong to legitimate media.
+const providerFailureVideo = /^https?:\/\/kjjsaas-sh\.oss-cn-shanghai\.aliyuncs\.com\/u\/3401405881\/20240818-936952-fc31b16575e80a7562cdb1f81a39c6b0\.mp4(?:[?#]|$)/;
 /** 进行中的嗅探任务状态（VideoSnifferHost 内部使用） */
 type PendingResolve = {
-  /** 传给 VideoSource.offset 的多源偏移 */
+  owner: number;
+  onLog?: (line: string) => void;
+  /** 传给 VideoSource.offset 的播放位置（秒） */
   offset: number;
   /** 是否使用 Legacy iframe 嗅探模式 */
   useLegacyParser: boolean;
-  /** 播放页请求头使用的来源页。 */
-  referer?: string;
+  /** Only the session selected for this page, never a previous resolve. */
+  pageSession?: ResolveVideoOptions['pageSession'];
   /** 嗅探成功时 resolve 的 Promise 回调 */
   resolve: (value: VideoSource) => void;
   /** 超时/取消/加载失败时 reject 的 Promise 回调 */
@@ -64,222 +65,126 @@ type PendingResolve = {
   /** 超时定时器 ID */
   timeoutId: ReturnType<typeof setTimeout>;
 };
-
 /** VideoSnifferHost 通过 ref 暴露的接口，等价于 VideoSniffer */
 export type VideoSnifferHostRef = VideoSniffer;
-
 type VideoSnifferHostProps = {
   /** 为 false 时不挂载 WebView，避免启动时 native 模块闪退 */
   active?: boolean;
 };
-
 export const VideoSnifferHost = forwardRef<
   VideoSnifferHostRef,
   VideoSnifferHostProps
 >(function VideoSnifferHost({ active = false }, ref) {
-  const webViewRef = useRef<WebView<any>>(null);
-  const iframeWebViewRefs = useRef<Map<string, WebView<any>>>(new Map());
-  const seenIframeUrlsRef = useRef<Set<string>>(new Set());
+  useThemeColors();
+  const styles = useStyles();
+  const scriptPlatform = Platform.OS === 'android' ? 'android' : 'ios';
   const pendingRef = useRef<PendingResolve | null>(null);
-  const pollTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const disposedRef = useRef(false);
+  const requestOwner = useRef(0);
   const [mounted, setMounted] = useState(false);
-  const [currentUrl, setCurrentUrl] = useState<string | null>(null);
-  const [iframeSniffers, setIframeSniffers] = useState<IframeSnifferTarget[]>(
-    [],
-  );
-  const [userAgent, setUserAgent] = useState<string | undefined>(undefined);
+  const [page, setPage] = useState<{ owner: number; url: string } | null>(null);
+  const currentUrl = page?.url;
+  const renderOwner = page?.owner;
+  // Flutter 在 controller.init() 时取一次 UA。RN 每集重建 WebView 时沿用
+  // 同一 controller 的值；规则 UA 仅交给媒体播放器，不能覆盖播放页指纹。
+  const userAgentRef = useRef<string | undefined>(undefined);
   const [debugVisible, setDebugVisible] = useState(false);
-
   useEffect(() => {
     if (active) {
       setMounted(true);
     }
   }, [active]);
-
-  const clearPollTimer = useCallback(() => {
-    if (pollTimerRef.current) {
-      clearInterval(pollTimerRef.current);
-      pollTimerRef.current = null;
-    }
-  }, []);
-
-  const clearIframeSniffers = useCallback(() => {
-    setIframeSniffers([]);
-    seenIframeUrlsRef.current.clear();
-    iframeWebViewRefs.current.clear();
-  }, []);
-
-  const isSniffableIframeUrl = useCallback((url: string) => {
-    if (!url || url.trim() === '' || url.startsWith('about:blank')) {
-      return false;
-    }
-    if (isAdUrl(url)) {
-      return false;
-    }
-    const lower = url.toLowerCase();
-    return (
-      !lower.includes('prestrain.html') && !lower.includes('prestrain%2ehtml')
-    );
-  }, []);
-
-  const setIframeWebViewRef = useCallback((id: string, ref: WebView<any> | null) => {
-    if (ref) {
-      iframeWebViewRefs.current.set(id, ref);
-      return;
-    }
-    iframeWebViewRefs.current.delete(id);
-  }, []);
-
-  const spawnIframeSniffer = useCallback(
-    (payload: { url: string; header: Record<string, string> }) => {
-      if (!pendingRef.current) {
-        return;
-      }
-      const { url, header } = payload;
-      if (!isSniffableIframeUrl(url)) {
-        console.log('[VideoSniffer][iframe][ignored:filtered]', url);
-        return;
-      }
-      if (seenIframeUrlsRef.current.has(url)) {
-        console.log('[VideoSniffer][iframe][ignored:duplicate]', url);
-        return;
-      }
-      seenIframeUrlsRef.current.add(url);
-      const id = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
-      console.log('[VideoSniffer][iframe][spawn]', { id, url, header });
-      setIframeSniffers((prev) => [...prev, { id, url, headers: header }]);
-    },
-    [isSniffableIframeUrl],
-  );
-
   const finishPending = useCallback(
-    (url: string) => {
+    (url: string, headers?: Record<string, string>, format?: 'hls') => {
       const pending = pendingRef.current;
       if (!pending) {
         return;
       }
       clearTimeout(pending.timeoutId);
-      clearPollTimer();
-      clearIframeSniffers();
       pendingRef.current = null;
-      setCurrentUrl(null);
+      setPage(null);
       setDebugVisible(false);
       pending.resolve({
         url,
         offset: pending.offset,
         type: 'online',
+        headers,
+        ...(format === 'hls' ? { format } : {}),
       });
     },
-    [clearIframeSniffers, clearPollTimer],
+    [],
   );
-
-  const rejectPending = useCallback(
-    (error: Error) => {
-      const pending = pendingRef.current;
-      if (!pending) {
-        return;
-      }
-      clearTimeout(pending.timeoutId);
-      clearPollTimer();
-      clearIframeSniffers();
-      pendingRef.current = null;
-      setCurrentUrl(null);
-      setDebugVisible(false);
-      pending.reject(error);
-    },
-    [clearIframeSniffers, clearPollTimer],
-  );
-
-  /** 过滤广告 URL，现代模式保持 Dart 侧 VideoBridgeDebug 的宽松接收策略。 */
+  const rejectPending = useCallback((error: Error) => {
+    const pending = pendingRef.current;
+    if (!pending) {
+      return;
+    }
+    clearTimeout(pending.timeoutId);
+    pendingRef.current = null;
+    setPage(null);
+    setDebugVisible(false);
+    pending.reject(error);
+  }, []);
+  /** Legacy 保持原版行为；现代模式跳过 WebView 内部临时地址。 */
   const handleCandidate = useCallback(
-    (rawUrl: string, legacy: boolean) => {
-      if (!pendingRef.current || !rawUrl) {
+    (rawUrl: string, legacy: boolean, headers?: Record<string, string>, format?: 'hls') => {
+      const pending = pendingRef.current;
+      if (!pending || !rawUrl) {
         console.log('[VideoSniffer][candidate][ignored:no-pending]', {
           legacy,
           rawUrl,
         });
         return;
       }
-      if (isAdUrl(rawUrl)) {
-        console.log('[VideoSniffer][candidate][ignored:ad]', {
-          legacy,
-          rawUrl,
-        });
-        return;
-      }
-
+      const rejectFailureVideo = (url: string) => {
+        if (!providerFailureVideo.test(url)) return false;
+        const message = '片源返回视频加载失败提示，请重试或切换片源';
+        pending.onLog?.(message);
+        if (pendingRef.current?.owner === pending.owner) {
+          rejectPending(new VideoSourceNotFoundError(message));
+        }
+        return true;
+      };
       if (legacy) {
-        const encodedUrl = encodeURI(rawUrl);
-        const decoded = decodeVideoSource(encodedUrl);
+        const decoded = legacyVideoSourceCandidate(rawUrl);
         console.log('[VideoSniffer][candidate][legacy]', {
           rawUrl,
-          encodedUrl,
           decoded,
         });
-        if (
-          decoded !== encodedUrl ||
-          /https?:\/\/.+\.(m3u8|mp4)/i.test(decoded)
-        ) {
+        if (decoded !== null) {
+          if (rejectFailureVideo(decoded)) return;
           console.log('[VideoSniffer][candidate][accepted]', decoded);
-          finishPending(decoded);
+          pending.onLog?.(`Loading video source ${decoded}`);
+          if (pendingRef.current?.owner === pending.owner) {
+            finishPending(decoded, headers);
+          }
         } else {
           console.log('[VideoSniffer][candidate][ignored:decode-unchanged]', {
             rawUrl,
-            encodedUrl,
             decoded,
           });
         }
         return;
       }
-
-      const normalized = normalizeVideoUrl(rawUrl, currentUrl ?? rawUrl);
-      if (normalized) {
-        console.log('[VideoSniffer][candidate][accepted]', normalized);
-        finishPending(normalized);
+      if (/^\s*(?:blob|data):/i.test(rawUrl)) {
+        console.log('[VideoSniffer][candidate][ignored:transient-url]');
+        return;
+      }
+      if (rawUrl.includes('http')) {
+        if (rejectFailureVideo(rawUrl)) return;
+        console.log('[VideoSniffer][candidate][accepted]', rawUrl);
+        pending.onLog?.(`Loading video source: ${rawUrl}`);
+        if (pendingRef.current?.owner === pending.owner) {
+          finishPending(rawUrl, headers, format);
+        }
       } else {
         console.log('[VideoSniffer][candidate][ignored:invalid]', rawUrl);
       }
     },
-    [currentUrl, finishPending],
+    [finishPending, rejectPending],
   );
-
-  const injectScripts = useCallback(
-    (legacy: boolean, phase: 'start' | 'stop' | 'poll', target?: WebView<any>) => {
-      const inject = (webView: WebView<any> | null | undefined) => {
-        if (!webView) {
-          return;
-        }
-        if (phase === 'start' && !legacy) {
-          webView.injectJavaScript(buildModernOnLoadStartScript());
-          return;
-        }
-        if (phase === 'stop') {
-          webView.injectJavaScript(
-            legacy
-              ? buildLegacyOnLoadStopScript()
-              : buildModernOnLoadStopScript(),
-          );
-          return;
-        }
-        webView.injectJavaScript(
-          legacy ? buildLegacyPollScript() : buildModernPollScript(),
-        );
-      };
-
-      if (target) {
-        inject(target);
-        return;
-      }
-
-      inject(webViewRef.current);
-      iframeWebViewRefs.current.forEach((webView) => inject(webView));
-    },
-    [],
-  );
-
   const onMessage = useCallback(
-    (event: WebViewMessageEvent, isIframe: boolean = false) => {
-      console.log('[VideoSniffer][message][raw]', event.nativeEvent.data);
+    (event: WebViewMessageEvent) => {
       const message = parseSnifferMessage(event.nativeEvent.data);
       if (!message) {
         console.warn(
@@ -289,97 +194,99 @@ export const VideoSnifferHost = forwardRef<
         return;
       }
       if (message.type === 'log') {
+        if (!message.payload.includes('about:blank')) {
+          pendingRef.current?.onLog?.(message.payload);
+        }
         console.log('[VideoSniffer][webview]', message.payload);
       } else if (message.type === 'video') {
+        const pending = pendingRef.current;
+        if (!pending || pending.useLegacyParser) return;
+        pending.onLog?.(`Callback received: ${message.payload}`);
+        if (pendingRef.current?.owner !== pending.owner) return;
         console.log('[VideoSniffer][message][video]', message.payload);
-        handleCandidate(message.payload, false);
+        handleCandidate(message.payload, false, message.headers, message.format === 'hls' ? 'hls' : undefined);
       } else if (message.type === 'legacy') {
+        const pending = pendingRef.current;
+        if (!pending?.useLegacyParser) return;
+        pending.onLog?.(`Callback received: ${message.payload}`);
+        if (pendingRef.current?.owner !== pending.owner) return;
+        pending.onLog?.(
+          'If there is audio but no video, please report it to the rule developer.',
+        );
+        if (pendingRef.current?.owner !== pending.owner) return;
+        if (isEligibleLegacyVideoSource(message.payload)) {
+          pending.onLog?.(`Parsing video source ${message.payload}`);
+          if (pendingRef.current?.owner !== pending.owner) return;
+        }
         console.log('[VideoSniffer][message][legacy]', message.payload);
         handleCandidate(message.payload, true);
-      } else if (message.type === 'iframe') {
-        if (!isIframe) {
-          console.log('[VideoSniffer][message][iframe]', message.payload);
-          spawnIframeSniffer(message.payload);
-        }
       }
     },
-    [handleCandidate, spawnIframeSniffer],
+    [handleCandidate],
   );
-
   const cancel = useCallback(() => {
     if (!pendingRef.current) {
       return;
     }
     rejectPending(new VideoSourceCancelledError());
   }, [rejectPending]);
-
   const copyUrl = useCallback(() => {
     if (!currentUrl) {
       return;
     }
     copyToClipboard(currentUrl);
   }, [currentUrl]);
-
   const closeDebug = useCallback(() => {
     setDebugVisible(false);
   }, []);
-
-  const handleNavigationRequest = useCallback(
-    (url: string) => {
-      if (/\.(m3u8|mp4)(?:$|[?#])/i.test(url)) {
-        handleCandidate(url, false);
-        return false;
-      }
-      return true;
-    },
-    [handleCandidate],
-  );
-
   /** 加载播放页并嗅探 m3u8/mp4；新 resolve 会 cancel 前一个进行中的任务 */
   const resolve = useCallback(
-    (episodeUrl: string, options: ResolveVideoOptions = {}): Promise<VideoSource> => {
+    (
+      episodeUrl: string,
+      options: ResolveVideoOptions = {},
+    ): Promise<VideoSource> => {
+      if (disposedRef.current) {
+        return Promise.reject(new VideoSourceCancelledError());
+      }
       setMounted(true);
-
       const useLegacyParser = options.useLegacyParser ?? false;
       const offset = options.offset ?? 0;
       const timeoutMs = options.timeoutMs ?? DEFAULT_RESOLVE_TIMEOUT_MS;
-
-      setUserAgent(options.userAgent);
+      if (userAgentRef.current === undefined) {
+        userAgentRef.current = getRandomUserAgent();
+      }
       setDebugVisible(options.debug ?? false);
-      setCurrentUrl(episodeUrl);
-
       return new Promise<VideoSource>((resolvePromise, rejectPromise) => {
         if (pendingRef.current) {
           clearTimeout(pendingRef.current.timeoutId);
-          clearPollTimer();
-          clearIframeSniffers();
           pendingRef.current.reject(new VideoSourceCancelledError());
           pendingRef.current = null;
         }
-        seenIframeUrlsRef.current.clear();
-
+        const owner = ++requestOwner.current;
         const timeoutId = setTimeout(() => {
-          rejectPending(new VideoSourceTimeoutError(timeoutMs));
+          // clearTimeout 无法撤回已出队的回调。与原版 request.throwIfNotCurrent
+          // 相同，只允许该请求的定时器结束自身，不能误伤后续选集或重试。
+          if (pendingRef.current?.owner === owner) {
+            rejectPending(new VideoSourceTimeoutError(timeoutMs));
+          }
         }, timeoutMs);
-
         pendingRef.current = {
+          owner,
+          onLog: options.onLog,
           offset,
           useLegacyParser,
-          referer: options.referer,
+          pageSession: options.pageSession,
           resolve: resolvePromise,
           reject: rejectPromise,
           timeoutId,
         };
-
-        clearPollTimer();
-        pollTimerRef.current = setInterval(() => {
-          injectScripts(useLegacyParser, 'poll');
-        }, 1000);
+        // Commit the URL and its request owner together. Intermediate renders
+        // must never attach the previous request's session to a new URL.
+        setPage({ owner, url: episodeUrl });
       });
     },
-    [clearIframeSniffers, clearPollTimer, injectScripts, rejectPending],
+    [rejectPending],
   );
-
   useImperativeHandle(
     ref,
     () => ({
@@ -388,22 +295,22 @@ export const VideoSnifferHost = forwardRef<
     }),
     [cancel, resolve],
   );
-
   useEffect(() => {
+    disposedRef.current = false;
     return () => {
-      if (pendingRef.current) {
-        clearTimeout(pendingRef.current.timeoutId);
-        clearPollTimer();
-        clearIframeSniffers();
-        pendingRef.current = null;
+      disposedRef.current = true;
+      const pending = pendingRef.current;
+      pendingRef.current = null;
+      if (pending) {
+        clearTimeout(pending.timeoutId);
+        pending.reject(new VideoSourceCancelledError());
       }
     };
-  }, [clearIframeSniffers, clearPollTimer]);
-
-  if (!mounted || !currentUrl) {
+  }, []);
+  if (!mounted || !currentUrl || pendingRef.current?.owner !== renderOwner) {
     return null;
   }
-
+  const ownsRenderedRequest = () => pendingRef.current?.owner === renderOwner;
   return (
     <View
       style={debugVisible ? styles.hostDebug : styles.host}
@@ -423,33 +330,48 @@ export const VideoSnifferHost = forwardRef<
         </View>
       ) : null}
       <WebView
-        ref={webViewRef}
+        key={renderOwner}
         source={{
           uri: currentUrl,
-          headers: pendingRef.current?.referer
-            ? { Referer: pendingRef.current.referer }
-            : undefined,
+          ...(pendingRef.current?.pageSession?.cookie
+            ? { headers: { Cookie: pendingRef.current.pageSession.cookie } }
+            : {}),
         }}
-        userAgent={userAgent}
-        onMessage={onMessage}
+        userAgent={
+          pendingRef.current?.pageSession?.userAgent || userAgentRef.current
+        }
+        onMessage={event => {
+          if (ownsRenderedRequest()) onMessage(event);
+        }}
         javaScriptEnabled
         domStorageEnabled
         injectedJavaScriptBeforeContentLoaded={
           pendingRef.current
             ? pendingRef.current.useLegacyParser
-              ? buildLegacyOnLoadStopScript()
-              : buildModernOnLoadStartScript()
+              ? buildLegacyOnLoadStartScript(scriptPlatform)
+              : buildModernOnLoadStartScript(scriptPlatform)
             : undefined
         }
-        injectedJavaScriptBeforeContentLoadedForMainFrameOnly={false}
-        injectedJavaScriptForMainFrameOnly={false}
+        injectedJavaScript={
+          pendingRef.current?.useLegacyParser
+            ? buildLegacyOnLoadStopScript(scriptPlatform)
+            : buildModernOnLoadStopScript(scriptPlatform)
+        }
+        injectedJavaScriptBeforeContentLoadedForMainFrameOnly={
+          scriptPlatform === 'android'
+        }
+        injectedJavaScriptForMainFrameOnly={scriptPlatform === 'android'}
+        cacheEnabled={false}
+        mediaPlaybackRequiresUserAction
         allowsInlineMediaPlayback
         sharedCookiesEnabled
         originWhitelist={['*']}
-        onShouldStartLoadWithRequest={(request) =>
-          handleNavigationRequest(request.url)
+        onShouldStartLoadWithRequest={request =>
+          ownsRenderedRequest() &&
+          !(Platform.OS === 'ios' && appleBlockedDocument.test(request.url))
         }
-        onLoadStart={(event) => {
+        onLoadStart={event => {
+          if (!ownsRenderedRequest()) return;
           console.log(
             '[VideoSniffer][webview][load-start]',
             event.nativeEvent.url,
@@ -459,11 +381,10 @@ export const VideoSnifferHost = forwardRef<
             console.log('[VideoSniffer][webview][load-start][no-pending]');
             return;
           }
-          if (!pending.useLegacyParser) {
-            injectScripts(false, 'start');
-          }
+          pending.onLog?.(`started loading: ${event.nativeEvent.url}`);
         }}
-        onLoadEnd={(event) => {
+        onLoadEnd={event => {
+          if (!ownsRenderedRequest()) return;
           console.log(
             '[VideoSniffer][webview][load-end]',
             event.nativeEvent.url,
@@ -473,127 +394,71 @@ export const VideoSnifferHost = forwardRef<
             console.log('[VideoSniffer][webview][load-end][no-pending]');
             return;
           }
-          injectScripts(pending.useLegacyParser, 'stop');
+          pending.onLog?.(`loading completed: ${event.nativeEvent.url}`);
         }}
-        onError={(event) => {
-          console.warn('[VideoSniffer][webview][load-error]', event.nativeEvent);
-          rejectPending(new VideoSourceNotFoundError('WebView load error'));
+        onError={event => {
+          if (!ownsRenderedRequest()) return;
+          console.warn(
+            '[VideoSniffer][webview][load-error]',
+            event.nativeEvent,
+          );
         }}
-        onHttpError={(event) => {
-          console.warn('[VideoSniffer][webview][http-error]', event.nativeEvent);
-          rejectPending(new VideoSourceNotFoundError('WebView HTTP error'));
+        onHttpError={event => {
+          if (!ownsRenderedRequest()) return;
+          console.warn(
+            '[VideoSniffer][webview][http-error]',
+            event.nativeEvent,
+          );
         }}
-        
         style={debugVisible ? styles.webviewDebug : styles.webview}
       />
-      {iframeSniffers.map((target) => {
-        const iframeUserAgent =
-          target.headers['user-agent'] ?? userAgent ?? undefined;
-        const iframeHeaders: Record<string, string> = {};
-        if (target.headers.referer) {
-          iframeHeaders.Referer = target.headers.referer;
-        }
-        if (iframeUserAgent) {
-          iframeHeaders['User-Agent'] = iframeUserAgent;
-        }
-
-        return (
-          <WebView
-            key={target.id}
-            ref={(ref) => setIframeWebViewRef(target.id, ref)}
-            source={{
-              uri: target.url,
-              headers: iframeHeaders,
-            }}
-            userAgent={iframeUserAgent}
-            onMessage={(event) => {
-              console.log('[VideoSniffer][iframe-webview][message][raw]', event.nativeEvent.data);
-              onMessage(event, true);
-            }}
-            javaScriptEnabled
-            domStorageEnabled
-            injectedJavaScriptBeforeContentLoaded={buildModernOnLoadStartScript()}
-            injectedJavaScriptBeforeContentLoadedForMainFrameOnly={false}
-            injectedJavaScriptForMainFrameOnly={false}
-            allowsInlineMediaPlayback
-            sharedCookiesEnabled
-            originWhitelist={['*']}
-            onShouldStartLoadWithRequest={(request) =>
-              handleNavigationRequest(request.url)
-            }
-            onLoadStart={() => {
-              console.log('[VideoSniffer][iframe-webview][load-start]', target.url);
-              injectScripts(false, 'start', iframeWebViewRefs.current.get(target.id));
-            }}
-            onLoadEnd={() => {
-              console.log('[VideoSniffer][iframe-webview][load-end]', target.url);
-              injectScripts(false, 'stop', iframeWebViewRefs.current.get(target.id));
-            }}
-            onError={(event) => {
-              console.warn(
-                '[VideoSniffer][iframe-webview][load-error]',
-                target.url,
-                event.nativeEvent,
-              );
-            }}
-            onHttpError={(event) => {
-              console.warn(
-                '[VideoSniffer][iframe-webview][http-error]',
-                target.url,
-                event.nativeEvent,
-              );
-            }}
-            style={debugVisible ? styles.webviewDebug : styles.webview}
-          />
-        );
-      })}
     </View>
   );
 });
-
-const styles = StyleSheet.create({
-  host: {
-    position: 'absolute',
-    width: 1,
-    height: 1,
-    opacity: 0,
-    overflow: 'hidden',
-  },
-  hostDebug: {
-    // ...StyleSheet.absoluteFill,
-    bottom: 0,
-    height: '50%',
-    zIndex: 9999,
-    backgroundColor: '#000',
-  },
-  debugBar: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    paddingHorizontal: 12,
-    paddingVertical: 8,
-    backgroundColor: '#1a1a1a',
-  },
-  debugUrl: {
-    flex: 1,
-    color: '#aaa',
-    fontSize: 12,
-  },
-  closeBtn: {
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: 6,
-    backgroundColor: '#333',
-  },
-  closeBtnText: {
-    color: '#fff',
-    fontSize: 14,
-  },
-  webview: {
-    width: 360,
-    height: 640,
-  },
-  webviewDebug: {
-    flex: 1,
-  },
-});
+const useStyles = () =>
+  StyleSheet.create({
+    host: {
+      position: 'absolute',
+      width: 1,
+      height: 1,
+      opacity: 0,
+      overflow: 'hidden',
+    },
+    hostDebug: {
+      // ...StyleSheet.absoluteFill,
+      bottom: 0,
+      height: '50%',
+      zIndex: 9999,
+      backgroundColor: '#000',
+    },
+    debugBar: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      gap: 8,
+      paddingHorizontal: 12,
+      paddingVertical: 8,
+      backgroundColor: '#1a1a1a',
+    },
+    debugUrl: {
+      flex: 1,
+      color: '#aaa',
+      fontSize: 12,
+    },
+    closeBtn: {
+      paddingHorizontal: 12,
+      paddingVertical: 6,
+      borderRadius: 6,
+      backgroundColor: '#333',
+    },
+    closeBtnText: {
+      color: '#fff',
+      fontSize: 14,
+    },
+    webview: {
+      width: 360,
+      height: 640,
+    },
+    webviewDebug: {
+      flex: 1,
+    },
+  });

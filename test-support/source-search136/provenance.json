@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-10-28T11:11:44.737Z",
+  "cases": 21,
+  "resultsCount": 21,
+  "snapshots": 66,
+  "sourceFiles": {
+    "lib/services/plugin/plugin_search_service.dart": "8c9c72ec6039585941ebde2000985343dac5b9c8da9e9d7c5cc0720033db21ce",
+    "lib/services/plugin/plugin_validity_tracker.dart": "8245291b68d0289ab5e96f06f091f306143a85613eaf2011f38b38b4e071e728",
+    "lib/utils/async_session.dart": "4cbeafb6e6c6e567ecc2c38f027a5f2cec5976c2b362c10ec88e407e2aeb4528",
+    "lib/modules/search/plugin_search_module.dart": "4e2d2faf976527c040ad2081cfd302424245828dc5ed0e122e141ea5b745fd74"
+  },
+  "copiedSourceFiles": {
+    ".htyf/source-search136-reference/lib/services/plugin/plugin_search_service.dart": "8c9c72ec6039585941ebde2000985343dac5b9c8da9e9d7c5cc0720033db21ce",
+    ".htyf/source-search136-reference/lib/services/plugin/plugin_validity_tracker.dart": "8245291b68d0289ab5e96f06f091f306143a85613eaf2011f38b38b4e071e728",
+    ".htyf/source-search136-reference/lib/utils/async_session.dart": "4cbeafb6e6c6e567ecc2c38f027a5f2cec5976c2b362c10ec88e407e2aeb4528",
+    ".htyf/source-search136-reference/lib/modules/search/plugin_search_module.dart": "4e2d2faf976527c040ad2081cfd302424245828dc5ed0e122e141ea5b745fd74"
+  },
+  "boundaries": {
+    ".htyf/source-search136-reference/lib/pages/info/info_controller.dart": "55cf5fd344e17bc64c61bb11323d440d6e01dae52f5ea55f34fa1cfd3f0e1833",
+    ".htyf/source-search136-reference/lib/plugins/plugins_controller.dart": "f8879f3a939c49ed731c1a75e9c7bc2b4db0915ddaaccd2d838cc1c4cec01569",
+    ".htyf/source-search136-reference/lib/services/logging/logger.dart": "5073286089f6274eb46fa5ab581d84741ad309437c5714a56024879c69882d67",
+    ".htyf/source-search136-reference/lib/services/plugin/rule_engine_models.dart": "4228b1cbb331d5a2ae9b813094645b365a505746cf9fc1420c7814c50db5fdb1",
+    ".htyf/source-search136-reference/lib/plugins/plugins.dart": "df79cdcb483089145aeedb6edc6f07021ad7b23ef1bfacadb21feebfba1cd186"
+  },
+  "copies": {
+    "plugin_search_service.dart.txt": "8c9c72ec6039585941ebde2000985343dac5b9c8da9e9d7c5cc0720033db21ce",
+    "plugin_validity_tracker.dart.txt": "8245291b68d0289ab5e96f06f091f306143a85613eaf2011f38b38b4e071e728",
+    "async_session.dart.txt": "4cbeafb6e6c6e567ecc2c38f027a5f2cec5976c2b362c10ec88e407e2aeb4528",
+    "plugin_search_module.dart.txt": "4e2d2faf976527c040ad2081cfd302424245828dc5ed0e122e141ea5b745fd74",
+    "probe.dart": "294ef06bb8de8537104c90eb2de0d5c055071059206cc58eacca5a6f03d8ce4f",
+    "boundaries.json": "55d454082e052616014b8fa9074eff6ee17036503b2e75b22fae4cf599dd325d"
+  },
+  "resultFiles": {
+    "cases.json": "2b6c907eac8f6494234c522231b4a8a092d765267b036e1b3a6bdb3f18732a27",
+    "results.json": "dc782ec070d6704fe8d7a157d472089ff6d575d217f42acc1bd88c7070b0668f"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "scope": "Unchanged Source PluginSearchService, PluginValidityTracker, AsyncSessionOwner/AsyncSession and search DTO execute in isolated Dart scenarios. Plugin/parse/network, controller observable containers, typed exception/cancel token and logger are explicit boundaries. Snapshot projection mirrors SourceSheet grouping; no Flutter widget, full Dio/native cancellation, actual HTML parser or native UI acceptance."
+}

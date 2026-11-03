@@ -1,0 +1,723 @@
+[
+  {
+    "id": "endpoint-0",
+    "kind": "endpoint",
+    "value": ""
+  },
+  {
+    "id": "endpoint-1",
+    "kind": "endpoint",
+    "value": " "
+  },
+  {
+    "id": "endpoint-2",
+    "kind": "endpoint",
+    "value": "syncplay.pl:8996"
+  },
+  {
+    "id": "endpoint-3",
+    "kind": "endpoint",
+    "value": " SYNCPLAY.PL:8995 "
+  },
+  {
+    "id": "endpoint-4",
+    "kind": "endpoint",
+    "value": "syncplay.pl:8999"
+  },
+  {
+    "id": "endpoint-5",
+    "kind": "endpoint",
+    "value": "syncplay.pl:9000"
+  },
+  {
+    "id": "endpoint-6",
+    "kind": "endpoint",
+    "value": "host:1"
+  },
+  {
+    "id": "endpoint-7",
+    "kind": "endpoint",
+    "value": "host:65535"
+  },
+  {
+    "id": "endpoint-8",
+    "kind": "endpoint",
+    "value": "host:0"
+  },
+  {
+    "id": "endpoint-9",
+    "kind": "endpoint",
+    "value": "host:-1"
+  },
+  {
+    "id": "endpoint-10",
+    "kind": "endpoint",
+    "value": "host:65536"
+  },
+  {
+    "id": "endpoint-11",
+    "kind": "endpoint",
+    "value": "host:+8996"
+  },
+  {
+    "id": "endpoint-12",
+    "kind": "endpoint",
+    "value": "host:08996"
+  },
+  {
+    "id": "endpoint-13",
+    "kind": "endpoint",
+    "value": "host:0x2324"
+  },
+  {
+    "id": "endpoint-14",
+    "kind": "endpoint",
+    "value": "SYNCPLAY.PL:0x2324"
+  },
+  {
+    "id": "endpoint-15",
+    "kind": "endpoint",
+    "value": "host:0xffff"
+  },
+  {
+    "id": "endpoint-16",
+    "kind": "endpoint",
+    "value": "host:0x10000"
+  },
+  {
+    "id": "endpoint-17",
+    "kind": "endpoint",
+    "value": "host:1e3"
+  },
+  {
+    "id": "endpoint-18",
+    "kind": "endpoint",
+    "value": "host:9.0"
+  },
+  {
+    "id": "endpoint-19",
+    "kind": "endpoint",
+    "value": "host:--2"
+  },
+  {
+    "id": "endpoint-20",
+    "kind": "endpoint",
+    "value": "host:9223372036854775808"
+  },
+  {
+    "id": "endpoint-21",
+    "kind": "endpoint",
+    "value": "host:0xffffffffffffffff"
+  },
+  {
+    "id": "endpoint-22",
+    "kind": "endpoint",
+    "value": "[::1]:8996"
+  },
+  {
+    "id": "endpoint-23",
+    "kind": "endpoint",
+    "value": "::1:8996"
+  },
+  {
+    "id": "endpoint-24",
+    "kind": "endpoint",
+    "value": "[x]:1"
+  },
+  {
+    "id": "endpoint-25",
+    "kind": "endpoint",
+    "value": "[]:3"
+  },
+  {
+    "id": "endpoint-26",
+    "kind": "endpoint",
+    "value": "[a]extra:1"
+  },
+  {
+    "id": "endpoint-27",
+    "kind": "endpoint",
+    "value": "[a]:1:2"
+  },
+  {
+    "id": "endpoint-28",
+    "kind": "endpoint",
+    "value": "[a:1"
+  },
+  {
+    "id": "endpoint-29",
+    "kind": "endpoint",
+    "value": "host"
+  },
+  {
+    "id": "endpoint-30",
+    "kind": "endpoint",
+    "value": "host:"
+  },
+  {
+    "id": "endpoint-31",
+    "kind": "endpoint",
+    "value": ":8996"
+  },
+  {
+    "id": "endpoint-32",
+    "kind": "endpoint",
+    "value": "x:y:8996"
+  },
+  {
+    "id": "endpoint-33",
+    "kind": "endpoint",
+    "value": "http://x:8996"
+  },
+  {
+    "id": "endpoint-34",
+    "kind": "endpoint",
+    "value": "host:8996"
+  },
+  {
+    "id": "endpoint-35",
+    "kind": "endpoint",
+    "value": "﻿host﻿:8996"
+  },
+  {
+    "id": "endpoint-36",
+    "kind": "endpoint",
+    "value": "HOST\n: 8996"
+  },
+  {
+    "id": "room-0",
+    "kind": "room",
+    "value": null
+  },
+  {
+    "id": "room-1",
+    "kind": "room",
+    "value": ""
+  },
+  {
+    "id": "room-2",
+    "kind": "room",
+    "value": "  "
+  },
+  {
+    "id": "room-3",
+    "kind": "room",
+    "value": "12345"
+  },
+  {
+    "id": "room-4",
+    "kind": "room",
+    "value": "123456"
+  },
+  {
+    "id": "room-5",
+    "kind": "room",
+    "value": "1234567890"
+  },
+  {
+    "id": "room-6",
+    "kind": "room",
+    "value": "12345678901"
+  },
+  {
+    "id": "room-7",
+    "kind": "room",
+    "value": " 012345 "
+  },
+  {
+    "id": "room-8",
+    "kind": "room",
+    "value": "12 3456"
+  },
+  {
+    "id": "room-9",
+    "kind": "room",
+    "value": "１２３４５６"
+  },
+  {
+    "id": "room-10",
+    "kind": "room",
+    "value": "123456\n"
+  },
+  {
+    "id": "room-11",
+    "kind": "room",
+    "value": "A123456"
+  },
+  {
+    "id": "room-12",
+    "kind": "room",
+    "value": "123456"
+  },
+  {
+    "id": "room-13",
+    "kind": "room",
+    "value": "﻿123456﻿"
+  },
+  {
+    "id": "username-0",
+    "kind": "username",
+    "value": null
+  },
+  {
+    "id": "username-1",
+    "kind": "username",
+    "value": ""
+  },
+  {
+    "id": "username-2",
+    "kind": "username",
+    "value": "  "
+  },
+  {
+    "id": "username-3",
+    "kind": "username",
+    "value": "Abc"
+  },
+  {
+    "id": "username-4",
+    "kind": "username",
+    "value": "Abcd"
+  },
+  {
+    "id": "username-5",
+    "kind": "username",
+    "value": "Abcdefghijkl"
+  },
+  {
+    "id": "username-6",
+    "kind": "username",
+    "value": "Abcdefghijklm"
+  },
+  {
+    "id": "username-7",
+    "kind": "username",
+    "value": " abCD "
+  },
+  {
+    "id": "username-8",
+    "kind": "username",
+    "value": "ab12"
+  },
+  {
+    "id": "username-9",
+    "kind": "username",
+    "value": "中文昵称"
+  },
+  {
+    "id": "username-10",
+    "kind": "username",
+    "value": "ábcd"
+  },
+  {
+    "id": "username-11",
+    "kind": "username",
+    "value": "Abcd\n"
+  },
+  {
+    "id": "username-12",
+    "kind": "username",
+    "value": "Abcd"
+  },
+  {
+    "id": "username-13",
+    "kind": "username",
+    "value": "﻿Abcd﻿"
+  },
+  {
+    "id": "random-room-0",
+    "kind": "random-room",
+    "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "random-name-0",
+    "kind": "random-name",
+    "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "random-room-1",
+    "kind": "random-room",
+    "draws": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  {
+    "id": "random-name-1",
+    "kind": "random-name",
+    "draws": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  {
+    "id": "random-room-2",
+    "kind": "random-room",
+    "draws": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  {
+    "id": "random-name-2",
+    "kind": "random-name",
+    "draws": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  {
+    "id": "random-room-3",
+    "kind": "random-room",
+    "draws": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "random-name-3",
+    "kind": "random-name",
+    "draws": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "random-room-4",
+    "kind": "random-room",
+    "draws": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "random-name-4",
+    "kind": "random-name",
+    "draws": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "copy-0",
+    "kind": "copy",
+    "actions": [
+      [
+        "copy"
+      ],
+      [
+        "time",
+        1999
+      ],
+      [
+        "time",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "copy-1",
+    "kind": "copy",
+    "actions": [
+      [
+        "copy"
+      ],
+      [
+        "time",
+        500
+      ],
+      [
+        "change",
+        "22222222"
+      ]
+    ]
+  },
+  {
+    "id": "copy-2",
+    "kind": "copy",
+    "actions": [
+      [
+        "copy"
+      ],
+      [
+        "time",
+        500
+      ],
+      [
+        "change",
+        "22222222"
+      ],
+      [
+        "copy"
+      ],
+      [
+        "time",
+        1500
+      ],
+      [
+        "time",
+        500
+      ]
+    ]
+  },
+  {
+    "id": "copy-3",
+    "kind": "copy",
+    "actions": [
+      [
+        "copy"
+      ],
+      [
+        "time",
+        500
+      ],
+      [
+        "copy"
+      ],
+      [
+        "time",
+        1500
+      ]
+    ]
+  },
+  {
+    "id": "copy-4",
+    "kind": "copy",
+    "actions": [
+      [
+        "copy"
+      ],
+      [
+        "dispose"
+      ],
+      [
+        "time",
+        2000
+      ]
+    ]
+  },
+  {
+    "id": "copy-5",
+    "kind": "copy",
+    "actions": [
+      [
+        "change",
+        "11111111"
+      ],
+      [
+        "copy"
+      ],
+      [
+        "change",
+        "11111111"
+      ],
+      [
+        "time",
+        2000
+      ]
+    ]
+  },
+  {
+    "id": "copy-6",
+    "kind": "copy",
+    "actions": [
+      [
+        "copy"
+      ],
+      [
+        "change",
+        "22222222"
+      ],
+      [
+        "time",
+        2000
+      ]
+    ]
+  }
+]

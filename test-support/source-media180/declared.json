@@ -1,0 +1,13 @@
+{
+  "declaredAt": "2026-10-29T17:43:52.266462+00:00",
+  "cases": 8,
+  "casesSha256": "c6dabfa75ab55b0ed6bed589eb512b90601dd5526ef8bf99716290d74dcd8dde",
+  "probeSha256": "572db5080b24d8c7205d6b9763124abecdf788cd25dceb9a69df8a8c0a349fd2",
+  "originalFile": "lib/utils/media.dart",
+  "originalSha256": "298cf96eb1579f4f57102b45ee85a26dfc4ed847c99625d34a8683f42977099a",
+  "methodBody": "String decodeVideoSource(String iframeUrl) {\n  final decodedUrl = Uri.decodeFull(iframeUrl);\n  final regExp = RegExp(\n    r'(http[s]?://.*?\\.m3u8)|(http[s]?://.*?\\.mp4)',\n    caseSensitive: false,\n  );\n\n  final uri = Uri.parse(decodedUrl);\n  final params = uri.queryParameters;\n\n  var matchedUrl = iframeUrl;\n  params.forEach((key, value) {\n    if (regExp.hasMatch(value)) {\n      matchedUrl = value;\n      return;\n    }\n  });\n\n  return Uri.encodeFull(matchedUrl);\n}\n",
+  "methodBodySha256": "83043732574abc5dfa66e56d706bd2af4c8edfbaeb14386c5104f02364bd1293",
+  "scope": "Complete unchanged original pure decodeVideoSource function with actualDartUri/RegExp;other media.dart functions/nativepathprovider/WebView/bridge/lifecycle are not executed. Predeclared initial8inputs to identify actual differences.",
+  "fullOriginalFunctionExecuted": true,
+  "nativeAccepted": false
+}

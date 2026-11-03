@@ -1,0 +1,8 @@
+{
+  "declaredAt": "2026-10-29T01:10:26.712729+00:00",
+  "declaredBeforeExecution": true,
+  "cases": 8,
+  "scopeExtension": "80ms debounce/precise-volume behavior discovered while inspecting the complete original adjustment path; native physical timing not accepted.",
+  "sourceControllerSha256": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+  "sourcePlaybackSha256": "b2de20845830e19a4d131a49707753f83737f6fc194995a2d4685a6a62cae97d"
+}

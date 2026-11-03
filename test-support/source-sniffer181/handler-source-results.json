@@ -1,0 +1,244 @@
+[
+  {
+    "id": "modern-0",
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: https://cdn.test/a.mp4",
+      "Loading video source: https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "modern-1",
+    "resolved": [],
+    "loaded": false,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: /relative.mp4"
+    ]
+  },
+  {
+    "id": "modern-2",
+    "resolved": [],
+    "loaded": false,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: //cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "modern-3",
+    "resolved": [],
+    "loaded": false,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: HTTP://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "modern-4",
+    "resolved": [],
+    "loaded": false,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: HTTPS://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "modern-5",
+    "resolved": [
+      "blob:https://site.test/id"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: blob:https://site.test/id",
+      "Loading video source: blob:https://site.test/id"
+    ]
+  },
+  {
+    "id": "modern-6",
+    "resolved": [
+      "http://cdn.test/a.m3u8"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: http://cdn.test/a.m3u8",
+      "Loading video source: http://cdn.test/a.m3u8"
+    ]
+  },
+  {
+    "id": "modern-7",
+    "resolved": [
+      "prefixhttps://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: prefixhttps://cdn.test/a.mp4",
+      "Loading video source: prefixhttps://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "modern-8",
+    "resolved": [
+      " https://cdn.test/a.mp4 "
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received:  https://cdn.test/a.mp4 ",
+      "Loading video source:  https://cdn.test/a.mp4 "
+    ]
+  },
+  {
+    "id": "modern-9",
+    "resolved": [
+      "https://googleads.test/ad.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: https://googleads.test/ad.mp4",
+      "Loading video source: https://googleads.test/ad.mp4"
+    ]
+  },
+  {
+    "id": "modern-10",
+    "resolved": [
+      "https://googlesyndication.com/ad.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: https://googlesyndication.com/ad.mp4",
+      "Loading video source: https://googlesyndication.com/ad.mp4"
+    ]
+  },
+  {
+    "id": "modern-11",
+    "resolved": [
+      "https://doubleclick.test/ad.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: https://doubleclick.test/ad.mp4",
+      "Loading video source: https://doubleclick.test/ad.mp4"
+    ]
+  },
+  {
+    "id": "modern-12",
+    "resolved": [
+      "https://adtrafficquality.test/ad.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: https://adtrafficquality.test/ad.mp4",
+      "Loading video source: https://adtrafficquality.test/ad.mp4"
+    ]
+  },
+  {
+    "id": "modern-13",
+    "resolved": [
+      "https%3A%2F%2Fcdn.test%2Fa.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: https%3A%2F%2Fcdn.test%2Fa.mp4",
+      "Loading video source: https%3A%2F%2Fcdn.test%2Fa.mp4"
+    ]
+  },
+  {
+    "id": "modern-14",
+    "resolved": [],
+    "loaded": false,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: about:blank"
+    ]
+  },
+  {
+    "id": "modern-15",
+    "resolved": [],
+    "loaded": false,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: "
+    ]
+  },
+  {
+    "id": "modern-16",
+    "resolved": [
+      "arbitrary?redirect=http"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: arbitrary?redirect=http",
+      "Loading video source: arbitrary?redirect=http"
+    ]
+  },
+  {
+    "id": "modern-17",
+    "resolved": [
+      "https://cdn.test/中文.mp4"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: https://cdn.test/中文.mp4",
+      "Loading video source: https://cdn.test/中文.mp4"
+    ]
+  },
+  {
+    "id": "modern-18",
+    "resolved": [
+      "data:application/test#http"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: data:application/test#http",
+      "Loading video source: data:application/test#http"
+    ]
+  },
+  {
+    "id": "modern-19",
+    "resolved": [
+      "http"
+    ],
+    "loaded": true,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding VideoBridgeDebug handler",
+      "Callback received: http",
+      "Loading video source: http"
+    ]
+  }
+]

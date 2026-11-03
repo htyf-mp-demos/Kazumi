@@ -1,48 +1,28 @@
+import { useThemeColors } from '@/theme/colors';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-
-import { AppIcon, type AppIconName } from '@/components/AppIcon';
+import { useWindowDimensions } from 'react-native';
+import { MaterialNavigationBar } from '@/components/MaterialNavigationBar';
 import type { TabParamList } from '@/navigation/types';
 import { CollectScreen } from '@/screens/CollectScreen';
 import { MyScreen } from '@/screens/MyScreen';
 import { PopularScreen } from '@/screens/PopularScreen';
 import { TimelineScreen } from '@/screens/TimelineScreen';
+import { useSettingsStore } from '@/stores/settings-store';
 import { colors } from '@/theme/colors';
-
 const Tab = createBottomTabNavigator<TabParamList>();
-
-const tabIcons: Record<keyof TabParamList, AppIconName> = {
-  Popular: 'sparkles',
-  Timeline: 'calendar',
-  Collect: 'collection',
-  My: 'profile',
-};
-
 export function TabNavigator() {
+  useThemeColors();
+  const start = useSettingsStore(s => s.settings.defaultStartupPage);
+  const { width, height } = useWindowDimensions();
   return (
     <Tab.Navigator
-      screenOptions={({ route }) => ({
+      initialRouteName={start}
+      tabBar={props => <MaterialNavigationBar {...props} />}
+      screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: colors.primary,
-        tabBarInactiveTintColor: colors.textTertiary,
-        tabBarHideOnKeyboard: true,
-        tabBarLabelStyle: {
-          fontSize: 12,
-          fontWeight: '600',
-          marginTop: 2,
-        },
-        tabBarStyle: {
-          minHeight: 62,
-          paddingTop: 7,
-          paddingBottom: 6,
-          backgroundColor: colors.surface,
-          borderTopColor: colors.divider,
-          borderTopWidth: 1,
-          elevation: 0,
-        },
-        tabBarIcon: ({ color, size }) => (
-          <AppIcon name={tabIcons[route.name]} color={color} size={size} />
-        ),
-      })}
+        tabBarPosition: width > height ? 'left' : 'bottom',
+        sceneStyle: { backgroundColor: colors.background },
+      }}
     >
       <Tab.Screen
         name="Popular"

@@ -1,0 +1,66 @@
+{
+  "recordedAt": "2026-10-29T18:31:24.374291+00:00",
+  "originalFiles": {
+    "../lib/webview/video/impl/video_webview_apple_impl.dart": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
+    "../lib/webview/video/impl/video_webview_android_impl.dart": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a",
+    "../pubspec.lock": "7f14f3c58bb4165a6d38bb84d5988f16bc8a610bbb2a09d3eb3f06a0baacaa66"
+  },
+  "completeOriginalMethodsExecuted": 2,
+  "originalMethodCopiesByteIdentical": true,
+  "actualDartEmittedScriptPlans": 4,
+  "unchangedOriginalScriptStrings": 6,
+  "sourceScriptsAndCallbackCases": 70,
+  "scriptContexts": 50,
+  "modernCallbackCases": 20,
+  "sourcePortFrameDefault": "Omitted value remains null in capture; actual true default independently verified against exact Source-locked archive",
+  "sourceArchiveReceipt": ".htyf/sniffer181-reference/receipt.json",
+  "sourceArchiveSha256": "cf5323e194096b6ede7a1ca808c3e0a078e4b33cc3f6338977d75b4024ba2500",
+  "nativeExecution": false,
+  "fullMigrationComplete": false,
+  "scope": "Actual Dart executes complete original mobile addUserScripts methods and modern callback method with recording registration/controller ports.50JS scenarios execute emitted original strings versus target in separate contexts, real LinkeDOM nodes and controlled network/observer/clock/native frame ports.20actual React-host callback outcomes match Source selections. Header metadata and repeated-hook guards are explicit target adaptations. No real browser/native/frame/playback equivalence.",
+  "originalFixtureFiles": {
+    "test-support/source-sniffer181/frame-cases.json": "0b8c662481fdbd5fa1f816b14c444ed003dbd2a115626e00a459d433b9c475b7",
+    "test-support/source-sniffer181/frame-declared.json": "2eb41e85e1236b0969dc5fd925c16c77bf67cd8e264fbd67ba4c337657dfaa26",
+    "test-support/source-sniffer181/frame-source-results.json": "267de8df43ccef6474b5f0f4efc95c393996903eea6210ea377ceff48eb149fc",
+    "test-support/source-sniffer181/handler-cases.json": "98df33d075cdcf3591fb763b7c02b61738598038ca15d371c71701f5b1306bd6",
+    "test-support/source-sniffer181/source-results.json": "6668cbe3cfab4cffa830b57fb7ce18b231226fa05f2804980d4c66049a824c86",
+    "test-support/source-sniffer181/probe.dart": "abf97666f4d347b2661678391475bb93bc0abff326999d541a2db6c2b67540e9",
+    "test-support/source-sniffer181/runtime.cjs": "3c5564d8e77ebd1a5a284ae2a539f4f3afaa129f434e459bf3bf07e73837189e",
+    "test-support/source-sniffer181/handler-probe.dart": "dcc895aef7525ee0c8dc84c2b7fa614afd23c8f2beabe670a39468d8409d3b35",
+    "test-support/source-sniffer181/handler-declared.json": "5da5eee943d3afcbad7c9cfee0455bfecc3057a09a2038f9c41194f6c176c9cf",
+    "test-support/source-sniffer181/cases.json": "93ef3ef6f04099117846c7488534e3e12f3622c80173bcd062341aeee5375b9e",
+    "test-support/source-sniffer181/declared.json": "4be8dab18d473e345c82ba2a62b22150dc2876b9b7b1e9e1d85ad8ad008f0209",
+    "test-support/source-sniffer181/source-plans.json": "e405e0c697d52d9bc03bc19f4cfec79c605278b04565b93e339a7567cf8ac119",
+    "test-support/source-sniffer181/handler-source-results.json": "93871dfc1aab36f66aeb9ca01251c828e5977520a7e337505a7be7174125f195",
+    "test-support/source-sniffer181/probe-correction-before/source-plan.log": "9ae76221bda1474f36a0315c542a4219de6b7f1cad404531faa45df7f0d88601",
+    "test-support/source-sniffer181/probe-correction-before/probe.dart": "3768940b638cf4e16ceefc6219d7a7d666874c131d275b896c2287fcf132c570",
+    "test-support/source-sniffer181/probe-correction-before/declare.py": "37d9c429e512624a5eb6b37c1fcda23908bd79f532c858503a0cfd4ef829dcbc",
+    "test-support/source-sniffer181/probe-correction-before/declared.json": "9821a9e88449347f41f835cdf69d505eb3d817ad6539905ab47acb1f2e31c8e4",
+    "test-support/source-sniffer181/original/lib/webview/video/impl/video_webview_apple_impl.dart": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
+    "test-support/source-sniffer181/original/lib/webview/video/impl/video_webview_android_impl.dart": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a"
+  },
+  "scripts": {
+    ".htyf/declare-sniffer181.py": "b00f22f16cb83da41480a7d021920c77ace013ef279110146d11a60e3f5be345",
+    ".htyf/compare-sniffer181.cjs": "d6015b88df6a8391d7c281ade38fd94c91b6360c91a53784ce61ed1747968302",
+    ".htyf/align-sniffer181-host.py": "e9cbd8ed8fc8e4a6b6c4823dd374fbfb4c8bb0717f62f59bf6699c209aa975c5",
+    ".htyf/verify-sniffer182-source.cjs": "93c83189b39e6cf049e61db6e06a786cba062aa8a4f1920a2cdb486d7429c674"
+  },
+  "inspectedNativeSources": {
+    "node_modules/react-native-webview/apple/RNCWebViewImpl.m": "914be19ece069976ee18841962499779d487f8f34a6d2b01d77b936752e1f5a0",
+    "node_modules/react-native-webview/src/WebViewTypes.ts": "0fb4c873b18d22f894001b0da4061e467619091408d900000110a1da1142e010"
+  },
+  "lockedInterfaceFiles": {
+    ".htyf/sniffer181-reference/LICENSE": "23d164b37c82a2c2e1061bbc367c609f718951ddb70de7e0ac5fe9058c91844a",
+    ".htyf/sniffer181-reference/platform-interface.tar.gz": "cf5323e194096b6ede7a1ca808c3e0a078e4b33cc3f6338977d75b4024ba2500",
+    ".htyf/sniffer181-reference/receipt.json": "bdf498360834296e3edaae18899cca932ae076a88373f6a5216175c9921de88e",
+    ".htyf/sniffer181-reference/lib/src/types/user_script.dart": "0e03ca5ee99f0b83d661fd3b2ed5126fe302b3294af84a0fb6d8359056909c85",
+    ".htyf/sniffer181-reference/lib/src/types/user_script.g.dart": "0dddb109e9cfa2485f0552dbdecc6be95663022ad75406ff816759d753b4f6d0"
+  },
+  "productionFiles": {
+    "src/collector/webview/source-sniffer-scripts.ts": "a87ada6094bbe2c8b9c436adc4564cd3dbeda64a1cc2d4559948c2ccc1b690b5",
+    "src/collector/webview/sniffer-scripts.ts": "da22c7a3a2e89b843a563de1b6d83194ba3b42364c5d258fa2aa62f65b7b991d",
+    "src/collector/webview/VideoSnifferHost.tsx": "84f51a271303262acee8616b93e233320a6e7074d4f4487a43315096078cef8d"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d"
+}

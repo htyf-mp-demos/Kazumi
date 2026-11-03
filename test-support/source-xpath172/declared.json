@@ -1,0 +1,8 @@
+{
+  "declaredAt": "2026-10-29T13:42:20.216333+00:00",
+  "cases": 156,
+  "casesSha256": "14d9f1ba777c80dfffb746a54b0a0945d31887ab2a9e3acbab85e8ff0c5cc3d6",
+  "scope": "Actual original Dart HTML/XPath library + Source XPath strategy,raw node/attrs/order/context/grammar/error strings and search/chapter/captcha boundaries. No normalization/tolerance. Expected outcomes generated only by unmodified original Dart VM implementation after this declaration. PureTS portable port targeted;Dart2JS trial rejected due host-global compiler-runtime side effects. Provider/native/engine HTTP/timing are separate.",
+  "numeric": "Include exact64bit/unsafeinteger child and position cases;do not substitute JS floating-point comparisons.",
+  "probeSha256": "57bd29cc1a5af58be1920c3669085945491ccffa5822f58e6a397bdc27e27f46"
+}

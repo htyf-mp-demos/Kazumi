@@ -1,0 +1,442 @@
+[
+  {
+    "id": "android-empty-success",
+    "os": "android",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "android-ref-success",
+    "os": "android",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "android-spaces-success",
+    "os": "android",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": " ",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "android-empty-platform-error",
+    "os": "android",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "android-ref-platform-error",
+    "os": "android",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "android-empty-other-error",
+    "os": "android",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "android-ref-other-error",
+    "os": "android",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "windows-empty-success",
+    "os": "windows",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "windows-ref-success",
+    "os": "windows",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "windows-spaces-success",
+    "os": "windows",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": " ",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "windows-empty-platform-error",
+    "os": "windows",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "windows-ref-platform-error",
+    "os": "windows",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "windows-empty-other-error",
+    "os": "windows",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "windows-ref-other-error",
+    "os": "windows",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "ios-empty-success",
+    "os": "ios",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "ios-ref-success",
+    "os": "ios",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "ios-spaces-success",
+    "os": "ios",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": " ",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "ios-empty-platform-error",
+    "os": "ios",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "ios-ref-platform-error",
+    "os": "ios",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "ios-empty-other-error",
+    "os": "ios",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "ios-ref-other-error",
+    "os": "ios",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "macos-empty-success",
+    "os": "macos",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "macos-ref-success",
+    "os": "macos",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "macos-spaces-success",
+    "os": "macos",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": " ",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "macos-empty-platform-error",
+    "os": "macos",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "macos-ref-platform-error",
+    "os": "macos",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "macos-empty-other-error",
+    "os": "macos",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "macos-ref-other-error",
+    "os": "macos",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-empty-success",
+    "os": "linux",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-ref-success",
+    "os": "linux",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-spaces-success",
+    "os": "linux",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": " ",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-empty-platform-error",
+    "os": "linux",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-ref-platform-error",
+    "os": "linux",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-empty-other-error",
+    "os": "linux",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-ref-other-error",
+    "os": "linux",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "other-empty-success",
+    "os": "other",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "other-ref-success",
+    "os": "other",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "other-spaces-success",
+    "os": "other",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": " ",
+    "outcome": "ok",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "other-empty-platform-error",
+    "os": "other",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "other-ref-platform-error",
+    "os": "other",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "platform",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "other-empty-other-error",
+    "os": "other",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "other-ref-other-error",
+    "os": "other",
+    "url": "https://media.test/a.m3u8?q=%26",
+    "referer": "https://origin.test/",
+    "outcome": "other",
+    "nativeResult": "launched"
+  },
+  {
+    "id": "linux-cancelled",
+    "os": "linux",
+    "url": "https://media.test/a",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "cancelled"
+  },
+  {
+    "id": "linux-unavailable",
+    "os": "linux",
+    "url": "https://media.test/a",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "unavailable"
+  },
+  {
+    "id": "linux-failed",
+    "os": "linux",
+    "url": "https://media.test/a",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "failed"
+  },
+  {
+    "id": "linux-unknown",
+    "os": "linux",
+    "url": "https://media.test/a",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": "unknown"
+  },
+  {
+    "id": "linux-None",
+    "os": "linux",
+    "url": "https://media.test/a",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "android-url-empty",
+    "os": "android",
+    "url": "",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "android-url-local",
+    "os": "android",
+    "url": "file:///docs/a b.mp4",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "android-url-unicode",
+    "os": "android",
+    "url": "https://媒体.test/番组.mp4?q=😀",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "android-url-invalid",
+    "os": "android",
+    "url": "not a url",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "ios-url-empty",
+    "os": "ios",
+    "url": "",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "ios-url-local",
+    "os": "ios",
+    "url": "file:///docs/a b.mp4",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "ios-url-unicode",
+    "os": "ios",
+    "url": "https://媒体.test/番组.mp4?q=😀",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  },
+  {
+    "id": "ios-url-invalid",
+    "os": "ios",
+    "url": "not a url",
+    "referer": "",
+    "outcome": "ok",
+    "nativeResult": null
+  }
+]

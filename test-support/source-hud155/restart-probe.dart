@@ -1,0 +1,10 @@
+import 'dart:async';import 'dart:io';import 'dart:convert';
+class VTimer implements Timer {static int now=0,serial=0;static final all=<VTimer>[];final void Function(Timer) fire;final int period;int due,sequence=serial++,count=0;bool active=true;VTimer(Duration d,this.fire,{bool periodic=false}):due=now+d.inMilliseconds,period=periodic?d.inMilliseconds:0{all.add(this);}void cancel(){active=false;}bool get isActive=>active;int get tick=>count;static void run(int until){while(true){final ready=all.where((t)=>t.active&&t.due<=until).toList()..sort((a,b)=>a.due==b.due?a.sequence.compareTo(b.sequence):a.due.compareTo(b.due));if(ready.isEmpty)break;final t=ready.first;now=t.due;t.count++;if(t.period>0){t.due+=t.period;}else{t.active=false;}t.fire(t);}now=until;}}
+class Model{Timer? playerTimer;final ticks=<int>[];Timer getPlayerTimer()=>Timer.periodic(const Duration(seconds:1),(_)=>ticks.add(VTimer.now));
+  void _restartPlayerTimer() {
+    playerTimer?.cancel();
+    playerTimer = getPlayerTimer();
+  }
+
+}
+void main(List<String> args){final input=jsonDecode(File(args[0]).readAsStringSync()),output=<dynamic>[];for(final c in input){VTimer.now=0;VTimer.all.clear();VTimer.serial=0;runZoned((){final m=Model(),snapshots=<dynamic>[];snapshots.add([...m.ticks]);for(final step in c['steps']){switch(step['op']){case 'start':m.playerTimer=m.getPlayerTimer();break;case 'stop':m.playerTimer?.cancel();break;case 'restart':m._restartPlayerTimer();break;case 'tick':VTimer.run(step['time']);break;}snapshots.add([...m.ticks]);}output.add({'id':c['id'],'snapshots':snapshots});},zoneSpecification:ZoneSpecification(createPeriodicTimer:(self,parent,zone,d,cb)=>VTimer(d,(t)=>zone.runUnary(cb,t),periodic:true)));}File(args[1]).writeAsStringSync('${const JsonEncoder.withIndent('  ').convert(output)}\n');print('${output.length}Source restart traces');}

@@ -1,0 +1,685 @@
+[
+  {
+    "id": "boundary-0-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-1-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-2-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "2",
+        "last"
+      ],
+      [
+        "1",
+        "one"
+      ],
+      [
+        "x",
+        "a b"
+      ],
+      [
+        "empty",
+        ""
+      ],
+      [
+        "bare",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "boundary-3-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-4-postUrl",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?2=first&1=one&2=last&x=a+b&empty=&bare#f"
+  },
+  {
+    "id": "boundary-5-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-6-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-7-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "q",
+        "[x]"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-8-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-9-postUrl",
+    "success": true,
+    "value": "https://fixture.test/a//b?q=%5Bx%5D"
+  },
+  {
+    "id": "boundary-10-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-11-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-12-queryEntries",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 0)"
+  },
+  {
+    "id": "boundary-13-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-14-postUrl",
+    "success": true,
+    "value": "https://fixture.test/a?x=%FF"
+  },
+  {
+    "id": "boundary-15-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-16-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-17-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "x",
+        "%"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-18-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-19-postUrl",
+    "success": true,
+    "value": "https://fixture.test/path?x=%25"
+  },
+  {
+    "id": "boundary-20-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-21-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-22-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "x",
+        "%GG"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-23-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-24-postUrl",
+    "success": true,
+    "value": "https://fixture.test/path?x=%25GG"
+  },
+  {
+    "id": "boundary-25-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-26-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-27-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "a",
+        "2"
+      ],
+      [
+        "b",
+        "3"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-28-scheme",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "boundary-29-postUrl",
+    "success": true,
+    "value": "relative?a=1&a=2&b=3"
+  },
+  {
+    "id": "boundary-30-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-31-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-32-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "x",
+        "1"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-33-scheme",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "boundary-34-postUrl",
+    "success": true,
+    "value": "//fixture.test:9007199254740993/a?x=1"
+  },
+  {
+    "id": "boundary-35-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-36-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-37-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "中",
+        "文"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-38-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-39-postUrl",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95/a?%E4%B8%AD=%E6%96%87"
+  },
+  {
+    "id": "boundary-40-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-41-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-42-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-43-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-44-postUrl",
+    "success": true,
+    "value": "https://[v1.x]:77/p"
+  },
+  {
+    "id": "boundary-45-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-46-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-47-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-48-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-49-postUrl",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/a"
+  },
+  {
+    "id": "boundary-50-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-51-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-52-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "x",
+        "1"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-53-scheme",
+    "success": true,
+    "value": "mailto"
+  },
+  {
+    "id": "boundary-54-postUrl",
+    "success": true,
+    "value": "mailto:a@b?x=1"
+  },
+  {
+    "id": "boundary-55-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-56-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-57-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "x",
+        "1"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-58-scheme",
+    "success": true,
+    "value": "http"
+  },
+  {
+    "id": "boundary-59-postUrl",
+    "success": true,
+    "value": "http:relative?x=1"
+  },
+  {
+    "id": "boundary-60-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-61-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-62-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-63-scheme",
+    "success": true,
+    "value": "http"
+  },
+  {
+    "id": "boundary-64-postUrl",
+    "success": true,
+    "value": "http://user:pass@fixture.test/a"
+  },
+  {
+    "id": "boundary-65-canParse",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-66-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-67-queryEntries",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文\n                     ^\n"
+  },
+  {
+    "id": "boundary-68-scheme",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文\n                     ^\n"
+  },
+  {
+    "id": "boundary-69-postUrl",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文\n                     ^\n"
+  },
+  {
+    "id": "boundary-70-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-71-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-72-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-73-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-74-postUrl",
+    "success": true,
+    "value": "https://fixture.test:-1/p"
+  },
+  {
+    "id": "boundary-75-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-76-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-77-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-78-scheme",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "boundary-79-postUrl",
+    "success": true,
+    "value": "invalid-base"
+  },
+  {
+    "id": "boundary-80-canParse",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-81-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-82-queryEntries",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Illegal IPv6 address, an address without a wildcard must contain exactly 8 parts (at character 13)\nhttps://[bad]/a\n            ^\n"
+  },
+  {
+    "id": "boundary-83-scheme",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Illegal IPv6 address, an address without a wildcard must contain exactly 8 parts (at character 13)\nhttps://[bad]/a\n            ^\n"
+  },
+  {
+    "id": "boundary-84-postUrl",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Illegal IPv6 address, an address without a wildcard must contain exactly 8 parts (at character 13)\nhttps://[bad]/a\n            ^\n"
+  },
+  {
+    "id": "boundary-85-canParse",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-86-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-87-queryEntries",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid character (at character 10)\nhttps://a@b@fixture.test/a\n         ^\n"
+  },
+  {
+    "id": "boundary-88-scheme",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid character (at character 10)\nhttps://a@b@fixture.test/a\n         ^\n"
+  },
+  {
+    "id": "boundary-89-postUrl",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid character (at character 10)\nhttps://a@b@fixture.test/a\n         ^\n"
+  },
+  {
+    "id": "boundary-90-canParse",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-91-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-92-queryEntries",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test/a\n^\n"
+  },
+  {
+    "id": "boundary-93-scheme",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test/a\n^\n"
+  },
+  {
+    "id": "boundary-94-postUrl",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test/a\n^\n"
+  },
+  {
+    "id": "boundary-95-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-96-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-97-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-98-scheme",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "boundary-99-postUrl",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "boundary-100-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-101-requestHost",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "boundary-102-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-103-scheme",
+    "success": true,
+    "value": "http"
+  },
+  {
+    "id": "boundary-104-postUrl",
+    "success": true,
+    "value": "http:///a"
+  },
+  {
+    "id": "boundary-105-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-106-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-107-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-108-scheme",
+    "success": true,
+    "value": "http"
+  },
+  {
+    "id": "boundary-109-postUrl",
+    "success": true,
+    "value": "http://host%20name/p"
+  },
+  {
+    "id": "boundary-110-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-111-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-112-queryEntries",
+    "success": true,
+    "value": [
+      [
+        "2",
+        "y"
+      ]
+    ]
+  },
+  {
+    "id": "boundary-113-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-114-postUrl",
+    "success": true,
+    "value": "https://fixture.test/a?2=x&2=y"
+  },
+  {
+    "id": "boundary-115-canParse",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-116-requestHost",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "boundary-117-queryEntries",
+    "success": true,
+    "value": []
+  },
+  {
+    "id": "boundary-118-scheme",
+    "success": true,
+    "value": "https"
+  },
+  {
+    "id": "boundary-119-postUrl",
+    "success": true,
+    "value": "https://fixture.test/#frag?x=1"
+  }
+]

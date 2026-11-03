@@ -1,0 +1,4014 @@
+[
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"__proto__\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"__proto__\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"constructor\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"constructor\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"中\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"中\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"😀\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"😀\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"\\ud800\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"\\ud800\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"\\udfff\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"\\udfff\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\" \",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\" \",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a/b\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a/b\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\" \",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\" \",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":true}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":-1,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":-0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":1,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":1.0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":1e0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9007199254740993,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775808,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":1e999,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":null,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":true,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":\"1\",\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1.0,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1e0,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":2,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":null,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":true,\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":\"1\",\"entries\":[{\"rule\":\"a\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"a\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"A\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"b\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"😀\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":false},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"z\",\"updatedAt\":0,\"deviceId\":\"local\",\"deleted\":false}]}",
+      "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"\\ud800\",\"deleted\":true},{\"rule\":\"new\",\"updatedAt\":9,\"deviceId\":\"local\",\"deleted\":false}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "null"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "[]"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":null}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[null]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[{}]}"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[]"
+    ]
+  },
+  {
+    "kind": "codec",
+    "documents": [
+      "{\"version\":1,\"entries\":[],\"extra\":true}"
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "😀",
+      "x"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "broken",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":10,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"b\",\"updatedAt\":11,\"deviceId\":\"local\",\"deleted\":false},{\"rule\":\"c\",\"updatedAt\":20,\"deviceId\":\"remote\",\"deleted\":false}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 0
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 0
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "b",
+      "a"
+    ],
+    "saved": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":9223372036854775807,\"deviceId\":\"remote\",\"deleted\":true}]}",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": true,
+        "clock": 9000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"a\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "a",
+        "deleted": false,
+        "clock": 9000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "😀",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "😀",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "😀",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "😀",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"😀\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "😀",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "__proto__",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "__proto__",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "__proto__",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "__proto__",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"__proto__\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "__proto__",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": " ",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": " ",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": " ",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": " ",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\" \",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": " ",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "repository",
+    "rules": [
+      "z"
+    ],
+    "saved": "",
+    "operations": [
+      {
+        "op": "initialize"
+      },
+      {
+        "op": "set",
+        "rule": "",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "",
+        "deleted": false,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "set",
+        "rule": "",
+        "deleted": true,
+        "clock": 1000
+      },
+      {
+        "op": "merge",
+        "document": "{\"version\":1,\"entries\":[{\"rule\":\"\",\"updatedAt\":5000,\"deviceId\":\"remote\",\"deleted\":true},{\"rule\":\"restored\",\"updatedAt\":5001,\"deviceId\":\"remote\",\"deleted\":false}]}"
+      },
+      {
+        "op": "set",
+        "rule": "",
+        "deleted": false,
+        "clock": 1000
+      }
+    ]
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {}
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {}
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {}
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {}
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "remove-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "remove-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "remove-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "remove-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "upload": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "upload": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "upload": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "upload": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "remove-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "remove-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "remove-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "remove-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "rename": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "rename": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "rename": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "rename": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "upload": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "remove-tmp": [
+        1
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "remove-tmp": [
+        1
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "remove-tmp": [
+        1
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "remove-tmp": [
+        1
+      ],
+      "exists-tmp": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "remove-dest": [
+        1
+      ],
+      "exists-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "remove-dest": [
+        1
+      ],
+      "exists-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "remove-dest": [
+        1
+      ],
+      "exists-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "remove-dest": [
+        1
+      ],
+      "exists-dest": [
+        1
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": false,
+    "faults": {
+      "rename": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": false,
+    "destination": true,
+    "faults": {
+      "rename": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": false,
+    "faults": {
+      "rename": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  },
+  {
+    "kind": "commit",
+    "temporary": true,
+    "destination": true,
+    "faults": {
+      "rename": [
+        1
+      ],
+      "remove-tmp": [
+        2
+      ]
+    }
+  }
+]

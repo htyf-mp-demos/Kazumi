@@ -1,0 +1,8 @@
+  void updateDanmakuSpeed(double playerSpeed) {
+    final baseDuration = GStorage.getSetting(SettingsKeys.danmakuDuration);
+    final followSpeed = GStorage.getSetting(SettingsKeys.danmakuFollowSpeed);
+
+    final duration = followSpeed ? (baseDuration / playerSpeed) : baseDuration;
+    canvasController
+        .updateOption(canvasController.option.copyWith(duration: duration));
+  }

@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-10-28T13:13:01.517Z",
+  "cases": 64,
+  "counts": {
+    "state": 32,
+    "action": 12,
+    "ripple": 20
+  },
+  "rippleSnapshots": 185,
+  "sources": {
+    "lib/bean/card/rule_card.dart": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "lib/bean/widget/loading_indicator.dart": "0436628779d37715fd1bbb5bd5aa6482bb2084a90334e1b69e3b52185866dec9"
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-material103/filled_button.dart": "05989883e6ed9a663fdc16c17c3d1eb91ad0753d00c3571bd60b4b1f812b8b49",
+    ".htyf/vendor-reference/flutter-material103/button_style_button.dart": "528dc03be305b9ea12bcc1bcfde9d02b83a6c12c06b024a966a5e023ecdbf5dc",
+    ".htyf/vendor-reference/flutter-rule-listtile125/material-ink_well.dart": "f2bacf9e798178221d7a3d14e3fb2ece36142a4c6d154f7fdf3a248daaf24c88",
+    ".htyf/vendor-reference/flutter-rule-listtile125/material-ink_highlight.dart": "ee20b8ba7e7b79e35d46b2d8de941d4d6ec59c08aeffbda77ec21a5162b869aa",
+    ".htyf/vendor-reference/flutter-task130/material-material.dart": "f6c58ae99ccf87bb76cca323eec89288fef6fc4f27ee95e2db837cb1c82874db",
+    ".htyf/vendor-reference/flutter-rule-field123/material-theme_data.dart": "dada21acdd5cde8e973826b572cf64a3400c20643223bf89f2d71842a23d6ba6",
+    ".htyf/vendor-reference/flutter-catalog-action139/material-ink_ripple.dart": "1215f72ebf076f9c13bbb132f40142fd06be5fd5da0da715f95d0783a6497c1b",
+    ".htyf/vendor-reference/flutter-catalog-action139/material-ink_sparkle.dart": "b6028b82cc1efeacb1fba074652796c3b784180f1b9fb17b9a7ddd783726e59d"
+  },
+  "copies": {
+    "test-support/source-catalog139/rule_card.dart.txt": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "test-support/source-catalog139/plugin_catalog_view.dart.txt": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "test-support/source-catalog139/loading_indicator.dart.txt": "0436628779d37715fd1bbb5bd5aa6482bb2084a90334e1b69e3b52185866dec9"
+  },
+  "files": {
+    "probe.dart": "a2fa2ff11d264ed9b731f92350928ef158110fd54b07e21fc9b1f69f24ef24e3",
+    "framework-blocks.json": "f83845b65b81fd8db944fbd138e5055c897dac9afae0d766a98ac59a4ff4150c",
+    "cases.json": "70c3f1295b816969bc14dfda3e1a9b1a0f287ab9c51ca2507ec0d96866e10cef",
+    "results.json": "66fd9f091ebec89513bd03494ec52023db7876e0bd8136d2a491d08bf99b2618",
+    "boundaries.json": "4893d902fe6bcb2be43897a8d7c56eeee791085fbfdb3ecdd7090b9b0ce88c22",
+    "README.md": "60db6e8e12c26a038e31a71ae41c0646f9c5b630961cb7656860cbeefa202f97"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "scope": "Actual unchanged Source _CatalogRuleAction build method, four Flutter FilledTonalButton getter bodies and InkRipple class/targetRadius/clip callback/Cubic/Interval/_InterpolationSimulation execute in Dart. Widget/color/canvas/animation-controller lifecycle and scheduling are explicit adapters. No actual layout, engine Color, full controller/ticker/gesture/focus/ink raster or Android InkSparkle execution."
+}

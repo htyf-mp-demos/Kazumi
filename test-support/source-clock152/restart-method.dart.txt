@@ -1,0 +1,4 @@
+  void _restartPlayerTimer() {
+    playerTimer?.cancel();
+    playerTimer = getPlayerTimer();
+  }

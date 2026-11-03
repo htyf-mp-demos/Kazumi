@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fast",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 47
+  },
+  {
+    "id": "slow-headers",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 13038
+  },
+  {
+    "id": "continuous-body",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "chunk0|chunk1|chunk2|",
+    "elapsedMs": 27038
+  },
+  {
+    "id": "quiet-body-gap",
+    "mode": "fetch-stream",
+    "success": false,
+    "name": "HttpReceiveTimeoutError",
+    "type": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "body": null,
+    "rawKind": "fetchReceiveTimeout",
+    "elapsedMs": 12037
+  },
+  {
+    "id": "first-body-gap",
+    "mode": "fetch-stream",
+    "success": false,
+    "name": "HttpReceiveTimeoutError",
+    "type": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "body": null,
+    "rawKind": "fetchReceiveTimeout",
+    "elapsedMs": 12037
+  },
+  {
+    "id": "cancel-headers",
+    "mode": "fetch-stream",
+    "success": false,
+    "name": "HttpCancellationError",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "rawKind": "fetchCancelled",
+    "elapsedMs": 114
+  },
+  {
+    "id": "cancel-body",
+    "mode": "fetch-stream",
+    "success": false,
+    "name": "HttpCancellationError",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "rawKind": "fetchCancelled",
+    "elapsedMs": 115
+  },
+  {
+    "id": "bad-response",
+    "mode": "fetch-stream",
+    "success": false,
+    "name": "HttpResponseError",
+    "type": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "body": "captcha-body",
+    "rawKind": "fetchBadResponse",
+    "elapsedMs": 37
+  },
+  {
+    "id": "post-form",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "POST:q=%E4%B8%AD%E6%96%87+two&empty=",
+    "elapsedMs": 55
+  },
+  {
+    "id": "utf8-not-latin1",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "é",
+    "elapsedMs": 37
+  },
+  {
+    "id": "malformed-latin1",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "�",
+    "elapsedMs": 38
+  },
+  {
+    "id": "malformed-utf8",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "�(��",
+    "elapsedMs": 38
+  },
+  {
+    "id": "leading-bom",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "a﻿",
+    "elapsedMs": 39
+  },
+  {
+    "id": "split-chinese",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "中",
+    "elapsedMs": 241
+  },
+  {
+    "id": "split-emoji",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "😀",
+    "elapsedMs": 340
+  },
+  {
+    "id": "empty-204",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 204,
+    "body": "",
+    "elapsedMs": 39
+  },
+  {
+    "id": "gzip-body",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "压缩中文😀",
+    "elapsedMs": 43
+  },
+  {
+    "id": "bad-byte-body",
+    "mode": "fetch-stream",
+    "success": false,
+    "name": "HttpResponseError",
+    "type": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "body": "�",
+    "rawKind": "fetchBadResponse",
+    "elapsedMs": 43
+  },
+  {
+    "id": "cookie-pair",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "",
+    "elapsedMs": 46
+  },
+  {
+    "id": "explicit-cookie",
+    "mode": "fetch-stream",
+    "success": true,
+    "status": 200,
+    "body": "a=1",
+    "elapsedMs": 44
+  }
+]

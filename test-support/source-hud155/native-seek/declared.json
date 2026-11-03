@@ -1,0 +1,6 @@
+{
+  "declaredBeforeExecution": true,
+  "purpose": "Execute unchanged installed react-native-video iOS Float and CoreMedia conversion expressions before calibrating the JS no-op adapter. Reviewer first observed round/trunc mismatch in read-only Swift output; that initial output was not saved.",
+  "requestedSeconds": [0, 0.001, 0.002, 0.009, 1.001, 12.344, 12.345, 12.346, 30.001, 12.3458, 12.3459, 16384.001],
+  "nativeAccepted": false
+}

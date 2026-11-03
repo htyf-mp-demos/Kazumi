@@ -4,6 +4,8 @@
  * data 与 identifier 数组一一对应：同一索引表示同一集的 URL 与显示名。
  */
 export type Road = {
+  /** JavaScript sources pass this opaque line identifier back to play(). */
+  playFlag?: string;
   /** 线路显示名，如「播放线路1」 */
   name: string;
   /** 各集播放页 URL（相对或绝对），由 chapterResult XPath 提取 href */

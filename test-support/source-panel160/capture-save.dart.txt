@@ -1,0 +1,22 @@
+  Future<void> _saveScreenshotToGallery() async {
+    _playScreenshotFeedback();
+    try {
+      final screenshot = await playerController.screenshotPng();
+      if (!mounted) return;
+      if (screenshot == null || screenshot.isEmpty) {
+        KazumiDialog.showToast(message: '截图失败：未获取到图像');
+        return;
+      }
+      final result = await SaverGallery.saveImage(
+        screenshot,
+        fileName: DateTime.timestamp().millisecondsSinceEpoch.toString(),
+        extension: 'png',
+        skipIfExists: false,
+      );
+      if (mounted && !result.isSuccess) {
+        KazumiDialog.showToast(message: '截图保存失败：${result.errorMessage}');
+      }
+    } catch (e) {
+      if (mounted) KazumiDialog.showToast(message: '截图失败：$e');
+    }
+  }

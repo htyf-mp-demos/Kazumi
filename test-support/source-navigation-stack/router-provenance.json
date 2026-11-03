@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-10-28T06:57:05.416Z",
+  "package": "@react-navigation/routers",
+  "version": "7.6.0",
+  "cases": 4,
+  "sourceFiles": {
+    "node_modules/@react-navigation/routers/src/StackRouter.tsx": "a74405867e0401b877574bb270cfee5838745dfba317f2da3b895a37fb062c54",
+    "node_modules/@react-navigation/routers/src/BaseRouter.tsx": "8bfc1d4fb28290aaa07eb823e9560199cde9692c2c6e0c9898aabe3d7b8207da",
+    "node_modules/@react-navigation/routers/src/CommonActions.tsx": "afce5d557b756c8dd6ea53c37171ec18c93f5787c40683bb67f882c4c3c78a6c",
+    "node_modules/@react-navigation/routers/package.json": "0d0cc39ec75ae33506d7495a3a40ad27ffd838799a2a4d47b8dbbdbdb75f66a5"
+  },
+  "copies": {
+    "router-cases.json": "37cfd87ce545573804018aa5ac79e2ad4643f5b2d2dd6bb2a252fa411de3c3e7",
+    "router-actions.cjs": "0cd234f1ed3a18a3f6d78badbb823e8b4fa3a897f82e34c1f00adc4f76d9d158"
+  },
+  "scope": "Actual installed StackRouter/action constructors executed in Node with deterministic route-key adapters. Not Flutter Navigator or native navigation/frame execution."
+}

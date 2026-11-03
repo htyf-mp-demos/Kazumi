@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "outer-initial",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9647058823529412,
+            0.9490196078431372,
+            0.9803921568627451,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 100
+      }
+    ]
+  },
+  {
+    "id": "outer-full",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 1
+      },
+      {
+        "kind": "sample",
+        "elapsed": 16
+      },
+      {
+        "kind": "sample",
+        "elapsed": 36.66652
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 219
+      },
+      {
+        "kind": "sample",
+        "elapsed": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "outer-reverse",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9647058823529412,
+            0.9490196078431372,
+            0.9803921568627451,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "outer-theme-mid",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 73
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.1607843137254902,
+            0.1450980392156863,
+            0.17647058823529413,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.3176470588235294,
+            0.27450980392156865,
+            0.3568627450980392,
+            1
+          ],
+          "border": [
+            0.788235294117647,
+            0.7372549019607844,
+            0.8509803921568627,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 40
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "outer-same-target",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "outer-duration-only",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "outer-zero",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9647058823529412,
+            0.9490196078431372,
+            0.9803921568627451,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 50
+      }
+    ]
+  },
+  {
+    "id": "outer-rapid",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 11
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.1607843137254902,
+            0.1450980392156863,
+            0.17647058823529413,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 7
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.3176470588235294,
+            0.27450980392156865,
+            0.3568627450980392,
+            1
+          ],
+          "border": [
+            0.788235294117647,
+            0.7372549019607844,
+            0.8509803921568627,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 5
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9647058823529412,
+            0.9490196078431372,
+            0.9803921568627451,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 1
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "outer-zero-then-full",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 0
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9647058823529412,
+            0.9490196078431372,
+            0.9803921568627451,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "outer-same-then-new",
+    "emphasized": true,
+    "initial": {
+      "color": [
+        0.9647058823529412,
+        0.9490196078431372,
+        0.9803921568627451,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 28
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9647058823529412,
+            0.9490196078431372,
+            0.9803921568627451,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 28
+        },
+        "duration": 0
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0.3843137254901961,
+            0.3568627450980392,
+            0.44313725490196076,
+            1
+          ],
+          "radius": 20
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-initial",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 100
+      }
+    ]
+  },
+  {
+    "id": "badge-full",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 1
+      },
+      {
+        "kind": "sample",
+        "elapsed": 16
+      },
+      {
+        "kind": "sample",
+        "elapsed": 36.66652
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 219
+      },
+      {
+        "kind": "sample",
+        "elapsed": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-reverse",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-theme-mid",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 73
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 24
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 40
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-same-target",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-duration-only",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 55
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-zero",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 0
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 0
+      },
+      {
+        "kind": "sample",
+        "elapsed": 50
+      }
+    ]
+  },
+  {
+    "id": "badge-rapid",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 11
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 24
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 7
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 5
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 1
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-zero-then-full",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 0
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  },
+  {
+    "id": "badge-same-then-new",
+    "emphasized": false,
+    "initial": {
+      "color": [
+        0.9176470588235294,
+        0.8666666666666667,
+        1.0,
+        1
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": 16
+    },
+    "steps": [
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9176470588235294,
+            0.8666666666666667,
+            1.0,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 0
+      },
+      {
+        "kind": "update",
+        "target": {
+          "color": [
+            0.9098039215686274,
+            0.8705882352941177,
+            0.9725490196078431,
+            1
+          ],
+          "border": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radius": 16
+        },
+        "duration": 220
+      },
+      {
+        "kind": "sample",
+        "elapsed": 110
+      },
+      {
+        "kind": "sample",
+        "elapsed": 221
+      }
+    ]
+  }
+]

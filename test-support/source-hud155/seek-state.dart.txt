@@ -1,0 +1,63 @@
+class _PlayerSeekHudState extends State<PlayerSeekHud> {
+  late Duration _displayCurrentPosition;
+  late Duration _displayPlayerPosition;
+  late Duration _displayDuration;
+  late int _displayDirection;
+  late bool _displayCancelPending;
+  bool _snapProgressOnNextBuild = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _displayCurrentPosition = widget.currentPosition;
+    _displayPlayerPosition = widget.playerPosition;
+    _displayDuration = widget.duration;
+    _displayDirection = widget.direction;
+    _displayCancelPending = widget.cancelPending;
+  }
+
+  @override
+  void didUpdateWidget(covariant PlayerSeekHud oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.visible) {
+      _displayCurrentPosition = widget.currentPosition;
+      _displayPlayerPosition = widget.playerPosition;
+      _displayDuration = widget.duration;
+      _displayDirection = widget.direction;
+      _displayCancelPending = widget.cancelPending;
+      if (!oldWidget.visible) {
+        _snapProgressOnNextBuild = true;
+      }
+    }
+  }
+
+  int get _effectiveDirection {
+    final positionDirection =
+        _displayCurrentPosition.compareTo(_displayPlayerPosition);
+    if (positionDirection != 0) {
+      return positionDirection;
+    }
+    return _displayDirection;
+  }
+
+  bool get _isForward => _effectiveDirection >= 0;
+
+  String get _offsetText {
+    final offsetMs = (_displayCurrentPosition.inMilliseconds -
+            _displayPlayerPosition.inMilliseconds)
+        .abs();
+    final sign = _isForward ? '+' : '-';
+    return '$sign${durationToString(Duration(milliseconds: offsetMs))}';
+  }
+
+  double get _progress {
+    final durationMs = _displayDuration.inMilliseconds;
+    if (durationMs <= 0) {
+      return 0;
+    }
+    return (_displayCurrentPosition.inMilliseconds / durationMs)
+        .clamp(0.0, 1.0)
+        .toDouble();
+  }
+
+}

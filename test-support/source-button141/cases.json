@@ -1,0 +1,829 @@
+[
+  {
+    "id": "motion-full",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 200
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      }
+    ]
+  },
+  {
+    "id": "motion-hover",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d192bff",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 0
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 200
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      }
+    ]
+  },
+  {
+    "id": "motion-reverse",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#1d192bff",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 200
+      },
+      {
+        "kind": "sample",
+        "time": 251
+      }
+    ]
+  },
+  {
+    "id": "motion-theme-mid",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#e8def8ff",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "1",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 251
+      }
+    ]
+  },
+  {
+    "id": "motion-theme-token-mid",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "1",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      },
+      {
+        "kind": "sample",
+        "time": 251
+      }
+    ]
+  },
+  {
+    "id": "motion-font-token-mid",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "1",
+        "iconToken": "1",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      },
+      {
+        "kind": "sample",
+        "time": 251
+      }
+    ]
+  },
+  {
+    "id": "motion-same-target",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      }
+    ]
+  },
+  {
+    "id": "motion-reduced-only",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": true
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      }
+    ]
+  },
+  {
+    "id": "motion-reduced-reverse",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": true
+      },
+      {
+        "kind": "sample",
+        "time": 5
+      },
+      {
+        "kind": "update",
+        "color": "#1d192bff",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": true
+      },
+      {
+        "kind": "sample",
+        "time": 5
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "sample",
+        "time": 15
+      },
+      {
+        "kind": "sample",
+        "time": 16
+      }
+    ]
+  },
+  {
+    "id": "motion-rapid",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 7
+      },
+      {
+        "kind": "update",
+        "color": "#e8def8ff",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "1",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 11
+      },
+      {
+        "kind": "update",
+        "color": "#1d192bff",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "2",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 15
+      },
+      {
+        "kind": "update",
+        "color": "#1d1b2061",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "3",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 216
+      }
+    ]
+  },
+  {
+    "id": "motion-equal-value-token",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#1d192bff",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "1",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#1d192bff",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "2",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 251
+      }
+    ]
+  },
+  {
+    "id": "motion-alpha",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d192bff",
+      "elevation": 0,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "update",
+        "color": "#ffffffff",
+        "elevation": 1,
+        "textToken": "0",
+        "iconToken": "0",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "update",
+        "color": "#00000000",
+        "elevation": 0,
+        "textToken": "0",
+        "iconToken": "1",
+        "reduced": false
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 251
+      }
+    ]
+  },
+  {
+    "id": "initial-#1d1b2061",
+    "kind": "motion",
+    "initial": {
+      "color": "#1d1b2061",
+      "elevation": 1,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      }
+    ]
+  },
+  {
+    "id": "initial-#e8def8ff",
+    "kind": "motion",
+    "initial": {
+      "color": "#e8def8ff",
+      "elevation": 1,
+      "textToken": "0",
+      "iconToken": "0"
+    },
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 300
+      }
+    ]
+  },
+  {
+    "id": "background-plain",
+    "kind": "background",
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      }
+    ]
+  },
+  {
+    "id": "background-hover-disable",
+    "kind": "background",
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 200
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      }
+    ]
+  },
+  {
+    "id": "background-intervening-build",
+    "kind": "background",
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      }
+    ]
+  },
+  {
+    "id": "background-reenable",
+    "kind": "background",
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      },
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      }
+    ]
+  },
+  {
+    "id": "background-repeated-hold",
+    "kind": "background",
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 50
+      },
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 100
+      },
+      {
+        "kind": "sample",
+        "time": 251
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      }
+    ]
+  },
+  {
+    "id": "background-reduced",
+    "kind": "background",
+    "reduced": true,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "sample",
+        "time": 5
+      },
+      {
+        "kind": "sample",
+        "time": 10
+      },
+      {
+        "kind": "sample",
+        "time": 11
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#1d1b201f"
+      }
+    ]
+  },
+  {
+    "id": "background-transparent-old",
+    "kind": "background",
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#1d1b201f"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      }
+    ]
+  },
+  {
+    "id": "background-same-background",
+    "kind": "background",
+    "reduced": false,
+    "steps": [
+      {
+        "kind": "build",
+        "elevation": 1,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "build",
+        "elevation": 0,
+        "color": "#e8def8ff"
+      },
+      {
+        "kind": "sample",
+        "time": 201
+      }
+    ]
+  }
+]

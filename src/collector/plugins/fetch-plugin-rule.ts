@@ -1,3 +1,9 @@
+export { fetchSourceCatalogRule } from './source-catalog-rule';
+import {
+  decodeSourceRuleJson,
+  isSourceRuleMap,
+  SourceRuleFormatError,
+} from '../parse/source-rule-values';
 /**
  * 远程规则加载：从 URL 或 KazumiRules 聚合列表 fetch 插件 JSON。
  *
@@ -5,7 +11,17 @@
  * 支持 GitHub blob → raw 自动转换，以及 gh-proxy.org 前缀剥离。
  */
 import { parsePluginRule, type PluginRule } from '../models/plugin-rule';
-import { getFastestURL } from '../utils';
+import { getFastestURL, githubMirrorCandidates } from '../utils';
+import { rulesRepoUrl } from '@/services/network-acceleration';
+import { requestSourceRulesRepoText } from '../http/source-rules-repo-client';
+import { abortableRequest } from '../http/abortable-request';
+import { HttpCancellationError } from '../http/source-site-errors';
+import {
+  parseSourceRuleCatalog,
+  parseSourceRuleCatalogValue,
+} from './source-rule-catalog';
+import { log } from '@/services/logger';
+import { sourceTrim } from '@/utils/source-string';
 
 const GITHUB_BLOB_PATTERN =
   /^(https?:\/\/(?:[^/]+\/)*?)github\.com(\/[^/]+\/[^/]+)\/blob(\/.+)$/i;
@@ -35,46 +51,82 @@ export function normalizeRuleUrl(url: string): string {
   return trimmed;
 }
 
+const OFFICIAL_RULES_ROOT =
+  'https://raw.githubusercontent.com/Predidit/KazumiRules/main/';
+
 /** normalize 后竞速选取可访问的 GitHub 镜像 URL */
-async function resolveRuleFetchUrl(url: string): Promise<string> {
+async function resolveRuleFetchUrl(
+  url: string,
+  signal?: AbortSignal,
+): Promise<string> {
   const normalized = normalizeRuleUrl(url);
   if (!normalized) {
     return normalized;
   }
-  return getFastestURL(normalized);
+  return normalized.startsWith(OFFICIAL_RULES_ROOT)
+    ? rulesRepoUrl(normalized)
+    : getFastestURL(normalized, signal);
+}
+
+/** A HEAD success does not guarantee a usable GET. Retry only external GitHub
+ * imports; the official catalog must keep its explicitly selected network mode. */
+async function fetchRuleData<T>(
+  input: string,
+  signal: AbortSignal | undefined,
+  parse: (text: string) => T,
+): Promise<T> {
+  const normalized = normalizeRuleUrl(input);
+  const candidates = normalized.startsWith(OFFICIAL_RULES_ROOT)
+    ? []
+    : githubMirrorCandidates(normalized);
+  const selected = await resolveRuleFetchUrl(normalized, signal);
+  if (!selected) throw new Error('规则 URL 不能为空');
+  try {
+    return parse(await requestSourceRulesRepoText(selected, signal));
+  } catch (firstError) {
+    if (signal?.aborted || firstError instanceof HttpCancellationError)
+      throw firstError;
+    const remaining = candidates.filter(url => url && url !== selected);
+    if (!remaining.length) throw firstError;
+    const controller = new AbortController();
+    const cancel = () => controller.abort(signal?.reason);
+    signal?.addEventListener('abort', cancel, { once: true });
+    if (signal?.aborted) cancel();
+    try {
+      return await abortableRequest(
+        () =>
+          Promise.any(
+            remaining.map(async url =>
+              parse(await requestSourceRulesRepoText(url, controller.signal)),
+            ),
+          ),
+        controller.signal,
+      );
+    } catch {
+      if (signal?.aborted)
+        throw new HttpCancellationError(normalized, signal.reason);
+      throw firstError;
+    } finally {
+      signal?.removeEventListener('abort', cancel);
+      controller.abort();
+    }
+  }
 }
 
 /** 从 URL 拉取并解析单条插件规则 JSON */
-export async function fetchPluginRuleFromUrl(url: string): Promise<PluginRule> {
-  const fetchUrl = await resolveRuleFetchUrl(url);
-  if (!fetchUrl) {
-    throw new Error('规则 URL 不能为空');
-  }
-
-  const response = await fetch(fetchUrl, {
-    headers: { Accept: 'application/json' },
+export async function fetchPluginRuleFromUrl(
+  url: string,
+  signal?: AbortSignal,
+): Promise<PluginRule> {
+  return fetchRuleData(url, signal, text => {
+    const json = decodeSourceRuleJson(text);
+    if (!isSourceRuleMap(json))
+      throw new SourceRuleFormatError('Rule must be a JSON object');
+    const rule = parsePluginRule(json as Record<string, unknown>);
+    if (!sourceTrim(rule.name))
+      throw new SourceRuleFormatError('规则名称不能为空');
+    return rule;
   });
-  if (!response.ok) {
-    throw new Error(`加载规则失败: HTTP ${response.status}`);
-  }
-
-  const text = await response.text();
-  let json: unknown;
-  try {
-    json = JSON.parse(text);
-  } catch {
-    throw new Error('规则 JSON 解析失败');
-  }
-
-  if (!json || typeof json !== 'object') {
-    throw new Error('规则格式无效');
-  }
-
-  const rule = parsePluginRule(json as Record<string, unknown>);
-  if (!rule.name.trim()) {
-    throw new Error('规则缺少 name 字段');
-  }
-  return rule;
 }
 
 /** KazumiRules index.json 中的单条插件元信息，对应 Kazumi `PluginHTTPItem` */
@@ -99,7 +151,7 @@ export const KAZUMI_RULES_INDEX_URL =
 
 /** 根据聚合列表中的 name 拼出 KazumiRules 规则 JSON 的 GitHub blob 地址 */
 export function buildKazumiRuleUrl(pluginName: string): string {
-  const name = pluginName.trim();
+  const name = pluginName;
   if (!name) {
     return '';
   }
@@ -109,42 +161,24 @@ export function buildKazumiRuleUrl(pluginName: string): string {
 /** 拉取 KazumiRules 插件聚合列表 */
 export async function fetchKazumiPluginList(
   indexUrl: string = KAZUMI_RULES_INDEX_URL,
+  signal?: AbortSignal,
 ): Promise<KazumiPluginListItem[]> {
-  const fetchUrl = await resolveRuleFetchUrl(indexUrl);
-  if (!fetchUrl) {
-    throw new Error('聚合列表 URL 不能为空');
-  }
+  if (!normalizeRuleUrl(indexUrl)) throw new Error('聚合列表 URL 不能为空');
+  const { items, skippedItems } = await fetchRuleData(
+    indexUrl,
+    signal,
+    parseSourceRuleCatalog,
+  );
+  if (skippedItems > 0)
+    log(
+      `Plugin: skipped ${skippedItems} invalid rule catalog item(s)`,
+      'warning',
+    );
+  return items;
+}
 
-  const response = await fetch(fetchUrl, {
-    headers: { Accept: 'application/json' },
-  });
-  if (!response.ok) {
-    throw new Error(`加载聚合列表失败: HTTP ${response.status}`);
-  }
-
-  let json: unknown;
-  try {
-    json = await response.json();
-  } catch {
-    throw new Error('聚合列表 JSON 解析失败');
-  }
-
-  if (!Array.isArray(json)) {
-    throw new Error('聚合列表格式无效');
-  }
-
-  return json
-    .filter(
-      (item): item is KazumiPluginListItem =>
-        !!item &&
-        typeof item === 'object' &&
-        typeof (item as KazumiPluginListItem).name === 'string' &&
-        (item as KazumiPluginListItem).name.trim().length > 0,
-    )
-    .map((item) => ({
-      ...item,
-      name: item.name.trim(),
-    }));
+export function parseKazumiPluginList(json: unknown): KazumiPluginListItem[] {
+  return parseSourceRuleCatalogValue(json).items;
 }
 
 /** 默认测试规则（xfdmneo）的 URL */

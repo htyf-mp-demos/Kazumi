@@ -1,0 +1,57 @@
+{
+  "recordedAt": "2026-10-29T15:13:29.722483+00:00",
+  "cases": 96,
+  "pointChecks": 1152,
+  "files": {
+    "source-results.json": "032b6f6e7d55292ed6e9355dd134fdc120ebf7c5e25e802cc2af07e5ce0ffc59",
+    "probe.dart": "e82a93782a1af852a48ffd9742aff755f55aa5f00c92a104076406b55fc936c5",
+    "README.md": "e6e0f3180ebcc65aa627a703019b7c4400ba0012be1133dd95642c550ac9ad7a",
+    "cases.json": "798bc670d1b9eb2a1ac24162773f07bda014e33f1e279117fefb1b135a87510f",
+    "framework-blocks.json": "0c08a4fdb25174b679ac277ff1d71a2d228c421fee72c6a6e1d6292baf6e8ee7",
+    "declared.json": "1a9e87b858f1da95bca69f30457061c24af085220e96347230baddd8875f5ba3",
+    "original/lib/app_widget.dart": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "original/lib/pages/search/search_filter_sheet.dart": "0a69d5783ce04f1f77526f45d7bb0475473339925349a4cd877fc80df15e1c55",
+    "original/lib/pages/search/search_page.dart": "3840ca09769485519cca48c19a97d0296392157d8c3757bf28dca85533566e2b",
+    "target-results.json": "aa92a1406ca1f0a18eae31ff06746fadc96996e6db39e6739a745c2129470b56"
+  },
+  "declarationSha256": "1a9e87b858f1da95bca69f30457061c24af085220e96347230baddd8875f5ba3",
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-panel160/material-icon_button.dart": {
+      "sha256": "5ef9d1abe87429931b9eeb533db8823b4bc02cb3c28f616b5dfc9d15a80267f8",
+      "embeddedOffset": 30796288,
+      "bytes": 55969
+    },
+    ".htyf/vendor-reference/flutter-material103/button_style_button.dart": {
+      "sha256": "528dc03be305b9ea12bcc1bcfde9d02b83a6c12c06b024a966a5e023ecdbf5dc",
+      "embeddedOffset": 29271384,
+      "bytes": 28085
+    },
+    ".htyf/vendor-reference/flutter-theme144/material-theme_data.dart": {
+      "sha256": "dada21acdd5cde8e973826b572cf64a3400c20643223bf89f2d71842a23d6ba6",
+      "embeddedOffset": 35548771,
+      "bytes": 137579
+    }
+  },
+  "kernel": ".htyf/source-reference/build/ios/iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/kernel_blob.bin",
+  "kernelSha256": "7461c2702d114f5b46a3fc3b237981957fef3ddc33f473320dcd0e4d73d08470",
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "originalFrameworkClassesExecuted": [
+    "_IconButtonDefaultsM3",
+    "_RenderInputPadding"
+  ],
+  "fullFlutterWidgetExecuted": false,
+  "nativeLayoutExecuted": false,
+  "nativeInputAccepted": false,
+  "nativeRasterAccepted": false,
+  "fullMigrationComplete": false,
+  "scope": "Unchanged original _IconButtonDefaultsM3 getters and entire _RenderInputPadding executed in Dart. Explicit color/ThemeData/property/render/hit ports:mobilepadded,standarddensity,40ptchild;not complete Flutterwidget/nativegeometry. OriginalhitTest method decides realinnerpoint versus centeredpaddingredirect. Sourceannotation/constructor/getters unchanged. Nativegesture/keyboard/tooltip/haptic/raster gates remain open.",
+  "preFixActualComponentLog": ".htyf/icon175-red.log",
+  "preFixActualComponentLogSha256": "51cdcf24348f5f8c735ea5e942fbd96f769cdfce0dc37ee44d98b2cf5d045319",
+  "sourceChangesAfterSnapshot": "No originalSource edits;new targetIconButton and tests only.",
+  "targetComparison": {
+    ".htyf/compare-icon175.cjs": "e42fdad1c8bf2d61694d375a7afa33470a262815997a9d6725c2fe03164c411f",
+    ".htyf-migration/evidence/icon175-comparison.json": "d97ae4fd10317856bc38c60e9b84b4a4522518c51d5b838031e5609f991a6b17",
+    "src/utils/source-icon-button.ts": "b67882456b858fa3e9ea12e75f591bc70724ad6e7ea677e0c3737e3af846be8e"
+  }
+}

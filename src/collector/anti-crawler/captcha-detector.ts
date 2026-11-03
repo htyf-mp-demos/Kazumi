@@ -1,3 +1,4 @@
+import { sourceTrim } from '@/utils/source-string';
 /**
  * 验证码页检测，对应 Kazumi `Plugin.detectsCaptchaChallenge`。
  *
@@ -11,21 +12,39 @@ import {
   CaptchaDetectType,
   type AntiCrawlerConfig,
 } from '../models/anti-crawler-config';
-import { parseHtmlDocument, queryXPathNodes } from '../parse/xpath-html-parser';
+import {
+  parseHtmlDocument,
+  queryXPathNodes,
+  runXPathSelector,
+} from '../parse/xpath-html-parser';
 
-function hasXPathMatch(context: Node, expression: string): boolean {
-  return queryXPathNodes(context, expression).length > 0;
+function hasXPathMatch(
+  context: Node,
+  expression: string,
+  label: string,
+): boolean {
+  return (
+    runXPathSelector(label, expression, () =>
+      queryXPathNodes(context, expression),
+    ).length > 0
+  );
 }
 
-function resolveDocument(htmlString: string, document?: Document): Document {
+function resolveDocument(htmlString: string, document?: Node): Node {
   return document ?? parseHtmlDocument(htmlString);
 }
 
-function matchTextDetectValue(htmlString: string, detectValue: string): boolean {
+function matchTextDetectValue(
+  htmlString: string,
+  detectValue: string,
+): boolean {
   return htmlString.includes(detectValue);
 }
 
-function matchRegexDetectValue(htmlString: string, detectValue: string): boolean {
+function matchRegexDetectValue(
+  htmlString: string,
+  detectValue: string,
+): boolean {
   try {
     return new RegExp(detectValue, 'is').test(htmlString);
   } catch {
@@ -35,7 +54,7 @@ function matchRegexDetectValue(htmlString: string, detectValue: string): boolean
 
 function collectFallbackXpaths(config: AntiCrawlerConfig): string[] {
   return [config.captchaImage, config.captchaButton].filter(
-    (xpath) => xpath.trim().length > 0,
+    xpath => sourceTrim(xpath).length > 0,
   );
 }
 
@@ -43,7 +62,7 @@ function matchConfiguredDetectValue(
   htmlString: string,
   config: AntiCrawlerConfig,
   detectValue: string,
-  document?: Document,
+  document?: Node,
 ): boolean {
   switch (config.captchaDetectType) {
     case CaptchaDetectType.text:
@@ -52,14 +71,18 @@ function matchConfiguredDetectValue(
       return matchRegexDetectValue(htmlString, detectValue);
     case CaptchaDetectType.xpath:
     default:
-      return hasXPathMatch(resolveDocument(htmlString, document), detectValue);
+      return hasXPathMatch(
+        resolveDocument(htmlString, document),
+        detectValue,
+        '验证页检测',
+      );
   }
 }
 
 function matchFallbackXpaths(
   htmlString: string,
   config: AntiCrawlerConfig,
-  document?: Document,
+  document?: Node,
 ): boolean {
   const fallbackXpaths = collectFallbackXpaths(config);
   if (fallbackXpaths.length === 0) {
@@ -67,7 +90,13 @@ function matchFallbackXpaths(
   }
 
   const doc = resolveDocument(htmlString, document);
-  return fallbackXpaths.some((xpath) => hasXPathMatch(doc, xpath));
+  return fallbackXpaths.some(xpath =>
+    hasXPathMatch(
+      doc,
+      xpath,
+      xpath === config.captchaImage ? '验证码图片' : '验证按钮',
+    ),
+  );
 }
 
 /**
@@ -81,15 +110,20 @@ function matchFallbackXpaths(
 export function detectsCaptchaChallenge(
   htmlString: string,
   config: AntiCrawlerConfig,
-  document?: Document,
+  document?: Node,
 ): boolean {
   if (!config.enabled) {
     return false;
   }
 
-  const detectValue = config.captchaDetectValue.trim();
+  const detectValue = sourceTrim(config.captchaDetectValue);
   if (detectValue) {
-    return matchConfiguredDetectValue(htmlString, config, detectValue, document);
+    return matchConfiguredDetectValue(
+      htmlString,
+      config,
+      detectValue,
+      document,
+    );
   }
 
   return matchFallbackXpaths(htmlString, config, document);

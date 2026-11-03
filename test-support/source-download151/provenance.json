@@ -1,0 +1,53 @@
+{
+  "declaredAt": "2026-10-28T21:45:03.051540+00:00",
+  "declaredBeforeExecution": true,
+  "cases": 15,
+  "source": "lib/pages/download/download_controller.dart",
+  "sourceSha256": "c6eef512cbcfea4c1e8219162df4d0f16abc4c3573fb19e816c1681f206e7017",
+  "statusSourceSha256": "37f95e99d25d560cae2249fa98c313b0f8e9a9e5b4aa623e67168ad389a0281e",
+  "statusClassSha256": "76759c87608535ac9f5438b64e30a90d2ce230ddb1dd5326eb9aa2f613171f80",
+  "asyncMethodSha256": "762e95533fa3d9406b57b9ef4a7f4a4e9fd734e8848d4ec8dc4bcb11254e2f1a",
+  "writerMethodSha256": "089b7b1f22062c29c9e990d0e543247196aad9d04fb9aa22398df0db9248bc87",
+  "adapters": [
+    "virtualTimer Zone replaces actualtimer scheduling,records3000msdeadlines",
+    "live repository snapshots replace persistence/models",
+    "rawtransport/Color type shell from150;actualSourceAPI/DTO/rawentry execute",
+    "actual temporary FileIO writer;no native/downloadworker/HTTP/auth acceptance"
+  ],
+  "reference150": "test-support/source-danmaku150/provenance.json",
+  "checkedAt": "2026-10-28T21:45:39.341517+00:00",
+  "results": 15,
+  "nativeAccepted": false,
+  "fullMigrationComplete": false,
+  "driverSha256": "1b8192867edb1f81831cc7e035d1e98c0395ba084e2c4334db1deeb6fc1f5912",
+  "packageConfigSha256": "869f4a1363bbe1095c09623cb23c681961088fb04603232a0b886538e5620a22",
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "reference150Sha256": "3de24074e8947f9029df3eb30fbead8cd4359c63689909d1c00d1ac58eb32526",
+  "files": {
+    "README.md": "e7c76ae74bc3d5eb1bd83eabf5c2f95d725cabe309293a65aaafb65e5785bc37",
+    "async-method.dart.txt": "762e95533fa3d9406b57b9ef4a7f4a4e9fd734e8848d4ec8dc4bcb11254e2f1a",
+    "cases.json": "5397ec6a0425396dcc963d8ac58199c41b4ba913ee67a040e0864eb0ff649c4f",
+    "probe.dart": "1b8192867edb1f81831cc7e035d1e98c0395ba084e2c4334db1deeb6fc1f5912",
+    "provenance-before.json": "1205c44e77ec9742d13bd8571325478ac2f18f2f1291abc89688481bede79d95",
+    "results.json": "b7b8f97c48737d79b6e53945b8b5e4cac3036923799ccbc3f4e6fe3c693ebb63",
+    "status-class.dart.txt": "76759c87608535ac9f5438b64e30a90d2ce230ddb1dd5326eb9aa2f613171f80",
+    "writer-method.dart.txt": "089b7b1f22062c29c9e990d0e543247196aad9d04fb9aa22398df0db9248bc87"
+  },
+  "referenceTreeFiles": {
+    ".htyf/download151-reference/lib/modules/danmaku/danmaku_ch_convert.dart": "6e98025058f4f5f0baba0837f2ebefb74d92a940d94a70c201bc1a328ee74060",
+    ".htyf/download151-reference/lib/modules/danmaku/danmaku_episode_response.dart": "01c9242f5d89478fd624a7fd16f59b6534202563b8f26eea10733082afbdcf04",
+    ".htyf/download151-reference/lib/modules/danmaku/danmaku_module.dart": "5026225ecb9abc024dc632baa34df316e32ecea684597e153a8f112bb82010d1",
+    ".htyf/download151-reference/lib/modules/danmaku/danmaku_search_response.dart": "f092ff38187b9d072be2c08a8c3df48680e20b976ddb62391833fe5dbfe2ecc6",
+    ".htyf/download151-reference/lib/pages/download/download_controller.dart": "fd879c93de03e79799447332758053fdccd6ddcb1aac4f54940702c40babb1ca",
+    ".htyf/download151-reference/lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    ".htyf/download151-reference/lib/pages/player/controller/player_danmaku_controller.g.dart": "926a221d65be3358f260c48e83b3e0cca7bed5bb0ed968b24f8a47d49d450ebc",
+    ".htyf/download151-reference/lib/request/apis/danmaku_api.dart": "03a2b880a57ed6b05b9bcd7044f5ef1930c9d312d618c0d7741f102167bdf2a7",
+    ".htyf/download151-reference/lib/request/clients/danmaku_client.dart": "ccec60e1d4fe4bb7d297f251ccdcbae4c81495439232b93ca36a0490918c2774",
+    ".htyf/download151-reference/lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c",
+    ".htyf/download151-reference/lib/services/logging/logger.dart": "62d57aef888a6f71a9597b844fa83d5ae616a409006d43b79edb353064d6af89",
+    ".htyf/download151-reference/lib/services/storage/storage.dart": "ea5ed360348f165bc994a0504d6980b6a00f588031f34e88648e531c054dfdeb",
+    ".htyf/download151-reference/lib/utils/danmaku.dart": "920fad8459555122a36646638a583136816a4b286a1fbf342c22a631562d65ec"
+  },
+  "referenceTreeNote": "Hashes includecopiedreferencefiles,not aloaded-importtrace. Executed entrymethods areexactextractedasync/writer/Status plusoriginalAPI/DTO/rawentry;unusedcopiedcontroller files arenot claimedexecuted."
+}

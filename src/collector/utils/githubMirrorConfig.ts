@@ -6,8 +6,8 @@
  * - 业务通过 set / reset / configure / hydrate 统一读写
  */
 
-import { createMMKV, type MMKV } from 'react-native-mmkv';
-import * as RNFS from '@dr.pogodin/react-native-fs';
+import type { MMKV } from 'react-native-mmkv';
+import { storage } from '@/services/storage';
 
 /** 前缀镜像：将完整原始 URL 拼在 prefix 后，例如 `https://ghproxy.imciel.com/` + 原 URL */
 export type GitHubMirrorPrefix = string;
@@ -35,7 +35,6 @@ export type SetGitHubMirrorPrefixMirrorsOptions = {
 };
 
 /** MMKV 实例 id（独立于 app-store / 小程序其它存储） */
-const GITHUB_MIRROR_MMKV_ID = '__htyf_github_mirror_config__';
 
 /** 持久化 JSON 键名 */
 export const GITHUB_MIRROR_STORAGE_KEY = '__github_mirror_prefixes_v1__';
@@ -58,30 +57,24 @@ export const DEFAULT_GITHUB_MIRROR_PREFIXES: readonly GitHubMirrorPrefix[] = [
 ] as const;
 
 let prefixMirrors: GitHubMirrorPrefix[] = [...DEFAULT_GITHUB_MIRROR_PREFIXES];
-let mmkv: MMKV | undefined;
 
 const normalizePrefix = (prefix: string): GitHubMirrorPrefix =>
   prefix.endsWith('/') ? prefix : `${prefix}/`;
 
 function getMirrorStorage(): MMKV {
-  if (!mmkv) {
-    mmkv = createMMKV({
-      id: GITHUB_MIRROR_MMKV_ID,
-      path: `${RNFS.DocumentDirectoryPath}/${GITHUB_MIRROR_MMKV_ID}`,
-      encryptionKey: `${GITHUB_MIRROR_MMKV_ID}_encryptionKey`,
-    });
-  }
-  return mmkv;
+  return storage;
 }
 
-function parseStoredPrefixes(raw: string | undefined): GitHubMirrorPrefix[] | null {
+function parseStoredPrefixes(
+  raw: string | undefined,
+): GitHubMirrorPrefix[] | null {
   if (!raw) return null;
   try {
     const parsed: unknown = JSON.parse(raw);
     if (
       Array.isArray(parsed) &&
       parsed.length > 0 &&
-      parsed.every((item) => typeof item === 'string' && item.trim().length > 0)
+      parsed.every(item => typeof item === 'string' && item.trim().length > 0)
     ) {
       return parsed.map(normalizePrefix);
     }
@@ -92,14 +85,21 @@ function parseStoredPrefixes(raw: string | undefined): GitHubMirrorPrefix[] | nu
 }
 
 /** 从 MMKV 读取已保存列表（无数据或损坏时返回 null） */
-export function loadGitHubMirrorPrefixesFromStorage(): GitHubMirrorPrefix[] | null {
+export function loadGitHubMirrorPrefixesFromStorage():
+  | GitHubMirrorPrefix[]
+  | null {
   const raw = getMirrorStorage().getString(GITHUB_MIRROR_STORAGE_KEY);
   return parseStoredPrefixes(raw);
 }
 
 /** 将列表写入 MMKV */
-export function persistGitHubMirrorPrefixes(prefixes: readonly GitHubMirrorPrefix[]): void {
-  getMirrorStorage().set(GITHUB_MIRROR_STORAGE_KEY, JSON.stringify([...prefixes]));
+export function persistGitHubMirrorPrefixes(
+  prefixes: readonly GitHubMirrorPrefix[],
+): void {
+  getMirrorStorage().set(
+    GITHUB_MIRROR_STORAGE_KEY,
+    JSON.stringify([...prefixes]),
+  );
 }
 
 /** 删除本地持久化记录（不修改当前内存列表） */
@@ -168,16 +168,10 @@ export function configureGitHubMirrorPrefixMirrors(
     prefixMirrors = options.replace.map(normalizePrefix);
   }
   if (options.prepend?.length) {
-    prefixMirrors = [
-      ...options.prepend.map(normalizePrefix),
-      ...prefixMirrors,
-    ];
+    prefixMirrors = [...options.prepend.map(normalizePrefix), ...prefixMirrors];
   }
   if (options.append?.length) {
-    prefixMirrors = [
-      ...prefixMirrors,
-      ...options.append.map(normalizePrefix),
-    ];
+    prefixMirrors = [...prefixMirrors, ...options.append.map(normalizePrefix)];
   }
 
   if (shouldPersist) {
@@ -200,6 +194,7 @@ export function buildPrefixMirrorTransforms(
   prefixes: readonly GitHubMirrorPrefix[],
 ): Array<(originalUrl: string) => string> {
   return prefixes.map(
-    (prefix) => (originalUrl: string) => `${normalizePrefix(prefix)}${originalUrl}`,
+    prefix => (originalUrl: string) =>
+      `${normalizePrefix(prefix)}${originalUrl}`,
   );
 }

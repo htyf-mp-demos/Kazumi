@@ -11,12 +11,40 @@ export type TabParamList = {
 };
 
 export type RootStackParamList = {
+  KazumiDialog: { dialogId: number };
   MainTabs: NavigatorScreenParams<TabParamList>;
-  Search: { tag?: string } | undefined;
+  Search:
+    | {
+        tag?: string;
+        keyword?: string;
+        query?: string;
+        imageSearchResultId?: number;
+      }
+    | undefined;
+  Character: {
+    id: number;
+    name: string;
+    relation?: string;
+    actorNames?: string[];
+  };
+  ImageSearch: { returnToSearch?: boolean } | undefined;
+  ImagePreview: { imageUrls: string[]; initialIndex?: number };
+  SubjectLink: { id: string };
+  Downloads: undefined;
+  Settings: undefined;
+  SettingsDetail: { category: string };
+  Sync: undefined;
+  BangumiSync: undefined;
+  WebdavSync: undefined;
+  WebdavServer: undefined;
+  Logs: undefined;
+  About: undefined;
+  Onboarding: undefined;
   History: undefined;
-  Info: { bangumi: BangumiItem };
+  Info: { bangumi: BangumiItem; loadAccountInterest?: boolean };
   SourcePicker: { bangumi: BangumiItem };
   PluginManage: undefined;
+  PluginShop: undefined;
   BangumiProxy: undefined;
   PluginEditor: { rule: PluginRule; previousName?: string };
   PluginTest: { rule: PluginRule };
@@ -28,7 +56,14 @@ export type RootStackParamList = {
     episodeIndex: number;
     episodeHref: string;
     pluginName: string;
+    sourceTitle?: string;
+    sourceUrl?: string;
+    offlineEpisodeIndices?: number[];
+    offlineEpisodePageUrls?: string[];
+    offlineEpisodeRoads?: number[];
     videoUrl?: string;
+    offlineEpisodeIndex?: number;
+    historyEpisodeIndex?: number;
   };
 };
 

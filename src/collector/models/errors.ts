@@ -13,6 +13,9 @@ export class CaptchaRequiredError extends Error {
     this.name = 'CaptchaRequiredError';
     this.pluginName = pluginName;
   }
+  toString() {
+    return `CaptchaRequiredException: ${this.pluginName} requires captcha verification`;
+  }
 }
 
 /** XPath 解析完成但 searchList 结果为空 */
@@ -24,6 +27,9 @@ export class NoResultError extends Error {
     super(`NoResultError: ${pluginName} returned no search results`);
     this.name = 'NoResultError';
     this.pluginName = pluginName;
+  }
+  toString() {
+    return `NoResultException: ${this.pluginName} returned no search results`;
   }
 }
 
@@ -41,6 +47,23 @@ export class SearchError extends Error {
     this.name = 'SearchError';
     this.pluginName = pluginName;
     this.cause = cause;
+  }
+  toString() {
+    return `SearchErrorException: ${this.pluginName} search failed${this.cause != null ? ` (${String(this.cause)})` : ''}`;
+  }
+}
+
+/** 章节请求、解析或无可用线路；保留原始原因供错误页和日志使用。 */
+export class ChapterError extends Error {
+  constructor(
+    readonly pluginName: string,
+    readonly cause?: unknown,
+  ) {
+    super(`${pluginName} chapter query failed`);
+    this.name = 'ChapterError';
+  }
+  toString() {
+    return `ChapterErrorException: ${this.pluginName} chapter query failed${this.cause != null ? ` (${String(this.cause)})` : ''}`;
   }
 }
 

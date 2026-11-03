@@ -1,0 +1,68 @@
+{
+  "declaredAt": "2026-10-29T14:28:18.121265+00:00",
+  "names": [
+    "7sefun",
+    "aafun",
+    "AGE",
+    "akianime",
+    "baimao",
+    "dalvdm",
+    "DM84",
+    "ezdmw",
+    "giriGiriLove",
+    "LMM",
+    "mgnacg",
+    "moonci",
+    "mutefun",
+    "MXdm",
+    "sorani",
+    "TvTFun",
+    "xfdmneo",
+    "xfdmnext"
+  ],
+  "keyword": "海贼王",
+  "headers": {
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "Accept-Language": "zh-CN,zh;q=0.9"
+  },
+  "sourceOriginalPool": {
+    "userAgents": [
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0",
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.1",
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
+    ],
+    "acceptedLanguages": [
+      "zh-CN,zh;q=0.9",
+      "zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6",
+      "zh-CN,zh-TW;q=0.9,zh;q=0.8,en-US;q=0.7,en;q=0.6"
+    ]
+  },
+  "ruleFiles": {
+    "7sefun": "43228a94fcae885185b7f29977a764d520bf6650d283f4abec428f8bc03344c3",
+    "aafun": "4fe917a871f7e89af5ef7ceaa65df29150f245bae157a2112456a042e62e1e31",
+    "AGE": "1a2083df42f9d0e72615410f7398ba04f9484f3b773c7f860b54702f9d4d60f8",
+    "akianime": "1c6f89f777b7434e2623d8e1e32d52a7668efab5b9512423084178f379cfeb11",
+    "baimao": "785dd7c120634096470119f2b9bf7e3832ef09a2a4165d2f847b0956a16f9032",
+    "dalvdm": "e89dfff73e057302a2d7b510c7335f0eacab9f0d4e31a1ad51fe27035ba87ace",
+    "DM84": "4fed81571de82cc91fe23ce0034da9641cc64e91e2e8c432ddb2444f3419813c",
+    "ezdmw": "a6b0aace9a11d6c6fd41279922195a3334ce279a896b1295a9e7a1ebfebe1fd9",
+    "giriGiriLove": "a3321917a3531f53e310ef55e0e4be0a34f9e3a3204f0aac239204b21a9a51a3",
+    "LMM": "b4a8f9cb1799da0c872ef16dbd3cbf8b929dfdb6f11a87a06d24cf8610262866",
+    "mgnacg": "d05577fa17b4ec0c2bb625c5c37596eaca2aebaf1563b5d70bab2546b80a7c9b",
+    "moonci": "ad6e0086a7b17c10990a1fa05f42e756e0f17c8612c5fbd34b6b6346320768bf",
+    "mutefun": "a2114fdf13acca0a4e78299f7c606e3610e2eb340ba1d28c6c3aa67229867375",
+    "MXdm": "61d0e4d505828125fadba4ef4b6cca6196d1dd8e2ef870b37817a885a2d4c4f7",
+    "sorani": "6a07fd92f0262e48365996e0c6e21c5b246ff24024a22e0a6826e24a6b4e82cd",
+    "TvTFun": "e2824c3393499c84bc82b0a13c99f07a3f3d114ef967652f6c84867e656dbeee",
+    "xfdmneo": "fa84edbaba7024fb60abe70a754201e05faec9f69e6b8aef86fb5b47bc24e0c0",
+    "xfdmnext": "44aedb07ba77c822835f2f3e09fe18eeda82ee46cb3c69624fe39cca0db5c176"
+  },
+  "scope": "Actual unmodified original Plugin/RuleEngine/default executor/API/XPath/PluginSiteClient/Dio live18queries and firstresultchapters,3concurrent,20scallerbudget per phase/12sDio clocks. Explicit process-only ZoneDioFactory,empty nativecookie/logger/buildname/connectivity ports;headers fixed to originalpool[0]matching targetliveMath.random0. No script/Webview/media/CAPTCHA execution or userprofile. Live results may vary over time;matched-snapshot replay is separately declared.",
+  "nativeAccepted": false
+}

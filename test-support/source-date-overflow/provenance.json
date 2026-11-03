@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-10-28T00:11:04.685Z",
+  "cases": 126,
+  "timeZone": "Asia/Shanghai",
+  "sdk": "3.13.7",
+  "probeSha256": "a298c2467b7f592ce3e2bec4ef6cd5ae4c3fcdf31538b8f8984b405c0a1b115d",
+  "vmDatePatch": ".htyf/tools/dart-3.13.7/dart-sdk/lib/_internal/vm_shared/lib/date_patch.dart",
+  "vmDatePatchSha256": "51af324c978b9f5516f9af503ab9e5eb1d040db996c0208cac9f0f2e73254dda",
+  "scope": "Actual core Dart DateTime.tryParse/microseconds/year, including native int64 overflow; no Flutter widgets or installed-device timezone acceptance."
+}

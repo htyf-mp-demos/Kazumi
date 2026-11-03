@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-11-03",
+  "simulator": "Kazumi UI 验证 (iOS 26.5)",
+  "app": "org.kazumi.orientationprobe (isolated)",
+  "scenario": "Real script worker, ordinary PlayerScreen and native video player; synthetic script and loopback MP4 service",
+  "serverObserved": { "userAgent": true, "referer": true, "custom": true },
+  "limits": [
+    "The server observed request headers; playback progress and real-site authorization were not measured in this probe.",
+    "Android and the HTYF host were not tested."
+  ]
+}

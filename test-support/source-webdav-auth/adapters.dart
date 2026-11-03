@@ -1,0 +1,7 @@
+import 'source-auth.dart';
+typedef ProgressCallback=void Function(int,int);class CancelToken{}
+class Options {Options({this.method});String?method;Map<String,dynamic>?headers;}
+class Client {Client(this.uri,this.auth);String uri;Auth auth;}
+class ResponseHeaders {ResponseHeaders(Map<String,dynamic>values):map={for(final e in values.entries)e.key.toLowerCase():e.value is List?List<String>.from(e.value):[e.value.toString()]};final Map<String,List<String>>map;String?value(String key){final values=map[key.toLowerCase()];if(values==null)return null;if(values.length!=1)throw StateError('Multiple header values');return values.single;}}
+class Response<T>{Response(this.statusCode,this.headers);final int statusCode;final ResponseHeaders headers;}
+class RequestAdapter {RequestAdapter(this.script);final List<dynamic>script;final List<Map<String,dynamic>>trace=[];int index=0;Future<Response<T>>requestUri<T>(Uri uri,{required Options options,dynamic data,ProgressCallback?onSendProgress,ProgressCallback?onReceiveProgress,CancelToken?cancelToken})async{trace.add({'url':uri.toString(),'method':options.method,'body':data,'headers':{'accept-charset':'utf-8','content-type':'application/octet-stream',for(final e in options.headers!.entries)e.key.toLowerCase():e.value}});if(index>=script.length)throw StateError('Script exhausted');final row=script[index++]as Map<String,dynamic>;return Response<T>(row['status'],ResponseHeaders(Map<String,dynamic>.from(row['headers']??{})));}}

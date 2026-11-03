@@ -1,0 +1,1274 @@
+[
+  {
+    "id": "original-simple",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "original-last-match",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "original-duplicate-key",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "original-protocol-relative",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "original-relative",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "original-unmatched-escaped",
+    "success": true,
+    "value": "https://player.test/embed?q=a%2520b"
+  },
+  {
+    "id": "original-nested-plus",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b"
+  },
+  {
+    "id": "original-malformed-percent",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Truncated URI"
+  },
+  {
+    "id": "prefix-0-query-0",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-0-query-1",
+    "success": true,
+    "value": "https://player.test/embed?a=https%253A%252F%252Fcdn.test%252Fa.m3u8&a=none"
+  },
+  {
+    "id": "prefix-0-query-2",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-0-query-3",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?v=x+y"
+  },
+  {
+    "id": "prefix-0-query-4",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-0-query-5",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-0-query-6",
+    "success": true,
+    "value": "HTTPS://CDN.test/A.M3U8"
+  },
+  {
+    "id": "prefix-0-query-7",
+    "success": true,
+    "value": "prefixhttps://cdn.test/a.mp4suffix"
+  },
+  {
+    "id": "prefix-0-query-8",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "prefix-0-query-9",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-0-query-10",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-0-query-11",
+    "success": true,
+    "value": "https://cdn.test/a.mp4%0Asecond"
+  },
+  {
+    "id": "prefix-0-query-12",
+    "success": true,
+    "value": "https://cdn.test/a.mp4;token=1"
+  },
+  {
+    "id": "prefix-0-query-13",
+    "success": true,
+    "value": "https://cdn.test/c.mp4"
+  },
+  {
+    "id": "prefix-0-query-14",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "prefix-0-query-15",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 28)"
+  },
+  {
+    "id": "prefix-0-query-16",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Encoded surrogate (at offset 29)"
+  },
+  {
+    "id": "prefix-0-query-17",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 28)"
+  },
+  {
+    "id": "prefix-0-query-18",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-0-query-19",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-1-query-0",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-1-query-1",
+    "success": true,
+    "value": "//player.test/embed?a=https%253A%252F%252Fcdn.test%252Fa.m3u8&a=none"
+  },
+  {
+    "id": "prefix-1-query-2",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-1-query-3",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?v=x+y"
+  },
+  {
+    "id": "prefix-1-query-4",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-1-query-5",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-1-query-6",
+    "success": true,
+    "value": "HTTPS://CDN.test/A.M3U8"
+  },
+  {
+    "id": "prefix-1-query-7",
+    "success": true,
+    "value": "prefixhttps://cdn.test/a.mp4suffix"
+  },
+  {
+    "id": "prefix-1-query-8",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "prefix-1-query-9",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-1-query-10",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-1-query-11",
+    "success": true,
+    "value": "https://cdn.test/a.mp4%0Asecond"
+  },
+  {
+    "id": "prefix-1-query-12",
+    "success": true,
+    "value": "https://cdn.test/a.mp4;token=1"
+  },
+  {
+    "id": "prefix-1-query-13",
+    "success": true,
+    "value": "https://cdn.test/c.mp4"
+  },
+  {
+    "id": "prefix-1-query-14",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "prefix-1-query-15",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 22)"
+  },
+  {
+    "id": "prefix-1-query-16",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Encoded surrogate (at offset 23)"
+  },
+  {
+    "id": "prefix-1-query-17",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 22)"
+  },
+  {
+    "id": "prefix-1-query-18",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-1-query-19",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-2-query-0",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-2-query-1",
+    "success": true,
+    "value": "/embed?a=https%253A%252F%252Fcdn.test%252Fa.m3u8&a=none"
+  },
+  {
+    "id": "prefix-2-query-2",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-2-query-3",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?v=x+y"
+  },
+  {
+    "id": "prefix-2-query-4",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-2-query-5",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-2-query-6",
+    "success": true,
+    "value": "HTTPS://CDN.test/A.M3U8"
+  },
+  {
+    "id": "prefix-2-query-7",
+    "success": true,
+    "value": "prefixhttps://cdn.test/a.mp4suffix"
+  },
+  {
+    "id": "prefix-2-query-8",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "prefix-2-query-9",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-2-query-10",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-2-query-11",
+    "success": true,
+    "value": "https://cdn.test/a.mp4%0Asecond"
+  },
+  {
+    "id": "prefix-2-query-12",
+    "success": true,
+    "value": "https://cdn.test/a.mp4;token=1"
+  },
+  {
+    "id": "prefix-2-query-13",
+    "success": true,
+    "value": "https://cdn.test/c.mp4"
+  },
+  {
+    "id": "prefix-2-query-14",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "prefix-2-query-15",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 9)"
+  },
+  {
+    "id": "prefix-2-query-16",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Encoded surrogate (at offset 10)"
+  },
+  {
+    "id": "prefix-2-query-17",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 9)"
+  },
+  {
+    "id": "prefix-2-query-18",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-2-query-19",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-3-query-0",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-3-query-1",
+    "success": true,
+    "value": "embed?a=https%253A%252F%252Fcdn.test%252Fa.m3u8&a=none"
+  },
+  {
+    "id": "prefix-3-query-2",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-3-query-3",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?v=x+y"
+  },
+  {
+    "id": "prefix-3-query-4",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-3-query-5",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-3-query-6",
+    "success": true,
+    "value": "HTTPS://CDN.test/A.M3U8"
+  },
+  {
+    "id": "prefix-3-query-7",
+    "success": true,
+    "value": "prefixhttps://cdn.test/a.mp4suffix"
+  },
+  {
+    "id": "prefix-3-query-8",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "prefix-3-query-9",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-3-query-10",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-3-query-11",
+    "success": true,
+    "value": "https://cdn.test/a.mp4%0Asecond"
+  },
+  {
+    "id": "prefix-3-query-12",
+    "success": true,
+    "value": "https://cdn.test/a.mp4;token=1"
+  },
+  {
+    "id": "prefix-3-query-13",
+    "success": true,
+    "value": "https://cdn.test/c.mp4"
+  },
+  {
+    "id": "prefix-3-query-14",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "prefix-3-query-15",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 8)"
+  },
+  {
+    "id": "prefix-3-query-16",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Encoded surrogate (at offset 9)"
+  },
+  {
+    "id": "prefix-3-query-17",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 8)"
+  },
+  {
+    "id": "prefix-3-query-18",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-3-query-19",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-4-query-0",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-4-query-1",
+    "success": true,
+    "value": "?a=https%253A%252F%252Fcdn.test%252Fa.m3u8&a=none"
+  },
+  {
+    "id": "prefix-4-query-2",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-4-query-3",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?v=x+y"
+  },
+  {
+    "id": "prefix-4-query-4",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-4-query-5",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-4-query-6",
+    "success": true,
+    "value": "HTTPS://CDN.test/A.M3U8"
+  },
+  {
+    "id": "prefix-4-query-7",
+    "success": true,
+    "value": "prefixhttps://cdn.test/a.mp4suffix"
+  },
+  {
+    "id": "prefix-4-query-8",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "prefix-4-query-9",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-4-query-10",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-4-query-11",
+    "success": true,
+    "value": "https://cdn.test/a.mp4%0Asecond"
+  },
+  {
+    "id": "prefix-4-query-12",
+    "success": true,
+    "value": "https://cdn.test/a.mp4;token=1"
+  },
+  {
+    "id": "prefix-4-query-13",
+    "success": true,
+    "value": "https://cdn.test/c.mp4"
+  },
+  {
+    "id": "prefix-4-query-14",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "prefix-4-query-15",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 3)"
+  },
+  {
+    "id": "prefix-4-query-16",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Encoded surrogate (at offset 4)"
+  },
+  {
+    "id": "prefix-4-query-17",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 3)"
+  },
+  {
+    "id": "prefix-4-query-18",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-4-query-19",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-5-query-0",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-5-query-1",
+    "success": true,
+    "value": "?a=https%253A%252F%252Fcdn.test%252Fa.m3u8&a=none"
+  },
+  {
+    "id": "prefix-5-query-2",
+    "success": true,
+    "value": "https://cdn.test/b.mp4"
+  },
+  {
+    "id": "prefix-5-query-3",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?v=x+y"
+  },
+  {
+    "id": "prefix-5-query-4",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-5-query-5",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?token=a%20b=c"
+  },
+  {
+    "id": "prefix-5-query-6",
+    "success": true,
+    "value": "HTTPS://CDN.test/A.M3U8"
+  },
+  {
+    "id": "prefix-5-query-7",
+    "success": true,
+    "value": "prefixhttps://cdn.test/a.mp4suffix"
+  },
+  {
+    "id": "prefix-5-query-8",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "prefix-5-query-9",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-5-query-10",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "prefix-5-query-11",
+    "success": true,
+    "value": "https://cdn.test/a.mp4%0Asecond"
+  },
+  {
+    "id": "prefix-5-query-12",
+    "success": true,
+    "value": "https://cdn.test/a.mp4;token=1"
+  },
+  {
+    "id": "prefix-5-query-13",
+    "success": true,
+    "value": "https://cdn.test/c.mp4"
+  },
+  {
+    "id": "prefix-5-query-14",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "prefix-5-query-15",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 3)"
+  },
+  {
+    "id": "prefix-5-query-16",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Encoded surrogate (at offset 4)"
+  },
+  {
+    "id": "prefix-5-query-17",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 3)"
+  },
+  {
+    "id": "prefix-5-query-18",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "prefix-5-query-19",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Invalid URL encoding"
+  },
+  {
+    "id": "special-0",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "special-1",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "special-2",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?x=a%2520b"
+  },
+  {
+    "id": "special-3",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-4",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Illegal IPv6 address, invalid character (at character 10)\nhttps://[invalid]/?url=https://cdn.test/a.mp4\n         ^\n"
+  },
+  {
+    "id": "special-5",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://example.test:invalid/?url=https://cdn.test/a.mp4\n                     ^\n"
+  },
+  {
+    "id": "special-6",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n1:bad?url=https://cdn.test/a.mp4\n^\n"
+  },
+  {
+    "id": "special-7",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid empty scheme (at character 1)\n:bad?url=https://cdn.test/a.mp4\n^\n"
+  },
+  {
+    "id": "special-8",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-9",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-10",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-11",
+    "success": true,
+    "value": "https://player.test/#url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-12",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-13",
+    "success": true,
+    "value": "https://cdn.test/b.M3U8"
+  },
+  {
+    "id": "special-14",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-15",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "special-16",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "special-17",
+    "success": false,
+    "type": "ArgumentError",
+    "error": "Invalid argument(s): Illegal percent encoding in URI"
+  },
+  {
+    "id": "special-18",
+    "success": true,
+    "value": "https://cdn.test/a.mp4+token"
+  },
+  {
+    "id": "special-19",
+    "success": true,
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-0",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "encode-1",
+    "success": true,
+    "value": "https://cdn.test/a.m3u8"
+  },
+  {
+    "id": "encode-2",
+    "success": true,
+    "value": "https://cdn.test/a.mp4?x=a%2520b"
+  },
+  {
+    "id": "encode-3",
+    "success": true,
+    "value": "https://%5B::1%5D/?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-4",
+    "success": true,
+    "value": "https://%5Binvalid%5D/?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-5",
+    "success": true,
+    "value": "https://example.test:invalid/?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-6",
+    "success": true,
+    "value": "1:bad?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-7",
+    "success": true,
+    "value": ":bad?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-8",
+    "success": true,
+    "value": "mailto:address?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-9",
+    "success": true,
+    "value": "data:text/plain,hi?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-10",
+    "success": true,
+    "value": "https://name:pass@player.test/?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-11",
+    "success": true,
+    "value": "https://player.test/#url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-12",
+    "success": true,
+    "value": "https://player.test/?url=https://cdn.test/a.mp4#url=https://cdn.test/b.mp4"
+  },
+  {
+    "id": "encode-13",
+    "success": true,
+    "value": "https://player.test/?URL=https://cdn.test/a.MP4&url=https://cdn.test/b.M3U8"
+  },
+  {
+    "id": "encode-14",
+    "success": true,
+    "value": "https://player.test/%5C?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-15",
+    "success": true,
+    "value": "https://player.test/%00?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-16",
+    "success": true,
+    "value": "https://player.test/%EF%BF%BD?url=https://cdn.test/a.mp4"
+  },
+  {
+    "id": "encode-17",
+    "success": true,
+    "value": "https://player.test/?url=https://cdn.test/%EF%BF%BD.mp4"
+  },
+  {
+    "id": "encode-18",
+    "success": true,
+    "value": "https://player.test/?url=https://cdn.test/a.mp4%25252Btoken"
+  },
+  {
+    "id": "encode-19",
+    "success": true,
+    "value": "https://player.test/?url=https://cdn.test/a.mp4%2526v%253Da%253Db"
+  },
+  {
+    "id": "encode-20",
+    "success": true,
+    "value": "%25"
+  },
+  {
+    "id": "encode-21",
+    "success": true,
+    "value": "%252G"
+  },
+  {
+    "id": "encode-22",
+    "success": true,
+    "value": "%EF%BF%BD"
+  },
+  {
+    "id": "encode-23",
+    "success": true,
+    "value": "%EF%BF%BD"
+  },
+  {
+    "id": "encode-24",
+    "success": true,
+    "value": "a%20b+c%5B%5D!()*'~#&=?:/"
+  },
+  {
+    "id": "legacy-0",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://cdn.test/a.m3u8",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://cdn.test/a.m3u8"
+    ]
+  },
+  {
+    "id": "legacy-1",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/b.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/embed?a=https://cdn.test/a.m3u8&b=https://cdn.test/b.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://player.test/embed?a=https://cdn.test/a.m3u8&b=https://cdn.test/b.mp4",
+      "Loading video source https://cdn.test/b.mp4"
+    ]
+  },
+  {
+    "id": "legacy-2",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.m3u8"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+      "Loading video source https://cdn.test/a.m3u8"
+    ]
+  },
+  {
+    "id": "legacy-3",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: //player.test/embed?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source //player.test/embed?url=https://cdn.test/a.mp4",
+      "Loading video source https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "legacy-4",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: /embed?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source /embed?url=https://cdn.test/a.mp4",
+      "Loading video source https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "legacy-5",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://googleads.test/?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer."
+    ]
+  },
+  {
+    "id": "legacy-6",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://GOOGLEADS.test/?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://GOOGLEADS.test/?url=https://cdn.test/a.mp4",
+      "Loading video source https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "legacy-7",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://googlesyndication.test/?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://googlesyndication.test/?url=https://cdn.test/a.mp4",
+      "Loading video source https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "legacy-8",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://googlesyndication.com/?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer."
+    ]
+  },
+  {
+    "id": "legacy-9",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://doubleclick.test/?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://doubleclick.test/?url=https://cdn.test/a.mp4",
+      "Loading video source https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "legacy-10",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/prestrain.html?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer."
+    ]
+  },
+  {
+    "id": "legacy-11",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/prestrain%2Ehtml?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer."
+    ]
+  },
+  {
+    "id": "legacy-12",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/prestrain%2ehtml?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://player.test/prestrain%2ehtml?url=https://cdn.test/a.mp4",
+      "Loading video source https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "legacy-13",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/a.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/PRESTRAIN.html?url=https://cdn.test/a.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://player.test/PRESTRAIN.html?url=https://cdn.test/a.mp4",
+      "Loading video source https://cdn.test/a.mp4"
+    ]
+  },
+  {
+    "id": "legacy-14",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: HTTPS://player.test/?url=HTTPS://cdn.test/a.MP4",
+      "If there is audio but no video, please report it to the rule developer."
+    ]
+  },
+  {
+    "id": "legacy-15",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: about:blank",
+      "If there is audio but no video, please report it to the rule developer."
+    ]
+  },
+  {
+    "id": "legacy-16",
+    "success": true,
+    "resolved": [],
+    "loaded": false,
+    "iframeLoaded": false,
+    "loadingEvents": [],
+    "unloads": 0,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: ",
+      "If there is audio but no video, please report it to the rule developer."
+    ]
+  },
+  {
+    "id": "legacy-17",
+    "success": true,
+    "resolved": [
+      "https://cdn.test/%E4%B8%AD%E6%96%87.mp4"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/?url=https://cdn.test/中文.mp4",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://player.test/?url=https://cdn.test/中文.mp4",
+      "Loading video source https://cdn.test/%E4%B8%AD%E6%96%87.mp4"
+    ]
+  },
+  {
+    "id": "legacy-18",
+    "success": true,
+    "resolved": [
+      "https://player.test/%2525"
+    ],
+    "loaded": true,
+    "iframeLoaded": true,
+    "loadingEvents": [
+      false
+    ],
+    "unloads": 1,
+    "logs": [
+      "Adding LogBridge handler",
+      "Adding JSBridgeDebug handler",
+      "Callback received: https://player.test/%",
+      "If there is audio but no video, please report it to the rule developer.",
+      "Parsing video source https://player.test/%",
+      "Loading video source https://player.test/%2525"
+    ]
+  },
+  {
+    "id": "legacy-19",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Illegal IPv6 address, invalid character (at character 10)\nhttps://[invalid]/?url=https://cdn.test/a.mp4\n         ^\n"
+  }
+]

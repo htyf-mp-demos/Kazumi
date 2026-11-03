@@ -1,0 +1,595 @@
+[
+  {
+    "id": "endpoint-0",
+    "result": null
+  },
+  {
+    "id": "endpoint-1",
+    "result": null
+  },
+  {
+    "id": "endpoint-2",
+    "result": {
+      "host": "syncplay.pl",
+      "port": 8996,
+      "official": true
+    }
+  },
+  {
+    "id": "endpoint-3",
+    "result": {
+      "host": "SYNCPLAY.PL",
+      "port": 8995,
+      "official": true
+    }
+  },
+  {
+    "id": "endpoint-4",
+    "result": {
+      "host": "syncplay.pl",
+      "port": 8999,
+      "official": true
+    }
+  },
+  {
+    "id": "endpoint-5",
+    "result": {
+      "host": "syncplay.pl",
+      "port": 9000,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-6",
+    "result": {
+      "host": "host",
+      "port": 1,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-7",
+    "result": {
+      "host": "host",
+      "port": 65535,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-8",
+    "result": null
+  },
+  {
+    "id": "endpoint-9",
+    "result": null
+  },
+  {
+    "id": "endpoint-10",
+    "result": null
+  },
+  {
+    "id": "endpoint-11",
+    "result": {
+      "host": "host",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-12",
+    "result": {
+      "host": "host",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-13",
+    "result": {
+      "host": "host",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-14",
+    "result": {
+      "host": "SYNCPLAY.PL",
+      "port": 8996,
+      "official": true
+    }
+  },
+  {
+    "id": "endpoint-15",
+    "result": {
+      "host": "host",
+      "port": 65535,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-16",
+    "result": null
+  },
+  {
+    "id": "endpoint-17",
+    "result": null
+  },
+  {
+    "id": "endpoint-18",
+    "result": null
+  },
+  {
+    "id": "endpoint-19",
+    "result": null
+  },
+  {
+    "id": "endpoint-20",
+    "result": null
+  },
+  {
+    "id": "endpoint-21",
+    "result": null
+  },
+  {
+    "id": "endpoint-22",
+    "result": {
+      "host": "::1",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-23",
+    "result": {
+      "host": "::1",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-24",
+    "result": {
+      "host": "x",
+      "port": 1,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-25",
+    "result": null
+  },
+  {
+    "id": "endpoint-26",
+    "result": null
+  },
+  {
+    "id": "endpoint-27",
+    "result": null
+  },
+  {
+    "id": "endpoint-28",
+    "result": null
+  },
+  {
+    "id": "endpoint-29",
+    "result": null
+  },
+  {
+    "id": "endpoint-30",
+    "result": null
+  },
+  {
+    "id": "endpoint-31",
+    "result": null
+  },
+  {
+    "id": "endpoint-32",
+    "result": {
+      "host": "x:y",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-33",
+    "result": {
+      "host": "http://x",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-34",
+    "result": {
+      "host": "host",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-35",
+    "result": {
+      "host": "host",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "endpoint-36",
+    "result": {
+      "host": "HOST",
+      "port": 8996,
+      "official": false
+    }
+  },
+  {
+    "id": "room-0",
+    "result": "请输入房间号"
+  },
+  {
+    "id": "room-1",
+    "result": "请输入房间号"
+  },
+  {
+    "id": "room-2",
+    "result": "请输入房间号"
+  },
+  {
+    "id": "room-3",
+    "result": "房间号为 6-10 位数字"
+  },
+  {
+    "id": "room-4",
+    "result": null
+  },
+  {
+    "id": "room-5",
+    "result": null
+  },
+  {
+    "id": "room-6",
+    "result": "房间号为 6-10 位数字"
+  },
+  {
+    "id": "room-7",
+    "result": null
+  },
+  {
+    "id": "room-8",
+    "result": "房间号为 6-10 位数字"
+  },
+  {
+    "id": "room-9",
+    "result": "房间号为 6-10 位数字"
+  },
+  {
+    "id": "room-10",
+    "result": null
+  },
+  {
+    "id": "room-11",
+    "result": "房间号为 6-10 位数字"
+  },
+  {
+    "id": "room-12",
+    "result": null
+  },
+  {
+    "id": "room-13",
+    "result": null
+  },
+  {
+    "id": "username-0",
+    "result": "请输入昵称"
+  },
+  {
+    "id": "username-1",
+    "result": "请输入昵称"
+  },
+  {
+    "id": "username-2",
+    "result": "请输入昵称"
+  },
+  {
+    "id": "username-3",
+    "result": "昵称为 4-12 位英文字母"
+  },
+  {
+    "id": "username-4",
+    "result": null
+  },
+  {
+    "id": "username-5",
+    "result": null
+  },
+  {
+    "id": "username-6",
+    "result": "昵称为 4-12 位英文字母"
+  },
+  {
+    "id": "username-7",
+    "result": null
+  },
+  {
+    "id": "username-8",
+    "result": "昵称为 4-12 位英文字母"
+  },
+  {
+    "id": "username-9",
+    "result": "昵称为 4-12 位英文字母"
+  },
+  {
+    "id": "username-10",
+    "result": "昵称为 4-12 位英文字母"
+  },
+  {
+    "id": "username-11",
+    "result": null
+  },
+  {
+    "id": "username-12",
+    "result": null
+  },
+  {
+    "id": "username-13",
+    "result": null
+  },
+  {
+    "id": "random-room-0",
+    "result": {
+      "value": "00000000",
+      "bounds": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "id": "random-name-0",
+    "result": {
+      "value": "Bababa",
+      "bounds": [
+        2,
+        21,
+        5,
+        21,
+        5,
+        21,
+        5
+      ]
+    }
+  },
+  {
+    "id": "random-room-1",
+    "result": {
+      "value": "99999999",
+      "bounds": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "id": "random-name-1",
+    "result": {
+      "value": "Mumumumu",
+      "bounds": [
+        2,
+        21,
+        5,
+        21,
+        5,
+        21,
+        5,
+        21,
+        5
+      ]
+    }
+  },
+  {
+    "id": "random-room-2",
+    "result": {
+      "value": "01234567",
+      "bounds": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "id": "random-name-2",
+    "result": {
+      "value": "Cifuhe",
+      "bounds": [
+        2,
+        21,
+        5,
+        21,
+        5,
+        21,
+        5
+      ]
+    }
+  },
+  {
+    "id": "random-room-3",
+    "result": {
+      "value": "00000000",
+      "bounds": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "id": "random-name-3",
+    "result": {
+      "value": "Vavava",
+      "bounds": [
+        2,
+        21,
+        5,
+        21,
+        5,
+        21,
+        5
+      ]
+    }
+  },
+  {
+    "id": "random-room-4",
+    "result": {
+      "value": "12345678",
+      "bounds": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "id": "random-name-4",
+    "result": {
+      "value": "Dogajilu",
+      "bounds": [
+        2,
+        21,
+        5,
+        21,
+        5,
+        21,
+        5,
+        21,
+        5
+      ]
+    }
+  },
+  {
+    "id": "copy-0",
+    "result": {
+      "copied": [
+        true,
+        true,
+        false
+      ],
+      "clipboard": [
+        "11111111"
+      ]
+    }
+  },
+  {
+    "id": "copy-1",
+    "result": {
+      "copied": [
+        true,
+        true,
+        false
+      ],
+      "clipboard": [
+        "11111111"
+      ]
+    }
+  },
+  {
+    "id": "copy-2",
+    "result": {
+      "copied": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "clipboard": [
+        "11111111",
+        "22222222"
+      ]
+    }
+  },
+  {
+    "id": "copy-3",
+    "result": {
+      "copied": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "clipboard": [
+        "11111111",
+        "11111111"
+      ]
+    }
+  },
+  {
+    "id": "copy-4",
+    "result": {
+      "copied": [
+        true,
+        true,
+        true
+      ],
+      "clipboard": [
+        "11111111"
+      ]
+    }
+  },
+  {
+    "id": "copy-5",
+    "result": {
+      "copied": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "clipboard": [
+        "11111111"
+      ]
+    }
+  },
+  {
+    "id": "copy-6",
+    "result": {
+      "copied": [
+        true,
+        false,
+        false
+      ],
+      "clipboard": [
+        "11111111"
+      ]
+    }
+  }
+]

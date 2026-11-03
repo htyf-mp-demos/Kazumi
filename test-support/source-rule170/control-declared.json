@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T12:52:23.092937+00:00",
+  "cases": 8,
+  "casesSha256": "e0666a8444a49bb1793ca24f7c677154c07de0ffacc528e949cf4b7919423860",
+  "reason": "Check specific concern that WHATWG URL strips literal ASCII control characters before Dart URI escaping. Extra cases are separate from retained initial82declaration;pure capture boundary only,not wire/OS."
+}

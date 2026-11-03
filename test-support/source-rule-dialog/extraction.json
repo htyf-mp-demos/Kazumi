@@ -1,0 +1,18 @@
+{
+  "sourceFiles": {
+    ".htyf/vendor-reference/flutter-rule-dialog124/widgets-overflow_bar.dart": "eb6cb5856e24d9210dc42b2c6c7a56461ab35b0617358bf9cb5e65b7e73ef068",
+    ".htyf/vendor-reference/flutter-rule-dialog124/material-dialog.dart": "d523ada19c8aa22e9ef1948ca93a5bbff78242836796570abacbb118b8dc0ee4",
+    ".htyf/vendor-reference/flutter-rule-dialog124/rendering-proxy_box.dart": "6a90ba880d8cfb5d7d85a0c010efc1a3dfd9de14b7b9261b4afb9c7f08f1e47d",
+    ".htyf/vendor-reference/flutter-material103/button_style_button.dart": "528dc03be305b9ea12bcc1bcfde9d02b83a6c12c06b024a966a5e023ecdbf5dc",
+    ".htyf/vendor-reference/flutter-material103/filled_button.dart": "05989883e6ed9a663fdc16c17c3d1eb91ad0753d00c3571bd60b4b1f812b8b49",
+    ".htyf/vendor-reference/flutter-material103/text_button.dart": "79381f6cecafeee83a84767209e5715713e68f1759d80f04f5a6fad02be65543"
+  },
+  "copies": {
+    "source-button-padding.dart": "1d9aba68f926ecc4ec71f14d6679b6c62a7bd6fd740b2c7c171131e9f6635ae8",
+    "source-overflow.dart": "fc8c6fadc6038cf34a12561aa36c2920e86c519aef0d808c8816a3e69b3b307e",
+    "source-intrinsic.dart": "70b164a92973c55e82048562a6d17a280a7eb3c25d13ec8611b423cce44f7295",
+    "source-padding.dart": "0a15fa520dad6d2124201590eab5e16c3d11fe89143dcd5659264218a2668f9a",
+    "source-tap.dart": "ac8380b16581f576c2c5407a05473a8dcf329542942f963cb6d64a7d06b9419e"
+  },
+  "scope": "Complete unchanged installed OverflowBar intrinsic/dry/perform layout, RenderIntrinsicWidth child constraints/size/perform layout, AlertDialog padding scale, ButtonStyleButton scaledPadding and RenderInputPadding size. Explicit child intrinsic/paragraph/RenderBox/Insets adapters. No full widget tree, native text/input/ink/JSI/raster/frame execution."
+}

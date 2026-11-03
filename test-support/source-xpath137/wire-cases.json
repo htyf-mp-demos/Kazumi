@@ -1,0 +1,195 @@
+[
+  {
+    "id": "wire-00",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "two words",
+    "usePost": false,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-01",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "two words",
+    "usePost": true,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-02",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-03",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-04",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-05",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-06",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-07",
+    "kind": "search",
+    "url": "https://fixture.test/search?2=two&1=one&2=last&empty=&bare&q=@keyword#frag",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://fixture.test/",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/137"
+  },
+  {
+    "id": "wire-08",
+    "kind": "chapter",
+    "baseUrl": "https://fixture.test",
+    "raw": "/a/1///?",
+    "cookies": {
+      "ignored": "cookie"
+    },
+    "agent": "Ignored/137"
+  },
+  {
+    "id": "wire-09",
+    "kind": "chapter",
+    "baseUrl": "https://fixture.test",
+    "raw": "http://fixture.test/play/1",
+    "cookies": {
+      "ignored": "cookie"
+    },
+    "agent": "Ignored/137"
+  },
+  {
+    "id": "wire-10",
+    "kind": "chapter",
+    "baseUrl": "https://fixture.test",
+    "raw": "https://other.test/x",
+    "cookies": {
+      "ignored": "cookie"
+    },
+    "agent": "Ignored/137"
+  },
+  {
+    "id": "wire-11",
+    "kind": "search",
+    "url": "https://fixture.test/search?q=@keyword",
+    "keyword": "word",
+    "usePost": false,
+    "baseUrl": "https://fixture.test",
+    "status": 403,
+    "response": "verify please",
+    "responseHeaders": {
+      "cf-mitigated": [
+        "challenge"
+      ]
+    }
+  },
+  {
+    "id": "wire-12",
+    "kind": "search",
+    "url": "https://fixture.test/search?q=@keyword",
+    "keyword": "word",
+    "usePost": false,
+    "baseUrl": "https://fixture.test",
+    "status": 429,
+    "response": "verify please",
+    "responseHeaders": {
+      "cf-mitigated": [
+        "challenge"
+      ]
+    }
+  },
+  {
+    "id": "wire-13",
+    "kind": "search",
+    "url": "https://fixture.test/search?q=@keyword",
+    "keyword": "word",
+    "usePost": false,
+    "baseUrl": "https://fixture.test",
+    "status": 503,
+    "response": "verify please",
+    "responseHeaders": {
+      "cf-mitigated": [
+        "challenge"
+      ]
+    }
+  },
+  {
+    "id": "wire-14",
+    "kind": "api",
+    "baseUrl": "https://fixture.test/",
+    "url": "https://fixture.test/api",
+    "headers": {
+      "User-Agent": "Rule/137"
+    }
+  },
+  {
+    "id": "wire-15",
+    "kind": "api",
+    "baseUrl": "https://fixture.test/",
+    "url": "https://fixture.test/api",
+    "headers": {
+      "Referer": "https://explicit.test",
+      "X-Header": [
+        "one",
+        "two"
+      ]
+    }
+  }
+]

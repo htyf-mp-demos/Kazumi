@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-10-28T10:58:25.844Z",
+  "sourceFiles": {
+    "lib/services/plugin/plugin_cookie_manager.dart": "3fde69fbf15f39cd8fbe63ac6320ac882e66c55969301c2b72e61c2a24cacbde",
+    "lib/services/plugin/rule_engine.dart": "9c332642be14ba489951bc391a5038b7955ff6d658416a451f5c15f98a6e0fc1",
+    "lib/services/plugin/xpath_rule_strategy.dart": "838cd68046e530b8c0c0fa4ccbffb729c86f98ad53c601fadaf28d918d7e350d",
+    "lib/services/plugin/api_rule_strategy.dart": "19eba1142614ccbc0408b1da25414b432bd2cc86c627311b56ecf7dc66f81bf6",
+    "pubspec.lock": "7f14f3c58bb4165a6d38bb84d5988f16bc8a610bbb2a09d3eb3f06a0baacaa66"
+  },
+  "cases": 34,
+  "resultsCount": 34,
+  "reads": 58,
+  "copiedManager": {
+    "file": ".htyf/cookie135-reference/lib/services/plugin/plugin_cookie_manager.dart",
+    "sha256": "3fde69fbf15f39cd8fbe63ac6320ac882e66c55969301c2b72e61c2a24cacbde"
+  },
+  "boundaries": {
+    ".htyf/cookie135-reference/lib/services/logging/logger.dart": "088af230f798782919b7a7b0b0c23b9284b4d3e14e4af8594b2aaffd258b4bcb"
+  },
+  "dependencyVersions": {
+    "cookie_jar": "4.0.9",
+    "universal_io": "2.3.1",
+    "meta": "1.19.0",
+    "typed_data": "1.4.0",
+    "collection": "1.19.1"
+  },
+  "dependencyFiles": {
+    ".htyf/tools/pub-cache/hosted/pub.dev/cookie_jar-4.0.9/lib/cookie_jar.dart": "cb62f5c67b4e8d6e2a665062bb15e013d2af8f0e6983c831307fbb1c20dae89b",
+    ".htyf/tools/pub-cache/hosted/pub.dev/cookie_jar-4.0.9/lib/src/cookie_jar.dart": "715f384d47a6cd5df3862532a1c3daeea82109fae68cd7bd35c8e66616183509",
+    ".htyf/tools/pub-cache/hosted/pub.dev/cookie_jar-4.0.9/lib/src/jar/default.dart": "4da4b4b035c74ae33951548a0343dffba9f922b9d865395e40c40feebf4d880d",
+    ".htyf/tools/pub-cache/hosted/pub.dev/cookie_jar-4.0.9/lib/src/serializable_cookie.dart": "a4fb71ccec549bcd1afab9af5a157f6a7edc21049081e6988b64607897560772",
+    ".htyf/tools/pub-cache/hosted/pub.dev/universal_io-2.3.1/lib/universal_io.dart": "f936d91537609c664777855d9cf0fb6796557dab4b10431cc19e621a994f5990",
+    ".htyf/tools/dart-3.13.7/dart-sdk/lib/_http/http_headers.dart": "28194bc41e0a33185ca296d42a0653b480fdc7dfeeebdd2f1b13361ca14ddcff",
+    "docs/licenses/cookie_jar.txt": "bb7368e30e9045de4085b87e9e7de1a5921a19cf7dc03ead064c88b06533bf61"
+  },
+  "copies": {
+    "source-manager.dart.txt": "3fde69fbf15f39cd8fbe63ac6320ac882e66c55969301c2b72e61c2a24cacbde",
+    "logger-boundary.dart.txt": "088af230f798782919b7a7b0b0c23b9284b4d3e14e4af8594b2aaffd258b4bcb",
+    "pubspec.yaml.txt": "ea293cf1d65ce77477341d1e65d23c679bcfb84c640ed9d424ae30bf79fbb99e",
+    "pubspec.lock.txt": "6821bb5df4de745d6e2e33516aba0cad6159278937ce01f88a0cc0be80e2d9d0",
+    "probe.dart": "dad18d90e2519a48b79e10f14bf4de1efb54047e3e10ccfe90724247a4fa4c69"
+  },
+  "resultFiles": {
+    "cases.json": "41dc546155bcce3864d302b01b9037b9458bf26964b89465d4aaaa78002d2647",
+    "results.json": "82fb84d89a23200f7b2c729ff6b83abd2d2bdb2abf00dade46951c4cd68fbf3e"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "scope": "Unchanged Source manager, pinned actual cookie_jar and Dart Cookie/URI, per-scenario isolates and a new-isolate singleton for restart; only logger is replaced. No Flutter widget, native/browser cookie/profile, RN URL/transport, live provider or whole-app1:1 acceptance."
+}

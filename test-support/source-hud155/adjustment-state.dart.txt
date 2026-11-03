@@ -1,0 +1,55 @@
+class _PlayerAdjustmentHudState extends State<PlayerAdjustmentHud> {
+  late PlayerAdjustmentHudType _displayType;
+  late double _displayValue;
+  bool _snapProgressOnNextBuild = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _displayType = widget.type;
+    _displayValue = widget.value;
+  }
+
+  @override
+  void didUpdateWidget(covariant PlayerAdjustmentHud oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.visible) {
+      _displayType = widget.type;
+      _displayValue = widget.value;
+      if (!oldWidget.visible) {
+        _snapProgressOnNextBuild = true;
+      }
+    }
+  }
+
+  double get _progress {
+    return switch (_displayType) {
+      PlayerAdjustmentHudType.brightness =>
+        _displayValue.clamp(0.0, 1.0).toDouble(),
+      PlayerAdjustmentHudType.volume =>
+        (_displayValue / 100).clamp(0.0, 1.0).toDouble(),
+    };
+  }
+
+  int get _percent => (_progress * 100).round();
+
+  IconData get _icon {
+    if (_displayType == PlayerAdjustmentHudType.brightness) {
+      if (_percent <= 8) {
+        return Icons.brightness_low_rounded;
+      }
+      if (_percent < 55) {
+        return Icons.brightness_medium_rounded;
+      }
+      return Icons.brightness_high_rounded;
+    }
+    if (_percent <= 0) {
+      return Icons.volume_off_rounded;
+    }
+    if (_percent < 45) {
+      return Icons.volume_down_rounded;
+    }
+    return Icons.volume_up_rounded;
+  }
+
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "fast",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 41
+  },
+  {
+    "id": "slow-headers",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 13035
+  },
+  {
+    "id": "continuous-body",
+    "success": false,
+    "name": "AbortError",
+    "type": null,
+    "message": "This operation was aborted",
+    "text": "AbortError: This operation was aborted",
+    "status": null,
+    "body": null,
+    "cancelReasonPreserved": false,
+    "elapsedMs": 15004
+  },
+  {
+    "id": "quiet-body-gap",
+    "success": true,
+    "status": 200,
+    "body": "chunk0|chunk1|",
+    "elapsedMs": 13033
+  },
+  {
+    "id": "first-body-gap",
+    "success": true,
+    "status": 200,
+    "body": "chunk0|",
+    "elapsedMs": 13033
+  },
+  {
+    "id": "cancel-headers",
+    "success": false,
+    "name": "Error",
+    "type": null,
+    "message": "fixture-cancel",
+    "text": "Error: fixture-cancel",
+    "status": null,
+    "body": null,
+    "cancelReasonPreserved": true,
+    "elapsedMs": 110
+  },
+  {
+    "id": "cancel-body",
+    "success": false,
+    "name": "Error",
+    "type": null,
+    "message": "fixture-cancel",
+    "text": "Error: fixture-cancel",
+    "status": null,
+    "body": null,
+    "cancelReasonPreserved": true,
+    "elapsedMs": 111
+  },
+  {
+    "id": "bad-response",
+    "success": false,
+    "name": "HttpResponseError",
+    "type": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "body": "captcha-body",
+    "cancelReasonPreserved": false,
+    "elapsedMs": 22
+  },
+  {
+    "id": "post-form",
+    "success": true,
+    "status": 200,
+    "body": "POST:q=%E4%B8%AD%E6%96%87+two&empty=",
+    "elapsedMs": 22
+  }
+]

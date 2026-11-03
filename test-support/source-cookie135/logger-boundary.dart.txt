@@ -1,0 +1,1 @@
+class KazumiLogger {void i(Object?m){}}

@@ -1,0 +1,6068 @@
+[
+  {
+    "id": "search-0000",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0001",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0002",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0003",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0004",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0005",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0006",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0007",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0008",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0009",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0010",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0011",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0012",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0013",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0014",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0015",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0016",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0017",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0018",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0019",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0020",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0021",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0022",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0023",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0024",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0025",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0026",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=name#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0027",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=name#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0028",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0029",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0030",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=%21%27%28%29%2A~#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0031",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=%21%27%28%29%2A~#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0032",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=a%2Bb%2Fc%3Fd%26e%3Df%23x#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0033",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=a%2Bb%2Fc%3Fd%26e%3Df%23x#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0034",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=%24%26%40keyword#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0035",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=%24%26%40keyword#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0036",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=%C2%85%EF%BB%BF#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0037",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=%C2%85%EF%BB%BF#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0038",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0039",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0040",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=e%CC%81#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0041",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=e%CC%81#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0042",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=%EF%BF%BD#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0043",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=%EF%BF%BD#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0044",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=%EF%BF%BD#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0045",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=%EF%BF%BD#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0046",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test?q=a%00b#frag",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0047",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test?q=a%00b#frag",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0048",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/?q=&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0049",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/?q=&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0050",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/name?q=name&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0051",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/name?q=name&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0052",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0053",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0054",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/%21%27%28%29%2A~?q=%21%27%28%29%2A~&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0055",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/%21%27%28%29%2A~?q=%21%27%28%29%2A~&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0056",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/a%2Bb%2Fc%3Fd%26e%3Df%23x?q=a%2Bb%2Fc%3Fd%26e%3Df%23x&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0057",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/a%2Bb%2Fc%3Fd%26e%3Df%23x?q=a%2Bb%2Fc%3Fd%26e%3Df%23x&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0058",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/%24%26%40keyword?q=%24%26%40keyword&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0059",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/%24%26%40keyword?q=%24%26%40keyword&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0060",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/%C2%85%EF%BB%BF?q=%C2%85%EF%BB%BF&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0061",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/%C2%85%EF%BB%BF?q=%C2%85%EF%BB%BF&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0062",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0063",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0064",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/e%CC%81?q=e%CC%81&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0065",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/e%CC%81?q=e%CC%81&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0066",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/%EF%BF%BD?q=%EF%BF%BD&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0067",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/%EF%BF%BD?q=%EF%BF%BD&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0068",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/%EF%BF%BD?q=%EF%BF%BD&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0069",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/%EF%BF%BD?q=%EF%BF%BD&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0070",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/a%00b?q=a%00b&x=1&x=2&empty=&bare#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0071",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/a/a%00b?q=a%00b&x=1&x=2&empty=&bare#f",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ],
+        [
+          "x",
+          "2"
+        ],
+        [
+          "empty",
+          ""
+        ],
+        [
+          "bare",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0072",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0073",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0074",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0075",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0076",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0077",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0078",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0079",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0080",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0081",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0082",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0083",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0084",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0085",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0086",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0087",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0088",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0089",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0090",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0091",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0092",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0093",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0094",
+    "value": {
+      "method": "GET",
+      "url": "https://u:p@example.test:443/a?q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0095",
+    "value": {
+      "method": "POST",
+      "url": "https://u:p@example.test/a?q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0096",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0097",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0098",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0099",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0100",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0101",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0102",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0103",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0104",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0105",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0106",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0107",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0108",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0109",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0110",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0111",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0112",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0113",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0114",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0115",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0116",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0117",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0118",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test:80?q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0119",
+    "value": {
+      "method": "POST",
+      "url": "http://example.test?q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0120",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0121",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0122",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0123",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0124",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0125",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0126",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0127",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0128",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0129",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0130",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0131",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0132",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0133",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0134",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0135",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0136",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0137",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0138",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0139",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0140",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0141",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0142",
+    "value": {
+      "method": "GET",
+      "url": "https://例子.test/search?q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0143",
+    "value": {
+      "method": "POST",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/search?q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0144",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0145",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0146",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0147",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0148",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0149",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0150",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0151",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0152",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0153",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0154",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0155",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0156",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0157",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0158",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0159",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0160",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0161",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0162",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0163",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0164",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0165",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0166",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:8443/search?q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0167",
+    "value": {
+      "method": "POST",
+      "url": "https://[::1]:8443/search?q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0168",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0169",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0170",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0171",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0172",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0173",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0174",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0175",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0176",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0177",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0178",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0179",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0180",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0181",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0182",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0183",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0184",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0185",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0186",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0187",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0188",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0189",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0190",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/../b?q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0191",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/b?q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0192",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0193",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0194",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0195",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0196",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0197",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0198",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0199",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0200",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0201",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0202",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0203",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0204",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0205",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0206",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0207",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0208",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0209",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0210",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0211",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0212",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0213",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0214",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0215",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/search?2=two&1=one&2=last&q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "2",
+          "last"
+        ],
+        [
+          "1",
+          "one"
+        ],
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0216",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0217",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0218",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0219",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0220",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0221",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0222",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0223",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0224",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0225",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0226",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0227",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0228",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0229",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0230",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0231",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0232",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0233",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0234",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0235",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0236",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0237",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0238",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%E4%BD%A0&q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0239",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%E4%BD%A0&q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "你"
+        ],
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0240",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0241",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          ""
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0242",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=name",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0243",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=name",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "name"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0244",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0245",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "两个 空格"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0246",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=%21%27%28%29%2A~",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0247",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=%21%27%28%29%2A~",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "!'()*~"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0248",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0249",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=a%2Bb%2Fc%3Fd%26e%3Df%23x",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "a+b/c?d&e=f#x"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0250",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=%24%26%40keyword",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0251",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=%24%26%40keyword",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "$&@keyword"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0252",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=%C2%85%EF%BB%BF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0253",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=%C2%85%EF%BB%BF",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "﻿"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0254",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0255",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "🎉👩🏽‍💻"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0256",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=e%CC%81",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0257",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=e%CC%81",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "é"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0258",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0259",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0260",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=%EF%BF%BD",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0261",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=%EF%BF%BD",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "�"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0262",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/?a=%&q=a%00b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0263",
+    "value": {
+      "method": "POST",
+      "url": "https://example.test/?a=%25&q=a%00b",
+      "bodyType": "form",
+      "bodyPairs": [
+        [
+          "a",
+          "%"
+        ],
+        [
+          "q",
+          "a\u0000b"
+        ]
+      ],
+      "includeCookies": true
+    }
+  },
+  {
+    "id": "search-0264",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q="
+  },
+  {
+    "id": "search-0265",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q="
+  },
+  {
+    "id": "search-0266",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=name"
+  },
+  {
+    "id": "search-0267",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=name"
+  },
+  {
+    "id": "search-0268",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC"
+  },
+  {
+    "id": "search-0269",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC"
+  },
+  {
+    "id": "search-0270",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%21%27%28%29%2A~"
+  },
+  {
+    "id": "search-0271",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%21%27%28%29%2A~"
+  },
+  {
+    "id": "search-0272",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x"
+  },
+  {
+    "id": "search-0273",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x"
+  },
+  {
+    "id": "search-0274",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%24%26%40keyword"
+  },
+  {
+    "id": "search-0275",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%24%26%40keyword"
+  },
+  {
+    "id": "search-0276",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%C2%85%EF%BB%BF"
+  },
+  {
+    "id": "search-0277",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%C2%85%EF%BB%BF"
+  },
+  {
+    "id": "search-0278",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB"
+  },
+  {
+    "id": "search-0279",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB"
+  },
+  {
+    "id": "search-0280",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=e%CC%81"
+  },
+  {
+    "id": "search-0281",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=e%CC%81"
+  },
+  {
+    "id": "search-0282",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0283",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0284",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0285",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0286",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=a%00b"
+  },
+  {
+    "id": "search-0287",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: /search?q=a%00b"
+  },
+  {
+    "id": "search-0288",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0289",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0290",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0291",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0292",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0293",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0294",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0295",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0296",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0297",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0298",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0299",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0300",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0301",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0302",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0303",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0304",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0305",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0306",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0307",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0308",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0309",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0310",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0311",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: http://["
+  },
+  {
+    "id": "search-0312",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q="
+  },
+  {
+    "id": "search-0313",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q="
+  },
+  {
+    "id": "search-0314",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=name"
+  },
+  {
+    "id": "search-0315",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=name"
+  },
+  {
+    "id": "search-0316",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC"
+  },
+  {
+    "id": "search-0317",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%E4%B8%A4%E4%B8%AA+%E7%A9%BA%E6%A0%BC"
+  },
+  {
+    "id": "search-0318",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%21%27%28%29%2A~"
+  },
+  {
+    "id": "search-0319",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%21%27%28%29%2A~"
+  },
+  {
+    "id": "search-0320",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x"
+  },
+  {
+    "id": "search-0321",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=a%2Bb%2Fc%3Fd%26e%3Df%23x"
+  },
+  {
+    "id": "search-0322",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%24%26%40keyword"
+  },
+  {
+    "id": "search-0323",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%24%26%40keyword"
+  },
+  {
+    "id": "search-0324",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%C2%85%EF%BB%BF"
+  },
+  {
+    "id": "search-0325",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%C2%85%EF%BB%BF"
+  },
+  {
+    "id": "search-0326",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB"
+  },
+  {
+    "id": "search-0327",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%F0%9F%8E%89%F0%9F%91%A9%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB"
+  },
+  {
+    "id": "search-0328",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=e%CC%81"
+  },
+  {
+    "id": "search-0329",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=e%CC%81"
+  },
+  {
+    "id": "search-0330",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0331",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0332",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0333",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=%EF%BF%BD"
+  },
+  {
+    "id": "search-0334",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=a%00b"
+  },
+  {
+    "id": "search-0335",
+    "error": "XPathRuleFormatException.invalidUrl: 搜索 URL 无效: https:///search?q=a%00b"
+  },
+  {
+    "id": "episode-0336",
+    "value": ""
+  },
+  {
+    "id": "chapter-0337",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: "
+  },
+  {
+    "id": "episode-0338",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "chapter-0339",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0340",
+    "value": "https://example.test/play/1"
+  },
+  {
+    "id": "chapter-0341",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/play/1",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0342",
+    "value": "https://example.test/b#f"
+  },
+  {
+    "id": "chapter-0343",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0344",
+    "value": "https://other.test/a?x=1#f"
+  },
+  {
+    "id": "chapter-0345",
+    "value": {
+      "method": "GET",
+      "url": "https://other.test/a?x=1#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0346",
+    "value": "https://example.test/relative"
+  },
+  {
+    "id": "chapter-0347",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/relative",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0348",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0"
+  },
+  {
+    "id": "chapter-0349",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0350",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0351",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0352",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "chapter-0353",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "episode-0354",
+    "value": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0355",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:9007199254740993/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0356",
+    "value": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0357",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:65536/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0358",
+    "value": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0359",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?x=one&x=two",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0360",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0361",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0362",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0363",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0364",
+    "value": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0365",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: mailto:a@example.test"
+  },
+  {
+    "id": "episode-0366",
+    "value": "https://example.test/b"
+  },
+  {
+    "id": "chapter-0367",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0368",
+    "value": "https://example.test/a/b"
+  },
+  {
+    "id": "chapter-0369",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0370",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "chapter-0371",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0372",
+    "value": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D"
+  },
+  {
+    "id": "chapter-0373",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0374",
+    "value": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0375",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?bad=%FF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0376",
+    "value": ""
+  },
+  {
+    "id": "chapter-0377",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: "
+  },
+  {
+    "id": "episode-0378",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "chapter-0379",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0380",
+    "value": "https://example.test/play/1"
+  },
+  {
+    "id": "chapter-0381",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/play/1",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0382",
+    "value": "https://example.test/b#f"
+  },
+  {
+    "id": "chapter-0383",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0384",
+    "value": "https://other.test/a?x=1#f"
+  },
+  {
+    "id": "chapter-0385",
+    "value": {
+      "method": "GET",
+      "url": "https://other.test/a?x=1#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0386",
+    "value": "https://example.test/relative"
+  },
+  {
+    "id": "chapter-0387",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/relative",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0388",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0"
+  },
+  {
+    "id": "chapter-0389",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0390",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0391",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0392",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "chapter-0393",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "episode-0394",
+    "value": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0395",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:9007199254740993/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0396",
+    "value": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0397",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:65536/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0398",
+    "value": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0399",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?x=one&x=two",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0400",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0401",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0402",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0403",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0404",
+    "value": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0405",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: mailto:a@example.test"
+  },
+  {
+    "id": "episode-0406",
+    "value": "https://example.test/b"
+  },
+  {
+    "id": "chapter-0407",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0408",
+    "value": "https://example.test/a/b"
+  },
+  {
+    "id": "chapter-0409",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0410",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "chapter-0411",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0412",
+    "value": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D"
+  },
+  {
+    "id": "chapter-0413",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0414",
+    "value": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0415",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?bad=%FF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0416",
+    "value": ""
+  },
+  {
+    "id": "chapter-0417",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: "
+  },
+  {
+    "id": "episode-0418",
+    "value": "http://example.test/a"
+  },
+  {
+    "id": "chapter-0419",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0420",
+    "value": "http://example.test/play/1"
+  },
+  {
+    "id": "chapter-0421",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/play/1",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0422",
+    "value": "http://example.test/b#f"
+  },
+  {
+    "id": "chapter-0423",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/b#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0424",
+    "value": "http://other.test/a?x=1#f"
+  },
+  {
+    "id": "chapter-0425",
+    "value": {
+      "method": "GET",
+      "url": "http://other.test/a?x=1#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0426",
+    "value": "http://example.test/relative"
+  },
+  {
+    "id": "chapter-0427",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/relative",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0428",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0"
+  },
+  {
+    "id": "chapter-0429",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0430",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0431",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0432",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "chapter-0433",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "episode-0434",
+    "value": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0435",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:9007199254740993/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0436",
+    "value": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0437",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:65536/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0438",
+    "value": "http://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0439",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/a?x=one&x=two",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0440",
+    "value": "http://example.test"
+  },
+  {
+    "id": "chapter-0441",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0442",
+    "value": "http://example.test"
+  },
+  {
+    "id": "chapter-0443",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0444",
+    "value": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0445",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: mailto:a@example.test"
+  },
+  {
+    "id": "episode-0446",
+    "value": "http://example.test/b"
+  },
+  {
+    "id": "chapter-0447",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0448",
+    "value": "http://example.test/a/b"
+  },
+  {
+    "id": "chapter-0449",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/a/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0450",
+    "value": "http://example.test/a"
+  },
+  {
+    "id": "chapter-0451",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0452",
+    "value": "http://example.test/a%2Fb?q=%5Bx%5D#%5B%5D"
+  },
+  {
+    "id": "chapter-0453",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/a%2Fb?q=%5Bx%5D#%5B%5D",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0454",
+    "value": "http://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0455",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/a?bad=%FF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0456",
+    "value": ""
+  },
+  {
+    "id": "chapter-0457",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: "
+  },
+  {
+    "id": "episode-0458",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0459",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0460",
+    "value": "http://example.test/play/1"
+  },
+  {
+    "id": "chapter-0461",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/play/1",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0462",
+    "value": "https://example.test/b#f"
+  },
+  {
+    "id": "chapter-0463",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0464",
+    "value": "https://other.test/a?x=1#f"
+  },
+  {
+    "id": "chapter-0465",
+    "value": {
+      "method": "GET",
+      "url": "https://other.test/a?x=1#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0466",
+    "value": "https://[::1]:80/relative"
+  },
+  {
+    "id": "chapter-0467",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/relative",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0468",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0"
+  },
+  {
+    "id": "chapter-0469",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0470",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0471",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0472",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "chapter-0473",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "episode-0474",
+    "value": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0475",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:9007199254740993/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0476",
+    "value": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0477",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:65536/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0478",
+    "value": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0479",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?x=one&x=two",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0480",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0481",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0482",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0483",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0484",
+    "value": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0485",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: mailto:a@example.test"
+  },
+  {
+    "id": "episode-0486",
+    "value": "https://example.test/b"
+  },
+  {
+    "id": "chapter-0487",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0488",
+    "value": "https://example.test/a/b"
+  },
+  {
+    "id": "chapter-0489",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0490",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "chapter-0491",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0492",
+    "value": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D"
+  },
+  {
+    "id": "chapter-0493",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0494",
+    "value": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0495",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?bad=%FF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0496",
+    "value": ""
+  },
+  {
+    "id": "chapter-0497",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: "
+  },
+  {
+    "id": "episode-0498",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a"
+  },
+  {
+    "id": "chapter-0499",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0500",
+    "value": "http://example.test/play/1"
+  },
+  {
+    "id": "chapter-0501",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/play/1",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0502",
+    "value": "https://example.test/b#f"
+  },
+  {
+    "id": "chapter-0503",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0504",
+    "value": "https://other.test/a?x=1#f"
+  },
+  {
+    "id": "chapter-0505",
+    "value": {
+      "method": "GET",
+      "url": "https://other.test/a?x=1#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0506",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/relative"
+  },
+  {
+    "id": "chapter-0507",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/relative",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0508",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0"
+  },
+  {
+    "id": "chapter-0509",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0510",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0511",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0512",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "chapter-0513",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "episode-0514",
+    "value": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0515",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:9007199254740993/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0516",
+    "value": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0517",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:65536/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0518",
+    "value": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0519",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?x=one&x=two",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0520",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0521",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0522",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0523",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0524",
+    "value": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0525",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: mailto:a@example.test"
+  },
+  {
+    "id": "episode-0526",
+    "value": "https://example.test/b"
+  },
+  {
+    "id": "chapter-0527",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0528",
+    "value": "https://example.test/a/b"
+  },
+  {
+    "id": "chapter-0529",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0530",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "chapter-0531",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0532",
+    "value": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D"
+  },
+  {
+    "id": "chapter-0533",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0534",
+    "value": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0535",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?bad=%FF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0536",
+    "value": ""
+  },
+  {
+    "id": "chapter-0537",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: "
+  },
+  {
+    "id": "episode-0538",
+    "value": "/a///?"
+  },
+  {
+    "id": "chapter-0539",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: /a///?"
+  },
+  {
+    "id": "episode-0540",
+    "value": "http://example.test/play/1"
+  },
+  {
+    "id": "chapter-0541",
+    "value": {
+      "method": "GET",
+      "url": "http://example.test/play/1",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0542",
+    "value": "https://example.test/b#f"
+  },
+  {
+    "id": "chapter-0543",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b#f",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0544",
+    "value": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "chapter-0545",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: //other.test/a/?x=1#f"
+  },
+  {
+    "id": "episode-0546",
+    "value": "../relative"
+  },
+  {
+    "id": "chapter-0547",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: ../relative"
+  },
+  {
+    "id": "episode-0548",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0"
+  },
+  {
+    "id": "chapter-0549",
+    "value": {
+      "method": "GET",
+      "url": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0550",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0551",
+    "value": {
+      "method": "GET",
+      "url": "https://[::1]:80/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0552",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "chapter-0553",
+    "error": "FormatException: Positive input exceeds the limit of integer\n999999999999999999999999"
+  },
+  {
+    "id": "episode-0554",
+    "value": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0555",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:9007199254740993/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0556",
+    "value": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0557",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test:65536/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0558",
+    "value": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0559",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?x=one&x=two",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0560",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0561",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0562",
+    "value": "https://example.test"
+  },
+  {
+    "id": "chapter-0563",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0564",
+    "value": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0565",
+    "error": "XPathRuleFormatException.invalidUrl: 章节 URL 无效: mailto:a@example.test"
+  },
+  {
+    "id": "episode-0566",
+    "value": "https://example.test/b"
+  },
+  {
+    "id": "chapter-0567",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0568",
+    "value": "https://example.test/a/b"
+  },
+  {
+    "id": "chapter-0569",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a/b",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0570",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "chapter-0571",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0572",
+    "value": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D"
+  },
+  {
+    "id": "chapter-0573",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "episode-0574",
+    "value": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0575",
+    "value": {
+      "method": "GET",
+      "url": "https://example.test/a?bad=%FF",
+      "bodyType": "none",
+      "bodyPairs": null,
+      "includeCookies": false
+    }
+  },
+  {
+    "id": "normalize-0576",
+    "value": "https://example.test/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0577",
+    "value": {
+      "uri": "https://example.test/search?q=@keyword",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/search"
+    }
+  },
+  {
+    "id": "normalize-0578",
+    "value": "https://example.test?q=@keyword#frag"
+  },
+  {
+    "id": "inspect-0579",
+    "value": {
+      "uri": "https://example.test?q=@keyword#frag",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": ""
+    }
+  },
+  {
+    "id": "normalize-0580",
+    "value": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f"
+  },
+  {
+    "id": "inspect-0581",
+    "value": {
+      "uri": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a/@keyword"
+    }
+  },
+  {
+    "id": "normalize-0582",
+    "value": "https://u:p@example.test/a?q=@keyword"
+  },
+  {
+    "id": "inspect-0583",
+    "value": {
+      "uri": "https://u:p@example.test/a?q=@keyword",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0584",
+    "value": "http://example.test?q=@keyword"
+  },
+  {
+    "id": "inspect-0585",
+    "value": {
+      "uri": "http://example.test?q=@keyword",
+      "host": "example.test",
+      "scheme": "http",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": ""
+    }
+  },
+  {
+    "id": "normalize-0586",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0587",
+    "value": {
+      "uri": "https://%E4%BE%8B%E5%AD%90.test/search?q=@keyword",
+      "host": "%E4%BE%8B%E5%AD%90.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/search"
+    }
+  },
+  {
+    "id": "normalize-0588",
+    "value": "https://[::1]:8443/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0589",
+    "value": {
+      "uri": "https://[::1]:8443/search?q=@keyword",
+      "host": "::1",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/search"
+    }
+  },
+  {
+    "id": "normalize-0590",
+    "value": "https://example.test/b?q=@keyword"
+  },
+  {
+    "id": "inspect-0591",
+    "value": {
+      "uri": "https://example.test/b?q=@keyword",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/b"
+    }
+  },
+  {
+    "id": "normalize-0592",
+    "value": "https://example.test/search?2=two&1=one&2=last&q=@keyword"
+  },
+  {
+    "id": "inspect-0593",
+    "value": {
+      "uri": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/search"
+    }
+  },
+  {
+    "id": "normalize-0594",
+    "value": "https://example.test/?a=%E4%BD%A0&q=@keyword"
+  },
+  {
+    "id": "inspect-0595",
+    "value": {
+      "uri": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/"
+    }
+  },
+  {
+    "id": "normalize-0596",
+    "value": "https://example.test/?a=%25&q=@keyword"
+  },
+  {
+    "id": "inspect-0597",
+    "value": {
+      "uri": "https://example.test/?a=%25&q=@keyword",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/"
+    }
+  },
+  {
+    "id": "normalize-0598",
+    "value": "/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0599",
+    "value": {
+      "uri": "/search?q=@keyword",
+      "host": "",
+      "scheme": "",
+      "hasScheme": false,
+      "hasAuthority": false,
+      "path": "/search"
+    }
+  },
+  {
+    "id": "normalize-0600",
+    "error": "FormatException: Missing end `]` to match `[` in host (at character 8)\nhttp://[\n       ^\n"
+  },
+  {
+    "id": "inspect-0601",
+    "error": "FormatException: Missing end `]` to match `[` in host (at character 8)\nhttp://[\n       ^\n"
+  },
+  {
+    "id": "normalize-0602",
+    "value": "https:///search?q=@keyword"
+  },
+  {
+    "id": "inspect-0603",
+    "value": {
+      "uri": "https:///search?q=@keyword",
+      "host": "",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/search"
+    }
+  },
+  {
+    "id": "normalize-0604",
+    "value": "%20/a///?%20"
+  },
+  {
+    "id": "inspect-0605",
+    "value": {
+      "uri": "%20/a///?%20",
+      "host": "",
+      "scheme": "",
+      "hasScheme": false,
+      "hasAuthority": false,
+      "path": "%20/a///"
+    }
+  },
+  {
+    "id": "normalize-0606",
+    "value": "http://example.test/play/1///?"
+  },
+  {
+    "id": "inspect-0607",
+    "value": {
+      "uri": "http://example.test/play/1///?",
+      "host": "example.test",
+      "scheme": "http",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/play/1///"
+    }
+  },
+  {
+    "id": "normalize-0608",
+    "value": "https://example.test/b#f"
+  },
+  {
+    "id": "inspect-0609",
+    "value": {
+      "uri": "https://example.test/b#f",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/b"
+    }
+  },
+  {
+    "id": "normalize-0610",
+    "value": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "inspect-0611",
+    "value": {
+      "uri": "//other.test/a/?x=1#f",
+      "host": "other.test",
+      "scheme": "",
+      "hasScheme": false,
+      "hasAuthority": true,
+      "path": "/a/"
+    }
+  },
+  {
+    "id": "normalize-0612",
+    "value": "../relative"
+  },
+  {
+    "id": "inspect-0613",
+    "value": {
+      "uri": "../relative",
+      "host": "",
+      "scheme": "",
+      "hasScheme": false,
+      "hasAuthority": false,
+      "path": "../relative"
+    }
+  },
+  {
+    "id": "normalize-0614",
+    "value": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0"
+  },
+  {
+    "id": "inspect-0615",
+    "value": {
+      "uri": "https://%E4%BE%8B%E5%AD%90.test/a?q=%E4%BD%A0",
+      "host": "%E4%BE%8B%E5%AD%90.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0616",
+    "value": "https://[::1]:80/a"
+  },
+  {
+    "id": "inspect-0617",
+    "value": {
+      "uri": "https://[::1]:80/a",
+      "host": "::1",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0618",
+    "value": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "inspect-0619",
+    "value": {
+      "uri": "https://example.test:999999999999999999999999/a",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0620",
+    "value": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "inspect-0621",
+    "value": {
+      "uri": "https://example.test:9007199254740993/a",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0622",
+    "value": "https://example.test:65536/a"
+  },
+  {
+    "id": "inspect-0623",
+    "value": {
+      "uri": "https://example.test:65536/a",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0624",
+    "value": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "inspect-0625",
+    "value": {
+      "uri": "https://example.test/a?x=one&x=two",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0626",
+    "value": "https://example.test?"
+  },
+  {
+    "id": "inspect-0627",
+    "value": {
+      "uri": "https://example.test?",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": ""
+    }
+  },
+  {
+    "id": "normalize-0628",
+    "value": "https://example.test#"
+  },
+  {
+    "id": "inspect-0629",
+    "value": {
+      "uri": "https://example.test#",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": ""
+    }
+  },
+  {
+    "id": "normalize-0630",
+    "value": "mailto:a@example.test"
+  },
+  {
+    "id": "inspect-0631",
+    "value": {
+      "uri": "mailto:a@example.test",
+      "host": "",
+      "scheme": "mailto",
+      "hasScheme": true,
+      "hasAuthority": false,
+      "path": "a@example.test"
+    }
+  },
+  {
+    "id": "normalize-0632",
+    "value": "https://example.test/b"
+  },
+  {
+    "id": "inspect-0633",
+    "value": {
+      "uri": "https://example.test/b",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/b"
+    }
+  },
+  {
+    "id": "normalize-0634",
+    "value": "https://example.test/a/b"
+  },
+  {
+    "id": "inspect-0635",
+    "value": {
+      "uri": "https://example.test/a/b",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a/b"
+    }
+  },
+  {
+    "id": "normalize-0636",
+    "value": "https://example.test/a"
+  },
+  {
+    "id": "inspect-0637",
+    "value": {
+      "uri": "https://example.test/a",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "normalize-0638",
+    "value": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D"
+  },
+  {
+    "id": "inspect-0639",
+    "value": {
+      "uri": "https://example.test/a%2Fb?q=%5Bx%5D#%5B%5D",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a%2Fb"
+    }
+  },
+  {
+    "id": "normalize-0640",
+    "value": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "inspect-0641",
+    "value": {
+      "uri": "https://example.test/a?bad=%FF",
+      "host": "example.test",
+      "scheme": "https",
+      "hasScheme": true,
+      "hasAuthority": true,
+      "path": "/a"
+    }
+  },
+  {
+    "id": "replaceQuery-0642",
+    "value": "https://example.test?a=2&b=3#f"
+  },
+  {
+    "id": "replaceQuery-0643",
+    "value": "https://example.test?a=2&b=3&x=two#f"
+  },
+  {
+    "id": "replaceQuery-0644",
+    "value": "https://example.test?a=2&b=3&1=one&0=zero#f"
+  },
+  {
+    "id": "replaceQuery-0645",
+    "value": "https://example.test?a=%21%27%28%29%2A~&b=3&%E7%A9%BA=%E4%BD%A0#f"
+  },
+  {
+    "id": "replaceQuery-0646",
+    "value": "https://example.test?a=2&b=3&bare&space=+#f"
+  },
+  {
+    "id": "replaceQuery-0647",
+    "value": "https://example.test?2=two&1=one"
+  },
+  {
+    "id": "replaceQuery-0648",
+    "value": "https://example.test?2=two&1=one&x=two"
+  },
+  {
+    "id": "replaceQuery-0649",
+    "value": "https://example.test?2=two&1=one&0=zero"
+  },
+  {
+    "id": "replaceQuery-0650",
+    "value": "https://example.test?2=two&1=one&a=%21%27%28%29%2A~&%E7%A9%BA=%E4%BD%A0"
+  },
+  {
+    "id": "replaceQuery-0651",
+    "value": "https://example.test?2=two&1=one&bare&space=+"
+  },
+  {
+    "id": "replaceQuery-0652",
+    "value": "https://%E4%BE%8B%E5%AD%90.test?x=%E4%BD%A0"
+  },
+  {
+    "id": "replaceQuery-0653",
+    "value": "https://%E4%BE%8B%E5%AD%90.test?x=two"
+  },
+  {
+    "id": "replaceQuery-0654",
+    "value": "https://%E4%BE%8B%E5%AD%90.test?x=%E4%BD%A0&1=one&0=zero"
+  },
+  {
+    "id": "replaceQuery-0655",
+    "value": "https://%E4%BE%8B%E5%AD%90.test?x=%E4%BD%A0&a=%21%27%28%29%2A~&%E7%A9%BA=%E4%BD%A0"
+  },
+  {
+    "id": "replaceQuery-0656",
+    "value": "https://%E4%BE%8B%E5%AD%90.test?x=%E4%BD%A0&bare&space=+"
+  },
+  {
+    "id": "replaceQuery-0657",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 0)"
+  },
+  {
+    "id": "replaceQuery-0658",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 0)"
+  },
+  {
+    "id": "replaceQuery-0659",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 0)"
+  },
+  {
+    "id": "replaceQuery-0660",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 0)"
+  },
+  {
+    "id": "replaceQuery-0661",
+    "error": "FormatException: Invalid UTF-8 byte (at offset 0)"
+  },
+  {
+    "id": "replaceQuery-0662",
+    "value": "https://example.test/path?bare&empty&plus=a+b"
+  },
+  {
+    "id": "replaceQuery-0663",
+    "value": "https://example.test/path?bare&empty&plus=a+b&x=two"
+  },
+  {
+    "id": "replaceQuery-0664",
+    "value": "https://example.test/path?bare&empty&plus=a+b&1=one&0=zero"
+  },
+  {
+    "id": "replaceQuery-0665",
+    "value": "https://example.test/path?bare&empty&plus=a+b&a=%21%27%28%29%2A~&%E7%A9%BA=%E4%BD%A0"
+  },
+  {
+    "id": "replaceQuery-0666",
+    "value": "https://example.test/path?bare&empty&plus=a+b&space=+"
+  }
+]

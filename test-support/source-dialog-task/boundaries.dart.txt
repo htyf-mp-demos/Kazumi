@@ -1,0 +1,47 @@
+// Explicit Flutter notifier/context/route/render boundaries. Controller, task
+// and handle classes below are extracted unchanged from the pinned app source.
+typedef VoidCallback = void Function();
+typedef WidgetBuilder = Widget Function(BuildContext context);
+List<String> events = [];
+class BuildContext { bool mounted = true; }
+class Widget { const Widget(); }
+class _LoadingDialog extends Widget {
+  const _LoadingDialog({this.message});
+  final String? message;
+}
+class Choice extends Widget { const Choice(); }
+class ChangeNotifier {
+  final listeners = <VoidCallback>[];
+  void addListener(VoidCallback listener) => listeners.add(listener);
+  void removeListener(VoidCallback listener) => listeners.remove(listener);
+  void notifyListeners() { for (final listener in List<VoidCallback>.of(listeners)) { listener(); } }
+  void dispose() => listeners.clear();
+}
+void debugPrint(String message) { events.add('cleanup-error'); }
+class Route<T> {
+  bool isActive = true;
+  final result = Completer<T?>();
+}
+class KazumiDialog {
+  static final routes = <Route<dynamic>>[];
+  static bool failShow = false;
+  static final context = BuildContext();
+  static Future<T?> show<T>({BuildContext? context, KazumiDialogHandle<T>? handle,
+      bool clickMaskDismiss = true, required WidgetBuilder builder}) async {
+    final dialog = handle ?? KazumiDialogHandle<T>();
+    try {
+      if (failShow || dialog._dismissed || !(context?.mounted ?? true)) return null;
+      final route = Route<T>(); dialog._attach(route); routes.add(route);
+      final widget = builder(context ?? KazumiDialog.context);
+      events.add(widget is _LoadingDialog ? 'loading:${widget.message ?? 'Loading...'}' : 'choice');
+      return await route.result.future;
+    } finally { dialog._finish(); await Future<void>.value(); }
+  }
+  static void _dismissRoute<T>(Route<T> route, T? result) {
+    if (!route.isActive) return;
+    route.isActive = false; routes.remove(route); events.add('dismiss'); route.result.complete(result);
+  }
+  static void close([dynamic value]) => _dismissRoute(routes.last, value);
+  static void showToast({required String message}) { events.add('toast:$message'); }
+}
+Future<void> pump() async { for (var i=0;i<24;i++) { await Future<void>.value(); } }

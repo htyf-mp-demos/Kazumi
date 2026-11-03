@@ -1,0 +1,8 @@
+{
+  "declaredAt": "2026-10-29T05:18:00.718312+00:00",
+  "declaredBeforeExecution": true,
+  "caseCount": 12,
+  "casesSha256": "1223ddea206f0f81f6ee7b4fdcb4d019c30a9dfc6f794612479aba48012129cb",
+  "scope": "Exact original forward AlertDialog method, setButtonForwardTime, skipOP and complete seek controller/queue; widget/IME/storage/media/logging adapters explicit.",
+  "nativeAccepted": false
+}

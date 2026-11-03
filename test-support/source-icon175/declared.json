@@ -1,0 +1,13 @@
+{
+  "declaredAt": "2026-10-29T15:06:11.077421+00:00",
+  "cases": 96,
+  "pointChecksPerCase": 12,
+  "casesSha256": "798bc670d1b9eb2a1ac24162773f07bda014e33f1e279117fefb1b135a87510f",
+  "probeSha256": "e82a93782a1af852a48ffd9742aff755f55aa5f00c92a104076406b55fc936c5",
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-panel160/material-icon_button.dart": "5ef9d1abe87429931b9eeb533db8823b4bc02cb3c28f616b5dfc9d15a80267f8",
+    ".htyf/vendor-reference/flutter-material103/button_style_button.dart": "528dc03be305b9ea12bcc1bcfde9d02b83a6c12c06b024a966a5e023ecdbf5dc",
+    ".htyf/vendor-reference/flutter-theme144/material-theme_data.dart": "dada21acdd5cde8e973826b572cf64a3400c20643223bf89f2d71842a23d6ba6"
+  },
+  "scope": "Unchanged original _IconButtonDefaultsM3 getters and entire _RenderInputPadding executed in Dart. Explicit color/ThemeData/property/render/hit ports:mobilepadded,standarddensity,40ptchild;not complete Flutterwidget/nativegeometry. OriginalhitTest method decides realinnerpoint versus centeredpaddingredirect. Sourceannotation/constructor/getters unchanged. Nativegesture/keyboard/tooltip/haptic/raster gates remain open."
+}

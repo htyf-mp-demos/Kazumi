@@ -1,0 +1,120 @@
+[
+  {
+    "selected": {
+      "id": "ios-child-webkit-fetch",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/stream"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/stream"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/stream"
+      ],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "#EXTM3U\n"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/stream"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/stream"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-child-webkit-video",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/frame.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/frame.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/frame.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 1
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/frame.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/frame.mp4"
+      }
+    ]
+  }
+]

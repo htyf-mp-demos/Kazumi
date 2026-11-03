@@ -1,0 +1,697 @@
+[
+  {
+    "id": "successful-search",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "resolve",
+        "id": "q:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/one"
+          },
+          {
+            "name": "item1",
+            "src": "/one"
+          },
+          {
+            "name": "item2",
+            "src": "/two"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "empty-success",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "resolve",
+        "id": "q:a",
+        "data": []
+      }
+    ]
+  },
+  {
+    "id": "error-captcha",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "reject",
+        "id": "q:a",
+        "kind": "captcha",
+        "name": "a"
+      }
+    ]
+  },
+  {
+    "id": "error-noResult",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "reject",
+        "id": "q:a",
+        "kind": "noResult",
+        "name": "a"
+      }
+    ]
+  },
+  {
+    "id": "error-error",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "reject",
+        "id": "q:a",
+        "kind": "error",
+        "name": "a"
+      }
+    ]
+  },
+  {
+    "id": "error-searchError",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "reject",
+        "id": "q:a",
+        "kind": "searchError",
+        "name": "a"
+      }
+    ]
+  },
+  {
+    "id": "replacement-old-success",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "old",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "start",
+        "id": "new",
+        "name": "a",
+        "keyword": "new"
+      },
+      {
+        "op": "resolve",
+        "id": "old:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/old"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "new:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/new"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "replacement-old-error",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "old",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "start",
+        "id": "new",
+        "name": "a",
+        "keyword": "new"
+      },
+      {
+        "op": "reject",
+        "id": "old:a",
+        "kind": "captcha",
+        "name": "a"
+      },
+      {
+        "op": "resolve",
+        "id": "new:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/new"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "independent-rules",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "a",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "start",
+        "id": "b",
+        "name": "b",
+        "keyword": "word"
+      },
+      {
+        "op": "resolve",
+        "id": "b:b",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/b"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "a:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shared-cancel",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "all",
+        "id": "q",
+        "keyword": "word"
+      },
+      {
+        "op": "cancel"
+      },
+      {
+        "op": "resolve",
+        "id": "q:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/late"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "q:b",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/late"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "q:A",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/late"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "q: a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/late"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "all-raw-keyword",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "all",
+        "id": "q",
+        "keyword": "  raw "
+      },
+      {
+        "op": "resolve",
+        "id": "q:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/a"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "q:b",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/b"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "q:A",
+        "data": []
+      },
+      {
+        "op": "reject",
+        "id": "q: a",
+        "kind": "noResult",
+        "name": " a"
+      }
+    ]
+  },
+  {
+    "id": "harvested",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "[{\"name\":\"item0\",\"src\":\"/one\"},{\"name\":\"item1\",\"src\":\"/one\"},{\"name\":\"item2\",\"src\":\"/two\"}]"
+      }
+    ]
+  },
+  {
+    "id": "bad-harvest",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "bad"
+      }
+    ]
+  },
+  {
+    "id": "missing-rule-harvest",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "rules",
+        "names": [
+          "b"
+        ]
+      },
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "[{\"name\":\"item0\",\"src\":\"/one\"}]"
+      }
+    ]
+  },
+  {
+    "id": "harvest-preserves-pending-owner",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "[{\"name\":\"item0\",\"src\":\"/verified\"},{\"name\":\"item1\",\"src\":\"/same\"}]"
+      },
+      {
+        "op": "resolve",
+        "id": "q:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/network"
+          },
+          {
+            "name": "item1",
+            "src": "/same"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harvest-then-active-error",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "[{\"name\":\"item0\",\"src\":\"/verified\"}]"
+      },
+      {
+        "op": "reject",
+        "id": "q:a",
+        "kind": "captcha",
+        "name": "a"
+      }
+    ]
+  },
+  {
+    "id": "harvest-then-stale-query",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "old",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "start",
+        "id": "new",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "[{\"name\":\"item0\",\"src\":\"/verified\"}]"
+      },
+      {
+        "op": "resolve",
+        "id": "old:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/old"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "new:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/new"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "validity-survives-failure",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "ok",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "resolve",
+        "id": "ok:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/ok"
+          }
+        ]
+      },
+      {
+        "op": "start",
+        "id": "bad",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "reject",
+        "id": "bad:a",
+        "kind": "noResult",
+        "name": "a"
+      }
+    ]
+  },
+  {
+    "id": "validity-exact-name-and-removal",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "[{\"name\":\"item0\",\"src\":\"/ok\"}]"
+      },
+      {
+        "op": "rules",
+        "names": [
+          "b",
+          "A",
+          " a"
+        ]
+      },
+      {
+        "op": "rules",
+        "names": [
+          "a",
+          "b",
+          "A",
+          " a"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cancel-harvest",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "start",
+        "id": "q",
+        "name": "a",
+        "keyword": "word"
+      },
+      {
+        "op": "cancel"
+      },
+      {
+        "op": "harvest",
+        "name": "a",
+        "html": "[{\"name\":\"item0\",\"src\":\"/late\"}]"
+      },
+      {
+        "op": "resolve",
+        "id": "q:a",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/late"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "error-attributed-name",
+    "names": [
+      "a",
+      "b",
+      "A",
+      " a"
+    ],
+    "actions": [
+      {
+        "op": "all",
+        "id": "q",
+        "keyword": "word"
+      },
+      {
+        "op": "reject",
+        "id": "q:a",
+        "kind": "captcha",
+        "name": "b"
+      },
+      {
+        "op": "resolve",
+        "id": "q:b",
+        "data": [
+          {
+            "name": "item0",
+            "src": "/b"
+          }
+        ]
+      },
+      {
+        "op": "resolve",
+        "id": "q:A",
+        "data": []
+      },
+      {
+        "op": "resolve",
+        "id": "q: a",
+        "data": []
+      }
+    ]
+  }
+]

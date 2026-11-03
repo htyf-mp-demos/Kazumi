@@ -1,0 +1,25 @@
+{
+  "artifactEvidence": ".htyf-migration/evidence/flutter-reference/timeline98-framework-source.json",
+  "fullSources": {
+    "nested_scroll_view.dart": "ebdb661790115716d4454b902b583ac3a237fb1c878e35c52c260be464615764",
+    "scroll_physics.dart": "c019b772a1abe8aa0c0c4eded20ff9ed45b7a0590427356d2ff459cf54bdedcb"
+  },
+  "parts": {
+    "position-source.dart": {
+      "bodySha256": "ff9f0c2be2f81dfed777c37d5193efb2654e6487a91840cf68b384802833a185",
+      "bodyBytes": 3590
+    },
+    "coordinator-source.dart": {
+      "bodySha256": "1ed6daad1e7e3e3d8a421fca3c30b23d8b9faa7e26078abfd32c37126d580f7b",
+      "bodyBytes": 10214
+    },
+    "clamping-source.dart": {
+      "bodySha256": "8698967f0d3e3dc9737987bab52d8983446e1e6b82bfc66ca0b7b568562606b7",
+      "bodyBytes": 1716
+    },
+    "bouncing-source.dart": {
+      "bodySha256": "7a2ac0d3f9f981b3804737c35c01699b15cf8630f71b992d9e521839b12b27d2",
+      "bodyBytes": 1892
+    }
+  }
+}

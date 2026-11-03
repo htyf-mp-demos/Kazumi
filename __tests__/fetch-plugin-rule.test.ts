@@ -15,6 +15,8 @@ describe('normalizeRuleUrl', () => {
       normalizeRuleUrl(
         'https://github.com/Predidit/KazumiRules/blob/main/AGE.json',
       ),
-    ).toBe('https://raw.githubusercontent.com/Predidit/KazumiRules/main/AGE.json');
+    ).toBe(
+      'https://raw.githubusercontent.com/Predidit/KazumiRules/main/AGE.json',
+    );
   });
 });

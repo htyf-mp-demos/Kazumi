@@ -1,0 +1,65 @@
+[
+  {
+    "id": "search-post",
+    "method": "POST",
+    "url": "https://api.bgm.tv/v0/search/subjects?offset=20",
+    "mode": "mirror",
+    "protected": true
+  },
+  {
+    "id": "subject-comments",
+    "method": "GET",
+    "url": "https://next.bgm.tv/p1/subjects/10380/comments?limit=20",
+    "mode": "mirror",
+    "protected": true
+  },
+  {
+    "id": "episode-comments",
+    "method": "GET",
+    "url": "https://next.bgm.tv/p1/episodes/1/comments",
+    "mode": "mirror",
+    "protected": true
+  },
+  {
+    "id": "character-comments",
+    "method": "GET",
+    "url": "https://next.bgm.tv/p1/characters/1/comments",
+    "mode": "mirror",
+    "protected": true
+  },
+  {
+    "id": "search-get",
+    "method": "GET",
+    "url": "https://api.bgm.tv/v0/search/subjects",
+    "mode": "mirror",
+    "protected": false
+  },
+  {
+    "id": "comments-post",
+    "method": "POST",
+    "url": "https://next.bgm.tv/p1/subjects/1/comments",
+    "mode": "mirror",
+    "protected": false
+  },
+  {
+    "id": "trending",
+    "method": "GET",
+    "url": "https://next.bgm.tv/p1/trending/subjects",
+    "mode": "mirror",
+    "protected": false
+  },
+  {
+    "id": "direct-search",
+    "method": "POST",
+    "url": "https://api.bgm.tv/v0/search/subjects",
+    "mode": "direct",
+    "protected": false
+  },
+  {
+    "id": "foreign-host",
+    "method": "POST",
+    "url": "https://custom.test/v0/search/subjects",
+    "mode": "mirror",
+    "protected": false
+  }
+]

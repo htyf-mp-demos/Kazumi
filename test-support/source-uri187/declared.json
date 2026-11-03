@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T19:47:54.577730+00:00",
+  "cases": 726,
+  "casesSha256": "fe3b868729d54499eab299127bb612d2ead27ff4b14d3b6bd53f95bad3393be8",
+  "probeSha256": "3d74a4d65a424ad5a92e9333e34d45dbe3848a71e4242f35da6f76ae3849316a",
+  "scope": "Independent extended port syntax, Unicode/NEL whitespace, IPv6/IPvFuture/authority and relative/episode cases. Complete original normalizeEpisodeUrl plus real pinned Dio and Dart VM; no networking."
+}

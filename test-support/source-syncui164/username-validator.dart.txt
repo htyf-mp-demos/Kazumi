@@ -1,0 +1,10 @@
+{
+        final String text = (value ?? '').trim();
+        if (text.isEmpty) {
+          return '请输入昵称';
+        }
+        if (!RegExp(r'^[a-zA-Z]{4,12}$').hasMatch(text)) {
+          return '昵称为 4-12 位英文字母';
+        }
+        return null;
+      }

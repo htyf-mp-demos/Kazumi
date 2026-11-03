@@ -1,0 +1,4804 @@
+{
+  "canvas": [
+    {
+      "id": "initial",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": []
+    },
+    {
+      "id": "system-font",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": true
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": null,
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": true,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": []
+    },
+    {
+      "id": "initial-rate2",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": []
+    },
+    {
+      "id": "initial-no-follow",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": false,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": []
+    },
+    {
+      "id": "global-defaults-change",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.1,
+            "danmakuArea": 0.5,
+            "danmakuTop": false,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": false,
+            "danmakuDuration": 2.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": false,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": true,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 40.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": []
+    },
+    {
+      "id": "duration-reread-on-rate",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 2.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 1.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 2.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": []
+    },
+    {
+      "id": "follow-reread-on-rate",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 12.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": false,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 12.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 12.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": false,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": []
+    },
+    {
+      "id": "ui-fontSize-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 10.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 10.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuFontSize",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "ui-fontSize-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuFontSize",
+          "value": 20.0
+        }
+      ]
+    },
+    {
+      "id": "ui-fontSize-2",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 48.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 48.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuFontSize",
+          "value": 48.0
+        }
+      ]
+    },
+    {
+      "id": "ui-opacity-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.554,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.55,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuOpacity",
+          "value": 0.55
+        }
+      ]
+    },
+    {
+      "id": "ui-opacity-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.756,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.76,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuOpacity",
+          "value": 0.76
+        }
+      ]
+    },
+    {
+      "id": "ui-area-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.0,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.0,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuArea",
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ui-area-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.125,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.125,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuArea",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "ui-area-2",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 1.0,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 1.0,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuArea",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "ui-lineHeight-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 0.0,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 0.0,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuLineHeight",
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ui-lineHeight-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.9,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.9,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuLineHeight",
+          "value": 1.9
+        }
+      ]
+    },
+    {
+      "id": "ui-lineHeight-2",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 3.0,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 3.0,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuLineHeight",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "ui-duration-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 1.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 2.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 2.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuDuration",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "ui-duration-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 1.5,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 3.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 3.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuDuration",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "ui-duration-2",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 16.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 16.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuDuration",
+          "value": 16.0
+        }
+      ]
+    },
+    {
+      "id": "ui-follow-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": false,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuFollowSpeed",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "ui-follow-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuFollowSpeed",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "ui-scroll-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": true,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": false,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuScroll",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "ui-scroll-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuScroll",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "ui-top-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": true,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": false,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTop",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "ui-top-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTop",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "ui-bottom-0",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": true,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": false,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuBottom",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "ui-bottom-1",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuBottom",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "font-option-survives-speed",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 33.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 33.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 33.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 12.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 44.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 33.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 12.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 44.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuFontSize",
+          "value": 33.0
+        }
+      ]
+    },
+    {
+      "id": "raw-opacity-after-speed",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 8.0,
+            "opacity": 0.554,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.55,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.554,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.55,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuOpacity",
+          "value": 0.55
+        }
+      ]
+    },
+    {
+      "id": "duration-then-follow",
+      "snapshots": [
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 2.6666666666666665,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 8.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 8.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 4.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 12.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": true,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 12.0
+        },
+        {
+          "cached": {
+            "enabled": true,
+            "color": true,
+            "bili": true,
+            "gamer": true,
+            "dandan": true,
+            "system": false
+          },
+          "option": {
+            "fontSize": 20.0,
+            "fontWeight": 4,
+            "fontFamily": "SourceCustomFont",
+            "area": 0.5,
+            "duration": 12.0,
+            "opacity": 0.75,
+            "lineHeight": 1.6,
+            "strokeWidth": 1.5,
+            "massiveMode": false,
+            "hideTop": false,
+            "hideBottom": false,
+            "hideScroll": false,
+            "safeArea": true,
+            "staticDuration": 5.0
+          },
+          "stored": {
+            "danmakuEnabledByDefault": true,
+            "danmakuBorder": true,
+            "danmakuOpacity": 0.75,
+            "danmakuArea": 0.5,
+            "danmakuTop": true,
+            "danmakuBottom": true,
+            "danmakuScroll": true,
+            "danmakuMassive": false,
+            "danmakuColor": true,
+            "danmakuDuration": 12.0,
+            "danmakuLineHeight": 1.6,
+            "danmakuBiliBiliSource": true,
+            "danmakuGamerSource": true,
+            "danmakuDanDanSource": true,
+            "danmakuFontWeight": 4,
+            "useSystemFont": false,
+            "danmakuBorderSize": 1.5,
+            "danmakuFontSize": 20.0,
+            "danmakuFollowSpeed": false,
+            "danmakuTimeOffset": 0.0,
+            "danmakuChConvert": 0
+          },
+          "sliderDuration": 12.0
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuDuration",
+          "value": 12.0
+        },
+        {
+          "key": "danmakuFollowSpeed",
+          "value": false
+        }
+      ]
+    }
+  ],
+  "offset": [
+    {
+      "id": "offset-0",
+      "snapshots": [
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 0,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 1,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 1,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 2,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 3,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 4,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 5,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-1",
+      "snapshots": [
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 0,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 0,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 0,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 1,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 2,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 3,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 4,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 5,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 5,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-2",
+      "snapshots": [
+        {
+          "value": -2.0,
+          "stored": -2.0,
+          "clears": 0,
+          "label": "提前 00:02",
+          "duration": "00:02"
+        },
+        {
+          "value": -2.0,
+          "stored": -2.0,
+          "clears": 1,
+          "label": "提前 00:02",
+          "duration": "00:02"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 2,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 3,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 4,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 5,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 6,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": -2.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-3",
+      "snapshots": [
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 0,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 1,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 2,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 3,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 4,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 5,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 6,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-4",
+      "snapshots": [
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 0,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 1,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 2,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 3,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 4,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 5,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 6,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-5",
+      "snapshots": [
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 0,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 0,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 1,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 2,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 3,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 4,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 5,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-6",
+      "snapshots": [
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 0,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 1,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 2,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 3,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 4,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 5,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 6,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-7",
+      "snapshots": [
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 0,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 1,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 2,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 3,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 4,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 5,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 6,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-8",
+      "snapshots": [
+        {
+          "value": 2.0,
+          "stored": 2.0,
+          "clears": 0,
+          "label": "延后 00:02",
+          "duration": "00:02"
+        },
+        {
+          "value": 2.0,
+          "stored": 2.0,
+          "clears": 1,
+          "label": "延后 00:02",
+          "duration": "00:02"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 2,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 3,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 4,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 5,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 6,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": 2.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-9",
+      "snapshots": [
+        {
+          "value": 179.0,
+          "stored": 179.0,
+          "clears": 0,
+          "label": "延后 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": 179.0,
+          "stored": 179.0,
+          "clears": 0,
+          "label": "延后 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 1,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 2,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 3,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 4,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 5,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-10",
+      "snapshots": [
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 0,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 0,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 1,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 2,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 3,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 4,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 5,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 6,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-11",
+      "snapshots": [
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 0,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 1,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -180.0,
+          "stored": -180.0,
+          "clears": 2,
+          "label": "提前 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": -179.0,
+          "stored": -179.0,
+          "clears": 3,
+          "label": "提前 02:59",
+          "duration": "02:59"
+        },
+        {
+          "value": -1.0,
+          "stored": -1.0,
+          "clears": 4,
+          "label": "提前 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 0.0,
+          "stored": 0.0,
+          "clears": 5,
+          "label": "无偏移",
+          "duration": "00:00"
+        },
+        {
+          "value": 1.0,
+          "stored": 1.0,
+          "clears": 6,
+          "label": "延后 00:01",
+          "duration": "00:01"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        },
+        {
+          "value": 180.0,
+          "stored": 180.0,
+          "clears": 7,
+          "label": "延后 03:00",
+          "duration": "03:00"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -180.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -179.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": -1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 0.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 1.0
+        },
+        {
+          "key": "danmakuTimeOffset",
+          "value": 180.0
+        }
+      ]
+    },
+    {
+      "id": "offset-unmounted",
+      "snapshots": [
+        {
+          "value": 2.0,
+          "stored": 2.0,
+          "clears": 0,
+          "label": "延后 00:02",
+          "duration": "00:02"
+        },
+        {
+          "value": 2.0,
+          "stored": 2.0,
+          "clears": 0,
+          "label": "延后 00:02",
+          "duration": "00:02"
+        }
+      ],
+      "writes": [
+        {
+          "key": "danmakuTimeOffset",
+          "value": 2.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+  Future<void> skipOP() async {
+    await playerController.seekBy(
+      Duration(seconds: playerController.playback.buttonSkipTime),
+    );
+  }

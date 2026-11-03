@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T06:10:52.705014+00:00",
+  "count": 40,
+  "casesSha256": "3d1b27bd180c3c1a0624eda6d9aaeb68c3d60811fa9256664af13bbaa2c67352",
+  "numericTolerance": 1e-12,
+  "limitations": "Actual complete pinned AnimationController._animateToInternal and _InterpolationSimulation under explicit ticker/status/accessibility adapters. No real Flutter ticker/worklet/frame scheduling."
+}

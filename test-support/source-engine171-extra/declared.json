@@ -1,0 +1,14 @@
+{
+  "declaredAt": "2026-10-29T13:24:42.430322+00:00",
+  "casesSha256": "960c21537d3f500ab48118b6490bdaf8c22901fb6b3ed8b5d32f4f27e81b3587",
+  "cases": 12,
+  "scope": "Additional separately predeclared POST/default config/inner selector/preparation-before-cancel/Unicode cases. Unchanged full original Plugin+RuleEngine/default request executor/API/XPath strategies/site client/error mapper with actual Dart dependencies. Capture endpoint rewrite sends valid prepared requests to loopback actualDartIO;preparation failures/harvest/pre-cancel may emit no request. Fixed UA/language/config/ZoneFactory/cookie-manager/logging/Flutter buildname/connectivity are explicit platform ports. Compare strict traces/public wrappers,errors,raw/fragments/diagnostics/harvest and supplied wire fields. Raw native XPath-library syntax cause strings may remain an explicit adapter discrepancy;do not hide them. Native cookie/profile/TLS/ECH/GUI/provider timing not accepted.",
+  "adapters": {
+    "lib/request/core/dio_factory.dart": "import 'dart:async';import 'package:dio/dio.dart';class DioFactory{static Dio get pluginDio=>Zone.current[#dio] as Dio;}",
+    "lib/utils/http_headers.dart": "String getRandomUA()=> 'engine171-fixed-UA';String getRandomAcceptedLanguage()=> 'engine171-fixed-language';",
+    "lib/services/logging/logger.dart": "import 'dart:async';class KazumiLogger{void record(String level,String message,Object? error){(Zone.current[#logs] as List?)?.add({'level':level,'message':message+(error==null?'':' | $error')});}void w(String message,{Object? error,StackTrace? stackTrace})=>record('warning',message,error);void i(String message,{Object? error,StackTrace? stackTrace})=>record('info',message,error);void e(String message,{Object? error,StackTrace? stackTrace})=>record('error',message,error);}",
+    "lib/services/plugin/plugin_cookie_manager.dart": "import 'dart:async';import 'dart:io';class PluginCookieManager{static final instance=PluginCookieManager();Future<List<Cookie>> loadForRequest(String name,Uri uri)async=>[for(final e in ((Zone.current[#cookies] as Map?)??{}).entries)Cookie(e.key,e.value)];String? userAgentFor(String name)=>Zone.current[#agent] as String?;}",
+    "stubs/flutter/lib/services.dart": "const String? appBuildName='engine171-reference';"
+  },
+  "probeSha256": "14ef0f1606ddfe4d9a59f66b98e53c4e4930ee97e0b28493eeae8112d6a90969"
+}

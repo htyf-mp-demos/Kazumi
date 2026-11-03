@@ -1,0 +1,15 @@
+{
+  "declaredAt": "2026-10-29T18:21:31.474919+00:00",
+  "cases": 48,
+  "originalFiles": {
+    "../lib/webview/video/impl/video_webview_apple_impl.dart": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
+    "../lib/webview/video/impl/video_webview_android_impl.dart": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a"
+  },
+  "completeMethodHashes": {
+    "ios": "729548b9464804755e63d6eb8c42ff516fb2ae05db54cdaba40ecbddb87b185d",
+    "android": "1976240a921ac3edad13d43204658e71c18e55508e6e8efb53bab99c7d8cd4fa"
+  },
+  "probeSha256": "3768940b638cf4e16ceefc6219d7a7d666874c131d275b896c2287fcf132c570",
+  "casesSha256": "93ef3ef6f04099117846c7488534e3e12f3622c80173bcd062341aeee5375b9e",
+  "scope": "Complete original mobile addUserScripts methods executed by Dart; explicit UserScript registration/event ports. Omitted forMainFrameOnly is recorded as null, not an assumed SDK default. JS replay uses real original emitted scripts, LinkeDOM nodes and controlled native/network/observer/clock ports; not browser/native WebView execution."
+}

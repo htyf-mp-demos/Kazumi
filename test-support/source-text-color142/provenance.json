@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-10-28T15:01:18.418Z",
+  "cases": 1045,
+  "groups": {
+    "bytes": 256,
+    "boundaries": 765,
+    "explicit": 7,
+    "transitions": 17
+  },
+  "sources": {
+    "lib/app_widget.dart": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "lib/bean/card/rule_card.dart": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04"
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-text142/ui-text.dart": "8c3d7b5825becde3cfcaf3df407dbffb26229fd931cf3df8449597f65e785987",
+    ".htyf/vendor-reference/flutter-text142/ui-painting.dart": "9858458e34b236815023634099223d845fe13f38bc309f330605fc5ad7a93e9e",
+    ".htyf/vendor-reference/flutter-text142/material.dart": "f6c58ae99ccf87bb76cca323eec89288fef6fc4f27ee95e2db837cb1c82874db",
+    ".htyf/vendor-reference/flutter-button-foreground141/painting-text_style.dart": "a4e7d90cc94bc49e61a4c5c22de6ff219791132f0900030c544e7a2e97a69116"
+  },
+  "nativeFiles": {
+    "node_modules/@shopify/react-native-skia/cpp/api/JsiSkColor.h": "e7b66ffef92d3d10830cb1d566f6fad5c70fff87e21f74d7397356619e1a1e39",
+    "node_modules/@shopify/react-native-skia/cpp/api/JsiSkTextStyle.h": "92ac3e6f6642c409053504c2a21de5f0bd865fe61dfe785900df9338e802e055",
+    "node_modules/@shopify/react-native-skia/cpp/skia/include/core/SkColor.h": "26a733272e91935424758f838b6b094a2c258fe4f08ba35f53d162e2a14b0cc6"
+  },
+  "files": {
+    "probe.dart": "c877ec67957e15474df45935cd6381f6dd153414f7187e8aec8c860b95e7fa0a",
+    "framework-blocks.json": "c9a8ab348c7eac57d225e7dc2b64d0354842a4aad56efa871a2f9fa0d6fc050d",
+    "cases.json": "c1908838eba41c7c1855eee8e45f29127c8d094523d8420065fce9f3e9c3ebd1",
+    "results.json": "b5c1ef2e5274e951daa89759385dd6190f50486a2a1bcaf18bd4a3f64debcc83",
+    "boundaries.json": "7a38533069ff4e775e20570bb074e05f47441f58f6c224be8982bd5a3a4630e2",
+    "native-blocks.json": "598ac323e8c7db72474b0f944609c97e9c1bec79941917a6a40a0b240d13ee30",
+    "README.md": "a60f8e280296aa788da0973520de9ac60e8c641a142ba2b6882d4b0fa90b5337"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "sourceIdentity": {
+    "versionFile": ".htyf/source-reference/.flutter-plugins-dependencies",
+    "versionFileSha256": "71aeb5c4bec98a6e94cf8f2d2a37873ff94f727aeeae365d4bbf58017400f399",
+    "version": "3.47.8",
+    "officialFetch": "text142-official-source-fetch.json",
+    "officialMaterialMatchesKernelSource": true,
+    "boundary": "dart:ui files downloaded from official matching3.47.8 tag; Material hash exactly matches original app Kernel source. dart:ui source itself is not embedded in that Kernel."
+  },
+  "referenceGenerationInputs": {
+    "test-support/source-button141/results.json": "049c694b6b1c22abe46eabb9bc1cfc9e81aa2bcbe4a2e310029ffd932e76505e"
+  },
+  "scope": "Four unchanged official Flutter3.47.8 _floatToInt8/toARGB32/value/_encodeTextStyle blocks execute in Dart. Explicit Color RGBA construction and unused optional-style class adapters. Official tag Material bytes exactly match original app Kernel Material, and original build plugin metadata records3.47.8; dart:ui itself is not in original Kernel. Not actual dart:ui engine/native glyph/JSI or full optional TextStyle execution. Only color is supplied; all other optional style arguments null."
+}

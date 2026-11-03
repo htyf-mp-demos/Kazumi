@@ -1,0 +1,19 @@
+{
+  "scope": "Unchanged Flutter implicit didUpdateWidget/_constructTweens/_createCurve/Cubic/_InterpolationSimulation and exact ButtonStyleButton background deferral block execute in Dart. Widget/target identity, TextStyle/ThemeData color projection, sRGB Color, tween/curved animation and controller/ticker lifecycle are explicit adapters. No actual full ThemeData/TextStyle/engine Color/native layout/paint/physical shadow/JSI or UI acceptance.",
+  "frameworkBlocks": {
+    "didUpdateWidget": "f2f510b0384c927f94b762b200e95c6d61d9b8cbb96ee3eb22b57223023f09d3",
+    "createCurve": "d939beac4076e558521ed2e1cf3f0022991227b526caf1c6b25c08df3bd06327",
+    "constructTweens": "61014b2174496de4b895a82f2048a8cfaea01dd387523e273557fffc93064c79",
+    "Cubic": "8fb4e17d76bbc30c8acc5c7c938b2c4ca805591b7b326b0b304814ad897cbd29",
+    "simulation": "2031de6d399c81647de8d343261603a00412202feb89fb4522edee13d4a980e1",
+    "backgroundDeferral": "00e6a25f8c1f41dc20d7d841c2347432101bfc5a87ad098b3f9bd3e0ebc62685"
+  },
+  "cases": 22,
+  "motionCases": 14,
+  "backgroundCases": 8,
+  "files": {
+    "probe.dart": "48ade734e2f7132d99fc9626775cea1bba3edb5e8033347d4d3c1d5021da3c24",
+    "cases.json": "afb7c3aabef41f848de14592a2729758695c4094125beb728b3e1da226fa8b3a",
+    "framework-blocks.json": "b5a07122455d71159a5af7791d169840d1b570fde4f5e83513b23f00d4b2819b"
+  }
+}

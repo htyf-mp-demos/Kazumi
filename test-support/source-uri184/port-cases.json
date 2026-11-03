@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "port-0-0-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-0-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-0-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-0-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-0-host",
+    "op": "host",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-0-http",
+    "op": "http",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-1-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-1-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-1-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-1-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-1-host",
+    "op": "host",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-1-http",
+    "op": "http",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-2-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-2-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-2-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-2-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-2-host",
+    "op": "host",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-0-2-http",
+    "op": "http",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:0009007199254740993/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-0-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-0-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-0-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-0-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-0-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-0-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-1-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-1-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-1-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-1-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-1-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-1-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-2-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-2-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-2-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-2-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-2-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-1-2-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740992/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-0-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-0-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-0-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-0-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-0-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-0-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-1-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-1-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-1-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-1-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-1-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-1-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-2-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-2-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-2-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-2-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-2-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-2-2-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9223372036854775807/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-0-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-0-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-0-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-0-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-0-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-0-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-1-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-1-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-1-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-1-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-1-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-1-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-2-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-2-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-2-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-2-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-2-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-3-2-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9223372036854775808/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-0-dio",
+    "op": "dio",
+    "value": "https://fixture.test:18446744073709551615/plain",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-0-episode",
+    "op": "episode",
+    "value": "https://fixture.test:18446744073709551615/plain",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-0-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:18446744073709551615/plain",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-0-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:18446744073709551615/plain",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-0-host",
+    "op": "host",
+    "value": "https://fixture.test:18446744073709551615/plain",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-0-http",
+    "op": "http",
+    "value": "https://fixture.test:18446744073709551615/plain",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-1-dio",
+    "op": "dio",
+    "value": "https://fixture.test:18446744073709551615/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-1-episode",
+    "op": "episode",
+    "value": "https://fixture.test:18446744073709551615/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-1-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:18446744073709551615/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-1-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:18446744073709551615/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-1-host",
+    "op": "host",
+    "value": "https://fixture.test:18446744073709551615/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-1-http",
+    "op": "http",
+    "value": "https://fixture.test:18446744073709551615/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-2-dio",
+    "op": "dio",
+    "value": "https://fixture.test:18446744073709551615/a/../b",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-2-episode",
+    "op": "episode",
+    "value": "https://fixture.test:18446744073709551615/a/../b",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-2-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:18446744073709551615/a/../b",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-2-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:18446744073709551615/a/../b",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-2-host",
+    "op": "host",
+    "value": "https://fixture.test:18446744073709551615/a/../b",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-4-2-http",
+    "op": "http",
+    "value": "https://fixture.test:18446744073709551615/a/../b",
+    "base": "http://fixture.test:18446744073709551615/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-0-dio",
+    "op": "dio",
+    "value": "https://fixture.test:99999999999999999999999999999999999/plain",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-0-episode",
+    "op": "episode",
+    "value": "https://fixture.test:99999999999999999999999999999999999/plain",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-0-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:99999999999999999999999999999999999/plain",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-0-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:99999999999999999999999999999999999/plain",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-0-host",
+    "op": "host",
+    "value": "https://fixture.test:99999999999999999999999999999999999/plain",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-0-http",
+    "op": "http",
+    "value": "https://fixture.test:99999999999999999999999999999999999/plain",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-1-dio",
+    "op": "dio",
+    "value": "https://fixture.test:99999999999999999999999999999999999/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-1-episode",
+    "op": "episode",
+    "value": "https://fixture.test:99999999999999999999999999999999999/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-1-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:99999999999999999999999999999999999/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-1-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:99999999999999999999999999999999999/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-1-host",
+    "op": "host",
+    "value": "https://fixture.test:99999999999999999999999999999999999/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-1-http",
+    "op": "http",
+    "value": "https://fixture.test:99999999999999999999999999999999999/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-2-dio",
+    "op": "dio",
+    "value": "https://fixture.test:99999999999999999999999999999999999/a/../b",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-2-episode",
+    "op": "episode",
+    "value": "https://fixture.test:99999999999999999999999999999999999/a/../b",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-2-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:99999999999999999999999999999999999/a/../b",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-2-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:99999999999999999999999999999999999/a/../b",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-2-host",
+    "op": "host",
+    "value": "https://fixture.test:99999999999999999999999999999999999/a/../b",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  },
+  {
+    "id": "port-5-2-http",
+    "op": "http",
+    "value": "https://fixture.test:99999999999999999999999999999999999/a/../b",
+    "base": "http://fixture.test:99999999999999999999999999999999999/root/",
+    "query": {
+      "q": "a[b]"
+    },
+    "entries": [
+      [
+        "q",
+        "two words"
+      ]
+    ]
+  }
+]

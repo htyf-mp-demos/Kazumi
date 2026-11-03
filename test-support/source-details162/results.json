@@ -1,0 +1,492 @@
+[
+  {
+    "id": "entry-0",
+    "entry": {
+      "raw": "",
+      "level": "",
+      "prefix": "",
+      "message": "",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-1",
+    "entry": {
+      "raw": "plain",
+      "level": "",
+      "prefix": "",
+      "message": "plain",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-2",
+    "entry": {
+      "raw": "  plain\n",
+      "level": "",
+      "prefix": "",
+      "message": "  plain\n",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-3",
+    "entry": {
+      "raw": "PlayerLog(prefix: , level: , text: )",
+      "level": "",
+      "prefix": "",
+      "message": "",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-4",
+    "entry": {
+      "raw": "PlayerLog(prefix: video, level: error, text: fail)",
+      "level": "error",
+      "prefix": "video",
+      "message": "fail",
+      "isProblem": true
+    }
+  },
+  {
+    "id": "entry-5",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: fatal, text: f)",
+      "level": "fatal",
+      "prefix": "x",
+      "message": "f",
+      "isProblem": true
+    }
+  },
+  {
+    "id": "entry-6",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: warn, text: w)",
+      "level": "warn",
+      "prefix": "x",
+      "message": "w",
+      "isProblem": true
+    }
+  },
+  {
+    "id": "entry-7",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: info, text: i)",
+      "level": "info",
+      "prefix": "x",
+      "message": "i",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-8",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: status, text: s)",
+      "level": "status",
+      "prefix": "x",
+      "message": "s",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-9",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: debug, text: d)",
+      "level": "debug",
+      "prefix": "x",
+      "message": "d",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-10",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: Error, text: e)",
+      "level": "Error",
+      "prefix": "x",
+      "message": "e",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-11",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: warning, text: w)",
+      "level": "warning",
+      "prefix": "x",
+      "message": "w",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-12",
+    "entry": {
+      "raw": "PlayerLog(prefix:  p  , level:  warn , text: \n m\n )",
+      "level": "warn",
+      "prefix": "p",
+      "message": "m",
+      "isProblem": true
+    }
+  },
+  {
+    "id": "entry-13",
+    "entry": {
+      "raw": "PlayerLog(prefix: a, level: b, level: warn, text: c)",
+      "level": "b, level: warn",
+      "prefix": "a",
+      "message": "c",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-14",
+    "entry": {
+      "raw": "PlayerLog(prefix: a, level: warn, text: a, text: b)",
+      "level": "warn",
+      "prefix": "a",
+      "message": "a, text: b",
+      "isProblem": true
+    }
+  },
+  {
+    "id": "entry-15",
+    "entry": {
+      "raw": "PlayerLog(prefix: a\nb, level: info, text: line1\nline2)",
+      "level": "info",
+      "prefix": "a\nb",
+      "message": "line1\nline2",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-16",
+    "entry": {
+      "raw": "PlayerLog(prefix: a, level: warn, text: a)b))",
+      "level": "warn",
+      "prefix": "a",
+      "message": "a)b)",
+      "isProblem": true
+    }
+  },
+  {
+    "id": "entry-17",
+    "entry": {
+      "raw": "before PlayerLog(prefix: x, level: error, text: x)",
+      "level": "",
+      "prefix": "",
+      "message": "before PlayerLog(prefix: x, level: error, text: x)",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-18",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: error, text: x) after",
+      "level": "",
+      "prefix": "",
+      "message": "PlayerLog(prefix: x, level: error, text: x) after",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-19",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: error, text: x)\n",
+      "level": "",
+      "prefix": "",
+      "message": "PlayerLog(prefix: x, level: error, text: x)\n",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-20",
+    "entry": {
+      "raw": "PlayerLog(prefix:x, level: error, text: x)",
+      "level": "",
+      "prefix": "",
+      "message": "PlayerLog(prefix:x, level: error, text: x)",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-21",
+    "entry": {
+      "raw": "PlayerLog(prefix: x,level: error, text: x)",
+      "level": "",
+      "prefix": "",
+      "message": "PlayerLog(prefix: x,level: error, text: x)",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-22",
+    "entry": {
+      "raw": "PlayerLog(prefix: x, level: error,text: x)",
+      "level": "",
+      "prefix": "",
+      "message": "PlayerLog(prefix: x, level: error,text: x)",
+      "isProblem": false
+    }
+  },
+  {
+    "id": "entry-23",
+    "entry": {
+      "raw": "PlayerLog(prefix: ﻿p﻿, level: ﻿fatal﻿, text: ﻿m﻿)",
+      "level": "fatal",
+      "prefix": "p",
+      "message": "m",
+      "isProblem": true
+    }
+  },
+  {
+    "id": "scroll-0",
+    "frames": [
+      {
+        "initial": false,
+        "last": 0,
+        "jumps": []
+      },
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          1000.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-1",
+    "frames": [
+      {
+        "initial": true,
+        "last": 0,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          119.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-2",
+    "frames": [
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 2,
+        "jumps": []
+      }
+    ]
+  },
+  {
+    "id": "scroll-3",
+    "frames": [
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 2,
+        "jumps": []
+      }
+    ]
+  },
+  {
+    "id": "scroll-4",
+    "frames": [
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 2,
+        "jumps": [
+          119.99999
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-5",
+    "frames": [
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": []
+      }
+    ]
+  },
+  {
+    "id": "scroll-6",
+    "frames": [
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 4,
+        "jumps": []
+      },
+      {
+        "initial": true,
+        "last": 4,
+        "jumps": []
+      }
+    ]
+  },
+  {
+    "id": "scroll-7",
+    "frames": [
+      {
+        "initial": true,
+        "last": 5,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          150.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-8",
+    "frames": [
+      {
+        "initial": false,
+        "last": 0,
+        "jumps": []
+      },
+      {
+        "initial": true,
+        "last": 7,
+        "jumps": [
+          1000.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-9",
+    "frames": [
+      {
+        "initial": true,
+        "last": 0,
+        "jumps": [
+          0.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-10",
+    "frames": [
+      {
+        "initial": true,
+        "last": 0,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 9,
+        "jumps": [
+          300.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-11",
+    "frames": [
+      {
+        "initial": true,
+        "last": 0,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 0,
+        "jumps": []
+      },
+      {
+        "initial": true,
+        "last": 1,
+        "jumps": [
+          100.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scroll-12",
+    "frames": [
+      {
+        "initial": true,
+        "last": 0,
+        "jumps": [
+          1000.0
+        ]
+      },
+      {
+        "initial": true,
+        "last": 7,
+        "jumps": []
+      },
+      {
+        "initial": true,
+        "last": 8,
+        "jumps": [
+          1000.0
+        ]
+      }
+    ]
+  }
+]

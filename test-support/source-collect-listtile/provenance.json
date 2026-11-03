@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-10-28T08:50:49.340586+00:00",
+  "cases": 288,
+  "framework": "flutter-reference/rule-listtile125-framework-source.json",
+  "sourceFiles": {
+    ".htyf/vendor-reference/flutter-rule-listtile125/material-list_tile.dart": "6c5fc3ce062a971d2e17e278dc1de8a723a4cd68ed54cd877ec79cbde67228ab"
+  },
+  "copies": {
+    "source-listtile.dart": "c07f9499c29c77b2d26369e9310157de77a2adca5dcd04897e7d075532c03c36",
+    "source-alignment.dart": "2bbd0e5f0193cad37a6e0afc5c0ee7de6938d905136df68d0a164e05c3096561",
+    "probe.dart": "54934b4d95cc264277500ebf27b2ab8e06fc38e509aa16519ce7d4e59f79ed23"
+  },
+  "scope": "Complete unchanged extracted installed RenderListTile/TitleAlignment methods from the pinned Flutter Kernel, now with CollectSync setup-row minVerticalPadding8 and24point leading/trailing inputs. Explicit RenderBox/paragraph/baseline/constraints/density adapters; no actual native glyphs, ink, semantics, widget tree or frames.",
+  "resultFiles": {
+    "cases.json": "30bfe87733c6aacc2a9414f5197cfab17323d587ee7bdaf0642fdbee4a51a3b7",
+    "results.json": "f458cfdb8a93ec263f871f005e1a14ab65f13e8176dac4caa255916df00f748c"
+  },
+  "resultsCount": 288
+}

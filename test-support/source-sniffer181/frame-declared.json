@@ -1,0 +1,10 @@
+{
+  "declaredAt": "2026-10-29T18:28:59.235582+00:00",
+  "cases": 2,
+  "casesSha256": "0b8c662481fdbd5fa1f816b14c444ed003dbd2a115626e00a459d433b9c475b7",
+  "inspectedNativeImplementation": "node_modules/react-native-webview/apple/RNCWebViewImpl.m",
+  "nativeImplementationSha256": "914be19ece069976ee18841962499779d487f8f34a6d2b01d77b936752e1f5a0",
+  "sourceInterface": "lib/src/types/user_script.g.dart",
+  "sourceArchiveReceipt": ".htyf/sniffer181-reference/receipt.json",
+  "scope": "Controlled child-frame ports from pinned native source: RN facade absent, registered WebKit message handler present. No actual iOS iframe/JSI acceptance."
+}

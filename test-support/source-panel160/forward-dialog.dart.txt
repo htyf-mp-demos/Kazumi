@@ -1,0 +1,38 @@
+  void _showForwardChange() {
+    KazumiDialog.show(builder: (context) {
+      var input = '';
+      return AlertDialog(
+        title: const Text('跳过秒数'),
+        content: TextField(
+          inputFormatters: [
+            FilteringTextInputFormatter.digitsOnly,
+          ],
+          decoration: InputDecoration(
+            floatingLabelBehavior: FloatingLabelBehavior.never,
+            labelText: playerController.playback.buttonSkipTime.toString(),
+          ),
+          onChanged: (value) {
+            input = value;
+          },
+        ),
+        actions: <Widget>[
+          TextButton(
+            onPressed: () => KazumiDialog.dismiss(),
+            child: Text(
+              '取消',
+              style: TextStyle(color: Theme.of(context).colorScheme.outline),
+            ),
+          ),
+          TextButton(
+            onPressed: () {
+              if (input.isNotEmpty) {
+                playerController.setButtonForwardTime(int.parse(input));
+              }
+              KazumiDialog.dismiss();
+            },
+            child: const Text('确定'),
+          ),
+        ],
+      );
+    });
+  }

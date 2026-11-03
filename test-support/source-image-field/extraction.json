@@ -1,0 +1,12 @@
+{
+  "framework": "flutter-reference/image-field104-framework-source.json",
+  "sourceFiles": {
+    ".htyf/vendor-reference/flutter-material104/input_decorator.dart": "ff5c452e674c92ed04edb73256691e9e2dab3601d2d1a6cdd9fda71e9528a10c",
+    ".htyf/vendor-reference/flutter-material104/input_border.dart": "6d5f3ba81f659b0a45bf4bfe803de882af4d0cfe99a81e07fe74819a55f7ff69"
+  },
+  "copies": {
+    "source-decorator.dart": "bbeef3419948da1eb58427fe1273562a24d4ad2a79614f7993192d029944bde7",
+    "source-border.dart": "4d7a09b8d24e21dacefceeb15133cd75415ab3a86b714195455763ac427189b9"
+  },
+  "scope": "Complete unchanged Source layout/performLayout/paint/subtext/three-stop methods and outline gap/paint methods; explicit render/metrics/vector adapters, no Flutter engine"
+}

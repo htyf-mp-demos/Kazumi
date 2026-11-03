@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fast",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 46
+  },
+  {
+    "id": "slow-headers",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 13046
+  },
+  {
+    "id": "continuous-body",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "chunk0|chunk1|chunk2|",
+    "elapsedMs": 27048
+  },
+  {
+    "id": "quiet-body-gap",
+    "mode": "rn-xhr-js",
+    "success": false,
+    "name": "HttpReceiveTimeoutError",
+    "type": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "body": null,
+    "rawKind": "xhrReceiveTimeout",
+    "elapsedMs": 12046
+  },
+  {
+    "id": "first-body-gap",
+    "mode": "rn-xhr-js",
+    "success": false,
+    "name": "HttpReceiveTimeoutError",
+    "type": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "body": null,
+    "rawKind": "xhrReceiveTimeout",
+    "elapsedMs": 12044
+  },
+  {
+    "id": "cancel-headers",
+    "mode": "rn-xhr-js",
+    "success": false,
+    "name": "HttpCancellationError",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "rawKind": "xhrCancelled",
+    "elapsedMs": 109
+  },
+  {
+    "id": "cancel-body",
+    "mode": "rn-xhr-js",
+    "success": false,
+    "name": "HttpCancellationError",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "rawKind": "xhrCancelled",
+    "elapsedMs": 109
+  },
+  {
+    "id": "bad-response",
+    "mode": "rn-xhr-js",
+    "success": false,
+    "name": "HttpResponseError",
+    "type": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "body": "captcha-body",
+    "rawKind": "xhrBadResponse",
+    "elapsedMs": 43
+  },
+  {
+    "id": "post-form",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "POST:q=%E4%B8%AD%E6%96%87+two&empty=",
+    "elapsedMs": 44
+  },
+  {
+    "id": "utf8-not-latin1",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "é",
+    "elapsedMs": 44
+  },
+  {
+    "id": "malformed-latin1",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "�",
+    "elapsedMs": 45
+  },
+  {
+    "id": "malformed-utf8",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "�(��",
+    "elapsedMs": 45
+  },
+  {
+    "id": "leading-bom",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "a﻿",
+    "elapsedMs": 46
+  },
+  {
+    "id": "split-chinese",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "中",
+    "elapsedMs": 247
+  },
+  {
+    "id": "split-emoji",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "😀",
+    "elapsedMs": 347
+  },
+  {
+    "id": "empty-204",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 204,
+    "body": "",
+    "elapsedMs": 46
+  },
+  {
+    "id": "gzip-body",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "压缩中文😀",
+    "elapsedMs": 47
+  },
+  {
+    "id": "bad-byte-body",
+    "mode": "rn-xhr-js",
+    "success": false,
+    "name": "HttpResponseError",
+    "type": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "body": "�",
+    "rawKind": "xhrBadResponse",
+    "elapsedMs": 46
+  },
+  {
+    "id": "cookie-pair",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "",
+    "elapsedMs": 48
+  },
+  {
+    "id": "explicit-cookie",
+    "mode": "rn-xhr-js",
+    "success": true,
+    "status": 200,
+    "body": "a=1",
+    "elapsedMs": 47
+  }
+]

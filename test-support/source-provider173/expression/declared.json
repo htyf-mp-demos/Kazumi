@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T14:35:51.644724+00:00",
+  "cases": 16,
+  "casesSha256": "cbb15f10218657f3332c8196cacf257c53e75998199f743d97b2f2bd5b16fdc0",
+  "probeSha256": "57bd29cc1a5af58be1920c3669085945491ccffa5822f58e6a397bdc27e27f46",
+  "scope": "Actual original XPath/expressions compound string literal escape behavior through public query/strategy probe. CoversSourceflatten-then-replace behavior,double backslashes and excludedv escape plusquotes/unsupportedescape. No private target evaluator exposed,no expected values derived from target."
+}

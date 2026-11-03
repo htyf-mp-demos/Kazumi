@@ -1,0 +1,445 @@
+[
+  {
+    "id": "ready-downloading",
+    "reads": [
+      0
+    ],
+    "timers": [
+      0
+    ],
+    "json": "{\"danDanBangumiID\":77,\"danmakus\":[{\"m\":\"\",\"p\":\"-1.1,9,1,0\"},{\"m\":\"\",\"p\":\"-1.1,9,1,0\"}]}",
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: cached 2 danmakus for episode 7"
+    ]
+  },
+  {
+    "id": "ready-complete",
+    "reads": [
+      0
+    ],
+    "timers": [
+      0
+    ],
+    "json": "{\"danDanBangumiID\":77,\"danmakus\":[{\"m\":\"\",\"p\":\"-1.1,9,1,0\"},{\"m\":\"\",\"p\":\"-1.1,9,1,0\"}]}",
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: cached 2 danmakus for episode 7"
+    ]
+  },
+  {
+    "id": "ready-queued",
+    "reads": [
+      0
+    ],
+    "timers": [
+      0
+    ],
+    "json": "{\"danDanBangumiID\":77,\"danmakus\":[{\"m\":\"\",\"p\":\"-1.1,9,1,0\"},{\"m\":\"\",\"p\":\"-1.1,9,1,0\"}]}",
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: cached 2 danmakus for episode 7"
+    ]
+  },
+  {
+    "id": "ready-paused",
+    "reads": [
+      0
+    ],
+    "timers": [
+      0
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007"
+    ]
+  },
+  {
+    "id": "ready-failed",
+    "reads": [
+      0
+    ],
+    "timers": [
+      0
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007"
+    ]
+  },
+  {
+    "id": "ready-removed",
+    "reads": [
+      0
+    ],
+    "timers": [
+      0
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007"
+    ]
+  },
+  {
+    "id": "tenth-ready",
+    "reads": [
+      0,
+      3000,
+      6000,
+      9000,
+      12000,
+      15000,
+      18000,
+      21000,
+      24000,
+      27000
+    ],
+    "timers": [
+      0,
+      3000,
+      6000,
+      9000,
+      12000,
+      15000,
+      18000,
+      21000,
+      24000,
+      27000
+    ],
+    "json": "{\"danDanBangumiID\":77,\"danmakus\":[{\"m\":\"\",\"p\":\"-1.1,9,1,0\"},{\"m\":\"\",\"p\":\"-1.1,9,1,0\"}]}",
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: cached 2 danmakus for episode 7"
+    ]
+  },
+  {
+    "id": "too-late",
+    "reads": [
+      0,
+      3000,
+      6000,
+      9000,
+      12000,
+      15000,
+      18000,
+      21000,
+      24000,
+      27000
+    ],
+    "timers": [
+      0,
+      3000,
+      6000,
+      9000,
+      12000,
+      15000,
+      18000,
+      21000,
+      24000,
+      27000,
+      30000
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: downloadDirectory not ready for episode 7, skipping danmaku cache:"
+    ]
+  },
+  {
+    "id": "waiting-paused",
+    "reads": [
+      0,
+      3000
+    ],
+    "timers": [
+      0,
+      3000
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007"
+    ]
+  },
+  {
+    "id": "waiting-failed",
+    "reads": [
+      0,
+      3000
+    ],
+    "timers": [
+      0,
+      3000
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007"
+    ]
+  },
+  {
+    "id": "waiting-removed",
+    "reads": [
+      0,
+      3000
+    ],
+    "timers": [
+      0,
+      3000
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007"
+    ]
+  },
+  {
+    "id": "zero-mapping",
+    "reads": [],
+    "timers": [
+      0
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "DownloadController: failed to get DanDan bangumiID for 42:"
+    ]
+  },
+  {
+    "id": "empty-comments",
+    "reads": [],
+    "timers": [
+      0
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: no danmaku found for episode 7"
+    ]
+  },
+  {
+    "id": "malformed-comments",
+    "reads": [],
+    "timers": [
+      0
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: failed to fetch danmaku:type 'int' is not a subtype of type 'String'"
+    ]
+  },
+  {
+    "id": "write-error",
+    "reads": [
+      0
+    ],
+    "timers": [
+      0
+    ],
+    "json": null,
+    "requests": [
+      {
+        "url": "https://api.dandanplay.net/api/v2/bangumi/bgmtv/42",
+        "query": {}
+      },
+      {
+        "url": "https://api.dandanplay.net/api/v2/comment/770007",
+        "query": {
+          "withRelated": "true",
+          "chConvert": "0"
+        }
+      }
+    ],
+    "logs": [
+      "DownloadController: fetching danmaku for episode 7 (async)",
+      "Danmaku: final request URL https://api.dandanplay.net/api/v2/comment/770007",
+      "DownloadController: failed to fetch danmaku:PathNotFoundException: Cannot open file, path = '/cache/missing/danmaku.json' (OS Error: No such file or directory, errno = 2)"
+    ]
+  }
+]

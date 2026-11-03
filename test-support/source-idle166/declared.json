@@ -1,0 +1,25 @@
+{
+  "declaredAt": "2026-10-29T10:22:52.175994+00:00",
+  "cases": 21,
+  "casesSha256": "6149967eb8767f6f4d787e772fa09b546623fa6e8e3d7d2f0cee264f0f64b56b",
+  "realDartIoCases": 20,
+  "controlledOpenCases": 1,
+  "scope": "Complete original PluginSiteClient and error mapper/exception executed against actual cachedDio5.11 and DartIO loopback. Explicit Factory wiring chooses12s validated Source config defaults; UA/accepted language and connectivity are fixed adapters. Byte/charset/gzip/body/status/method/cookie/cancel/timing observations are exact,with declared scheduling intervals only. RN target JS class may run with an explicit Node HTTP bridge; that is not iOS/Android networking or whole-UI acceptance.",
+  "criterion": {
+    "timeoutMs": 12000,
+    "observedTimeoutRangeMs": [
+      11500,
+      13500
+    ],
+    "continuousBodyMinimumMs": 26500,
+    "preserveOriginal143FourCounterexamples": true,
+    "compareFields": [
+      "success",
+      "status",
+      "body",
+      "type",
+      "message",
+      "text"
+    ]
+  }
+}

@@ -1,0 +1,2537 @@
+[
+  {
+    "kind": "template"
+  },
+  {
+    "kind": "dto",
+    "text": "{}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"type\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"userAgent\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"baseURL\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchURL\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchList\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchName\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchResult\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterRoads\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterResult\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"referer\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"muliSources\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useWebview\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useNativePlayer\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"usePost\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"useLegacyParser\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":\"\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":\" text \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":1}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"adBlocker\":\"false\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":9}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":9.0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":-0.0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":1e-7}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":1e21}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":9223372036854775807}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":9223372036854775808}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":[1,2.0]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":{\"x\":1.0}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":\" 9 \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":\"0x9\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"api\":\"9.0\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":9}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":9.0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":-0.0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":1e-7}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":1e21}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":9223372036854775807}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":9223372036854775808}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":[1,2.0]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":{\"x\":1.0}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":\" 9 \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":\"0x9\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"version\":\"9.0\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":null}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":[]}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":\"x\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":true}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"enabled\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"enabled\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"enabled\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"enabled\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"enabled\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"enabled\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaType\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaType\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaType\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaType\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaType\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaType\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectType\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectType\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectType\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectType\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectType\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectType\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaImage\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaImage\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaImage\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaImage\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaImage\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaImage\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaInput\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaInput\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaInput\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaInput\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaInput\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaInput\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaButton\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaButton\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaButton\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaButton\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaButton\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaButton\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectValue\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectValue\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectValue\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectValue\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectValue\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectValue\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaScript\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaScript\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaScript\":\"1\"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaScript\":false}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaScript\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaScript\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaType\":1.0}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"antiCrawlerConfig\":{\"captchaDetectType\":1.0}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchApiConfig\":null,\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchApiConfig\":{},\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchApiConfig\":[],\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchApiConfig\":0,\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchApiConfig\":\"x\",\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchApiConfig\":true,\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"listPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"listPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"listPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"listPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"listPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"namePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"namePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"namePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"namePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"namePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourcePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourcePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourcePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourcePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourcePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourceTemplate\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourceTemplate\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourceTemplate\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourceTemplate\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"sourceTemplate\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadsPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadsPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadsPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadsPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadsPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodesPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodesPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodesPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodesPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodesPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeNamePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeNamePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeNamePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeNamePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeNamePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeUrlPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeUrlPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeUrlPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeUrlPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeUrlPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamesPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamesPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamesPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamesPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadNamesPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadEpisodesPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadEpisodesPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadEpisodesPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadEpisodesPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadEpisodesPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadSeparator\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadSeparator\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadSeparator\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadSeparator\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"roadSeparator\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeSeparator\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeSeparator\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeSeparator\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeSeparator\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodeSeparator\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"fieldSeparator\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"fieldSeparator\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"fieldSeparator\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"fieldSeparator\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"fieldSeparator\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"variables\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"variables\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"variables\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"variables\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"variables\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodePage\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodePage\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodePage\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodePage\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"episodePage\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"headers\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"headers\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"headers\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"headers\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"headers\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"headers\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"query\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"query\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"query\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"query\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"query\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"query\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"bodyType\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"bodyType\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"bodyType\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"bodyType\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"bodyType\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"bodyType\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"body\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"body\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"body\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"body\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"body\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"body\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterApiConfig\":null,\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterApiConfig\":{},\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterApiConfig\":[],\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterApiConfig\":0,\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterApiConfig\":\"x\",\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"chapterApiConfig\":true,\"searchMode\":\"api\",\"chapterMode\":\"api\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"listPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"listPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"listPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"listPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"listPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"namePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"namePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"namePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"namePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"namePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourcePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourcePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourcePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourcePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourcePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourceTemplate\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourceTemplate\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourceTemplate\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourceTemplate\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"sourceTemplate\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadsPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadsPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadsPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadsPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadsPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodesPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodesPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodesPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodesPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodesPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeNamePath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeNamePath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeNamePath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeNamePath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeNamePath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeUrlPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeUrlPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeUrlPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeUrlPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeUrlPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamesPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamesPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamesPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamesPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadNamesPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadEpisodesPath\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadEpisodesPath\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadEpisodesPath\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadEpisodesPath\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadEpisodesPath\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadSeparator\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadSeparator\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadSeparator\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadSeparator\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"roadSeparator\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeSeparator\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeSeparator\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeSeparator\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeSeparator\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodeSeparator\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"fieldSeparator\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"fieldSeparator\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"fieldSeparator\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"fieldSeparator\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"fieldSeparator\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"variables\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"variables\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"variables\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"variables\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"variables\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodePage\":null}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodePage\":{}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodePage\":[]}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodePage\":1}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"episodePage\":\" text \"}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"method\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"method\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"method\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"method\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"method\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"method\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"url\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"url\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"url\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"url\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"url\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"url\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"headers\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"headers\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"headers\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"headers\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"headers\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"headers\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"query\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"query\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"query\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"query\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"query\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"query\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"bodyType\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"bodyType\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"bodyType\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"bodyType\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"bodyType\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"bodyType\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"body\":null}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"body\":{}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"body\":[]}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"body\":1}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"body\":\"post\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"chapterApiConfig\":{\"request\":{\"body\":\"json\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"nested\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"delimited\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"unknown\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"chapterMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":null,\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"nested\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"delimited\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"unknown\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":null,\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"API\",\"chapterMode\":\"API\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"nested\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"API\",\"chapterMode\":\"API\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"delimited\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"API\",\"chapterMode\":\"API\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"unknown\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"API\",\"chapterMode\":\"API\",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":null,\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\" api \",\"chapterMode\":\" api \",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"nested\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\" api \",\"chapterMode\":\" api \",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"delimited\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\" api \",\"chapterMode\":\" api \",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"unknown\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\" api \",\"chapterMode\":\" api \",\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":null,\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":null,\"chapterMode\":null,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"nested\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":null,\"chapterMode\":null,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"delimited\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":null,\"chapterMode\":null,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"unknown\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":null,\"chapterMode\":null,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":null,\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":1,\"chapterMode\":1,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"nested\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":1,\"chapterMode\":1,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"delimited\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":1,\"chapterMode\":1,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":\"unknown\",\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":1,\"chapterMode\":1,\"searchApiConfig\":{\"request\":{\"url\":\"/search\"},\"sourceTemplate\":\" @source \"},\"chapterApiConfig\":{\"request\":{\"url\":\"/chapters\"},\"format\":null,\"roadNamesPath\":\"$.names\",\"roadsPath\":\"$.inactive\",\"variables\":{\"id\":null,\"n\":3,\"object\":{\"a\":2}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"query\":{\"2\":1.0,\"1\":9223372036854775807},\"body\":{\"n\":-0.0},\"bodyType\":\"json\"}},\"chapterMode\":\"api\",\"chapterApiConfig\":{\"variables\":{\"2\":1.0,\"1\":9007199254740993},\"episodePage\":{\"url\":\"/e\",\"query\":{\"x\":3.0}}}}"
+  },
+  {
+    "kind": "import",
+    "text": ""
+  },
+  {
+    "kind": "import",
+    "text": "  "
+  },
+  {
+    "kind": "import",
+    "text": "{}"
+  },
+  {
+    "kind": "import",
+    "text": "[]"
+  },
+  {
+    "kind": "import",
+    "text": "null"
+  },
+  {
+    "kind": "import",
+    "text": "42"
+  },
+  {
+    "kind": "import",
+    "text": "\"text\""
+  },
+  {
+    "kind": "import",
+    "text": "[42,null]"
+  },
+  {
+    "kind": "import",
+    "text": "\"kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ==\""
+  },
+  {
+    "kind": "import",
+    "text": "[\"kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ==\",{\"name\":\"B\"},\"kazumi://eyJuYW1lIjoiQiJ9\"]"
+  },
+  {
+    "kind": "import",
+    "text": "[{\"name\":\"same\",\"version\":\"1\"},{\"name\":\"SAME\",\"version\":\"2\"}]"
+  },
+  {
+    "kind": "import",
+    "text": "[{\"name\":\"A\"},{\"name\":\" A \"}]"
+  },
+  {
+    "kind": "import",
+    "text": "[{\"name\":\"İ\"},{\"name\":\"i\"}]"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"minimal\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"A\",\"api\":9.0}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"A\",\"api\":\"10\"}"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ=="
+  },
+  {
+    "kind": "import",
+    "text": "KAZUMI://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ=="
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ== thanks"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ== 谢谢分享"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ==\nkazumi://eyJuYW1lIjoiQiJ9"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ==、kazumi://eyJuYW1lIjoiQiJ9"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1l\n  IjoiQSIsImFwaSI6IjkifQ=="
+  },
+  {
+    "kind": "import",
+    "text": "prefix kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ== thanks kazumi://eyJuYW1lIjoiQiJ9 end"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://%zz\nkazumi://eyJuYW1lIjoiQiJ9"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://not-base64!\nkazumi://eyJuYW1lIjoiQiJ9"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://WzQyXQ==\nkazumi://eyJuYW1lIjoiQiJ9"
+  },
+  {
+    "kind": "import",
+    "text": "KAZUMI:eyJuYW1lIjoiQSIsImFwaSI6IjkifQ=="
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ%3D%3D"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ%3D%3D"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoiQSIsImFwaSI6IjkifQ%253D%253D"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://A"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AAA"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AB=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA==="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://===="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://A=AA"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://A==="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AAAA="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA%3D%3D"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA%253D%253D"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://%zz"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://YWJjZA"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://YWJjZA="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://YWJjZA=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://YWJjZA==="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://YWJjZA==thanks"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://77u/YQ=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://wA=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi:///w=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://4oA="
+  },
+  {
+    "kind": "decode",
+    "text": "missing"
+  },
+  {
+    "kind": "decode",
+    "text": "KAZUMI:"
+  },
+  {
+    "kind": "decode",
+    "text": " KAZUMI://YQ== "
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://Y Q=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://YQ=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://YQ==\n"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://%EF%BF%BD"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://%"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://%E0%A4%A"
+  },
+  {
+    "kind": "encode",
+    "text": ""
+  },
+  {
+    "kind": "encode",
+    "text": "中文 😀"
+  },
+  {
+    "kind": "encode",
+    "text": "\ud800"
+  },
+  {
+    "kind": "encode",
+    "text": "\udc00"
+  },
+  {
+    "kind": "encode",
+    "text": "﻿abc"
+  },
+  {
+    "kind": "encode",
+    "text": "{\"n\":1.0}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":1e400}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":1e-400}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":-0.0}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":0.000001}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":1e-7}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":1e21}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":1.2345678901234567}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":9007199254740993}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":9223372036854775807}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":9223372036854775808}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":-9223372036854775808}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"numbers\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"url\":\"/x\",\"bodyType\":\"json\",\"body\":{\"n\":-9223372036854775809}}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"int64\",\"antiCrawlerConfig\":{\"captchaType\":9223372036854775807}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"int64\",\"antiCrawlerConfig\":{\"captchaType\":-9223372036854775808}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"int64\",\"antiCrawlerConfig\":{\"captchaType\":9223372036854775808}}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\" \"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"+\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"0x\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"0xG\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"0009.0\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\" 0009.0 \"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"9223372036854775808\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"-9223372036854775809\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"111111111111111111111x\"}"
+  },
+  {
+    "kind": "import",
+    "text": "{\"name\":\"API error\",\"api\":\"99999999999999999999999999999999999999999x\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"中文 😀\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"\\ud800\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"\\udc00\"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\" \"}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"\\u0000\"}"
+  },
+  {
+    "kind": "import",
+    "text": "kazumi://eyJuYW1lIjoi5Lit5paHIPCfmIAifQ"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://中文"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://😀"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://%C2%85"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://%EF%BB%BFYQ=="
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://%41%42%3D%3D"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA%"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA%2"
+  },
+  {
+    "kind": "decode",
+    "text": "kazumi://AA%GG"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":\"poßt\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":\"ıget\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":\"İget\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":\"οσ\"}}}"
+  },
+  {
+    "kind": "dto",
+    "text": "{\"name\":\"A\",\"searchMode\":\"api\",\"searchApiConfig\":{\"request\":{\"method\":\"get\"}}}"
+  }
+]

@@ -7,7 +7,10 @@ export interface VideoSniffer {
    * @param episodeUrl 单集播放页绝对 URL
    * @param options 嗅探选项，见 ResolveVideoOptions
    */
-  resolve(episodeUrl: string, options: ResolveVideoOptions): Promise<VideoSource>;
+  resolve(
+    episodeUrl: string,
+    options: ResolveVideoOptions,
+  ): Promise<VideoSource>;
   /** 取消进行中的嗅探，reject 为 VideoSourceCancelledError */
   cancel(): void;
 }

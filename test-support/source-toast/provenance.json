@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-10-28T03:45:51.173Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 447,
+  "counts": {
+    "motion": 24,
+    "layout": 360,
+    "release": 63
+  },
+  "sourceFiles": {
+    ".htyf/vendor-reference/flutter-material116/curves.dart": "01129ef26351bd289d7e123e5ef759145a44666dc496e9ae70e17e92a9f97059",
+    ".htyf/vendor-reference/flutter-material116/animations.dart": "bdb71e3d588a36975bc3168a324f7aa4b65a55cf12a92716ca5221bdaaf79039",
+    ".htyf/vendor-reference/flutter-material116/dismissible.dart": "412ed212f2d605b2dc4c5bbcbb304f3d422374b1c44a2e43cd88bd6f1a29f6b7",
+    ".htyf/vendor-reference/flutter-material115/snack_bar.dart": "035ee3ed617080c3989776731dbe3e19e48fb675efc93bf8744c64df6cc5ab42",
+    ".htyf/vendor-reference/flutter-material103/text_button.dart": "79381f6cecafeee83a84767209e5715713e68f1759d80f04f5a6fad02be65543",
+    ".htyf/vendor-reference/flutter-material103/button_style_button.dart": "528dc03be305b9ea12bcc1bcfde9d02b83a6c12c06b024a966a5e023ecdbf5dc"
+  },
+  "copies": {
+    "probe.dart": "c4a1487af1943ed870deb22f76edc09d8a821118987cf1ce059f3f2fa29a41b5",
+    "source-animation.dart": "6537537b1260e787254cc6b964fbbe0a1428d972bdd521314f57ef883b5d05dc",
+    "source-curves.dart": "2bfa390f186baddffb7d9ed4c8f7d551474df716d23643bcfaadc6703bd68977",
+    "source-dismiss.dart": "e4666e846861a6affc584805aa295b687d183ed0c7900cd95a1f9df2f4990a69",
+    "source-layout.dart": "3100658d87f716633e797491a0aa11fa82891738e4a4aa5a859d357e60a2c4a3",
+    "source-snack.dart": "b52b112f7b17fd159c5168dc79bb8470d1896eb3efe4aee9fd8649dec2723750"
+  },
+  "scope": "Actual complete installed CurvedAnimation/Cubic/Interval/Threshold and SnackBar._setAnimations; copied Source action-width/overflow snippet and complete TextButton padding methods; complete Dismissible fling classification/release methods. Explicit animation parent/status, text-width fixture, geometry and movement-controller adapters. No widget/engine/gesture physics/raster/native execution."
+}

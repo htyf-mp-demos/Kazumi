@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T13:55:47.346688+00:00",
+  "cases": 5,
+  "casesSha256": "68d3cb134b4f8ee31653eb8a5fe5c5a57580378a7864b8a5c1687512effc570c",
+  "probeSha256": "57bd29cc1a5af58be1920c3669085945491ccffa5822f58e6a397bdc27e27f46",
+  "scope": "Additional Source document-vs-root-element context and non-element fragment cases;ensure root adaptation does not alter a document explicitly selected by XPath."
+}

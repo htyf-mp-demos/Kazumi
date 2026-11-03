@@ -1,0 +1,1031 @@
+{
+  "scope": "Pinned C++ math and explicit tree ports; no native/device/runtime acceptance; noncoplanar row is never counted as acceptance",
+  "platform": "ios",
+  "categories": {
+    "affine": {
+      "total": 18,
+      "passesAt1e6": 18,
+      "maxError": 1.1368683772161603e-13,
+      "matchesAt1e4": 18,
+      "matchesAt1e3": 18,
+      "oldMismatches": 12
+    },
+    "singular": {
+      "total": 2,
+      "passesAt1e6": 2,
+      "maxError": 0,
+      "matchesAt1e4": 2,
+      "matchesAt1e3": 2,
+      "oldMismatches": 0
+    },
+    "projective": {
+      "total": 10,
+      "passesAt1e6": 3,
+      "maxError": 4.261500000000041,
+      "matchesAt1e4": 3,
+      "matchesAt1e3": 3,
+      "oldMismatches": 10
+    },
+    "noncoplanar-open": {
+      "total": 1,
+      "passesAt1e6": 1,
+      "maxError": 0,
+      "matchesAt1e4": 1,
+      "matchesAt1e3": 1,
+      "oldMismatches": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "identity--translate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          124,
+          124
+        ]
+      },
+      "metricPosition": [
+        96,
+        148
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 0,
+      "oldPosition": [
+        96,
+        148
+      ],
+      "oldError": 0,
+      "passes": true
+    },
+    {
+      "id": "identity--rotate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          118.81547180263988,
+          113.92044948036006
+        ]
+      },
+      "metricPosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "sourceTarget": [
+        118.81547180263988,
+        113.92044948036005
+      ],
+      "sourcePosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "error": 0,
+      "oldPosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "oldError": 0,
+      "passes": true
+    },
+    {
+      "id": "identity--scale-skew",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          238.40000000000003,
+          509.6
+        ]
+      },
+      "metricPosition": [
+        210.40000000000003,
+        533.6
+      ],
+      "sourceTarget": [
+        238.39999999999998,
+        509.6
+      ],
+      "sourcePosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "error": 5.684341886080802e-14,
+      "oldPosition": [
+        210.4,
+        533.6
+      ],
+      "oldError": 2.842170943040401e-14,
+      "passes": true
+    },
+    {
+      "id": "identity--perspective",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          128.224,
+          205.824
+        ]
+      },
+      "metricPosition": [
+        100.22399999999999,
+        229.824
+      ],
+      "sourceTarget": [
+        125.78125000000001,
+        201.5625
+      ],
+      "sourcePosition": [
+        97.78125000000001,
+        225.5625
+      ],
+      "error": 4.261500000000012,
+      "oldPosition": [
+        100.22399999999999,
+        229.824
+      ],
+      "oldError": 4.261500000000012,
+      "passes": false
+    },
+    {
+      "id": "translate--translate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          124,
+          124
+        ]
+      },
+      "metricPosition": [
+        96,
+        148
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 0,
+      "oldPosition": [
+        96,
+        148
+      ],
+      "oldError": 0,
+      "passes": true
+    },
+    {
+      "id": "translate--rotate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          118.81547180263988,
+          113.92044948036006
+        ]
+      },
+      "metricPosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "sourceTarget": [
+        118.81547180263988,
+        113.92044948036005
+      ],
+      "sourcePosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "error": 0,
+      "oldPosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "oldError": 0,
+      "passes": true
+    },
+    {
+      "id": "translate--scale-skew",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          238.39999999999998,
+          509.6
+        ]
+      },
+      "metricPosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "sourceTarget": [
+        238.39999999999998,
+        509.6
+      ],
+      "sourcePosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "error": 0,
+      "oldPosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "oldError": 0,
+      "passes": true
+    },
+    {
+      "id": "translate--perspective",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          128.224,
+          205.824
+        ]
+      },
+      "metricPosition": [
+        100.22399999999999,
+        229.824
+      ],
+      "sourceTarget": [
+        125.78125000000001,
+        201.5625
+      ],
+      "sourcePosition": [
+        97.78125000000001,
+        225.5625
+      ],
+      "error": 4.261500000000012,
+      "oldPosition": [
+        100.22399999999999,
+        229.824
+      ],
+      "oldError": 4.261500000000012,
+      "passes": false
+    },
+    {
+      "id": "scale--translate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          123.99999999999997,
+          124.00000000000004
+        ]
+      },
+      "metricPosition": [
+        95.99999999999997,
+        148.00000000000006
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 5.684341886080802e-14,
+      "oldPosition": [
+        182.8,
+        104.6
+      ],
+      "oldError": 86.80000000000001,
+      "passes": true
+    },
+    {
+      "id": "scale--rotate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          118.81547180263986,
+          113.92044948036002
+        ]
+      },
+      "metricPosition": [
+        90.81547180263986,
+        137.92044948036002
+      ],
+      "sourceTarget": [
+        118.81547180263988,
+        113.92044948036005
+      ],
+      "sourcePosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "error": 2.842170943040401e-14,
+      "oldPosition": [
+        173.98630206448775,
+        98.04829216223402
+      ],
+      "oldError": 83.17083026184787,
+      "passes": true
+    },
+    {
+      "id": "scale--scale-skew",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          238.39999999999998,
+          509.6
+        ]
+      },
+      "metricPosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "sourceTarget": [
+        238.39999999999998,
+        509.6
+      ],
+      "sourcePosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "error": 0,
+      "oldPosition": [
+        377.28,
+        355.24
+      ],
+      "oldError": 178.36,
+      "passes": true
+    },
+    {
+      "id": "scale--perspective",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          128.224,
+          205.82399999999996
+        ]
+      },
+      "metricPosition": [
+        100.22399999999999,
+        229.82399999999996
+      ],
+      "sourceTarget": [
+        125.78125000000001,
+        201.5625
+      ],
+      "sourcePosition": [
+        97.78125000000001,
+        225.5625
+      ],
+      "error": 4.261499999999955,
+      "oldPosition": [
+        189.9808,
+        157.78560000000002
+      ],
+      "oldError": 92.19954999999997,
+      "passes": false
+    },
+    {
+      "id": "rotate--translate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          123.99999999999997,
+          124.00000000000003
+        ]
+      },
+      "metricPosition": [
+        95.99999999999997,
+        148.00000000000003
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 2.842170943040401e-14,
+      "oldPosition": [
+        452.81506174305014,
+        196.14057902719782
+      ],
+      "oldError": 356.81506174305014,
+      "passes": true
+    },
+    {
+      "id": "rotate--rotate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          118.81547180263988,
+          113.92044948036005
+        ]
+      },
+      "metricPosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "sourceTarget": [
+        118.81547180263988,
+        113.92044948036005
+      ],
+      "sourcePosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "error": 0,
+      "oldPosition": [
+        454.15330619222505,
+        184.88510155614182
+      ],
+      "oldError": 363.33783438958517,
+      "passes": true
+    },
+    {
+      "id": "rotate--scale-skew",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          238.39999999999992,
+          509.6
+        ]
+      },
+      "metricPosition": [
+        210.39999999999992,
+        533.6
+      ],
+      "sourceTarget": [
+        238.39999999999998,
+        509.6
+      ],
+      "sourcePosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "error": 5.684341886080802e-14,
+      "oldPosition": [
+        332.03217646502685,
+        579.7891351614754
+      ],
+      "oldError": 121.63217646502687,
+      "passes": true
+    },
+    {
+      "id": "rotate--perspective",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          128.22399999999996,
+          205.824
+        ]
+      },
+      "metricPosition": [
+        100.22399999999996,
+        229.824
+      ],
+      "sourceTarget": [
+        125.78125000000001,
+        201.5625
+      ],
+      "sourcePosition": [
+        97.78125000000001,
+        225.5625
+      ],
+      "error": 4.261500000000012,
+      "oldPosition": [
+        410.5615163159322,
+        266.337780188202
+      ],
+      "oldError": 312.7802663159322,
+      "passes": false
+    },
+    {
+      "id": "skew--translate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          124,
+          124
+        ]
+      },
+      "metricPosition": [
+        96,
+        148
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 0,
+      "oldPosition": [
+        139.4,
+        253.20000000000007
+      ],
+      "oldError": 105.20000000000007,
+      "passes": true
+    },
+    {
+      "id": "skew--rotate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          118.81547180263988,
+          113.92044948036006
+        ]
+      },
+      "metricPosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "sourceTarget": [
+        118.81547180263988,
+        113.92044948036005
+      ],
+      "sourcePosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "error": 0,
+      "oldPosition": [
+        130.6876291207659,
+        240.12553491197616
+      ],
+      "oldError": 102.20508543161611,
+      "passes": true
+    },
+    {
+      "id": "skew--scale-skew",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          238.40000000000003,
+          509.6000000000001
+        ]
+      },
+      "metricPosition": [
+        210.40000000000003,
+        533.6000000000001
+      ],
+      "sourceTarget": [
+        238.39999999999998,
+        509.6
+      ],
+      "sourcePosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "error": 1.1368683772161603e-13,
+      "oldPosition": [
+        388.76,
+        770.1600000000001
+      ],
+      "oldError": 236.56000000000006,
+      "passes": true
+    },
+    {
+      "id": "skew--perspective",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          128.224,
+          205.82400000000004
+        ]
+      },
+      "metricPosition": [
+        100.22399999999999,
+        229.82400000000004
+      ],
+      "sourceTarget": [
+        125.78125000000001,
+        201.5625
+      ],
+      "sourcePosition": [
+        97.78125000000001,
+        225.5625
+      ],
+      "error": 4.261500000000041,
+      "oldPosition": [
+        172.2624,
+        366.90880000000004
+      ],
+      "oldError": 141.34630000000004,
+      "passes": false
+    },
+    {
+      "id": "flip--translate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          124.00000000000001,
+          124.00000000000003
+        ]
+      },
+      "metricPosition": [
+        96.00000000000001,
+        148.00000000000003
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 2.842170943040401e-14,
+      "oldPosition": [
+        305.59999999999997,
+        135.6
+      ],
+      "oldError": 209.59999999999997,
+      "passes": true
+    },
+    {
+      "id": "flip--rotate",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          118.8154718026399,
+          113.92044948036002
+        ]
+      },
+      "metricPosition": [
+        90.8154718026399,
+        137.92044948036002
+      ],
+      "sourceTarget": [
+        118.81547180263988,
+        113.92044948036005
+      ],
+      "sourcePosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "error": 2.842170943040401e-14,
+      "oldPosition": [
+        311.82143383683217,
+        126.52840453232403
+      ],
+      "oldError": 221.0059620341923,
+      "passes": true
+    },
+    {
+      "id": "flip--scale-skew",
+      "category": "affine",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          238.39999999999998,
+          509.6
+        ]
+      },
+      "metricPosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "sourceTarget": [
+        238.39999999999998,
+        509.6
+      ],
+      "sourcePosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "error": 0,
+      "oldPosition": [
+        168.32,
+        482.64
+      ],
+      "oldError": 50.960000000000036,
+      "passes": true
+    },
+    {
+      "id": "flip--perspective",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          128.22399999999996,
+          205.824
+        ]
+      },
+      "metricPosition": [
+        100.22399999999996,
+        229.824
+      ],
+      "sourceTarget": [
+        125.78125000000001,
+        201.5625
+      ],
+      "sourcePosition": [
+        97.78125000000001,
+        225.5625
+      ],
+      "error": 4.261500000000012,
+      "oldPosition": [
+        300.5312,
+        209.2416
+      ],
+      "oldError": 202.74995,
+      "passes": false
+    },
+    {
+      "id": "perspective--translate",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          123.99999999999997,
+          124.00000000000003
+        ]
+      },
+      "metricPosition": [
+        95.99999999999997,
+        148.00000000000003
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 2.842170943040401e-14,
+      "oldPosition": [
+        128.1532,
+        289.48
+      ],
+      "oldError": 141.48000000000002,
+      "passes": true
+    },
+    {
+      "id": "perspective--rotate",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          118.81547180263988,
+          113.92044948036005
+        ]
+      },
+      "metricPosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "sourceTarget": [
+        118.81547180263988,
+        113.92044948036005
+      ],
+      "sourcePosition": [
+        90.81547180263988,
+        137.92044948036005
+      ],
+      "error": 0,
+      "oldPosition": [
+        119.86064709834699,
+        281.7911225686473
+      ],
+      "oldError": 143.87067308828728,
+      "passes": true
+    },
+    {
+      "id": "perspective--scale-skew",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          238.40000000000006,
+          509.6
+        ]
+      },
+      "metricPosition": [
+        210.40000000000006,
+        533.6
+      ],
+      "sourceTarget": [
+        238.39999999999998,
+        509.6
+      ],
+      "sourcePosition": [
+        210.39999999999998,
+        533.6
+      ],
+      "error": 8.526512829121202e-14,
+      "oldPosition": [
+        369.93048,
+        625.5920000000001
+      ],
+      "oldError": 159.53048,
+      "passes": true
+    },
+    {
+      "id": "perspective--perspective",
+      "category": "projective",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          128.22399999999996,
+          205.82399999999996
+        ]
+      },
+      "metricPosition": [
+        100.22399999999996,
+        229.82399999999996
+      ],
+      "sourceTarget": [
+        125.78125000000001,
+        201.5625
+      ],
+      "sourcePosition": [
+        97.78125000000001,
+        225.5625
+      ],
+      "error": 4.261499999999955,
+      "oldPosition": [
+        161.43176320000003,
+        370.82848
+      ],
+      "oldError": 145.26598,
+      "passes": false
+    },
+    {
+      "id": "singular-child",
+      "category": "singular",
+      "floatBytes": 8,
+      "sourceVisible": false,
+      "metricFrame": null,
+      "metricPosition": null,
+      "sourceTarget": null,
+      "sourcePosition": null,
+      "error": 0,
+      "oldPosition": [
+        72,
+        148
+      ],
+      "oldError": null,
+      "passes": true
+    },
+    {
+      "id": "rotated-singular-child",
+      "category": "singular",
+      "floatBytes": 8,
+      "sourceVisible": false,
+      "metricFrame": null,
+      "metricPosition": null,
+      "sourceTarget": null,
+      "sourcePosition": null,
+      "error": 0,
+      "oldPosition": [
+        96,
+        148
+      ],
+      "oldError": null,
+      "passes": true
+    },
+    {
+      "id": "noncoplanar-depth-open",
+      "category": "noncoplanar-open",
+      "floatBytes": 8,
+      "sourceVisible": true,
+      "metricFrame": {
+        "width": 402,
+        "height": 800,
+        "target": [
+          124,
+          124
+        ]
+      },
+      "metricPosition": [
+        96,
+        148
+      ],
+      "sourceTarget": [
+        124,
+        124
+      ],
+      "sourcePosition": [
+        96,
+        148
+      ],
+      "error": 0,
+      "oldPosition": [
+        59.68124086713189,
+        148
+      ],
+      "oldError": 36.31875913286811,
+      "passes": true
+    }
+  ]
+}

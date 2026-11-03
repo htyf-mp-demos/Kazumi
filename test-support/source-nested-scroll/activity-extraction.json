@@ -1,0 +1,19 @@
+{
+  "activity-coordinator.dart": {
+    "bodySha256": "8091004a1fef22b498828230794935c73fce22b5b85c300a59b297ef524aabd3",
+    "marker": "  ScrollActivity createOuterBallisticScrollActivity(double velocity) "
+  },
+  "activity-position.dart": {
+    "bodySha256": "3761b0270cd1583af1ecda280d0f851ad935a4eead5efda8929241412bef4f03",
+    "marker": "  void goBallistic("
+  },
+  "activity-source.dart": {
+    "bodySha256": "cf6505d8df41a83681512eda470d42f078959fa64ad648f79f235ea55788362d",
+    "marker": "class _NestedInnerBallisticScrollActivity",
+    "suffix": 0
+  },
+  "activity-base.dart": {
+    "bodySha256": "43ef8cb97aa27c567c12805dd44612678caf8e83eac592f41aed034e0357261f",
+    "marker": "  void _tick()"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T13:50:57.246255+00:00",
+  "cases": 4,
+  "casesSha256": "88d963f920edd846ae24d6995613a66fa0012e6db8a73c4ee4c5c7f34e748ea4",
+  "probeSha256": "57bd29cc1a5af58be1920c3669085945491ccffa5822f58e6a397bdc27e27f46",
+  "scope": "Original Dart Map lookup for missing attribute names that overlap JavaScript object prototype keys;exact results through real original XPath library."
+}

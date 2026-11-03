@@ -1,0 +1,266 @@
+[
+  {
+    "id": "extra-html-00",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "Hidden",
+        "html": "<html><head></head><body><template><li><a href=\"/a\">Hidden</a></li></template></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-00",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Hidden",
+        "html": "<li><a href=\"/a\">Hidden</a></li>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-01",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "xy",
+        "html": "<html><head></head><body><template><b>x</b></template><p>y</p></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-01",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-02",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "xy",
+        "html": "<html><head></head><body><template><li>x</li></template><p>y</p></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-02",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "x",
+        "html": "<li>x</li>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-03",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "x",
+        "html": "<html><head></head><body><template><template><li>x</li></template></template></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-03",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "x",
+        "html": "<li>x</li>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-04",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "x",
+        "html": "<html><head></head><body><template></template><table><tbody><tr><td>x</td></tr></tbody></table></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-04",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-05",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "x",
+        "html": "<html><head></head><body><svg><template><a href=\"/a\">x</a></template></svg></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-05",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-06",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "\"<template>literal</template>\"",
+        "html": "<html><head><script>\"<template>literal</template>\"</script></head><body></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-06",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-07",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "x",
+        "html": "<html><head></head><body><div title=\"<template>\">x</div></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-07",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-08",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "<li><a href=\"/a\">x</a></li>",
+        "html": "<html><head><noscript><li><a href=\"/a\">x</a></li></noscript></head><body></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-08",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-09",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "<b>x</b>y",
+        "html": "<html><head><noscript><b>x</b></noscript></head><body><p>y</p></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-09",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-10",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "x",
+        "html": "<html><head></head><body><template id=\"t\"><input disabled=\"\"><br>x</template></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-10",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "extra-html-11",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "xy",
+        "html": "<html><head></head><body><template><p>x</p><p>y</p></template></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "extra-select-11",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  }
+]

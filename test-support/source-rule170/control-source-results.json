@@ -1,0 +1,74 @@
+[
+  {
+    "id": "control-0",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Ab.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  },
+  {
+    "id": "control-1",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Db.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  },
+  {
+    "id": "control-2",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%09b.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  },
+  {
+    "id": "control-3",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%0Ab.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  },
+  {
+    "id": "control-4",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%00b.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  },
+  {
+    "id": "control-5",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%00b.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  },
+  {
+    "id": "control-6",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/x%C2%85y.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  },
+  {
+    "id": "control-7",
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/a%E2%80%A8b.json",
+    "requiresEch": false,
+    "success": true,
+    "json": "{\"api\":\"9\",\"type\":\"anime\",\"name\":\"payload\",\"version\":\"\",\"muliSources\":true,\"useWebview\":true,\"useNativePlayer\":true,\"usePost\":false,\"useLegacyParser\":false,\"adBlocker\":false,\"userAgent\":\"\",\"baseURL\":\"\",\"searchURL\":\"\",\"searchList\":\"\",\"searchName\":\"\",\"searchResult\":\"\",\"chapterRoads\":\"\",\"chapterResult\":\"\",\"referer\":\"\",\"searchMode\":\"xpath\",\"chapterMode\":\"xpath\",\"antiCrawlerConfig\":{\"enabled\":false,\"captchaType\":1,\"captchaImage\":\"\",\"captchaInput\":\"\",\"captchaButton\":\"\",\"captchaDetectType\":1,\"captchaDetectValue\":\"\",\"captchaScript\":\"\"}}",
+    "requiresNewerClient": false
+  }
+]

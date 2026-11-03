@@ -1,0 +1,26 @@
+[
+  {
+    "id": "property-00",
+    "op": "query",
+    "html": "<li id=\"a\">x</li>",
+    "expression": "//li/@constructor"
+  },
+  {
+    "id": "property-01",
+    "op": "query",
+    "html": "<li id=\"a\">x</li>",
+    "expression": "//li/@__proto__"
+  },
+  {
+    "id": "property-02",
+    "op": "query",
+    "html": "<li id=\"a\">x</li>",
+    "expression": "//li/@toString"
+  },
+  {
+    "id": "property-03",
+    "op": "query",
+    "html": "<li id=\"a\">x</li>",
+    "expression": "//li[not(@constructor='x')]"
+  }
+]

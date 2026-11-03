@@ -1,0 +1,237 @@
+[
+  {
+    "value": "",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": " ",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "https://a",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "HTTP://EXAMPLE.COM:80/a/../b",
+    "error": null,
+    "host": "example.com"
+  },
+  {
+    "value": "https://example.com/a b?q=x#hi",
+    "error": null,
+    "host": "example.com"
+  },
+  {
+    "value": "http:a",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "//example.com/a",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": "example.com"
+  },
+  {
+    "value": "ftp://example.com",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": "example.com"
+  },
+  {
+    "value": "http://",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "https://?",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "http://a:abc",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "http://a:65536",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:-1",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:+80",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:0x50",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:-0x50",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:9223372036854775807",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:9223372036854775808",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a: 80 ",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:1.0",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "https://user:pass@a",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a@b@c",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "http://[::1]/",
+    "error": null,
+    "host": "::1"
+  },
+  {
+    "value": "http://[bad]/",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "http://[v1.test]/",
+    "error": null,
+    "host": "[v1.test]"
+  },
+  {
+    "value": "http://[fe80::1%25eth0]/",
+    "error": null,
+    "host": "fe80::1%25eth0"
+  },
+  {
+    "value": "http://a\\b",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http:\\a",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "http:///a",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "http://a%2fb",
+    "error": null,
+    "host": "a%2Fb"
+  },
+  {
+    "value": "http://a%zz",
+    "error": null,
+    "host": "a%25zz"
+  },
+  {
+    "value": "https://例子.测试/图.png",
+    "error": null,
+    "host": "%E4%BE%8B%E5%AD%90.%E6%B5%8B%E8%AF%95"
+  },
+  {
+    "value": "http://exa mple.test/",
+    "error": null,
+    "host": "exa%20mple.test"
+  },
+  {
+    "value": "https://example.test/a",
+    "error": null,
+    "host": "example.test"
+  },
+  {
+    "value": "﻿https://a ",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "https://a/[x]",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a:",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a\n",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "http://a\u0000",
+    "error": null,
+    "host": "a%00"
+  },
+  {
+    "value": "http://a/#x%zz",
+    "error": null,
+    "host": "a"
+  },
+  {
+    "value": "https://USER:secret@EXAMPLE.com:8443/dav/",
+    "error": null,
+    "host": "example.com"
+  },
+  {
+    "value": "https://%65xample.com/",
+    "error": null,
+    "host": "example.com"
+  },
+  {
+    "value": "https://[2001:DB8::A]/dav",
+    "error": null,
+    "host": "2001:db8::a"
+  },
+  {
+    "value": "HTTP://DAV.EXAMPLE/",
+    "error": null,
+    "host": "dav.example"
+  },
+  {
+    "value": "https://dav.example/#part",
+    "error": null,
+    "host": "dav.example"
+  },
+  {
+    "value": "https://dav.example: /",
+    "error": "请输入完整的 http:// 或 https:// 地址",
+    "host": ""
+  },
+  {
+    "value": "https://a%20b/",
+    "error": null,
+    "host": "a%20b"
+  }
+]

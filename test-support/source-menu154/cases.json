@@ -1,0 +1,387 @@
+{
+  "timer": [
+    {
+      "id": "idle",
+      "ops": [
+        {
+          "advance": 1000
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "ops": [
+        {
+          "start": 0
+        },
+        {
+          "advance": 1000
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "ops": [
+        {
+          "start": -1
+        }
+      ]
+    },
+    {
+      "id": "one-minute-expiry-repeat",
+      "ops": [
+        {
+          "start": 1
+        },
+        {
+          "advance": 59999
+        },
+        {
+          "advance": 1
+        },
+        {
+          "repeat": true
+        },
+        {
+          "advance": 60000
+        },
+        {
+          "close": true
+        }
+      ]
+    },
+    {
+      "id": "cancel-active",
+      "ops": [
+        {
+          "start": 15
+        },
+        {
+          "advance": 1900
+        },
+        {
+          "cancel": true
+        },
+        {
+          "advance": 20000
+        }
+      ]
+    },
+    {
+      "id": "restart-resets-phase",
+      "ops": [
+        {
+          "start": 30
+        },
+        {
+          "advance": 1999
+        },
+        {
+          "start": 15
+        },
+        {
+          "advance": 1000
+        },
+        {
+          "cancel": true
+        }
+      ]
+    },
+    {
+      "id": "cancel-expiry",
+      "ops": [
+        {
+          "start": 1
+        },
+        {
+          "advance": 60000
+        },
+        {
+          "cancel": true
+        }
+      ]
+    },
+    {
+      "id": "callback-throws",
+      "throwOnExpire": true,
+      "ops": [
+        {
+          "start": 1
+        },
+        {
+          "advance": 60000
+        },
+        {
+          "repeat": true
+        },
+        {
+          "advance": 60000
+        }
+      ]
+    },
+    {
+      "id": "custom-zero-does-not-cancel",
+      "ops": [
+        {
+          "start": 30
+        },
+        {
+          "confirm": [
+            0,
+            0
+          ]
+        },
+        {
+          "advance": 1000
+        }
+      ]
+    },
+    {
+      "id": "custom-hours-minutes",
+      "ops": [
+        {
+          "confirm": [
+            1,
+            24
+          ]
+        },
+        {
+          "advance": 1000
+        },
+        {
+          "cancel": true
+        }
+      ]
+    },
+    {
+      "id": "custom-largest",
+      "ops": [
+        {
+          "confirm": [
+            24,
+            59
+          ]
+        },
+        {
+          "advance": 1000
+        }
+      ]
+    },
+    {
+      "id": "cancel-on-page-dispose",
+      "ops": [
+        {
+          "start": 15
+        },
+        {
+          "advance": 500
+        },
+        {
+          "cancel": true
+        },
+        {
+          "advance": 900000
+        }
+      ]
+    },
+    {
+      "id": "format-hours",
+      "ops": [
+        {
+          "start": 125
+        },
+        {
+          "advance": 1000
+        }
+      ]
+    }
+  ],
+  "menu": [
+    {
+      "id": "compact-1.0",
+      "compact": true,
+      "rate": 1.0,
+      "aspect": 1,
+      "super": 1,
+      "ops": []
+    },
+    {
+      "id": "compact-1.75",
+      "compact": true,
+      "rate": 1.75,
+      "aspect": 1,
+      "super": 1,
+      "ops": []
+    },
+    {
+      "id": "wide-1.0",
+      "compact": false,
+      "rate": 1.0,
+      "aspect": 1,
+      "super": 1,
+      "ops": []
+    },
+    {
+      "id": "wide-1.75",
+      "compact": false,
+      "rate": 1.75,
+      "aspect": 1,
+      "super": 1,
+      "ops": []
+    },
+    {
+      "id": "choice-actions",
+      "compact": true,
+      "rate": 1.0,
+      "aspect": 1,
+      "super": 1,
+      "ops": [
+        {
+          "press": [
+            "视频比例",
+            "4:3"
+          ]
+        },
+        {
+          "press": [
+            "倍速",
+            "1.75x"
+          ]
+        },
+        {
+          "press": [
+            "超分辨率",
+            "质量档"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "destinations",
+      "compact": true,
+      "ops": [
+        {
+          "press": [
+            "一起看"
+          ]
+        },
+        {
+          "press": [
+            "弹幕切换"
+          ]
+        },
+        {
+          "press": [
+            "弹幕设置"
+          ]
+        },
+        {
+          "press": [
+            "视频详情"
+          ]
+        },
+        {
+          "press": [
+            "外部播放"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timer-presets",
+      "compact": true,
+      "ops": [
+        {
+          "press": [
+            "定时关闭",
+            "15 分钟"
+          ]
+        },
+        {
+          "advance": 1000
+        },
+        {
+          "press": [
+            "定时关闭",
+            "不开启"
+          ]
+        },
+        {
+          "press": [
+            "定时关闭",
+            "自定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remote-resume",
+      "compact": true,
+      "ops": [
+        {
+          "press": [
+            "远程投屏"
+          ]
+        },
+        {
+          "remoteComplete": true
+        }
+      ]
+    },
+    {
+      "id": "remote-was-paused",
+      "compact": true,
+      "playing": false,
+      "ops": [
+        {
+          "press": [
+            "远程投屏"
+          ]
+        },
+        {
+          "remoteComplete": true
+        }
+      ]
+    },
+    {
+      "id": "remote-unmounted",
+      "compact": true,
+      "ops": [
+        {
+          "press": [
+            "远程投屏"
+          ]
+        },
+        {
+          "unmount": true
+        },
+        {
+          "remoteComplete": true
+        }
+      ]
+    },
+    {
+      "id": "running-timer-label",
+      "compact": false,
+      "ops": [
+        {
+          "start": 60
+        },
+        {
+          "advance": 1000
+        }
+      ]
+    },
+    {
+      "id": "wide-last-sync",
+      "compact": false,
+      "ops": [
+        {
+          "press": [
+            "一起看"
+          ]
+        }
+      ]
+    }
+  ]
+}

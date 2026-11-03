@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T12:10:39.593526+00:00",
+  "casesSha256": "69fb4f62df002052df7841aa2fa31ffb2e3726e22f0520d6d247b250c96a3d08",
+  "cases": 9,
+  "scope": "Complete unchanged original BangumiClient via actual Dio5.11 and explicit capture-only HttpClientAdapter. Tests private protected-route header branch and forwarded signature arguments. Factory/settings/default headers/mode/credentials/connectivity and cryptographic function are explicit controlled ports; no original crypto algorithm/TLS/OS/request signing or real account credentials are executed."
+}

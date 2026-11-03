@@ -1,324 +1,503 @@
-import { useCallback, useMemo, useState } from 'react';
+import { sourcePluginController } from '@/stores/plugin-catalog-store';
+import { useRef, useState } from 'react';
 import {
-  Alert,
-  Pressable,
+  KeyboardAvoidingView,
+  Platform,
   ScrollView,
-  StyleSheet,
-  Text,
+  useWindowDimensions,
   View,
 } from 'react-native';
-import { useNavigation, useRoute } from '@react-navigation/native';
-import type { RouteProp } from '@react-navigation/native';
-import type { StackNavigationProp } from '@react-navigation/stack';
-
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import {
-  CaptchaDetectType,
-  CaptchaType,
-  PLUGIN_API_LEVEL,
-  type PluginRule,
-} from '@/collector';
+  useNavigation,
+  useRoute,
+  type RouteProp,
+} from '@react-navigation/native';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import { CaptchaDetectType, CaptchaType, type PluginRule } from '@/collector';
+import { AppIcon, settingsBackIcon } from '@/components/AppIcon';
+import { FlutterText } from '@/components/FlutterText';
+import { MaterialButton } from '@/components/MaterialUi';
+import { ScreenHeader } from '@/components/ScreenHeader';
+import { ScriptRuleEditor } from '@/screens/ScriptRuleEditor';
+import { ApiRuleFields, editorMethods } from '@/components/ApiRuleFields';
 import {
   ChipPicker,
+  EditorAnimatedSection,
+  EditorChoiceGroup,
+  EditorSubheader,
   FormField,
   FormSection,
   SwitchField,
 } from '@/components/RuleEditorFields';
-import { ScreenHeader } from '@/components/ScreenHeader';
 import type { RootStackParamList } from '@/navigation/types';
-import { usePluginStore } from '@/stores/plugin-store';
-import { colors } from '@/theme/colors';
-
-function patchRule(rule: PluginRule, patch: Partial<PluginRule>): PluginRule {
-  return { ...rule, ...patch };
-}
-
+import { useSettingsPane } from '@/navigation/SettingsPaneContext';
+import { colors, useThemeColors } from '@/theme/colors';
+import {
+  apiEditorDraft,
+  buildEditorRule,
+  ruleEditorErrorText,
+} from '@/utils/rule-editor';
+const modes = [
+  { label: 'XPath', value: 'xpath' as const },
+  { label: 'API', value: 'api' as const },
+];
+const sections = [
+  { label: '基本', value: 0 },
+  { label: '搜索', value: 1 },
+  { label: '选集', value: 2 },
+  { label: '高级', value: 3 },
+];
 export function PluginEditorScreen() {
+  const route = useRoute<RouteProp<RootStackParamList, 'PluginEditor'>>();
+  return route.params.rule.scriptSource
+    ? <ScriptRuleEditor rule={route.params.rule} />
+    : <JsonRuleEditor />;
+}
+function JsonRuleEditor() {
+  useThemeColors();
   const navigation = useNavigation<StackNavigationProp<RootStackParamList>>();
   const route = useRoute<RouteProp<RootStackParamList, 'PluginEditor'>>();
-  const saveRule = usePluginStore((s) => s.saveRule);
-
-  const previousName = route.params.previousName ?? route.params.rule.name;
-  const [draft, setDraft] = useState<PluginRule>(() => ({ ...route.params.rule }));
-
-  const update = useCallback((patch: Partial<PluginRule>) => {
-    setDraft((prev) => patchRule(prev, patch));
-  }, []);
-
-  const updateAntiCrawler = useCallback(
-    (patch: Partial<PluginRule['antiCrawlerConfig']>) => {
-      setDraft((prev) => ({
-        ...prev,
-        antiCrawlerConfig: { ...prev.antiCrawlerConfig, ...patch },
-      }));
-    },
-    [],
+  const pane = useSettingsPane(),
+    safe = useSafeAreaInsets(),
+    { fontScale } = useWindowDimensions();
+  const saveRule = (rule: PluginRule) =>
+    sourcePluginController.updatePlugins([rule]);
+  const [draft, setDraft] = useState<PluginRule>(() => ({
+    ...route.params.rule,
+    searchMode: route.params.rule.searchMode ?? 'xpath',
+    chapterMode: route.params.rule.chapterMode ?? 'xpath',
+  }));
+  const [search, setSearch] = useState(() =>
+    apiEditorDraft(draft.searchApiConfig),
   );
-
-  const captchaTypeOptions = useMemo(
-    () => [
-      { value: CaptchaType.imageCaptcha, label: '图片验证码' },
-      { value: CaptchaType.autoClickButton, label: '自动点击' },
-      { value: CaptchaType.customJavaScript, label: '自定义 JS' },
-    ],
-    [],
+  const [chapter, setChapter] = useState(() =>
+    apiEditorDraft(draft.chapterApiConfig),
   );
-
-  const captchaDetectOptions = useMemo(
-    () => [
-      { value: CaptchaDetectType.xpath, label: 'XPath' },
-      { value: CaptchaDetectType.text, label: '文本' },
-      { value: CaptchaDetectType.regex, label: '正则' },
-    ],
-    [],
+  const [section, setSection] = useState(0),
+    [error, setError] = useState<string | null>(null),
+    [saving, setSaving] = useState(false);
+  const savingRef = useRef(false),
+    scroll = useRef<ScrollView>(null);
+  const update = (patch: Partial<PluginRule>) =>
+    setDraft(value => ({ ...value, ...patch }));
+  const anti = draft.antiCrawlerConfig;
+  const updateAnti = (patch: Partial<typeof anti>) =>
+    update({ antiCrawlerConfig: { ...anti, ...patch } });
+  const field = (
+    key:
+      | 'name'
+      | 'version'
+      | 'baseUrl'
+      | 'searchURL'
+      | 'searchList'
+      | 'searchName'
+      | 'searchResult'
+      | 'chapterRoads'
+      | 'chapterResult'
+      | 'userAgent'
+      | 'referer',
+    label: string,
+    helper?: string,
+  ) => (
+    <FormField
+      key={key}
+      label={label}
+      value={draft[key]}
+      onChangeText={value => update({ [key]: value })}
+      helper={helper}
+    />
   );
-
-  const handleSave = useCallback(() => {
-    if (!draft.name.trim()) {
-      Alert.alert('保存失败', 'Name 不能为空');
-      return;
+  const antiField = (
+    key:
+      | 'captchaDetectValue'
+      | 'captchaImage'
+      | 'captchaInput'
+      | 'captchaButton'
+      | 'captchaScript',
+    label: string,
+    placeholder: string,
+    helper: string,
+    maxLines = 1,
+  ) => (
+    <FormField
+      label={label}
+      value={anti[key]}
+      onChangeText={value => updateAnti({ [key]: value })}
+      placeholder={placeholder}
+      helper={helper}
+      maxLines={maxLines}
+    />
+  );
+  const showError = (reason: unknown) => {
+    setError(ruleEditorErrorText(reason));
+    scroll.current?.scrollTo({ y: 0, animated: true });
+  };
+  const test = () => {
+    try {
+      navigation.navigate('PluginTest', {
+        rule: buildEditorRule(draft, search, chapter),
+      });
+    } catch (reason) {
+      showError(reason);
     }
-    const api = Number.parseInt(draft.api, 10);
-    if (Number.isFinite(api) && api > PLUGIN_API_LEVEL) {
-      Alert.alert(
-        '兼容性提示',
-        `规则 API ${draft.api} 高于当前客户端 ${PLUGIN_API_LEVEL}，仍要保存吗？`,
-        [
-          { text: '取消', style: 'cancel' },
-          {
-            text: '保存',
-            onPress: () => {
-              saveRule(draft, previousName);
-              navigation.goBack();
-            },
-          },
-        ],
-      );
-      return;
+  };
+  const save = async () => {
+    if (savingRef.current) return;
+    try {
+      const rule = buildEditorRule(draft, search, chapter);
+      savingRef.current = true;
+      setSaving(true);
+      setError(null);
+      await saveRule(rule);
+      navigation.goBack();
+    } catch (reason) {
+      showError(reason);
+    } finally {
+      savingRef.current = false;
+      setSaving(false);
     }
-    saveRule(draft, previousName);
-    navigation.goBack();
-  }, [draft, navigation, previousName, saveRule]);
-
+  };
+  const searchSection = section === 1;
+  const mode = searchSection ? draft.searchMode : draft.chapterMode;
   return (
-    <View style={styles.root}>
+    <KeyboardAvoidingView
+      style={{ flex: 1, backgroundColor: colors.background }}
+      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+    >
       <ScreenHeader
+        backIcon={settingsBackIcon}
         title="规则编辑器"
-        subtitle={previousName !== draft.name ? `原名称 ${previousName}` : draft.name}
         showBack
         onBack={() => navigation.goBack()}
-        right={
-          <>
-            <Pressable
-              style={styles.headerBtn}
-              onPress={() => navigation.navigate('PluginTest', { rule: draft })}>
-              <Text style={styles.headerBtnText}>测试</Text>
-            </Pressable>
-            <Pressable style={[styles.headerBtn, styles.headerBtnPrimary]} onPress={handleSave}>
-              <Text style={[styles.headerBtnText, styles.headerBtnPrimaryText]}>保存</Text>
-            </Pressable>
-          </>
-        }
       />
-      <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
-        <FormSection title="基本信息">
-          <FormField label="Name" value={draft.name} onChangeText={(name) => update({ name })} />
-          <FormField
-            label="Version"
-            value={draft.version}
-            onChangeText={(version) => update({ version })}
-          />
-          <FormField
-            label="BaseURL"
-            value={draft.baseUrl}
-            onChangeText={(baseUrl) => update({ baseUrl })}
-            placeholder="https://example.com/"
-          />
-          <FormField
-            label="SearchURL"
-            value={draft.searchURL}
-            onChangeText={(searchURL) => update({ searchURL })}
-            placeholder="https://example.com/search?wd=@keyword"
-            helper="使用 @keyword 作为搜索词占位符"
-          />
-        </FormSection>
-
-        <FormSection title="XPath 规则">
-          <FormField
-            label="SearchList"
-            value={draft.searchList}
-            onChangeText={(searchList) => update({ searchList })}
-            multiline
-          />
-          <FormField
-            label="SearchName"
-            value={draft.searchName}
-            onChangeText={(searchName) => update({ searchName })}
-            multiline
-          />
-          <FormField
-            label="SearchResult"
-            value={draft.searchResult}
-            onChangeText={(searchResult) => update({ searchResult })}
-            multiline
-          />
-          <FormField
-            label="ChapterRoads"
-            value={draft.chapterRoads}
-            onChangeText={(chapterRoads) => update({ chapterRoads })}
-            multiline
-          />
-          <FormField
-            label="ChapterResult"
-            value={draft.chapterResult}
-            onChangeText={(chapterResult) => update({ chapterResult })}
-            multiline
-          />
-        </FormSection>
-
-        <FormSection title="高级选项" collapsible defaultOpen={false}>
-          <FormField label="API" value={draft.api} onChangeText={(api) => update({ api })} />
-          <FormField label="Type" value={draft.type} onChangeText={(type) => update({ type })} />
-          <FormField
-            label="UserAgent"
-            value={draft.userAgent}
-            onChangeText={(userAgent) => update({ userAgent })}
-            helper="留空则使用随机 UA"
-          />
-          <FormField
-            label="Referer"
-            value={draft.referer}
-            onChangeText={(referer) => update({ referer })}
-          />
-          <SwitchField
-            label="MuliSources"
-            value={draft.muliSources}
-            onValueChange={(muliSources) => update({ muliSources })}
-          />
-          <SwitchField
-            label="UseWebview"
-            value={draft.useWebview}
-            onValueChange={(useWebview) => update({ useWebview })}
-          />
-          <SwitchField
-            label="UseNativePlayer"
-            value={draft.useNativePlayer}
-            onValueChange={(useNativePlayer) => update({ useNativePlayer })}
-          />
-          <SwitchField
-            label="UsePost"
-            value={draft.usePost}
-            onValueChange={(usePost) => update({ usePost })}
-          />
-          <SwitchField
-            label="UseLegacyParser"
-            value={draft.useLegacyParser}
-            onValueChange={(useLegacyParser) => update({ useLegacyParser })}
-          />
-          <SwitchField
-            label="AdBlocker"
-            value={draft.adBlocker}
-            onValueChange={(adBlocker) => update({ adBlocker })}
-          />
-        </FormSection>
-
-        <FormSection title="反反爬虫" collapsible defaultOpen={false}>
-          <SwitchField
-            label="启用反反爬虫"
-            value={draft.antiCrawlerConfig.enabled}
-            onValueChange={(enabled) => updateAntiCrawler({ enabled })}
-          />
-          {draft.antiCrawlerConfig.enabled ? (
-            <>
-              <ChipPicker
-                label="验证类型"
-                value={draft.antiCrawlerConfig.captchaType}
-                options={captchaTypeOptions}
-                onChange={(captchaType) => updateAntiCrawler({ captchaType })}
+      <ScrollView
+        ref={scroll}
+        keyboardShouldPersistTaps="handled"
+        keyboardDismissMode="on-drag"
+        contentContainerStyle={{
+          paddingLeft: 16 + (pane ? 0 : safe.left),
+          paddingRight: 16 + (pane ? 0 : safe.right),
+          paddingTop: 12,
+          paddingBottom: 24,
+        }}
+      >
+        <View style={{ width: '100%', maxWidth: 900, alignSelf: 'center' }}>
+          <View
+            style={{
+              padding: 24,
+              borderRadius: 32,
+              backgroundColor: colors.primarySoft,
+            }}
+          >
+            <View
+              style={{
+                flexDirection: 'row',
+                alignItems: 'flex-start',
+                gap: 16,
+              }}
+            >
+              <FlutterText
+                variant="headlineMedium"
+                style={{
+                  flex: 1,
+                  fontWeight: '700',
+                  color: colors.onPrimaryContainer,
+                }}
+              >
+                {route.params.rule.name || '编写新规则'}
+              </FlutterText>
+              <AppIcon
+                name="editNote"
+                size={32}
+                color={colors.onPrimaryContainer}
               />
-              <ChipPicker
-                label="验证页检测方式"
-                value={draft.antiCrawlerConfig.captchaDetectType}
-                options={captchaDetectOptions}
-                onChange={(captchaDetectType) => updateAntiCrawler({ captchaDetectType })}
+            </View>
+            <FlutterText
+              variant="bodyMedium"
+              style={{ marginTop: 8, color: colors.onPrimaryContainer }}
+            >
+              从站点信息到搜索与选集，逐步配置你的番剧来源。
+            </FlutterText>
+          </View>
+          <View style={{ height: 20 }} />
+          {error ? (
+            <View
+              accessibilityRole="alert"
+              style={{
+                padding: 16,
+                borderRadius: 20,
+                backgroundColor: colors.errorContainer,
+                marginBottom: 16,
+              }}
+            >
+              <FlutterText
+                variant="bodyMedium"
+                style={{ color: colors.onErrorContainer }}
+              >
+                {error}
+              </FlutterText>
+            </View>
+          ) : null}
+          <EditorChoiceGroup
+            value={section}
+            options={sections}
+            onChange={setSection}
+          />
+          <View style={{ height: 16 }} />
+          {section === 0 ? (
+            <FormSection
+              title="基本信息"
+              description="规则的名称、版本与站点地址"
+              icon="info"
+            >
+              <View style={{ gap: 20 }}>
+                {field('name', '规则名称')}
+                {field('version', '规则版本')}
+                {field('baseUrl', '基础地址（URL）')}
+              </View>
+            </FormSection>
+          ) : section === 3 ? (
+            <FormSection
+              title="高级选项"
+              description="行为、网络与反反爬虫配置"
+              icon="tune"
+            >
+              <EditorSubheader label="行为设置" />
+              <SwitchField
+                label="简易解析"
+                description="使用简易解析器而不是现代解析器"
+                value={draft.useLegacyParser}
+                onValueChange={useLegacyParser => update({ useLegacyParser })}
               />
-              <FormField
-                label="CaptchaDetectValue"
-                value={draft.antiCrawlerConfig.captchaDetectValue}
-                onChangeText={(captchaDetectValue) => updateAntiCrawler({ captchaDetectValue })}
-                multiline
+              <SwitchField
+                label="广告过滤"
+                description="启用 HLS 广告过滤"
+                value={draft.adBlocker}
+                onValueChange={adBlocker => update({ adBlocker })}
               />
-              {draft.antiCrawlerConfig.captchaType === CaptchaType.imageCaptcha ? (
+              <EditorSubheader label="网络设置" />
+              {field(
+                'userAgent',
+                '用户代理（User-Agent）',
+                '仅用于播放器和下载器。',
+              )}
+              <View style={{ height: 16 }} />
+              {field(
+                'referer',
+                '播放请求来源（Referer）',
+                '仅用于播放器和下载器。',
+              )}
+              {draft.searchMode === 'xpath' ? (
                 <>
-                  <FormField
-                    label="CaptchaImage (XPath)"
-                    value={draft.antiCrawlerConfig.captchaImage}
-                    onChangeText={(captchaImage) => updateAntiCrawler({ captchaImage })}
-                    multiline
+                  <EditorSubheader label="反反爬虫" />
+                  <SwitchField
+                    label="启用反反爬虫"
+                    description="检索失败时显示验证码验证按钮而非重试"
+                    value={anti.enabled}
+                    onValueChange={enabled => updateAnti({ enabled })}
                   />
-                  <FormField
-                    label="CaptchaInput (XPath)"
-                    value={draft.antiCrawlerConfig.captchaInput}
-                    onChangeText={(captchaInput) => updateAntiCrawler({ captchaInput })}
-                    multiline
-                  />
+                  <EditorAnimatedSection activeKey={String(anti.enabled)}>
+                    {anti.enabled ? (
+                      <View style={{ paddingTop: 8, gap: 16 }}>
+                        <ChipPicker
+                          label="验证类型"
+                          value={anti.captchaType}
+                          options={[
+                            {
+                              label: '图片验证码',
+                              value: CaptchaType.imageCaptcha,
+                            },
+                            {
+                              label: '自动点击',
+                              value: CaptchaType.autoClickButton,
+                            },
+                            {
+                              label: '自定义脚本',
+                              value: CaptchaType.customJavaScript,
+                            },
+                          ]}
+                          description={
+                            anti.captchaType === CaptchaType.imageCaptcha
+                              ? '展示验证码图片，由用户手动输入'
+                              : anti.captchaType === CaptchaType.autoClickButton
+                                ? '检测到验证按钮后自动模拟点击'
+                                : '加载页面后执行规则内的验证脚本'
+                          }
+                          onChange={captchaType => updateAnti({ captchaType })}
+                        />
+                        <ChipPicker
+                          label="验证页检测方式"
+                          value={anti.captchaDetectType}
+                          options={[
+                            { label: 'XPath', value: CaptchaDetectType.xpath },
+                            { label: '文本', value: CaptchaDetectType.text },
+                            { label: '正则', value: CaptchaDetectType.regex },
+                          ]}
+                          description="优先使用该标记判断搜索响应是否为验证页"
+                          onChange={captchaDetectType =>
+                            updateAnti({ captchaDetectType })
+                          }
+                        />
+                        {antiField(
+                          'captchaDetectValue',
+                          '验证页检测值',
+                          anti.captchaDetectType === CaptchaDetectType.text
+                            ? '身份验证'
+                            : anti.captchaDetectType === CaptchaDetectType.regex
+                              ? '身份验证|smart_verify'
+                              : '//button[@id="verify"]',
+                          '留空时使用验证码图片或验证按钮的 XPath 进行检测。',
+                        )}
+                        {anti.captchaType === CaptchaType.imageCaptcha ? (
+                          <>
+                            {antiField(
+                              'captchaImage',
+                              '验证码图片（XPath）',
+                              '//img[@class="captcha"]',
+                              '填写验证码图片元素的 XPath。',
+                            )}
+                            {antiField(
+                              'captchaInput',
+                              '验证码输入框（XPath）',
+                              '//input[@name="captcha"]',
+                              '填写验证码输入框元素的 XPath。',
+                            )}
+                          </>
+                        ) : null}
+                        {anti.captchaType === CaptchaType.customJavaScript
+                          ? antiField(
+                              'captchaScript',
+                              '验证脚本（JavaScript）',
+                              'KazumiCaptcha.log("ready"); KazumiCaptcha.done();',
+                              '可调用 KazumiCaptcha.log、clicked、done 和 fail。',
+                              8,
+                            )
+                          : antiField(
+                              'captchaButton',
+                              anti.captchaType === CaptchaType.imageCaptcha
+                                ? '验证提交按钮（XPath）'
+                                : '验证按钮（XPath）',
+                              '//button[@type="submit"]',
+                              anti.captchaType === CaptchaType.imageCaptcha
+                                ? '填写提交验证码按钮元素的 XPath。'
+                                : '填写验证按钮元素的 XPath，检测到后将自动点击。',
+                            )}
+                      </View>
+                    ) : (
+                      <View />
+                    )}
+                  </EditorAnimatedSection>
                 </>
               ) : null}
-              {draft.antiCrawlerConfig.captchaType !== CaptchaType.customJavaScript ? (
-                <FormField
-                  label={
-                    draft.antiCrawlerConfig.captchaType === CaptchaType.imageCaptcha
-                      ? 'CaptchaButton (XPath)'
-                      : 'VerifyButton (XPath)'
+            </FormSection>
+          ) : (
+            <FormSection
+              title={searchSection ? '搜索规则' : '选集规则'}
+              description={
+                searchSection
+                  ? '定义如何在站点内检索条目'
+                  : '定义如何获取播放线路与剧集列表'
+              }
+              icon={searchSection ? 'search' : 'videoLibraryOutline'}
+            >
+              <View style={{ gap: 20 }}>
+                <ChipPicker
+                  label={searchSection ? '搜索规则类型' : '选集规则类型'}
+                  value={mode ?? 'xpath'}
+                  options={modes}
+                  description={
+                    mode === 'api'
+                      ? '请求接口并从 JSON 响应中提取数据。'
+                      : '从网页 HTML 中定位并提取内容。'
                   }
-                  value={draft.antiCrawlerConfig.captchaButton}
-                  onChangeText={(captchaButton) => updateAntiCrawler({ captchaButton })}
-                  multiline
+                  onChange={value =>
+                    update(
+                      searchSection
+                        ? { searchMode: value }
+                        : { chapterMode: value },
+                    )
+                  }
                 />
-              ) : null}
-              {draft.antiCrawlerConfig.captchaType === CaptchaType.customJavaScript ? (
-                <FormField
-                  label="CaptchaScript (JavaScript)"
-                  value={draft.antiCrawlerConfig.captchaScript}
-                  onChangeText={(captchaScript) => updateAntiCrawler({ captchaScript })}
-                  multiline
-                  helper="脚本可调用 KazumiCaptcha.log/clicked/done/fail"
-                />
-              ) : null}
-            </>
-          ) : null}
-        </FormSection>
+                <EditorAnimatedSection activeKey={`${section}:${mode}`}>
+                  {mode === 'api' ? (
+                    <ApiRuleFields
+                      kind={searchSection ? 'search' : 'chapter'}
+                      draft={searchSection ? search : chapter}
+                      onChange={patch =>
+                        searchSection
+                          ? setSearch(value => ({ ...value, ...patch }))
+                          : setChapter(value => ({ ...value, ...patch }))
+                      }
+                    />
+                  ) : (
+                    <View style={{ gap: 20 }}>
+                      {searchSection ? (
+                        <>
+                          <ChipPicker
+                            label="搜索请求方法"
+                            value={draft.usePost ? 'POST' : 'GET'}
+                            options={editorMethods}
+                            onChange={method =>
+                              update({ usePost: method === 'POST' })
+                            }
+                          />
+                          {field('searchURL', '搜索地址（URL）')}
+                          {field('searchList', '搜索结果列表（XPath）')}
+                          {field('searchName', '条目名称（XPath）')}
+                          {field('searchResult', '条目链接（XPath）')}
+                        </>
+                      ) : (
+                        <>
+                          {field('chapterRoads', '播放线路列表（XPath）')}
+                          {field('chapterResult', '剧集列表（XPath）')}
+                        </>
+                      )}
+                    </View>
+                  )}
+                </EditorAnimatedSection>
+              </View>
+            </FormSection>
+          )}
+        </View>
       </ScrollView>
-    </View>
+      <View
+        style={{
+          backgroundColor: colors.surface,
+          paddingLeft: 16 + (pane ? 0 : safe.left),
+          paddingRight: 16 + (pane ? 0 : safe.right),
+          paddingTop: 12,
+          paddingBottom: 12 + (pane ? 0 : safe.bottom),
+        }}
+      >
+        <View
+          style={{
+            width: '100%',
+            maxWidth: 900,
+            alignSelf: 'center',
+            flexDirection: 'row',
+            gap: 12,
+          }}
+        >
+          <View style={{ flex: 1 }}>
+            <MaterialButton
+              label={14 * fontScale > 20 ? '测试' : '测试规则'}
+              icon="scienceOutline"
+              kind="tonal"
+              onPress={test}
+              disabled={saving}
+            />
+          </View>
+          <View style={{ flex: 1 }}>
+            <MaterialButton
+              label={saving ? '保存中' : '保存'}
+              icon="check"
+              onPress={save}
+              busy={saving}
+            />
+          </View>
+        </View>
+      </View>
+    </KeyboardAvoidingView>
   );
 }
-
-const styles = StyleSheet.create({
-  root: {
-    flex: 1,
-    backgroundColor: colors.background,
-  },
-  content: {
-    padding: 16,
-    paddingBottom: 40,
-  },
-  headerBtn: {
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 8,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: colors.border,
-    backgroundColor: colors.surface,
-  },
-  headerBtnPrimary: {
-    backgroundColor: colors.primary,
-    borderColor: colors.primary,
-  },
-  headerBtnText: {
-    fontSize: 13,
-    fontWeight: '600',
-    color: colors.primary,
-  },
-  headerBtnPrimaryText: {
-    color: '#fff',
-  },
-});

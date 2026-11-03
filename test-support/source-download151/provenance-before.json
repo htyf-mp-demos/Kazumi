@@ -1,0 +1,18 @@
+{
+  "declaredAt": "2026-10-28T21:45:03.051540+00:00",
+  "declaredBeforeExecution": true,
+  "cases": 15,
+  "source": "lib/pages/download/download_controller.dart",
+  "sourceSha256": "c6eef512cbcfea4c1e8219162df4d0f16abc4c3573fb19e816c1681f206e7017",
+  "statusSourceSha256": "37f95e99d25d560cae2249fa98c313b0f8e9a9e5b4aa623e67168ad389a0281e",
+  "statusClassSha256": "76759c87608535ac9f5438b64e30a90d2ce230ddb1dd5326eb9aa2f613171f80",
+  "asyncMethodSha256": "762e95533fa3d9406b57b9ef4a7f4a4e9fd734e8848d4ec8dc4bcb11254e2f1a",
+  "writerMethodSha256": "089b7b1f22062c29c9e990d0e543247196aad9d04fb9aa22398df0db9248bc87",
+  "adapters": [
+    "virtualTimer Zone replaces actualtimer scheduling,records3000msdeadlines",
+    "live repository snapshots replace persistence/models",
+    "rawtransport/Color type shell from150;actualSourceAPI/DTO/rawentry execute",
+    "actual temporary FileIO writer;no native/downloadworker/HTTP/auth acceptance"
+  ],
+  "reference150": "test-support/source-danmaku150/provenance.json"
+}

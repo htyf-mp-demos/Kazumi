@@ -1,0 +1,19 @@
+{
+  "declaredAt": "2026-10-29T11:11:50.792163+00:00",
+  "casesSha256": "2552e2003d78308d98b5919a490005b22189a846168c9c8256929dd6e24603b9",
+  "cases": 49,
+  "parseCases": 30,
+  "mirrorCases": 8,
+  "wireCases": 11,
+  "compare": "Exact public outcome fields,serialized catalog integers/skipped count,mirror URL/ECH marker,network error public type/message. Slow headers is an expected retained contradiction. Actual DartIO and NodeFetch; no mobile runtime or ECH execution.",
+  "nativeAccepted": false,
+  "adapters": {
+    "lib/plugins/plugins.dart": "class Plugin { factory Plugin.fromJson(Map<String,dynamic> json)=>throw StateError('Plugin.fromJson not covered by this reference'); }",
+    "lib/services/logging/logger.dart": "class KazumiLogger { void w(String message) {} }",
+    "lib/request/core/dio_factory.dart": "import 'dart:async'; import 'package:dio/dio.dart'; class DioFactory { static Dio get rulesRepoDio=>Zone.current[#dio] as Dio; }",
+    "lib/request/config/api_endpoints.dart": "class ApiEndpoints {static const pluginShop='https://raw.githubusercontent.com/Predidit/KazumiRules/main/';static const ghProxyMirror='https://gh-proxy.org/';static const ghfastMirror='https://ghfast.top/';static const gitcodeMirror='https://raw.gitcode.com/gh_mirrors/ka/KazumiRules/raw/main/';static const bangumiPublicApiHosts={'api.bgm.tv','next.bgm.tv'};static const bangumiMirrorDomain='https://api.kazumi.fyi';}",
+    "lib/services/network/rules_mirror.dart": "import 'dart:async'; enum RulesMirror {ghProxy,ghfast,gitcode,direct;static RulesMirror get current=>Zone.current[#mirror] as RulesMirror;}",
+    "lib/services/network/bangumi_acceleration.dart": "enum BangumiAcceleration {direct,ech,mirror;static BangumiAcceleration get current=>direct;}",
+    "lib/request/core/ech_adapter.dart": "import 'package:dio/dio.dart'; extension EchRequestOptions on RequestOptions {void requireEch()=>extra['ech']=true;}"
+  }
+}

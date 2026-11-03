@@ -1,0 +1,9 @@
+{
+  "generatedAt": "2026-10-27T17:38:29.235Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "source": "Dart SDK lib/internal/sort.dart",
+  "sourceSha256": "07adc32cc4936416148df2ad7f762b6f4bac2f365d2ddea0aaaf35aafa068275",
+  "cases": 55,
+  "steps": 275,
+  "scope": "Actual Dart3.13.7 List.sort; deterministic insertion/dual-pivot boundaries, equal keys and repeated sort sequences. No Flutter UI or HTTP calls."
+}

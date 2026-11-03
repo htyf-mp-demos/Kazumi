@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T19:51:29.082205+00:00",
+  "cases": 120,
+  "casesSha256": "2939770e4d681acad8a0d91d536833ee249257be374149c343a99062bcb519c2",
+  "probeSha256": "d0fcb88f7d371fc6ab996a7f27d2cc41e98dcf0b15ab63de984316622b2ac48a",
+  "scope": "Dart URI adapter callsites: tryParse/hasScheme+host/query-last-value-order/scheme/replace(query:null). Complete original episode function retained; no network."
+}

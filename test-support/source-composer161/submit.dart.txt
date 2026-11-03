@@ -1,0 +1,56 @@
+  Future<void> _submitDanmakuText(String message) async {
+    _holdResumeForDestinationSheet = true;
+    textFieldFocus.unfocus();
+
+    if (message.trim().isEmpty) {
+      KazumiDialog.showToast(message: '弹幕内容为空');
+      _holdResumeForDestinationSheet = false;
+      _onDanmakuEditFocusChanged();
+      return;
+    }
+
+    final destination = await showDanmakuDestinationSheet(context);
+    _holdResumeForDestinationSheet = false;
+    if (!mounted) {
+      return;
+    }
+    _onDanmakuEditFocusChanged();
+    if (destination == null) {
+      return;
+    }
+
+    widget.keyboardFocus.requestFocus();
+    if (playerController.danmaku.danDanmakus.isEmpty) {
+      KazumiDialog.showToast(message: '当前剧集不支持弹幕发送的说');
+      return;
+    }
+    if (message.length > 100) {
+      KazumiDialog.showToast(message: '弹幕内容过长');
+      return;
+    }
+
+    if (destination == DanmakuDestination.chatRoom) {
+      if (playerController.syncplay.syncplayRoom.isEmpty) {
+        KazumiDialog.showToast(message: '你还没有加入一起看，无法发送聊天室弹幕');
+        return;
+      }
+
+      final sender =
+          playerController.syncplay.syncplayController?.username ?? '我';
+      playerController.danmaku.canvasController.addDanmaku(
+        DanmakuContentItem(
+          '$sender：$message',
+          color: Colors.orange,
+          isColorful: true,
+          type: DanmakuItemType.bottom,
+          extra: DateTime.now().millisecondsSinceEpoch,
+        ),
+      );
+      unawaited(playerController.sendSyncPlayChatMessage(message));
+    } else {
+      // This provider has no send API; display a local echo.
+      playerController.danmaku.canvasController
+          .addDanmaku(DanmakuContentItem(message, selfSend: true));
+    }
+    textController.clear();
+  }

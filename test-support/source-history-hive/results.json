@@ -1,0 +1,1276 @@
+[
+  {
+    "ok": true,
+    "encoded": "IwEAAAEK5Y6f54mI5rqQNyEGAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3TUXrHT",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "IwEAAAEK5Y6f54mI5rqQNyEGAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3TUXrHT",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "IwEAAAEK5Y6f54mI5rqQNyEGAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3TUXrHT",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "LQEAAAEK5Y6f54mI5rqQNyEGAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0wzqU5g==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "LQEAAAEK5Y6f54mI5rqQNyEGAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0wzqU5g==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "LQEAAAEK5Y6f54mI5rqQNyEGAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0wzqU5g==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "MAEAAAEK5Y6f54mI5rqQNyEHAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGxONA9Q==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "MAEAAAEK5Y6f54mI5rqQNyEHAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGxONA9Q==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "MAEAAAEK5Y6f54mI5rqQNyEHAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGxONA9Q==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "OgEAAAEK5Y6f54mI5rqQNyEHAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhkDqqRA=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "OgEAAAEK5Y6f54mI5rqQNyEHAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhkDqqRA=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "OgEAAAEK5Y6f54mI5rqQNyEHAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhkDqqRA=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "PAEAAAEK5Y6f54mI5rqQNyEIAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQGAAAAb25saW5l93eLMQ==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "PQEAAAEK5Y6f54mI5rqQNyEIAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQHAAAAb2ZmbGluZVGgJ/k=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "offline",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "PQEAAAEK5Y6f54mI5rqQNyEIAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQHAAAAdW5rbm93bqThHIw=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "unknown",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "RgEAAAEK5Y6f54mI5rqQNyEIAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBgAAAG9ubGluZeOnzWs=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "RwEAAAEK5Y6f54mI5rqQNyEIAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBwAAAG9mZmxpbmXzap1j",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "offline",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "RwEAAAEK5Y6f54mI5rqQNyEIAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBwAAAHVua25vd24GK6YW",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "unknown",
+            "episodePageUrl": "",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "YAEAAAEK5Y6f54mI5rqQNyEJAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQGAAAAb25saW5lCAQeAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvZXBpc29kZS8yOe4fyQ==",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "YQEAAAEK5Y6f54mI5rqQNyEJAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQHAAAAb2ZmbGluZQgEHgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2VwaXNvZGUvMgageMU=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "offline",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "YQEAAAEK5Y6f54mI5rqQNyEJAAsBAAAAAQAAAAAAAABAIgMAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQHAAAAdW5rbm93bggEHgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2VwaXNvZGUvMr6HIZ4=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "unknown",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "agEAAAEK5Y6f54mI5rqQNyEJAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBgAAAG9ubGluZQgEHgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2VwaXNvZGUvMqhmM1s=",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "online",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "awEAAAEK5Y6f54mI5rqQNyEJAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBwAAAG9mZmxpbmUIBB4AAABodHRwczovL2V4YW1wbGUudGVzdC9lcGlzb2RlLzKVSoWv",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "offline",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "awEAAAEK5Y6f54mI5rqQNyEJAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBwAAAHVua25vd24IBB4AAABodHRwczovL2V4YW1wbGUudGVzdC9lcGlzb2RlLzItbdz0",
+    "values": [
+      {
+        "key": "原版源7",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "unknown",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "YQEAAAEBeiEJAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAAFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBgAAAG9ubGluZQgEHgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2VwaXNvZGUvMgwqcqFiAQAAAQFhIQkACwEAAAABAAAAAAAAAEAiBAABAAAAAAAAAEABAQAAAAAAAPA/AgEAAAAAAEiTQAMBAAAAAAAAWUABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQHAAAAb2ZmbGluZQgEHgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2VwaXNvZGUvMkJsZDsLAAAAAQF60EhiNw==",
+    "values": [
+      {
+        "key": "a",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "offline",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "YQEAAAEBeiEJAAsBAAAAAQAAAAAAAABAIgQAAQAAAAAAAABAAQEAAAAAAADwPwIBAAAAAABIk0ADAQAAAAAAAFlAAQEAAAAAAAAAQAIECQAAAOWOn+eJiOa6kAMgCQABAAAAAAAAHEABAQAAAAAAAABAAgQQAAAAU291cmNl5Y6f54mI8J+MuAMEBgAAAOS4reaWhwQEBgAAAOeugOS7iwUECgAAADIwMjYtMTAtMjgGAQAAAAAAAAhABwEAAAAAAADwPwgLAQAAAAQFAAAAbGFyZ2UEGgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2ltYWdlBBIAAAAAAABZQAEFBBwAAABodHRwczovL2V4YW1wbGUudGVzdC9zdWJqZWN0BgQHAAAA56ysMumbhgcEBgAAAG9ubGluZQgEHgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2VwaXNvZGUvMs6ndH5iAQAAAQFhIQkACwEAAAABAAAAAAAAAEAiBAABAAAAAAAAAEABAQAAAAAAAPA/AgEAAAAAAEiTQAMBAAAAAAAAWUABAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAQUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQHAAAAb2ZmbGluZQgEHgAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L2VwaXNvZGUvMlPJ0U4LAAAAAQF60EhiNw==",
+    "values": [
+      {
+        "key": "a",
+        "value": {
+          "kind": "history",
+          "value": {
+            "bangumiItem": {
+              "id": 7,
+              "type": 2,
+              "name": "Source原版🌸",
+              "nameCn": "中文",
+              "summary": "简介",
+              "airDate": "2026-10-28",
+              "airWeekday": 3,
+              "rank": 1,
+              "images": {
+                "large": "https://example.test/image"
+              },
+              "tags": [],
+              "alias": [],
+              "ratingScore": 0,
+              "votes": 0,
+              "votesCount": [],
+              "info": ""
+            },
+            "lastWatchEpisode": 2,
+            "adapterName": "原版源",
+            "lastWatchTime": 100,
+            "lastSrc": "https://example.test/subject",
+            "lastWatchEpisodeName": "第2集",
+            "entryKind": "offline",
+            "episodePageUrl": "https://example.test/episode/2",
+            "progresses": {
+              "2": {
+                "episode": 2,
+                "road": 1,
+                "progressMs": 1234,
+                "updatedAtMs": 100
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "encoded": "",
+    "values": []
+  },
+  {
+    "ok": false,
+    "encoded": "WgEAAAEHaW52YWxpZCEJAAsBAAAABAEAAAAyIgMAAQAAAAAAAABAAQEAAAAAAAAAAAIBAAAAAAAA8D8BAQAAAAAAAABAAgQJAAAA5Y6f54mI5rqQAyAJAAEAAAAAAAAcQAEBAAAAAAAAAEACBBAAAABTb3VyY2Xljp/niYjwn4y4AwQGAAAA5Lit5paHBAQGAAAA566A5LuLBQQKAAAAMjAyNi0xMC0yOAYBAAAAAAAACEAHAQAAAAAAAPA/CAsBAAAABAUAAABsYXJnZQQaAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvaW1hZ2UEEgAAAAAAAFlAAAUEHAAAAGh0dHBzOi8vZXhhbXBsZS50ZXN0L3N1YmplY3QGBAcAAADnrKwy6ZuGBwQGAAAAb25saW5lCAQeAAAAaHR0cHM6Ly9leGFtcGxlLnRlc3QvZXBpc29kZS8y2jqbIQ==",
+    "error": "_TypeError"
+  },
+  {
+    "ok": false,
+    "error": "StateError"
+  },
+  {
+    "ok": false,
+    "error": "StateError"
+  },
+  {
+    "ok": false,
+    "error": "StateError"
+  },
+  {
+    "ok": false,
+    "error": "StateError"
+  }
+]

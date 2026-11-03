@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-10-29T12:12:35.490482+00:00",
+  "actualDartCases": 9,
+  "fullOriginalClientExecuted": true,
+  "cryptoAlgorithmExecuted": false,
+  "networkOrOsExecuted": false,
+  "nativeAccepted": false,
+  "scope": "Complete unchanged original BangumiClient via actual Dio5.11 and explicit capture-only HttpClientAdapter. Tests private protected-route header branch and forwarded signature arguments. Factory/settings/default headers/mode/credentials/connectivity and cryptographic function are explicit controlled ports; no original crypto algorithm/TLS/OS/request signing or real account credentials are executed.",
+  "declarationSha256": "079b17c3256873e4160033fc83fcaba8a6678d0a990fdf1b36e4e1fdd7a0f4bf",
+  "casesSha256": "69fb4f62df002052df7841aa2fa31ffb2e3726e22f0520d6d247b250c96a3d08",
+  "resultSha256": "ef1fed9afbf934918657d4ec7e03e2e9f7c77fa4ec9c649b50fb76a87e6d223b",
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "runtimeFiles": {
+    ".htyf/search167-reference/probe.dart": "4e573cfdc0ea35e1774fb7deeffa300b7813075fecc5b4344490349b0c2bfd4a",
+    ".htyf/search167-reference/packages.json": "1ecb1ddd47bd631824d67c06ca4d5d113961c5e91cb7fd08b963f02252dce39e",
+    ".htyf/search167-reference/lib/utils/bangumi_mirror_credentials.dart": "2c5641a4f67034d9f480d1e9ce328626671ac882d95003d9aa0cb59a7a2b1ed7",
+    ".htyf/search167-reference/lib/utils/constants.dart": "80c8227769577db82dddf9c1d26139e641aede095de03b9d15f8cc0035b5c756",
+    ".htyf/search167-reference/lib/utils/crypto.dart": "dc508cf64ad42999e99b0dddc27c1466b15b304b4a7993dab0870097c7bd9118",
+    ".htyf/search167-reference/lib/services/network/bangumi_acceleration.dart": "183c101fb79cffb6758b630bf759ac601083e87ea89fc3bcd718cdc9b98318c2",
+    ".htyf/search167-reference/lib/services/storage/storage.dart": "e8658db106ee0cc1deed531339ad1fbc98c92337e77dde91678bda56d257e564",
+    ".htyf/search167-reference/lib/request/clients/bangumi_client.dart": "dfcd33df9c9ce4d04a770e8eb01a53a84f4976b5091212913ac1d9cb2aa5742b",
+    ".htyf/search167-reference/lib/request/core/network_error_mapper.dart": "6ccfcfeee28a9c8c945f801c9bdce5c20621a2d3fa716d549f84fd73bd2d1bf4",
+    ".htyf/search167-reference/lib/request/core/dio_factory.dart": "c546c2cabb19d90784cfb0c56ccc7925a1e38896e325a2301a3a1aec7c505e69",
+    ".htyf/search167-reference/lib/request/core/network_exception.dart": "8879242111bc8bbfd66f94ee2b3945417dd4c7874c9d4c9e2158941783421d94",
+    ".htyf/search167-reference/lib/request/config/api_endpoints.dart": "10c2e2e9b4819fa20094a1764c32f50133f5612db6698d1e7e30436cac183215",
+    ".htyf/search167-reference/stubs/connectivity_plus/lib/connectivity_plus.dart": "ef62112cd9c692958fe61efb1cdc1c37b571d465fe4fab779143030507bd944c"
+  },
+  "sourceFiles": {
+    "lib/request/clients/bangumi_client.dart": "dfcd33df9c9ce4d04a770e8eb01a53a84f4976b5091212913ac1d9cb2aa5742b",
+    "lib/utils/crypto.dart": "d024d0d6de87f1692046d206469f6e5430af4926cd6a95257d814087e21b73c9",
+    "lib/utils/bangumi_mirror_credentials.dart": "104cacf4273a1e3a18dc240c664bb87f655747d5e7d6208acf333ef8f4dfe044",
+    "lib/request/core/acceleration_interceptors.dart": "4fe45267744022d77029c447266b267ecb90a7fcfdb2ad33ca168c2e190318c6",
+    "lib/request/apis/bangumi_api.dart": "5f7eee8480c0969aeb77e40aeff7d2754429d2e6d534720b054877f8fb355fdf",
+    "lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c"
+  }
+}

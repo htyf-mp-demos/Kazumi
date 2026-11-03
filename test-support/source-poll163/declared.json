@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T08:17:45.658774+00:00",
+  "cases": 26,
+  "casesSha256": "d43f9d611b13fb662979cb5b6d73e5e3594cc42ae1c4d6ef0588c84ae8654bde",
+  "scope": "Complete original getPlayerTimer callback,with explicit media state,PIP/audio/danmaku/history/episode/brightness adapters and manual Timer delivery. No real native clock,media state,platform services,Flutter Widget/frame acceptance."
+}

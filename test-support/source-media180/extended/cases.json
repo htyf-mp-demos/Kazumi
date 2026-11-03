@@ -1,0 +1,967 @@
+[
+  {
+    "id": "original-simple",
+    "value": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "original-last-match",
+    "value": "https://player.test/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "original-duplicate-key",
+    "value": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8&url=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "original-protocol-relative",
+    "value": "//player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "original-relative",
+    "value": "/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "original-unmatched-escaped",
+    "value": "https://player.test/embed?q=a%20b",
+    "op": "decode"
+  },
+  {
+    "id": "original-nested-plus",
+    "value": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb",
+    "op": "decode"
+  },
+  {
+    "id": "original-malformed-percent",
+    "value": "https://player.test/%",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-0",
+    "value": "https://player.test/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-1",
+    "value": "https://player.test/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&a=none",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-2",
+    "value": "https://player.test/embed?a=none&b=https%3A%2F%2Fcdn.test%2Fb.mp4&a=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-3",
+    "value": "https://player.test/embed?url=https%253A%252F%252Fcdn.test%252Fa.mp4%253Fv%253Dx%252By",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-4",
+    "value": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb%3Dc%26id%3D2",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-5",
+    "value": "https://player.test/embed?url=https://cdn.test/a.mp4?token=a+b=c",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-6",
+    "value": "https://player.test/embed?url=HTTPS://CDN.test/A.M3U8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-7",
+    "value": "https://player.test/embed?url=prefixhttps://cdn.test/a.mp4suffix",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-8",
+    "value": "https://player.test/embed?url=https://cdn.test/a.mp4%23fragment",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-9",
+    "value": "https://player.test/embed?url=https://cdn.test/\u4e2d\u6587.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-10",
+    "value": "https://player.test/embed?url=https://cdn.test/\ud83d\ude00.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-11",
+    "value": "https://player.test/embed?url=https://cdn.test/a.mp4%0Asecond",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-12",
+    "value": "https://player.test/embed?url=https://cdn.test/a.mp4;token=1&empty&=https://cdn.test/b.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-13",
+    "value": "https://player.test/embed?a=https://cdn.test/a.mp4&a=https://cdn.test/b.mp4&b=https://cdn.test/c.mp4&a=bad",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-14",
+    "value": "https://player.test/embed?url=not-video&url=https://cdn.test/a.m3u8&x=1",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-15",
+    "value": "https://player.test/embed?x=%C0%AF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-16",
+    "value": "https://player.test/embed?x=%ED%A0%80&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-17",
+    "value": "https://player.test/embed?x=%FF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-18",
+    "value": "https://player.test/embed?x=%GG&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-0-query-19",
+    "value": "https://player.test/embed?x=%A&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-0",
+    "value": "//player.test/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-1",
+    "value": "//player.test/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&a=none",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-2",
+    "value": "//player.test/embed?a=none&b=https%3A%2F%2Fcdn.test%2Fb.mp4&a=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-3",
+    "value": "//player.test/embed?url=https%253A%252F%252Fcdn.test%252Fa.mp4%253Fv%253Dx%252By",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-4",
+    "value": "//player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb%3Dc%26id%3D2",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-5",
+    "value": "//player.test/embed?url=https://cdn.test/a.mp4?token=a+b=c",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-6",
+    "value": "//player.test/embed?url=HTTPS://CDN.test/A.M3U8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-7",
+    "value": "//player.test/embed?url=prefixhttps://cdn.test/a.mp4suffix",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-8",
+    "value": "//player.test/embed?url=https://cdn.test/a.mp4%23fragment",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-9",
+    "value": "//player.test/embed?url=https://cdn.test/\u4e2d\u6587.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-10",
+    "value": "//player.test/embed?url=https://cdn.test/\ud83d\ude00.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-11",
+    "value": "//player.test/embed?url=https://cdn.test/a.mp4%0Asecond",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-12",
+    "value": "//player.test/embed?url=https://cdn.test/a.mp4;token=1&empty&=https://cdn.test/b.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-13",
+    "value": "//player.test/embed?a=https://cdn.test/a.mp4&a=https://cdn.test/b.mp4&b=https://cdn.test/c.mp4&a=bad",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-14",
+    "value": "//player.test/embed?url=not-video&url=https://cdn.test/a.m3u8&x=1",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-15",
+    "value": "//player.test/embed?x=%C0%AF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-16",
+    "value": "//player.test/embed?x=%ED%A0%80&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-17",
+    "value": "//player.test/embed?x=%FF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-18",
+    "value": "//player.test/embed?x=%GG&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-1-query-19",
+    "value": "//player.test/embed?x=%A&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-0",
+    "value": "/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-1",
+    "value": "/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&a=none",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-2",
+    "value": "/embed?a=none&b=https%3A%2F%2Fcdn.test%2Fb.mp4&a=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-3",
+    "value": "/embed?url=https%253A%252F%252Fcdn.test%252Fa.mp4%253Fv%253Dx%252By",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-4",
+    "value": "/embed?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb%3Dc%26id%3D2",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-5",
+    "value": "/embed?url=https://cdn.test/a.mp4?token=a+b=c",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-6",
+    "value": "/embed?url=HTTPS://CDN.test/A.M3U8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-7",
+    "value": "/embed?url=prefixhttps://cdn.test/a.mp4suffix",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-8",
+    "value": "/embed?url=https://cdn.test/a.mp4%23fragment",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-9",
+    "value": "/embed?url=https://cdn.test/\u4e2d\u6587.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-10",
+    "value": "/embed?url=https://cdn.test/\ud83d\ude00.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-11",
+    "value": "/embed?url=https://cdn.test/a.mp4%0Asecond",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-12",
+    "value": "/embed?url=https://cdn.test/a.mp4;token=1&empty&=https://cdn.test/b.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-13",
+    "value": "/embed?a=https://cdn.test/a.mp4&a=https://cdn.test/b.mp4&b=https://cdn.test/c.mp4&a=bad",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-14",
+    "value": "/embed?url=not-video&url=https://cdn.test/a.m3u8&x=1",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-15",
+    "value": "/embed?x=%C0%AF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-16",
+    "value": "/embed?x=%ED%A0%80&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-17",
+    "value": "/embed?x=%FF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-18",
+    "value": "/embed?x=%GG&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-2-query-19",
+    "value": "/embed?x=%A&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-0",
+    "value": "embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-1",
+    "value": "embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&a=none",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-2",
+    "value": "embed?a=none&b=https%3A%2F%2Fcdn.test%2Fb.mp4&a=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-3",
+    "value": "embed?url=https%253A%252F%252Fcdn.test%252Fa.mp4%253Fv%253Dx%252By",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-4",
+    "value": "embed?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb%3Dc%26id%3D2",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-5",
+    "value": "embed?url=https://cdn.test/a.mp4?token=a+b=c",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-6",
+    "value": "embed?url=HTTPS://CDN.test/A.M3U8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-7",
+    "value": "embed?url=prefixhttps://cdn.test/a.mp4suffix",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-8",
+    "value": "embed?url=https://cdn.test/a.mp4%23fragment",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-9",
+    "value": "embed?url=https://cdn.test/\u4e2d\u6587.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-10",
+    "value": "embed?url=https://cdn.test/\ud83d\ude00.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-11",
+    "value": "embed?url=https://cdn.test/a.mp4%0Asecond",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-12",
+    "value": "embed?url=https://cdn.test/a.mp4;token=1&empty&=https://cdn.test/b.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-13",
+    "value": "embed?a=https://cdn.test/a.mp4&a=https://cdn.test/b.mp4&b=https://cdn.test/c.mp4&a=bad",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-14",
+    "value": "embed?url=not-video&url=https://cdn.test/a.m3u8&x=1",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-15",
+    "value": "embed?x=%C0%AF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-16",
+    "value": "embed?x=%ED%A0%80&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-17",
+    "value": "embed?x=%FF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-18",
+    "value": "embed?x=%GG&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-3-query-19",
+    "value": "embed?x=%A&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-0",
+    "value": "?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-1",
+    "value": "?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&a=none",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-2",
+    "value": "?a=none&b=https%3A%2F%2Fcdn.test%2Fb.mp4&a=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-3",
+    "value": "?url=https%253A%252F%252Fcdn.test%252Fa.mp4%253Fv%253Dx%252By",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-4",
+    "value": "?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb%3Dc%26id%3D2",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-5",
+    "value": "?url=https://cdn.test/a.mp4?token=a+b=c",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-6",
+    "value": "?url=HTTPS://CDN.test/A.M3U8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-7",
+    "value": "?url=prefixhttps://cdn.test/a.mp4suffix",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-8",
+    "value": "?url=https://cdn.test/a.mp4%23fragment",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-9",
+    "value": "?url=https://cdn.test/\u4e2d\u6587.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-10",
+    "value": "?url=https://cdn.test/\ud83d\ude00.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-11",
+    "value": "?url=https://cdn.test/a.mp4%0Asecond",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-12",
+    "value": "?url=https://cdn.test/a.mp4;token=1&empty&=https://cdn.test/b.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-13",
+    "value": "?a=https://cdn.test/a.mp4&a=https://cdn.test/b.mp4&b=https://cdn.test/c.mp4&a=bad",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-14",
+    "value": "?url=not-video&url=https://cdn.test/a.m3u8&x=1",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-15",
+    "value": "?x=%C0%AF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-16",
+    "value": "?x=%ED%A0%80&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-17",
+    "value": "?x=%FF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-18",
+    "value": "?x=%GG&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-4-query-19",
+    "value": "?x=%A&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-0",
+    "value": "?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-1",
+    "value": "?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&a=none",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-2",
+    "value": "?a=none&b=https%3A%2F%2Fcdn.test%2Fb.mp4&a=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-3",
+    "value": "?url=https%253A%252F%252Fcdn.test%252Fa.mp4%253Fv%253Dx%252By",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-4",
+    "value": "?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb%3Dc%26id%3D2",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-5",
+    "value": "?url=https://cdn.test/a.mp4?token=a+b=c",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-6",
+    "value": "?url=HTTPS://CDN.test/A.M3U8",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-7",
+    "value": "?url=prefixhttps://cdn.test/a.mp4suffix",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-8",
+    "value": "?url=https://cdn.test/a.mp4%23fragment",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-9",
+    "value": "?url=https://cdn.test/\u4e2d\u6587.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-10",
+    "value": "?url=https://cdn.test/\ud83d\ude00.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-11",
+    "value": "?url=https://cdn.test/a.mp4%0Asecond",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-12",
+    "value": "?url=https://cdn.test/a.mp4;token=1&empty&=https://cdn.test/b.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-13",
+    "value": "?a=https://cdn.test/a.mp4&a=https://cdn.test/b.mp4&b=https://cdn.test/c.mp4&a=bad",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-14",
+    "value": "?url=not-video&url=https://cdn.test/a.m3u8&x=1",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-15",
+    "value": "?x=%C0%AF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-16",
+    "value": "?x=%ED%A0%80&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-17",
+    "value": "?x=%FF&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-18",
+    "value": "?x=%GG&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "prefix-5-query-19",
+    "value": "?x=%A&url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-0",
+    "value": "",
+    "op": "decode"
+  },
+  {
+    "id": "special-1",
+    "value": "https://cdn.test/a.m3u8",
+    "op": "decode"
+  },
+  {
+    "id": "special-2",
+    "value": "https://cdn.test/a.mp4?x=a%20b",
+    "op": "decode"
+  },
+  {
+    "id": "special-3",
+    "value": "https://[::1]/?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-4",
+    "value": "https://[invalid]/?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-5",
+    "value": "https://example.test:invalid/?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-6",
+    "value": "1:bad?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-7",
+    "value": ":bad?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-8",
+    "value": "mailto:address?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-9",
+    "value": "data:text/plain,hi?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-10",
+    "value": "https://name:pass@player.test/?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-11",
+    "value": "https://player.test/#url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-12",
+    "value": "https://player.test/?url=https://cdn.test/a.mp4#url=https://cdn.test/b.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-13",
+    "value": "https://player.test/?URL=https://cdn.test/a.MP4&url=https://cdn.test/b.M3U8",
+    "op": "decode"
+  },
+  {
+    "id": "special-14",
+    "value": "https://player.test/\\?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-15",
+    "value": "https://player.test/\u0000?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-16",
+    "value": "https://player.test/\ud800?url=https://cdn.test/a.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-17",
+    "value": "https://player.test/?url=https://cdn.test/\udc00.mp4",
+    "op": "decode"
+  },
+  {
+    "id": "special-18",
+    "value": "https://player.test/?url=https://cdn.test/a.mp4%252Btoken",
+    "op": "decode"
+  },
+  {
+    "id": "special-19",
+    "value": "https://player.test/?url=https://cdn.test/a.mp4%26v%3Da%3Db",
+    "op": "decode"
+  },
+  {
+    "id": "encode-0",
+    "value": "",
+    "op": "encode"
+  },
+  {
+    "id": "encode-1",
+    "value": "https://cdn.test/a.m3u8",
+    "op": "encode"
+  },
+  {
+    "id": "encode-2",
+    "value": "https://cdn.test/a.mp4?x=a%20b",
+    "op": "encode"
+  },
+  {
+    "id": "encode-3",
+    "value": "https://[::1]/?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-4",
+    "value": "https://[invalid]/?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-5",
+    "value": "https://example.test:invalid/?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-6",
+    "value": "1:bad?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-7",
+    "value": ":bad?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-8",
+    "value": "mailto:address?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-9",
+    "value": "data:text/plain,hi?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-10",
+    "value": "https://name:pass@player.test/?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-11",
+    "value": "https://player.test/#url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-12",
+    "value": "https://player.test/?url=https://cdn.test/a.mp4#url=https://cdn.test/b.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-13",
+    "value": "https://player.test/?URL=https://cdn.test/a.MP4&url=https://cdn.test/b.M3U8",
+    "op": "encode"
+  },
+  {
+    "id": "encode-14",
+    "value": "https://player.test/\\?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-15",
+    "value": "https://player.test/\u0000?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-16",
+    "value": "https://player.test/\ud800?url=https://cdn.test/a.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-17",
+    "value": "https://player.test/?url=https://cdn.test/\udc00.mp4",
+    "op": "encode"
+  },
+  {
+    "id": "encode-18",
+    "value": "https://player.test/?url=https://cdn.test/a.mp4%252Btoken",
+    "op": "encode"
+  },
+  {
+    "id": "encode-19",
+    "value": "https://player.test/?url=https://cdn.test/a.mp4%26v%3Da%3Db",
+    "op": "encode"
+  },
+  {
+    "id": "encode-20",
+    "value": "%",
+    "op": "encode"
+  },
+  {
+    "id": "encode-21",
+    "value": "%2G",
+    "op": "encode"
+  },
+  {
+    "id": "encode-22",
+    "value": "\ud800",
+    "op": "encode"
+  },
+  {
+    "id": "encode-23",
+    "value": "\udc00",
+    "op": "encode"
+  },
+  {
+    "id": "encode-24",
+    "value": "a b+c[]!()*'~#&=?:/",
+    "op": "encode"
+  },
+  {
+    "id": "legacy-0",
+    "value": "https://cdn.test/a.m3u8",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-1",
+    "value": "https://player.test/embed?a=https://cdn.test/a.m3u8&b=https://cdn.test/b.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-2",
+    "value": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-3",
+    "value": "//player.test/embed?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-4",
+    "value": "/embed?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-5",
+    "value": "https://googleads.test/?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-6",
+    "value": "https://GOOGLEADS.test/?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-7",
+    "value": "https://googlesyndication.test/?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-8",
+    "value": "https://googlesyndication.com/?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-9",
+    "value": "https://doubleclick.test/?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-10",
+    "value": "https://player.test/prestrain.html?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-11",
+    "value": "https://player.test/prestrain%2Ehtml?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-12",
+    "value": "https://player.test/prestrain%2ehtml?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-13",
+    "value": "https://player.test/PRESTRAIN.html?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-14",
+    "value": "HTTPS://player.test/?url=HTTPS://cdn.test/a.MP4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-15",
+    "value": "about:blank",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-16",
+    "value": "",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-17",
+    "value": "https://player.test/?url=https://cdn.test/\u4e2d\u6587.mp4",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-18",
+    "value": "https://player.test/%",
+    "op": "legacy"
+  },
+  {
+    "id": "legacy-19",
+    "value": "https://[invalid]/?url=https://cdn.test/a.mp4",
+    "op": "legacy"
+  }
+]

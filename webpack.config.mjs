@@ -1,6 +1,7 @@
 // 导入Node.js和第三方依赖
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 import fse from 'fs-extra';
 import webpack from 'webpack';
 import TerserPlugin from 'terser-webpack-plugin';
@@ -13,6 +14,7 @@ import { HtyfModulesPlugin } from '@htyf-mp/cli/src/HtyfImportsPlugin.mjs';
 // 获取当前文件和目录路径
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const require = createRequire(import.meta.url);
 
 // 微前端暴露配置，通常为JSON字符串
 const appExposesOptions = process.env.APP_EXPOSES_OPTIONS;
@@ -77,6 +79,12 @@ export default (env = {}) => {
     entry,
     resolve: {
       ..._options,
+      // Repack 保留 RN 旧版解析语义并关闭 exportsFields；只为这个纯 JS
+      // 解析器解析其公开子路径，避免全局启用 exports 改变宿主依赖选择。
+      alias: {
+        ..._options.alias,
+        'jsonpath-rfc9535/parser$': require.resolve('jsonpath-rfc9535/parser'),
+      },
     },
     output: {
       // 默认输出路径，host模式下会被覆盖
@@ -118,8 +126,8 @@ export default (env = {}) => {
     plugins: [
       // 注入全局常量（appid、版本、构建时间）
       new webpack.DefinePlugin({
-        __APP_DEFINE_APPID__: `"${appid}"`,
-        __APP_DEFINE_VERSION__: `"${version}"`,
+        __APP_DEFINE_APPID__: JSON.stringify(appid ?? mpOptions.appid ?? ''),
+        __APP_DEFINE_VERSION__: JSON.stringify(version ?? mpOptions.version ?? pkg.version),
         __APP_DEFINE_BUILD_TIME__: `"${time}"`,
       }),
       // Repack主插件，支持extraChunks配置

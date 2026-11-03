@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-10-28T05:20:23.412Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 1364,
+  "counts": {
+    "layout": 1296,
+    "height": 55,
+    "shake": 13
+  },
+  "framework": "flutter-reference/rule-field123-framework-source.json",
+  "sourceFiles": {
+    ".htyf/vendor-reference/flutter-rule-field123/animation-curves.dart": "01129ef26351bd289d7e123e5ef759145a44666dc496e9ae70e17e92a9f97059",
+    ".htyf/vendor-reference/flutter-rule-field123/material-input_border.dart": "6d5f3ba81f659b0a45bf4bfe803de882af4d0cfe99a81e07fe74819a55f7ff69",
+    ".htyf/vendor-reference/flutter-rule-field123/material-text_field.dart": "1e9ce39e0a5bb5fd5997bdfa4ec557ad0f9fd5ac3cf2c93ffc700cef73c9dd1e",
+    ".htyf/vendor-reference/flutter-rule-field123/animation-animations.dart": "bdb71e3d588a36975bc3168a324f7aa4b65a55cf12a92716ca5221bdaaf79039",
+    ".htyf/vendor-reference/flutter-rule-field123/painting-text_painter.dart": "acae4b190f34d4e13294c80d43b569d860f7d7e7fdfb5f0ff45acf9882bb3918",
+    ".htyf/vendor-reference/flutter-rule-field123/painting-borders.dart": "f1ba4da4190b423d07fe998a2c3ad1119e5c544dc1e1ee0aec76fcf5a8312968",
+    ".htyf/vendor-reference/flutter-rule-field123/material-input_decorator.dart": "ff5c452e674c92ed04edb73256691e9e2dab3601d2d1a6cdd9fda71e9528a10c",
+    ".htyf/vendor-reference/flutter-rule-field123/rendering-editable.dart": "421e164f1e2d2abf3e5e2562bb8747775e928115c698a044e1f078f2009d0c55"
+  },
+  "copies": {
+    "source-border.dart": "4d7a09b8d24e21dacefceeb15133cd75415ab3a86b714195455763ac427189b9",
+    "source-editable.dart": "348521ddf7cda6fd0198a69b171381047f1683b8f8ee8a261f1ded50051eee22",
+    "probe.dart": "2f79e69909abc1e8b12693d366f02168348c02eb0041a243be1b32181a1cea54",
+    "source-decorator.dart": "bbeef3419948da1eb58427fe1273562a24d4ad2a79614f7993192d029944bde7",
+    "source-shake.dart": "b54055c63392b338c6bf0708329c41502a26198b5746a6ea1ede7f4c892ad654"
+  },
+  "scope": "Complete unchanged installed InputDecorator layout/performLayout/paint/subtext and outline methods; RenderEditable._preferredHeight; exact shaking-label switch. Explicit RenderBox/paragraph-metrics/vector adapters; no native text shaping, editable input, JSI/raster or frames.",
+  "resultFiles": {
+    "cases.json": "b095c5da80f55000a35ff72c293f9fd4efb654935276feb60199c9ffe377ed99",
+    "results.json": "dedd4b495c79f783a67221f24050ad345c196a533d1672cfa4b2f9f63547b073"
+  }
+}

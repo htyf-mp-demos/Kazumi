@@ -1,0 +1,98 @@
+[
+  {
+    "id": "double-n",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\\\n' == '\\\\' + 'n')]"
+  },
+  {
+    "id": "double-r",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\\\r' == '\\\\' + 'r')]"
+  },
+  {
+    "id": "double-t",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\\\t' == '\\\\' + 't')]"
+  },
+  {
+    "id": "double-b",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\\\b' == '\\\\' + 'b')]"
+  },
+  {
+    "id": "double-f",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\\\f' == '\\\\' + 'f')]"
+  },
+  {
+    "id": "double-v",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\\\v' == '\\\\' + 'v')]"
+  },
+  {
+    "id": "vertical-tab",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\v' == '\u000b')]"
+  },
+  {
+    "id": "vertical-tab-not-equal",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\v' != '\u000b')]"
+  },
+  {
+    "id": "escape-n",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\n' == '\\n')]"
+  },
+  {
+    "id": "escape-r",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\r' == '\\r')]"
+  },
+  {
+    "id": "escape-t",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\t' == '\\t')]"
+  },
+  {
+    "id": "escape-b",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\b' == '\\b')]"
+  },
+  {
+    "id": "escape-f",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('\\f' == '\\f')]"
+  },
+  {
+    "id": "quote-single",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and (\"a\\'b\" == \"a'b\")]"
+  },
+  {
+    "id": "quote-double",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('a\\\"b' == 'a\"b')]"
+  },
+  {
+    "id": "invalid-escape",
+    "op": "query",
+    "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+    "expression": "//li[true and ('a\\qb' == 'a\\qb')]"
+  }
+]

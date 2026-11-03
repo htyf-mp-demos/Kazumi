@@ -1,182 +1,468 @@
-import { type ReactNode } from 'react';
 import {
-  PixelRatio,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+  type Ref,
+} from 'react';
+import {
+  Platform,
   Pressable,
-  StyleSheet,
-  Text,
   useWindowDimensions,
   View,
+  type Text as NativeText,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import {
+  NavigationContext,
+  type ParamListBase,
+} from '@react-navigation/native';
+import type { StackNavigationProp } from '@react-navigation/stack';
 import jssdk from '@htyf-mp/js-sdk';
+import { FlutterText as Text } from '@/components/FlutterText';
+import { AppIcon, type AppIconName } from '@/components/AppIcon';
+import { colors, spacing, typography, useThemeColors } from '@/theme/colors';
+import { useSettingsStore } from '@/stores/settings-store';
+import { measureFlutterTextWidth } from '@/services/flutter-font';
+import { layoutNavigationToolbarMiddle } from '@/utils/navigation-toolbar';
+import { useSettingsPane } from '@/navigation/SettingsPaneContext';
 
-import { AppIcon } from '@/components/AppIcon';
-import { colors, spacing, typography } from '@/theme/colors';
-
+type CapsuleRect = ReturnType<typeof jssdk.getMenuButtonBoundingClientRect>;
 type ScreenHeaderProps = {
   title: string;
   subtitle?: string;
   showBack?: boolean;
   onBack?: () => void;
   right?: ReactNode;
+  titleContent?: ReactNode;
+  /** Opt-in custom middle, sized in logical points and clamped like Flutter's
+   * NavigationToolbar; its own controls remain interactive. */
+  centerTitleContent?: boolean;
+  titleContentWidth?: number;
+  titleContentHeight?: number;
+  backgroundColor?: string;
   large?: boolean;
+  includeSafeArea?: boolean;
+  layoutRevision?: number;
+  titleRef?: Ref<NativeText>;
+  onTitlePress?: () => void;
+  titleSize?: number;
+  titleWeight?: '400' | '500' | '600' | '700';
+  toolbarHeight?: number;
+  backIcon?: AppIconName;
+  backColor?: string;
+  backLabel?: string;
+  centerTitle?: boolean;
+  contentGap?: number;
+  forceBack?: boolean;
+  scrolledUnder?: boolean;
+  /** Trailing action inset in logical points; Source AppBar uses0 plus any action-owned padding. */
+  actionInset?: number;
 };
-
-type CapsuleRect = ReturnType<typeof jssdk.getMenuButtonBoundingClientRect>;
-
+/** SDK 已返回逻辑点；只在标题/按钮这一局部行与胶囊的两轴相交时约束右边界。 */
 export function getCapsuleHeaderLayout(
   screenWidth: number,
   safeAreaTop: number,
-  capsule: CapsuleRect,
-  pixelRatio = 1,
+  capsule: CapsuleRect | null | undefined,
+  _pixelRatio = 1,
+  rowHeight = 44,
+  rightInset = 16,
 ) {
-  const scale =
-    capsule.right > screenWidth + 1 && pixelRatio > 1 ? pixelRatio : 1;
-  const normalized = {
-    top: capsule.top / scale,
-    right: capsule.right / scale,
-    bottom: capsule.bottom / scale,
-    left: capsule.left / scale,
-    width: capsule.width / scale,
-    height: capsule.height / scale,
-  };
+  const paddingTop = safeAreaTop + spacing.xxs;
+  const rowBottom = paddingTop + rowHeight;
   const valid =
-    normalized.width > 0 &&
-    normalized.height > 0 &&
-    normalized.left > 0 &&
-    normalized.left < screenWidth &&
-    normalized.right <= screenWidth + 1;
-
-  if (!valid) {
-    return {
-      paddingTop: safeAreaTop + spacing.xxs,
-      collisionMinHeight: 44,
-      collisionPaddingRight: 0,
-      collisionRightEdge: screenWidth - spacing.md,
-      fullWidthRightEdge: screenWidth - spacing.md,
-    };
-  }
-
-  const collisionPaddingRight = Math.max(
-    0,
-    screenWidth - normalized.left + spacing.sm - spacing.md,
-  );
-
+    capsule &&
+    [
+      capsule.left,
+      capsule.top,
+      capsule.right,
+      capsule.bottom,
+      capsule.width,
+      capsule.height,
+    ].every(Number.isFinite) &&
+    capsule.width > 0 &&
+    capsule.height > 0 &&
+    capsule.left >= 0 &&
+    capsule.right > capsule.left &&
+    capsule.left < screenWidth &&
+    capsule.right <= screenWidth + 1 &&
+    capsule.bottom > capsule.top;
+  const overlaps =
+    valid &&
+    capsule.bottom + 8 > paddingTop &&
+    capsule.top - 8 < rowBottom &&
+    capsule.right + 8 > spacing.md &&
+    capsule.left - 8 < screenWidth - spacing.md;
+  const collisionPaddingRight = overlaps
+    ? Math.max(0, screenWidth - capsule.left + 8 - rightInset)
+    : 0;
   return {
-    paddingTop: Math.max(safeAreaTop, normalized.top - spacing.xxs),
-    collisionMinHeight: Math.max(44, normalized.height + spacing.xs),
+    paddingTop,
+    collisionMinHeight: 44,
     collisionPaddingRight,
-    collisionRightEdge: screenWidth - spacing.md - collisionPaddingRight,
-    fullWidthRightEdge: screenWidth - spacing.md,
+    collisionRightEdge: screenWidth - rightInset - collisionPaddingRight,
+    fullWidthRightEdge: screenWidth - rightInset,
   };
 }
-
+/** 测量窗口原点后转换 SDK 坐标；异步就绪、旋转、安全区和面板 snap 都重新测量。 */
 export function ScreenHeader({
   title,
   subtitle,
   showBack,
   onBack,
   right,
+  titleContent,
+  centerTitleContent = false,
+  titleContentWidth,
+  titleContentHeight,
+  backgroundColor,
   large,
+  includeSafeArea = true,
+  layoutRevision = 0,
+  titleRef,
+  onTitlePress,
+  titleSize,
+  titleWeight,
+  toolbarHeight = 56,
+  backIcon = 'back',
+  backColor,
+  backLabel = '返回',
+  centerTitle = Platform.OS === 'ios',
+  contentGap = 16,
+  forceBack = false,
+  scrolledUnder = false,
+  actionInset = 16,
 }: ScreenHeaderProps) {
+  useThemeColors();
+  const pane = useSettingsPane();
+  if (pane?.embedded) {
+    includeSafeArea = false;
+    toolbarHeight = 64;
+    titleSize ??= 24;
+    large = false;
+    showBack = showBack && (pane.secondary || forceBack);
+  }
+  const root = useRef<View>(null);
+  const navigation = useContext(NavigationContext) as
+    | StackNavigationProp<ParamListBase>
+    | undefined;
   const insets = useSafeAreaInsets();
-  const { width: screenWidth } = useWindowDimensions();
-  const menuButton = jssdk.getMenuButtonBoundingClientRect();
-  const capsuleLayout = getCapsuleHeaderLayout(
-    screenWidth,
-    insets.top,
-    menuButton,
-    PixelRatio.get(),
+  const dimensions = useWindowDimensions();
+  const safeLeft = pane ? 0 : insets.left;
+  const safeRight = pane ? 0 : insets.right;
+  const [capsule, setCapsule] = useState<CapsuleRect | null>(() =>
+    jssdk.getMenuButtonBoundingClientRect(),
   );
+  const [origin, setOrigin] = useState({ x: 0, y: 0, width: dimensions.width });
+  // The shell supplies settled pane bounds. Native measurements during a nested
+  // card transition can remain outside the viewport and must not size the title.
+  const frame = pane?.bounds ?? origin;
+  const [rowHeight, setRowHeight] = useState(44);
+  const [rightWidth, setRightWidth] = useState(right ? 44 : 0);
+  const measure = useCallback(
+    () =>
+      root.current?.measureInWindow((x, y, width) => {
+        // measureInWindow includes the stack transition's transform. Retain the
+        // last settled origin while the incoming page is outside the viewport.
+        if (width > 0 && x >= -1 && x + width <= dimensions.width + 1) {
+          setOrigin(old =>
+            old.x === x && old.y === y && old.width === width
+              ? old
+              : { x, y, width },
+          );
+        }
+      }),
+    [dimensions.width],
+  );
+  // 栈动画中页面可能仍在屏幕右侧；动画结束后重测，避免保留入场前的原点。
+  useEffect(
+    () => navigation?.addListener('transitionEnd', measure),
+    [navigation, measure],
+  );
+  useEffect(() => {
+    let live = true;
+    measure();
+    const update = () => {
+      measure();
+      setCapsule(jssdk.getMenuButtonBoundingClientRect());
+      void jssdk
+        .getMenuButtonBoundingClientRectAsync()
+        .then(rect => {
+          if (live) {
+            setCapsule(rect);
+            measure();
+          }
+        })
+        .catch(() => undefined);
+    };
+    update();
+    const unsubscribe = jssdk.addOrientationListener(update);
+    return () => {
+      live = false;
+      unsubscribe?.();
+    };
+  }, [
+    measure,
+    dimensions.width,
+    dimensions.height,
+    insets.top,
+    layoutRevision,
+  ]);
+  const local = capsule
+    ? {
+        ...capsule,
+        left: capsule.left - frame.x,
+        right: capsule.right - frame.x,
+        top: capsule.top - frame.y,
+        bottom: capsule.bottom - frame.y,
+      }
+    : null;
+  const rightInset = right ? actionInset : 16;
+  const leftInset = pane?.embedded && !showBack ? 24 : 16;
+  const layout = getCapsuleHeaderLayout(
+    frame.width,
+    (includeSafeArea ? insets.top : 0) - spacing.xxs,
+    local,
+    1,
+    rowHeight,
+    rightInset,
+  );
+  const resolvedTitleSize =
+    titleSize ?? (large ? typography.largeTitle : typography.title);
+  const titleLineHeight =
+    resolvedTitleSize * (large ? 1.29 : resolvedTitleSize === 24 ? 1.33 : 1.27);
+  const systemFont = useSettingsStore(state => state.settings.useSystemFont);
+  const titleWidth = useMemo(() => {
+    const fontSize = resolvedTitleSize * dimensions.fontScale;
+    return (
+      (!systemFont
+        ? measureFlutterTextWidth(
+            title,
+            fontSize,
+            Number(titleWeight ?? (large ? '700' : '400')),
+          )
+        : undefined) ?? Array.from(title).length * fontSize
+    );
+  }, [
+    title,
+    resolvedTitleSize,
+    dimensions.fontScale,
+    systemFont,
+    titleWeight,
+    large,
+  ]);
+  const viewportWidth = frame.width - safeLeft - safeRight;
+  const rowEnd =
+    viewportWidth -
+    rightInset -
+    Math.max(0, layout.collisionPaddingRight - safeRight);
+  // The capsule is a virtual trailing item only on the intersecting row. Keep
+  // Flutter's full-toolbar center, then clamp against actual trailing controls;
+  // a title that cannot stay at the exact center must not jump to start alignment.
+  const middle = layoutNavigationToolbarMiddle({
+    width: viewportWidth,
+    leading: showBack ? leftInset + 40 : 0,
+    trailing: right
+      ? viewportWidth - rowEnd + rightWidth
+      : layout.collisionPaddingRight > 0
+        ? viewportWidth - rowEnd
+        : 0,
+    middle: titleContentWidth ?? titleWidth,
+    spacing: showBack ? contentGap : leftInset,
+  });
+  const centered =
+    centerTitle &&
+    !large &&
+    (centerTitleContent || (!onTitlePress && !titleContent));
   return (
-    <View style={[styles.wrap, { paddingTop: capsuleLayout.paddingTop }]}>
+    <View
+      ref={root}
+      onLayout={event => {
+        const width = event.nativeEvent.layout.width;
+        if (width > 0)
+          setOrigin(old => (old.width === width ? old : { ...old, width }));
+        measure();
+      }}
+      style={{
+        paddingLeft: leftInset + safeLeft,
+        paddingRight: rightInset + safeRight,
+        paddingTop: layout.paddingTop,
+        paddingBottom: 0,
+        backgroundColor:
+          backgroundColor ??
+          (scrolledUnder && !pane?.embedded
+            ? colors.surfaceContainer
+            : colors.background),
+      }}
+    >
       <View
-        style={[
-          styles.collisionRow,
-          {
-            minHeight: capsuleLayout.collisionMinHeight,
-            paddingRight: capsuleLayout.collisionPaddingRight,
-          },
-        ]}
+        onLayout={e => setRowHeight(e.nativeEvent.layout.height)}
+        style={{
+          minHeight: toolbarHeight,
+          paddingRight: Math.max(0, layout.collisionPaddingRight - safeRight),
+          flexDirection: 'row',
+          alignItems: 'center',
+          gap: contentGap,
+        }}
       >
         {showBack ? (
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel="返回"
-            hitSlop={8}
-            style={({ pressed }) => [
-              styles.backBtn,
-              pressed && styles.pressed,
-            ]}
+            accessibilityLabel={backLabel}
             onPress={onBack}
+            hitSlop={4}
+            style={() => ({
+              minWidth: 48,
+              minHeight: 48,
+              alignItems: 'center',
+              justifyContent: 'center',
+              borderRadius: 24,
+              backgroundColor: 'transparent',
+              marginLeft: -12,
+              marginRight: 4,
+            })}
           >
-            <AppIcon name="back" color={colors.primary} size={24} />
-            <Text style={styles.backText}>返回</Text>
+            {({ pressed }) => (
+              <>
+                {pressed ? (
+                  <View
+                    style={{
+                      position: 'absolute',
+                      width: 40,
+                      height: 40,
+                      borderRadius: 20,
+                      backgroundColor: colors.text + '1a',
+                    }}
+                  />
+                ) : null}
+                <AppIcon
+                  name={backIcon}
+                  color={backColor ?? colors.text}
+                  size={24}
+                />
+              </>
+            )}
           </Pressable>
         ) : null}
-        <Text
-          accessibilityRole="header"
-          numberOfLines={1}
-          ellipsizeMode="tail"
-          style={[styles.title, styles.titleInRow, large && styles.titleLarge]}
-        >
-          {title}
-        </Text>
-        {right ? <View style={styles.right}>{right}</View> : null}
+        {(centerTitleContent && centerTitle && !large
+          ? undefined
+          : titleContent) ??
+          (onTitlePress ? (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={`${title}，选择分类`}
+              onPress={onTitlePress}
+              style={{
+                flex: 1,
+                minWidth: 0,
+                minHeight: 44,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 4,
+              }}
+            >
+              <Text
+                ref={titleRef}
+                accessibilityRole="header"
+                numberOfLines={1}
+                ellipsizeMode="tail"
+                style={{
+                  flex: 1,
+                  flexShrink: 1,
+                  minWidth: 0,
+                  fontSize: resolvedTitleSize,
+                  lineHeight: titleLineHeight,
+                  fontWeight: titleWeight ?? (large ? '700' : '400'),
+                  color: colors.text,
+                }}
+              >
+                {title}
+              </Text>
+              <AppIcon name="chevronDown" size={large ? 28 : 20} />
+            </Pressable>
+          ) : title && !centered ? (
+            <Text
+              ref={titleRef}
+              accessibilityRole="header"
+              numberOfLines={1}
+              ellipsizeMode="tail"
+              style={{
+                flex: 1,
+                flexShrink: 1,
+                minWidth: 0,
+                fontSize: resolvedTitleSize,
+                lineHeight: titleLineHeight,
+                fontWeight: titleWeight ?? (large ? '700' : '400'),
+                color: colors.text,
+              }}
+            >
+              {title}
+            </Text>
+          ) : (
+            <View style={{ flex: 1 }} />
+          ))}
+        {right ? (
+          <View
+            onLayout={event => setRightWidth(event.nativeEvent.layout.width)}
+            style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}
+          >
+            {right}
+          </View>
+        ) : null}
       </View>
-      {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
+      {centered && title ? (
+        <View
+          pointerEvents={centerTitleContent ? 'box-none' : 'none'}
+          style={{
+            position: 'absolute',
+            left: safeLeft + middle.left,
+            top:
+              layout.paddingTop +
+              (toolbarHeight -
+                (centerTitleContent && titleContentHeight !== undefined
+                  ? titleContentHeight
+                  : titleLineHeight * dimensions.fontScale)) /
+                2,
+            width: middle.width,
+          }}
+        >
+          {centerTitleContent ? (
+            titleContent
+          ) : (
+            <Text
+              ref={titleRef}
+              accessibilityRole="header"
+              intrinsic={titleWidth <= middle.width}
+              numberOfLines={1}
+              ellipsizeMode="tail"
+              style={{
+                fontSize: resolvedTitleSize,
+                lineHeight: titleLineHeight,
+                fontWeight: titleWeight ?? '400',
+                color: colors.text,
+                textAlign: 'center',
+              }}
+            >
+              {title}
+            </Text>
+          )}
+        </View>
+      ) : null}
+      {subtitle ? (
+        <Text
+          style={{
+            marginTop: 4,
+            fontSize: 14,
+            color: colors.textSecondary,
+            lineHeight: 20,
+          }}
+        >
+          {subtitle}
+        </Text>
+      ) : null}
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  wrap: {
-    paddingHorizontal: spacing.md,
-    paddingBottom: spacing.sm,
-    backgroundColor: colors.background,
-  },
-  collisionRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.xs,
-  },
-  backBtn: {
-    minHeight: 44,
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingRight: spacing.sm,
-    marginLeft: -6,
-  },
-  backText: {
-    color: colors.primary,
-    fontSize: 15,
-    fontWeight: '600',
-  },
-  right: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.xs,
-  },
-  title: {
-    fontSize: typography.title,
-    fontWeight: '700',
-    color: colors.text,
-  },
-  titleInRow: {
-    flex: 1,
-    minWidth: 0,
-  },
-  titleLarge: {
-    fontSize: typography.largeTitle,
-    letterSpacing: -0.5,
-  },
-  subtitle: {
-    marginTop: spacing.xxs,
-    fontSize: 14,
-    color: colors.textSecondary,
-    lineHeight: 20,
-  },
-  pressed: {
-    opacity: 0.55,
-  },
-});

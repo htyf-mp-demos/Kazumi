@@ -1,0 +1,16 @@
+{
+  "scope": "18 Source init/loadUrl executions, nine UA choices per iOS/Android controller; actual Dart with explicit RNG/native/controller ports, not actual WebView",
+  "source": {
+    "../lib/webview/video/impl/video_webview_apple_impl.dart": {
+      "sha256": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
+      "methodsSha256": "da3c84b48e94bd9f5268c4f413d73402108630229077c2dd918fc3907d8ed4b6"
+    },
+    "../lib/webview/video/impl/video_webview_android_impl.dart": {
+      "sha256": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a",
+      "methodsSha256": "864cdc8dedb9e545a246090463789b69c73f5311a7d246fb7a68d1430a62f26f"
+    }
+  },
+  "httpHeadersSha256": "9131cfee0b9c9a2228383b7952a7dbded99ed39c00530c49008d12078fc10063",
+  "constantsSha256": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507",
+  "completeMethodsUnchanged": true
+}

@@ -1,0 +1,11 @@
+{
+  "declaredAt": "2026-10-29T00:45:03.240217+00:00",
+  "declaredBeforeExecution": true,
+  "cases": {
+    "hud": 30,
+    "seek": 17,
+    "geometry": 9
+  },
+  "sourceSha256": "74f5b9a7c49c2b50674e54410da8cc6ec8bd3fe7fbc7727e400992d04a9ba49c",
+  "nativeAccepted": false
+}

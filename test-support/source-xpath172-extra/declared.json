@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T13:45:29.776721+00:00",
+  "cases": 24,
+  "casesSha256": "45983f96631329d22f38bb41b69f4a634236af867d622cfc2f2a879db87c8d75",
+  "probeSha256": "57bd29cc1a5af58be1920c3669085945491ccffa5822f58e6a397bdc27e27f46",
+  "scope": "Separately declared extra HTML template,foreign content,noscript,raw text,attributes,malformed nested tree cases to validate html0.15.6behavior before adapting parse5. No initial156cases removed or weakened."
+}

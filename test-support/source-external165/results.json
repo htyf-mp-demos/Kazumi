@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "android-empty-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-ref-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-spaces-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-empty-platform-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-ref-platform-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-empty-other-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": true
+    }
+  },
+  {
+    "id": "android-ref-other-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "windows-empty-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "windows-ref-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "windows-spaces-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "windows-empty-platform-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "windows-ref-platform-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "windows-empty-other-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": true
+    }
+  },
+  {
+    "id": "windows-ref-other-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-empty-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-ref-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": "https://origin.test/"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-spaces-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": " "
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-empty-platform-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-ref-platform-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": "https://origin.test/"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-empty-other-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": true
+    }
+  },
+  {
+    "id": "ios-ref-other-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": "https://origin.test/"
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": true
+    }
+  },
+  {
+    "id": "macos-empty-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "macos-ref-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": "https://origin.test/"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "macos-spaces-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": " "
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "macos-empty-platform-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "macos-ref-platform-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": "https://origin.test/"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "macos-empty-other-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": true
+    }
+  },
+  {
+    "id": "macos-ref-other-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26",
+            "referer": "https://origin.test/"
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": true
+    }
+  },
+  {
+    "id": "linux-empty-success",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-ref-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-spaces-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-empty-platform-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-ref-platform-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-empty-other-error",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a.m3u8?q=%26"
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": true
+    }
+  },
+  {
+    "id": "linux-ref-other-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "other-empty-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该设备"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "other-ref-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "other-spaces-success",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "other-empty-platform-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该设备"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "other-ref-platform-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "other-empty-other-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该设备"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "other-ref-other-error",
+    "result": {
+      "calls": [],
+      "toasts": [
+        "暂不支持该规则"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-cancelled",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a"
+          }
+        }
+      ],
+      "toasts": [],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-unavailable",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a"
+          }
+        }
+      ],
+      "toasts": [
+        "系统应用选择器不可用"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-failed",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-unknown",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "linux-None",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithDesktopPlayer",
+          "args": {
+            "url": "https://media.test/a"
+          }
+        }
+      ],
+      "toasts": [
+        "唤起外部播放器失败"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-url-empty",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-url-local",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "file:///docs/a b.mp4",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-url-unicode",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "https://媒体.test/番组.mp4?q=😀",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "android-url-invalid",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithMime",
+          "args": {
+            "url": "not a url",
+            "mimeType": "video/mp4"
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-url-empty",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-url-local",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "file:///docs/a b.mp4",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-url-unicode",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "https://媒体.test/番组.mp4?q=😀",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  },
+  {
+    "id": "ios-url-invalid",
+    "result": {
+      "calls": [
+        {
+          "method": "openWithReferer",
+          "args": {
+            "url": "not a url",
+            "referer": ""
+          }
+        }
+      ],
+      "toasts": [
+        "尝试唤起外部播放器"
+      ],
+      "reads": [
+        "url",
+        "referer"
+      ],
+      "threw": false
+    }
+  }
+]

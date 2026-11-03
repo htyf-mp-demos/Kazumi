@@ -1,0 +1,17 @@
+{
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "originals": {
+    "lib/modules/search/image_search_module.dart": "0de07d882bcfc8bf9ef22b164dfdd301748c40db8547465e1e8e147ace6b9155",
+    "lib/pages/search/image_search_widgets.dart": "6f6c5cca9e9a7e23746b598e14b65ac1ee9ca67e78f68ee107e205debba140e4",
+    "lib/pages/search/image_search_page.dart": "0b21f3d1d68ab8de50bf328e9b1626bc60830273e1d962a7c44f1275440acca5",
+    "lib/pages/search/search_controller.dart": "554952c1b31c8a920ca03545e63ecd4b328227b6054edf1ae763d4d40e18c0d6",
+    "lib/request/apis/trace_api.dart": "8c5545fe11ed77b02e8199bb84af4b5424a7211b1416a8f264f85dd8cf3e8e55",
+    "lib/request/clients/trace_client.dart": "5fff91da06bb8e9c8af91fbcaf09bf922905f4fa141336b95a0ab0dbb0418982"
+  },
+  "copies": {
+    "source-model.dart": "0de07d882bcfc8bf9ef22b164dfdd301748c40db8547465e1e8e147ace6b9155",
+    "source-helpers.dart": "3aa1a3ec2fefbd02e8809b1db1046ebe0e56949622b744f535308cce4c17cc93",
+    "source-layout.dart": "9ae44ae25203daac48616a4c79503fc657ba922a6c5ff878ee3328b30c1f5199"
+  },
+  "scope": "Complete Source model; unchanged display/HTTP-Uri helpers; unchanged layout expressions in explicit dimension adapters"
+}

@@ -1,0 +1,2902 @@
+[
+  {
+    "id": "successful-search",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/one"
+              },
+              {
+                "name": "item2",
+                "src": "/two"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "empty-success",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "error-captcha",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "captcha",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: captcha required for a",
+            "level": "info"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "error-noResult",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "noResult",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: no results for a",
+            "level": "info"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "error-error",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "error",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: search error for a",
+            "level": "warning"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "error-searchError",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "error",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: search error for a",
+            "level": "warning"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "replacement-old-success",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "new",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "new",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/new"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "new",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "replacement-old-error",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "new",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "new",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/new"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "new",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "independent-rules",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "a:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "a:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "b:b": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "a:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "b:b": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/a"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "a:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "b:b": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "shared-cancel",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": true
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "all-raw-keyword",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/a"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/a"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/a"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "success",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/a"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "success",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "noResult",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "  raw ",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "  raw ",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: no results for  a",
+            "level": "info"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harvested",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/one"
+              },
+              {
+                "name": "item2",
+                "src": "/two"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {},
+        "harvest": [
+          true
+        ],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "bad-harvest",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {},
+        "harvest": [
+          false
+        ],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "missing-rule-harvest",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {},
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {},
+        "harvest": [
+          false
+        ],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "harvest-preserves-pending-owner",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/verified"
+              },
+              {
+                "name": "item1",
+                "src": "/same"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [
+          true
+        ],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/verified"
+              },
+              {
+                "name": "item1",
+                "src": "/same"
+              },
+              {
+                "name": "item0",
+                "src": "/network"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [
+          true
+        ],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "harvest-then-active-error",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/verified"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [
+          true
+        ],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "captcha",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/verified"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [
+          true
+        ],
+        "logs": [
+          {
+            "message": "PluginSearchService: captcha required for a",
+            "level": "info"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harvest-then-stale-query",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/verified"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [
+          true
+        ],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/verified"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [
+          true
+        ],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/verified"
+              },
+              {
+                "name": "item0",
+                "src": "/new"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "old:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "new:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [
+          true
+        ],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "validity-survives-failure",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "ok:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/ok"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "ok:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "ok:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "bad:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "noResult",
+            "data": [],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "ok:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "bad:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: no results for a",
+            "level": "info"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "validity-exact-name-and-removal",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/ok"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {},
+        "harvest": [
+          true
+        ],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {},
+        "harvest": [
+          true
+        ],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/ok"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {},
+        "harvest": [
+          true
+        ],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "cancel-harvest",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [
+          false
+        ],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": true
+          }
+        },
+        "harvest": [
+          false
+        ],
+        "logs": []
+      }
+    ]
+  },
+  {
+    "id": "error-attributed-name",
+    "snapshots": [
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": []
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "captcha",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: captcha required for b",
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: captcha required for b",
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "success",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: captcha required for b",
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "groups": [
+          {
+            "name": "a",
+            "status": "pending",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": "b",
+            "status": "success",
+            "data": [
+              {
+                "name": "item0",
+                "src": "/b"
+              }
+            ],
+            "valid": true
+          },
+          {
+            "name": "A",
+            "status": "success",
+            "data": [],
+            "valid": false
+          },
+          {
+            "name": " a",
+            "status": "success",
+            "data": [],
+            "valid": false
+          }
+        ],
+        "requests": {
+          "q:a": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:b": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q:A": {
+            "keyword": "word",
+            "cancelled": false
+          },
+          "q: a": {
+            "keyword": "word",
+            "cancelled": false
+          }
+        },
+        "harvest": [],
+        "logs": [
+          {
+            "message": "PluginSearchService: captcha required for b",
+            "level": "info"
+          }
+        ]
+      }
+    ]
+  }
+]

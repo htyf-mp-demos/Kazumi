@@ -1,0 +1,602 @@
+[
+  {
+    "id": "boundary-0-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test:9007199254740993/a/../b?2=first&1=one&2=last&x=a+b&empty=&bare#f"
+  },
+  {
+    "id": "boundary-1-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test:9007199254740993/a/../b?2=first&1=one&2=last&x=a+b&empty=&bare#f"
+  },
+  {
+    "id": "boundary-2-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test:9007199254740993/a/../b?2=first&1=one&2=last&x=a+b&empty=&bare#f"
+  },
+  {
+    "id": "boundary-3-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test:9007199254740993/a/../b?2=first&1=one&2=last&x=a+b&empty=&bare#f"
+  },
+  {
+    "id": "boundary-4-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test:9007199254740993/a/../b?2=first&1=one&2=last&x=a+b&empty=&bare#f"
+  },
+  {
+    "id": "boundary-5-canParse",
+    "op": "canParse",
+    "value": "HTTPS://Fixture.TEST:443/a//b?q=[x]"
+  },
+  {
+    "id": "boundary-6-requestHost",
+    "op": "requestHost",
+    "value": "HTTPS://Fixture.TEST:443/a//b?q=[x]"
+  },
+  {
+    "id": "boundary-7-queryEntries",
+    "op": "queryEntries",
+    "value": "HTTPS://Fixture.TEST:443/a//b?q=[x]"
+  },
+  {
+    "id": "boundary-8-scheme",
+    "op": "scheme",
+    "value": "HTTPS://Fixture.TEST:443/a//b?q=[x]"
+  },
+  {
+    "id": "boundary-9-postUrl",
+    "op": "postUrl",
+    "value": "HTTPS://Fixture.TEST:443/a//b?q=[x]"
+  },
+  {
+    "id": "boundary-10-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test/a?x=%FF"
+  },
+  {
+    "id": "boundary-11-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test/a?x=%FF"
+  },
+  {
+    "id": "boundary-12-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test/a?x=%FF"
+  },
+  {
+    "id": "boundary-13-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test/a?x=%FF"
+  },
+  {
+    "id": "boundary-14-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test/a?x=%FF"
+  },
+  {
+    "id": "boundary-15-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test/path?x=%"
+  },
+  {
+    "id": "boundary-16-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test/path?x=%"
+  },
+  {
+    "id": "boundary-17-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test/path?x=%"
+  },
+  {
+    "id": "boundary-18-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test/path?x=%"
+  },
+  {
+    "id": "boundary-19-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test/path?x=%"
+  },
+  {
+    "id": "boundary-20-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test/path?x=%GG"
+  },
+  {
+    "id": "boundary-21-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test/path?x=%GG"
+  },
+  {
+    "id": "boundary-22-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test/path?x=%GG"
+  },
+  {
+    "id": "boundary-23-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test/path?x=%GG"
+  },
+  {
+    "id": "boundary-24-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test/path?x=%GG"
+  },
+  {
+    "id": "boundary-25-canParse",
+    "op": "canParse",
+    "value": "relative?a=1&a=2&b=3"
+  },
+  {
+    "id": "boundary-26-requestHost",
+    "op": "requestHost",
+    "value": "relative?a=1&a=2&b=3"
+  },
+  {
+    "id": "boundary-27-queryEntries",
+    "op": "queryEntries",
+    "value": "relative?a=1&a=2&b=3"
+  },
+  {
+    "id": "boundary-28-scheme",
+    "op": "scheme",
+    "value": "relative?a=1&a=2&b=3"
+  },
+  {
+    "id": "boundary-29-postUrl",
+    "op": "postUrl",
+    "value": "relative?a=1&a=2&b=3"
+  },
+  {
+    "id": "boundary-30-canParse",
+    "op": "canParse",
+    "value": "//fixture.test:0x20000000000001/a?x=1"
+  },
+  {
+    "id": "boundary-31-requestHost",
+    "op": "requestHost",
+    "value": "//fixture.test:0x20000000000001/a?x=1"
+  },
+  {
+    "id": "boundary-32-queryEntries",
+    "op": "queryEntries",
+    "value": "//fixture.test:0x20000000000001/a?x=1"
+  },
+  {
+    "id": "boundary-33-scheme",
+    "op": "scheme",
+    "value": "//fixture.test:0x20000000000001/a?x=1"
+  },
+  {
+    "id": "boundary-34-postUrl",
+    "op": "postUrl",
+    "value": "//fixture.test:0x20000000000001/a?x=1"
+  },
+  {
+    "id": "boundary-35-canParse",
+    "op": "canParse",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5/a?\u4e2d=\u6587"
+  },
+  {
+    "id": "boundary-36-requestHost",
+    "op": "requestHost",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5/a?\u4e2d=\u6587"
+  },
+  {
+    "id": "boundary-37-queryEntries",
+    "op": "queryEntries",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5/a?\u4e2d=\u6587"
+  },
+  {
+    "id": "boundary-38-scheme",
+    "op": "scheme",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5/a?\u4e2d=\u6587"
+  },
+  {
+    "id": "boundary-39-postUrl",
+    "op": "postUrl",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5/a?\u4e2d=\u6587"
+  },
+  {
+    "id": "boundary-40-canParse",
+    "op": "canParse",
+    "value": "https://[v1.x]:77/p"
+  },
+  {
+    "id": "boundary-41-requestHost",
+    "op": "requestHost",
+    "value": "https://[v1.x]:77/p"
+  },
+  {
+    "id": "boundary-42-queryEntries",
+    "op": "queryEntries",
+    "value": "https://[v1.x]:77/p"
+  },
+  {
+    "id": "boundary-43-scheme",
+    "op": "scheme",
+    "value": "https://[v1.x]:77/p"
+  },
+  {
+    "id": "boundary-44-postUrl",
+    "op": "postUrl",
+    "value": "https://[v1.x]:77/p"
+  },
+  {
+    "id": "boundary-45-canParse",
+    "op": "canParse",
+    "value": "https://[::1]:9007199254740993/a"
+  },
+  {
+    "id": "boundary-46-requestHost",
+    "op": "requestHost",
+    "value": "https://[::1]:9007199254740993/a"
+  },
+  {
+    "id": "boundary-47-queryEntries",
+    "op": "queryEntries",
+    "value": "https://[::1]:9007199254740993/a"
+  },
+  {
+    "id": "boundary-48-scheme",
+    "op": "scheme",
+    "value": "https://[::1]:9007199254740993/a"
+  },
+  {
+    "id": "boundary-49-postUrl",
+    "op": "postUrl",
+    "value": "https://[::1]:9007199254740993/a"
+  },
+  {
+    "id": "boundary-50-canParse",
+    "op": "canParse",
+    "value": "mailto:a@b?x=1"
+  },
+  {
+    "id": "boundary-51-requestHost",
+    "op": "requestHost",
+    "value": "mailto:a@b?x=1"
+  },
+  {
+    "id": "boundary-52-queryEntries",
+    "op": "queryEntries",
+    "value": "mailto:a@b?x=1"
+  },
+  {
+    "id": "boundary-53-scheme",
+    "op": "scheme",
+    "value": "mailto:a@b?x=1"
+  },
+  {
+    "id": "boundary-54-postUrl",
+    "op": "postUrl",
+    "value": "mailto:a@b?x=1"
+  },
+  {
+    "id": "boundary-55-canParse",
+    "op": "canParse",
+    "value": "http:relative?x=1"
+  },
+  {
+    "id": "boundary-56-requestHost",
+    "op": "requestHost",
+    "value": "http:relative?x=1"
+  },
+  {
+    "id": "boundary-57-queryEntries",
+    "op": "queryEntries",
+    "value": "http:relative?x=1"
+  },
+  {
+    "id": "boundary-58-scheme",
+    "op": "scheme",
+    "value": "http:relative?x=1"
+  },
+  {
+    "id": "boundary-59-postUrl",
+    "op": "postUrl",
+    "value": "http:relative?x=1"
+  },
+  {
+    "id": "boundary-60-canParse",
+    "op": "canParse",
+    "value": "http://user:pass@fixture.test:80/a"
+  },
+  {
+    "id": "boundary-61-requestHost",
+    "op": "requestHost",
+    "value": "http://user:pass@fixture.test:80/a"
+  },
+  {
+    "id": "boundary-62-queryEntries",
+    "op": "queryEntries",
+    "value": "http://user:pass@fixture.test:80/a"
+  },
+  {
+    "id": "boundary-63-scheme",
+    "op": "scheme",
+    "value": "http://user:pass@fixture.test:80/a"
+  },
+  {
+    "id": "boundary-64-postUrl",
+    "op": "postUrl",
+    "value": "http://user:pass@fixture.test:80/a"
+  },
+  {
+    "id": "boundary-65-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587"
+  },
+  {
+    "id": "boundary-66-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587"
+  },
+  {
+    "id": "boundary-67-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587"
+  },
+  {
+    "id": "boundary-68-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587"
+  },
+  {
+    "id": "boundary-69-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587"
+  },
+  {
+    "id": "boundary-70-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test:-1/p"
+  },
+  {
+    "id": "boundary-71-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test:-1/p"
+  },
+  {
+    "id": "boundary-72-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test:-1/p"
+  },
+  {
+    "id": "boundary-73-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test:-1/p"
+  },
+  {
+    "id": "boundary-74-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test:-1/p"
+  },
+  {
+    "id": "boundary-75-canParse",
+    "op": "canParse",
+    "value": "invalid-base"
+  },
+  {
+    "id": "boundary-76-requestHost",
+    "op": "requestHost",
+    "value": "invalid-base"
+  },
+  {
+    "id": "boundary-77-queryEntries",
+    "op": "queryEntries",
+    "value": "invalid-base"
+  },
+  {
+    "id": "boundary-78-scheme",
+    "op": "scheme",
+    "value": "invalid-base"
+  },
+  {
+    "id": "boundary-79-postUrl",
+    "op": "postUrl",
+    "value": "invalid-base"
+  },
+  {
+    "id": "boundary-80-canParse",
+    "op": "canParse",
+    "value": "https://[bad]/a"
+  },
+  {
+    "id": "boundary-81-requestHost",
+    "op": "requestHost",
+    "value": "https://[bad]/a"
+  },
+  {
+    "id": "boundary-82-queryEntries",
+    "op": "queryEntries",
+    "value": "https://[bad]/a"
+  },
+  {
+    "id": "boundary-83-scheme",
+    "op": "scheme",
+    "value": "https://[bad]/a"
+  },
+  {
+    "id": "boundary-84-postUrl",
+    "op": "postUrl",
+    "value": "https://[bad]/a"
+  },
+  {
+    "id": "boundary-85-canParse",
+    "op": "canParse",
+    "value": "https://a@b@fixture.test/a"
+  },
+  {
+    "id": "boundary-86-requestHost",
+    "op": "requestHost",
+    "value": "https://a@b@fixture.test/a"
+  },
+  {
+    "id": "boundary-87-queryEntries",
+    "op": "queryEntries",
+    "value": "https://a@b@fixture.test/a"
+  },
+  {
+    "id": "boundary-88-scheme",
+    "op": "scheme",
+    "value": "https://a@b@fixture.test/a"
+  },
+  {
+    "id": "boundary-89-postUrl",
+    "op": "postUrl",
+    "value": "https://a@b@fixture.test/a"
+  },
+  {
+    "id": "boundary-90-canParse",
+    "op": "canParse",
+    "value": "\u0085https://fixture.test/a\u0085"
+  },
+  {
+    "id": "boundary-91-requestHost",
+    "op": "requestHost",
+    "value": "\u0085https://fixture.test/a\u0085"
+  },
+  {
+    "id": "boundary-92-queryEntries",
+    "op": "queryEntries",
+    "value": "\u0085https://fixture.test/a\u0085"
+  },
+  {
+    "id": "boundary-93-scheme",
+    "op": "scheme",
+    "value": "\u0085https://fixture.test/a\u0085"
+  },
+  {
+    "id": "boundary-94-postUrl",
+    "op": "postUrl",
+    "value": "\u0085https://fixture.test/a\u0085"
+  },
+  {
+    "id": "boundary-95-canParse",
+    "op": "canParse",
+    "value": ""
+  },
+  {
+    "id": "boundary-96-requestHost",
+    "op": "requestHost",
+    "value": ""
+  },
+  {
+    "id": "boundary-97-queryEntries",
+    "op": "queryEntries",
+    "value": ""
+  },
+  {
+    "id": "boundary-98-scheme",
+    "op": "scheme",
+    "value": ""
+  },
+  {
+    "id": "boundary-99-postUrl",
+    "op": "postUrl",
+    "value": ""
+  },
+  {
+    "id": "boundary-100-canParse",
+    "op": "canParse",
+    "value": "http:///a"
+  },
+  {
+    "id": "boundary-101-requestHost",
+    "op": "requestHost",
+    "value": "http:///a"
+  },
+  {
+    "id": "boundary-102-queryEntries",
+    "op": "queryEntries",
+    "value": "http:///a"
+  },
+  {
+    "id": "boundary-103-scheme",
+    "op": "scheme",
+    "value": "http:///a"
+  },
+  {
+    "id": "boundary-104-postUrl",
+    "op": "postUrl",
+    "value": "http:///a"
+  },
+  {
+    "id": "boundary-105-canParse",
+    "op": "canParse",
+    "value": "http://host name/p"
+  },
+  {
+    "id": "boundary-106-requestHost",
+    "op": "requestHost",
+    "value": "http://host name/p"
+  },
+  {
+    "id": "boundary-107-queryEntries",
+    "op": "queryEntries",
+    "value": "http://host name/p"
+  },
+  {
+    "id": "boundary-108-scheme",
+    "op": "scheme",
+    "value": "http://host name/p"
+  },
+  {
+    "id": "boundary-109-postUrl",
+    "op": "postUrl",
+    "value": "http://host name/p"
+  },
+  {
+    "id": "boundary-110-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test/a?%32=x&2=y"
+  },
+  {
+    "id": "boundary-111-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test/a?%32=x&2=y"
+  },
+  {
+    "id": "boundary-112-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test/a?%32=x&2=y"
+  },
+  {
+    "id": "boundary-113-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test/a?%32=x&2=y"
+  },
+  {
+    "id": "boundary-114-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test/a?%32=x&2=y"
+  },
+  {
+    "id": "boundary-115-canParse",
+    "op": "canParse",
+    "value": "https://fixture.test/#frag?x=1"
+  },
+  {
+    "id": "boundary-116-requestHost",
+    "op": "requestHost",
+    "value": "https://fixture.test/#frag?x=1"
+  },
+  {
+    "id": "boundary-117-queryEntries",
+    "op": "queryEntries",
+    "value": "https://fixture.test/#frag?x=1"
+  },
+  {
+    "id": "boundary-118-scheme",
+    "op": "scheme",
+    "value": "https://fixture.test/#frag?x=1"
+  },
+  {
+    "id": "boundary-119-postUrl",
+    "op": "postUrl",
+    "value": "https://fixture.test/#frag?x=1"
+  }
+]

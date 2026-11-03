@@ -1,0 +1,296 @@
+[
+  {
+    "id": "xpath-post-form",
+    "op": "traceSearch",
+    "success": true,
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "response": {
+      "pluginName": "R-xpath-post-form",
+      "data": [
+        {
+          "name": "Alpha",
+          "src": "/show"
+        }
+      ]
+    },
+    "fragments": [
+      "<li><a href=\"/show\">Alpha</a></li>"
+    ],
+    "diagnostics": [],
+    "logs": [],
+    "requests": [
+      {
+        "url": "https://fixture.test/post?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B&x=first&x=last#part",
+        "method": "POST",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "body": {
+          "q": "海贼 王",
+          "x": "last"
+        }
+      }
+    ]
+  },
+  {
+    "id": "xpath-empty-name",
+    "op": "traceSearch",
+    "success": false,
+    "kind": "search",
+    "text": "SearchErrorException: R-xpath-empty-name search failed (XPathRuleFormatException.invalidSelector: 条目名称 XPath 不能为空)",
+    "logs": [
+      {
+        "level": "warning",
+        "message": "Plugin: R-xpath-empty-name search response parsing failed | XPathRuleFormatException.invalidSelector: 条目名称 XPath 不能为空"
+      }
+    ],
+    "requests": [
+      {
+        "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+        "method": "GET",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/"
+        },
+        "body": null
+      }
+    ]
+  },
+  {
+    "id": "xpath-empty-result",
+    "op": "traceSearch",
+    "success": false,
+    "kind": "search",
+    "text": "SearchErrorException: R-xpath-empty-result search failed (XPathRuleFormatException.invalidSelector: 条目链接 XPath 不能为空)",
+    "logs": [
+      {
+        "level": "warning",
+        "message": "Plugin: R-xpath-empty-result search response parsing failed | XPathRuleFormatException.invalidSelector: 条目链接 XPath 不能为空"
+      }
+    ],
+    "requests": [
+      {
+        "url": "https://fixture.test/search?q=%E6%B5%B7%E8%B4%BC+%E7%8E%8B",
+        "method": "GET",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/"
+        },
+        "body": null
+      }
+    ]
+  },
+  {
+    "id": "xpath-prep-before-cancel",
+    "op": "traceSearch",
+    "success": false,
+    "kind": "search",
+    "text": "SearchErrorException: R-xpath-prep-before-cancel search failed (XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative)",
+    "logs": [
+      {
+        "level": "warning",
+        "message": "Plugin: R-xpath-prep-before-cancel search request preparation failed | XPathRuleFormatException.invalidUrl: 搜索 URL 无效: relative"
+      }
+    ],
+    "requests": []
+  },
+  {
+    "id": "api-prep-before-cancel",
+    "op": "traceSearch",
+    "success": false,
+    "kind": "search",
+    "text": "SearchErrorException: R-api-prep-before-cancel search failed (ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT)",
+    "logs": [
+      {
+        "level": "warning",
+        "message": "Plugin: R-api-prep-before-cancel search request preparation failed | ApiRuleFormatException: 仅支持 GET/POST，当前为 PUT"
+      }
+    ],
+    "requests": []
+  },
+  {
+    "id": "api-default-config",
+    "op": "traceSearch",
+    "success": false,
+    "kind": "search",
+    "text": "SearchErrorException: R-api-default-config search failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+    "logs": [
+      {
+        "level": "warning",
+        "message": "Plugin: R-api-default-config search request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+      }
+    ],
+    "requests": []
+  },
+  {
+    "id": "api-post-json",
+    "op": "traceSearch",
+    "success": true,
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "response": {
+      "pluginName": "R-api-post-json",
+      "data": [
+        {
+          "name": "Alpha",
+          "src": "/show"
+        }
+      ]
+    },
+    "fragments": [
+      "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+    ],
+    "diagnostics": [],
+    "logs": [],
+    "requests": [
+      {
+        "url": "https://fixture.test/post",
+        "method": "POST",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/",
+          "content-type": "application/json"
+        },
+        "body": {
+          "keyword": "海贼 王",
+          "values": [
+            1,
+            true,
+            null
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "api-post-form",
+    "op": "traceSearch",
+    "success": true,
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "response": {
+      "pluginName": "R-api-post-form",
+      "data": [
+        {
+          "name": "Alpha",
+          "src": "/show"
+        }
+      ]
+    },
+    "fragments": [
+      "{\"name\":\"Alpha\",\"url\":\"/show\"}"
+    ],
+    "diagnostics": [],
+    "logs": [],
+    "requests": [
+      {
+        "url": "https://fixture.test/post",
+        "method": "POST",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "body": {
+          "keyword": "海贼 王",
+          "list": [
+            "a",
+            "b"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "chapter-empty-inner-selector",
+    "op": "traceRoads",
+    "success": false,
+    "kind": "chapter",
+    "text": "ChapterErrorException: R-chapter-empty-inner-selector chapter query failed (XPathRuleFormatException.invalidSelector: 剧集列表 XPath 不能为空)",
+    "logs": [
+      {
+        "level": "warning",
+        "message": "Plugin: R-chapter-empty-inner-selector chapter response parsing failed | XPathRuleFormatException.invalidSelector: 剧集列表 XPath 不能为空"
+      }
+    ],
+    "requests": [
+      {
+        "url": "https://fixture.test/show",
+        "method": "GET",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/"
+        },
+        "body": null
+      }
+    ]
+  },
+  {
+    "id": "chapter-api-prep-before-cancel",
+    "op": "traceRoads",
+    "success": false,
+    "kind": "chapter",
+    "text": "ChapterErrorException: R-chapter-api-prep-before-cancel chapter query failed (ApiRuleFormatException: API 请求 URL 不能为空)",
+    "logs": [
+      {
+        "level": "warning",
+        "message": "Plugin: R-chapter-api-prep-before-cancel chapter request preparation failed | ApiRuleFormatException: API 请求 URL 不能为空"
+      }
+    ],
+    "requests": []
+  },
+  {
+    "id": "api-next-line-source",
+    "op": "traceSearch",
+    "success": false,
+    "kind": "noResult",
+    "text": "NoResultException: R-api-next-line-source returned no search results",
+    "logs": [],
+    "requests": [
+      {
+        "url": "https://fixture.test/api?q=%E6%B5%B7%E8%B4%BC%20%E7%8E%8B",
+        "method": "GET",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/"
+        },
+        "body": null
+      }
+    ]
+  },
+  {
+    "id": "chapter-next-line-href",
+    "op": "traceRoads",
+    "success": false,
+    "kind": "chapter",
+    "text": "ChapterErrorException: R-chapter-next-line-href chapter query failed",
+    "logs": [],
+    "requests": [
+      {
+        "url": "https://fixture.test/show",
+        "method": "GET",
+        "headers": {
+          "user-agent": "engine171-fixed-UA",
+          "Accept-Language": "engine171-fixed-language",
+          "Connection": "keep-alive",
+          "referer": "https://fixture.test/"
+        },
+        "body": null
+      }
+    ]
+  }
+]

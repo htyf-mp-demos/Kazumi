@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T13:47:17.724847+00:00",
+  "cases": 24,
+  "casesSha256": "f858e9cbdfbc22739666f01353112c8ccb27c594f1add59df05c48d8bc4225a7",
+  "probeSha256": "57bd29cc1a5af58be1920c3669085945491ccffa5822f58e6a397bdc27e27f46",
+  "scope": "Separately predeclared compound expressions including accepted ternary/literal/arithmetic/coalescing/index/member/call/error semantics,not just already substituted booleans. Actual original expressions0.2.5+3 evaluated through xpath_selector. Preserve errors and any unresolved gaps."
+}

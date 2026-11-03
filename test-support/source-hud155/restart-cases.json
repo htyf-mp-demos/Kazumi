@@ -1,0 +1,93 @@
+[
+  {
+    "id": "restart-before-first",
+    "steps": [
+      {
+        "op": "start"
+      },
+      {
+        "op": "tick",
+        "time": 500
+      },
+      {
+        "op": "stop"
+      },
+      {
+        "op": "tick",
+        "time": 700
+      },
+      {
+        "op": "restart"
+      },
+      {
+        "op": "tick",
+        "time": 1000
+      },
+      {
+        "op": "tick",
+        "time": 1699
+      },
+      {
+        "op": "tick",
+        "time": 1700
+      }
+    ]
+  },
+  {
+    "id": "restart-after-tick",
+    "steps": [
+      {
+        "op": "start"
+      },
+      {
+        "op": "tick",
+        "time": 1000
+      },
+      {
+        "op": "tick",
+        "time": 1300
+      },
+      {
+        "op": "restart"
+      },
+      {
+        "op": "tick",
+        "time": 2000
+      },
+      {
+        "op": "tick",
+        "time": 2300
+      }
+    ]
+  },
+  {
+    "id": "repeat-restart",
+    "steps": [
+      {
+        "op": "start"
+      },
+      {
+        "op": "tick",
+        "time": 400
+      },
+      {
+        "op": "restart"
+      },
+      {
+        "op": "tick",
+        "time": 800
+      },
+      {
+        "op": "restart"
+      },
+      {
+        "op": "tick",
+        "time": 1799
+      },
+      {
+        "op": "tick",
+        "time": 1800
+      }
+    ]
+  }
+]

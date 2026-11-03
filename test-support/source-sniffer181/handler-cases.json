@@ -1,0 +1,82 @@
+[
+  {
+    "id": "modern-0",
+    "value": "https://cdn.test/a.mp4"
+  },
+  {
+    "id": "modern-1",
+    "value": "/relative.mp4"
+  },
+  {
+    "id": "modern-2",
+    "value": "//cdn.test/a.mp4"
+  },
+  {
+    "id": "modern-3",
+    "value": "HTTP://cdn.test/a.mp4"
+  },
+  {
+    "id": "modern-4",
+    "value": "HTTPS://cdn.test/a.mp4"
+  },
+  {
+    "id": "modern-5",
+    "value": "blob:https://site.test/id"
+  },
+  {
+    "id": "modern-6",
+    "value": "http://cdn.test/a.m3u8"
+  },
+  {
+    "id": "modern-7",
+    "value": "prefixhttps://cdn.test/a.mp4"
+  },
+  {
+    "id": "modern-8",
+    "value": " https://cdn.test/a.mp4 "
+  },
+  {
+    "id": "modern-9",
+    "value": "https://googleads.test/ad.mp4"
+  },
+  {
+    "id": "modern-10",
+    "value": "https://googlesyndication.com/ad.mp4"
+  },
+  {
+    "id": "modern-11",
+    "value": "https://doubleclick.test/ad.mp4"
+  },
+  {
+    "id": "modern-12",
+    "value": "https://adtrafficquality.test/ad.mp4"
+  },
+  {
+    "id": "modern-13",
+    "value": "https%3A%2F%2Fcdn.test%2Fa.mp4"
+  },
+  {
+    "id": "modern-14",
+    "value": "about:blank"
+  },
+  {
+    "id": "modern-15",
+    "value": ""
+  },
+  {
+    "id": "modern-16",
+    "value": "arbitrary?redirect=http"
+  },
+  {
+    "id": "modern-17",
+    "value": "https://cdn.test/\u4e2d\u6587.mp4"
+  },
+  {
+    "id": "modern-18",
+    "value": "data:application/test#http"
+  },
+  {
+    "id": "modern-19",
+    "value": "http"
+  }
+]

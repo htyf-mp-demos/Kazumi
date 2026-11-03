@@ -1,0 +1,94 @@
+{
+  "createdAt": "2026-10-28T09:14:37.599578+00:00",
+  "sourceFiles": {
+    "lib/services/plugin/api_rule_strategy.dart": "19eba1142614ccbc0408b1da25414b432bd2cc86c627311b56ecf7dc66f81bf6",
+    "lib/services/plugin/rule_engine_models.dart": "fc2b6b510d926f2dc2ed0c87ffd2b4788a993bac24fcae8e02ed68a752e15438",
+    "lib/plugins/api_rule_config.dart": "f1f19510e7608db17830bb9618ca668680e9a7920e71fa1b3d5102bd1ffc34d7",
+    "lib/plugins/anti_crawler_config.dart": "11626830fbf4567f4c25190f492740d5e015e79b10df06db1a4c729d03afd161",
+    "lib/utils/episode_url.dart": "9a69af3f78d6fdb8b9ed273d552c4c1b0f0edc3b03338fe711b4ec68e96f42e4",
+    "lib/modules/roads/road_module.dart": "43e4ffc6d0376d2e959a566df07a56b4806b4e3b3dea5cd89008d4ff132871fc",
+    "lib/modules/search/plugin_search_module.dart": "4e2d2faf976527c040ad2081cfd302424245828dc5ed0e122e141ea5b745fd74",
+    "lib/request/clients/plugin_site_client.dart": "d65fc799b6492a3a9d700bf2a9e935361cbc693693f4e3b108cd244c72cd2d71",
+    "lib/request/core/network_exception.dart": "8879242111bc8bbfd66f94ee2b3945417dd4c7874c9d4c9e2158941783421d94",
+    "lib/services/plugin/rule_engine.dart": "9c332642be14ba489951bc391a5038b7955ff6d658416a451f5c15f98a6e0fc1",
+    "pubspec.lock": "7f14f3c58bb4165a6d38bb84d5988f16bc8a610bbb2a09d3eb3f06a0baacaa66"
+  },
+  "copiedSourceFiles": {
+    ".htyf/api132-reference/lib/services/plugin/api_rule_strategy.dart": "19eba1142614ccbc0408b1da25414b432bd2cc86c627311b56ecf7dc66f81bf6",
+    ".htyf/api132-reference/lib/services/plugin/rule_engine_models.dart": "fc2b6b510d926f2dc2ed0c87ffd2b4788a993bac24fcae8e02ed68a752e15438",
+    ".htyf/api132-reference/lib/plugins/api_rule_config.dart": "f1f19510e7608db17830bb9618ca668680e9a7920e71fa1b3d5102bd1ffc34d7",
+    ".htyf/api132-reference/lib/plugins/anti_crawler_config.dart": "11626830fbf4567f4c25190f492740d5e015e79b10df06db1a4c729d03afd161",
+    ".htyf/api132-reference/lib/utils/episode_url.dart": "9a69af3f78d6fdb8b9ed273d552c4c1b0f0edc3b03338fe711b4ec68e96f42e4",
+    ".htyf/api132-reference/lib/modules/roads/road_module.dart": "43e4ffc6d0376d2e959a566df07a56b4806b4e3b3dea5cd89008d4ff132871fc",
+    ".htyf/api132-reference/lib/modules/search/plugin_search_module.dart": "4e2d2faf976527c040ad2081cfd302424245828dc5ed0e122e141ea5b745fd74",
+    ".htyf/api132-reference/lib/request/clients/plugin_site_client.dart": "d65fc799b6492a3a9d700bf2a9e935361cbc693693f4e3b108cd244c72cd2d71",
+    ".htyf/api132-reference/lib/request/core/network_exception.dart": "8879242111bc8bbfd66f94ee2b3945417dd4c7874c9d4c9e2158941783421d94"
+  },
+  "sourceExecutor": {
+    "source": "lib/services/plugin/rule_engine.dart",
+    "interfaceOffset": 595,
+    "interfaceLength": 179,
+    "executorOffset": 9635,
+    "executorLength": 2204,
+    "file": "source-executor.dart.txt",
+    "sha256": "ceeacee303b4f83a940a9b671c73ec9d975734e3aceb3f0fad1f9001847ea3f3"
+  },
+  "boundaries": {
+    ".htyf/api132-reference/lib/request/core/dio_factory.dart": "fde10ea53aab86c6f08ea3c194f42b1aaca0a606dfe181cad8b88ff70743356e",
+    ".htyf/api132-reference/lib/request/core/network_error_mapper.dart": "0f8e7ea92db09fd12df65ab12f2e4c07cacf1fcd01437e84a2f464ad1acd0559",
+    ".htyf/api132-reference/lib/utils/http_headers.dart": "3f08135c92991db511c61cea2873dfea9781992b26cb3197acfc1a4181ba21bd"
+  },
+  "dependencyVersions": {
+    "async": "2.13.1",
+    "collection": "1.19.1",
+    "dio": "5.11.0",
+    "dio_web_adapter": "2.1.2",
+    "http_parser": "4.1.2",
+    "iregexp": "0.2.0",
+    "json_path": "0.9.0",
+    "maybe_just_nothing": "0.6.0",
+    "meta": "1.19.0",
+    "mime": "2.0.0",
+    "path": "1.9.1",
+    "petitparser": "7.0.2",
+    "rfc_6901": "0.2.1",
+    "source_span": "1.10.2",
+    "string_scanner": "1.4.1",
+    "term_glyph": "1.2.2",
+    "typed_data": "1.4.0",
+    "web": "1.1.1"
+  },
+  "scope": "Actual unchanged Source API strategy/config/models/episode URL plus unchanged default executor and PluginSiteClient execute with pinned Dio5.11.0. DioFactory, random header selection, cookie store, network error mapper and adapter/render/native boundaries are explicit; no native HTTP/focus/UI or live-site acceptance is claimed by adapter cases.",
+  "verifiedAt": "2026-10-28T09:35:46.534Z",
+  "cases": 96,
+  "counts": {
+    "requests": 60,
+    "responses": 34,
+    "cancellation": 2
+  },
+  "resultsCount": 96,
+  "copies": {
+    "probe.dart": "7b7be3830e04f844c1476e7c27e1f6690afaaea61ace4e1508cbbc3c8d3b6182",
+    "scenarios.dart.txt": "eb3df0680d382a725c8e65afcc5976c66bc51ca2a1b57e25fd7487944d100a43",
+    "source-executor.dart.txt": "ceeacee303b4f83a940a9b671c73ec9d975734e3aceb3f0fad1f9001847ea3f3",
+    "boundaries.json": "523844aac47fbc32b480591381570f668c323a379f7be7bda01327714b88f7fa"
+  },
+  "resultFiles": {
+    "cases.json": "b84fd3e8980fb7e012cf513758855dcb3f8ea5a1c4022a5ad11d84bd7ce7af5e",
+    "cases-source.json": "d01f42980d00d8bc85e8931588a062c1e78f495514a6d6b795637815b62cf3d5",
+    "results.json": "bad37bd659276bc64f96afc1565d28be7729b3ea4bcf2817e09dc5e24fca1195"
+  },
+  "dartVersion": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "dioSources": {
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/utils.dart": "ba1a0b66f9c43ec5e120cdd1bfa272d12070e23e23b3e70f29a2bfd53df6f06a",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/options.dart": "24184024b1c2d36d966d9dc140ffd4667e85ba33d42939355ab02a4dbf52eddd",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/transformer.dart": "d8b1383401d158dc30ac4d8e57e7694bb9c2567d05e481654f8bc2cff74ebace",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/transformers/sync_transformer.dart": "eba0513cd2b3ea8cc6a835d78594956d36978bfc65b468aae894ab1bae2c577e",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/dio_mixin.dart": "e9484ba4f5aefe020c4e424cad2335a72c6a4a60f2b0197c6f4d16886f287650",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/interceptors/imply_content_type.dart": "ba91826ae2c3ad7ed150b3cfa4470f4bcffc500d284d8a0dc4ec17420892b175",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/adapters/io_adapter.dart": "516b9dc4a630a8bc8870e6f53c29f252e8bded200b9c1c2aeeaf3bb2d4f17b6a",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/LICENSE": "0b4d36faa9f74d67c3b7e082fc860c643b41f5bb14b4d262fe9c3559c88992b7"
+  }
+}

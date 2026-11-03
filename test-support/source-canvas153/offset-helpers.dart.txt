@@ -1,0 +1,25 @@
+const double _minDanmakuTimeOffset = -180;
+const double _maxDanmakuTimeOffset = 180;
+const int _danmakuTimeOffsetDivisions = 36;
+
+double normalizeDanmakuTimeOffset(double value) {
+  return value
+      .round()
+      .clamp(_minDanmakuTimeOffset, _maxDanmakuTimeOffset)
+      .toDouble();
+}
+
+String formatDanmakuTimeOffset(double value) {
+  if (value == 0) {
+    return '无偏移';
+  }
+  return '${value > 0 ? '延后' : '提前'} ${_formatDanmakuOffsetDuration(value)}';
+}
+
+String _formatDanmakuOffsetDuration(double value) {
+  final totalSeconds = value.abs().round();
+  final minutes = totalSeconds ~/ Duration.secondsPerMinute;
+  final seconds = totalSeconds % Duration.secondsPerMinute;
+  return '${minutes.toString().padLeft(2, '0')}:'
+      '${seconds.toString().padLeft(2, '0')}';
+}

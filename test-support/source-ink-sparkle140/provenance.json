@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-10-28T13:48:10.573Z",
+  "cases": 20,
+  "snapshots": 190,
+  "sources": {
+    "lib/bean/card/rule_card.dart": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e"
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-catalog-action139/material-ink_sparkle.dart": "b6028b82cc1efeacb1fba074652796c3b784180f1b9fb17b9a7ddd783726e59d",
+    ".htyf/vendor-reference/flutter-rule-field123/material-theme_data.dart": "dada21acdd5cde8e973826b572cf64a3400c20643223bf89f2d71842a23d6ba6",
+    ".htyf/vendor-reference/flutter-rule-card138/animation-curves.dart": "01129ef26351bd289d7e123e5ef759145a44666dc496e9ae70e17e92a9f97059",
+    ".htyf/vendor-reference/flutter-rule-card138/animation-animation_controller.dart": "358edfbab33d6c1c1af5d1506b25d021b5fc2fa96b0947d6a3c56a72d0622660",
+    ".htyf/vendor-reference/flutter-ink-sparkle140/animation-tween_sequence.dart": "a3028f8dc8cdef63d17ad1527d8f8db87703ae76de60e204da77ee0699dfa5a3"
+  },
+  "copies": {
+    "test-support/source-ink-sparkle140/rule_card.dart.txt": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "test-support/source-ink-sparkle140/plugin_catalog_view.dart.txt": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e"
+  },
+  "files": {
+    "probe.dart": "c625d2aa250240359052de7da35eba6d82ed3223806ececb3429a85883161d28",
+    "ui.dart": "ac4582f244efff4ac0b2ae6989f7ebd12f3cf9f94fddce841aa4124bcb23f527",
+    "framework-blocks.json": "2fa59888f3a924b923b10ce9ed7bf66bf7f864d386f5a5dfc42e7c3ec5beeb47",
+    "cases.json": "b5da877a4c844348c7361b0f0d822a3c2bbbeef74d99c0f2fdd1f5cb5d854eef",
+    "results.json": "d4b5017b5e47dd31872a6b0d9edc14924057ffb7678eb8c8cedbb7c3c7579f52",
+    "boundaries.json": "eafaec55f201f5bc0a14ed2a82efd808d0c7be2f9f6339f99a45b8f5acf7d571",
+    "README.md": "cd5fe61f23f28e7c064d37a9da5f245229615726ff0077d229dcb0d6973a5fbc"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "shader": {
+    "artifact": ".htyf/source-reference/build/ios/iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/shaders/ink_sparkle.frag",
+    "artifactSha256": "62ce4ba6e34254371ffdfb8e0670afcc5314f4452edf5ee70afcf079f2ed7ea2",
+    "offset": 80,
+    "bytes": 3982,
+    "source": ".htyf/vendor-reference/flutter-ink-sparkle140/ink-sparkle-source.metal",
+    "sourceSha256": "c51f05dfdb2ee9e8403a678cd3e7a8fc92c7d59638ec71adc9c12f2d854ec14f"
+  },
+  "shaderTranslation": ".htyf-migration/evidence/ink-sparkle140-shader-translation.json",
+  "renderEvidence": ".htyf-migration/evidence/ink-sparkle140-render-result.json",
+  "scope": "Unchanged Flutter InkSparkle class/clip/radius helpers, TweenSequence/TweenSequenceItem/_Interval/Cubic/_InterpolationSimulation execute in Dart. Controller/ticker scheduling, animation/tween/Vector2/color/geometry/canvas and ui FragmentProgram/Shader are explicit adapters; captured shader values are double setFloat inputs, not native float32 writes or actual native render/layout. Source confirm/cancel inherit no-op. Shader-ready and disposal are modeled, not full Flutter engine execution."
+}

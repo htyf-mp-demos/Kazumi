@@ -1,0 +1,9 @@
+  Widget get _syncPlayMenuItem => KazumiMenuItem(
+        onPressed: widget.showSyncPlayPanel,
+        label: '一起看',
+      );
+
+  Widget get _danmakuSettingsMenuItem => KazumiMenuItem(
+        onPressed: _showDanmakuSettings,
+        label: '弹幕设置',
+      );

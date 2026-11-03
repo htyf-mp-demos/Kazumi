@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-10-27T23:43:16.004Z",
+  "cases": 47,
+  "sourcePath": "lib/pages/settings/sync/webdav_server_page.dart",
+  "sourceSha256": "2a3a3157643fe68f8f9d1f1a4dba9cb1d60b7b5fe4fe632c95cafb421e7ad03f",
+  "sourceFiles": {
+    "source-validator.dart": "c7ec6b9c545b5a8a2c4102a530a0175aad2240a102dcbb81ac3cc52e04b052c4",
+    "probe.dart": "22ba99ae5e689decd21ce0dfd18f748a4243b36240b4d60043d9b8e36262aae2"
+  },
+  "scope": "Complete Source URL validator body and core Dart Uri.host only; not Flutter widgets, transport, credentials or a real WebDAV server."
+}

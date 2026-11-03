@@ -1,0 +1,17 @@
+{
+  "declaredAt": "2026-10-29T17:59:10.080951+00:00",
+  "cases": 193,
+  "decodeCases": 148,
+  "encodeCases": 25,
+  "legacyCases": 20,
+  "completeDecodeFunctionSha256": "0aba4dfe8eb2ce8d42c47da4c0c78ca2b61005d46832e7836fcf56fe78b88458",
+  "completeCallbackRegistrationMethodSha256": "4bd53364c43671ee12c1bbbb97c51f86375aca2260f50a29dc59e2a4a6489ace",
+  "probeSha256": "6203318ae060cdef8cfaa0767017a44087bf2a397da7443ad7b61d23a1534b47",
+  "casesSha256": "fb87dd93323e9ac5f99c2fc9bfb4af79036dfeb212f9e186d8bec3802b4db624",
+  "originalFiles": {
+    "../lib/utils/media.dart": "298cf96eb1579f4f57102b45ee85a26dfc4ed847c99625d34a8683f42977099a",
+    "../lib/webview/video/impl/video_webview_apple_impl.dart": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
+    "../lib/webview/video/impl/video_webview_android_impl.dart": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a"
+  },
+  "scope": "Complete unchanged decodeVideoSource and identical Apple/Android addJavaScriptHandlers method; WebView, event streams and page unload are explicit recording ports. No native or full controller lifecycle execution."
+}

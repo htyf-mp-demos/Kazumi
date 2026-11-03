@@ -1,0 +1,173 @@
+[
+  {
+    "id": "subunit-debounce",
+    "initial": 50,
+    "steps": [
+      {
+        "op": "set",
+        "value": 50.4
+      },
+      {
+        "op": "set",
+        "value": 50.8
+      },
+      {
+        "op": "tick",
+        "time": 79
+      },
+      {
+        "op": "tick",
+        "time": 80
+      },
+      {
+        "op": "finish"
+      }
+    ]
+  },
+  {
+    "id": "restart-debounce",
+    "initial": 50,
+    "steps": [
+      {
+        "op": "set",
+        "value": 51
+      },
+      {
+        "op": "tick",
+        "time": 40
+      },
+      {
+        "op": "set",
+        "value": 52
+      },
+      {
+        "op": "tick",
+        "time": 119
+      },
+      {
+        "op": "tick",
+        "time": 120
+      }
+    ]
+  },
+  {
+    "id": "finish-before-timer",
+    "initial": 50,
+    "steps": [
+      {
+        "op": "set",
+        "value": 66.6
+      },
+      {
+        "op": "finish"
+      },
+      {
+        "op": "tick",
+        "time": 80
+      }
+    ]
+  },
+  {
+    "id": "finish-after-timer",
+    "initial": 50,
+    "steps": [
+      {
+        "op": "set",
+        "value": 66.6
+      },
+      {
+        "op": "tick",
+        "time": 80
+      },
+      {
+        "op": "finish"
+      }
+    ]
+  },
+  {
+    "id": "clamp-and-reverse",
+    "initial": 50,
+    "steps": [
+      {
+        "op": "set",
+        "value": 140
+      },
+      {
+        "op": "set",
+        "value": 99.8
+      },
+      {
+        "op": "set",
+        "value": -40
+      },
+      {
+        "op": "set",
+        "value": 0.2
+      },
+      {
+        "op": "finish"
+      }
+    ]
+  },
+  {
+    "id": "external-change",
+    "initial": 50,
+    "steps": [
+      {
+        "op": "set",
+        "value": 50.2
+      },
+      {
+        "op": "external",
+        "value": 20
+      },
+      {
+        "op": "set",
+        "value": 20.1
+      },
+      {
+        "op": "tick",
+        "time": 80
+      },
+      {
+        "op": "finish"
+      }
+    ]
+  },
+  {
+    "id": "empty-finish",
+    "initial": 50,
+    "steps": [
+      {
+        "op": "finish"
+      }
+    ]
+  },
+  {
+    "id": "precise-restart",
+    "initial": 33.33,
+    "steps": [
+      {
+        "op": "begin"
+      },
+      {
+        "op": "set",
+        "value": 33.4
+      },
+      {
+        "op": "set",
+        "value": 33.9
+      },
+      {
+        "op": "begin"
+      },
+      {
+        "op": "set",
+        "value": 34.1
+      },
+      {
+        "op": "finish"
+      }
+    ]
+  }
+]

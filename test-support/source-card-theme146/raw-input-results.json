@@ -1,0 +1,43 @@
+{
+  "id": "raw-badge-quarter",
+  "from": [
+    0.101,
+    0.202,
+    0.303,
+    1.0
+  ],
+  "to": [
+    0.501,
+    0.602,
+    0.703,
+    1.0
+  ],
+  "progress": 0.25,
+  "raw": {
+    "color": [
+      0.201,
+      0.30200000000000005,
+      0.403,
+      1.0
+    ],
+    "border": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "radius": 16.0
+  },
+  "palette": {
+    "color": "#334d67ff",
+    "border": "#00000000"
+  },
+  "roundedInitialOnly": {
+    "color": "#334d67ff",
+    "border": "#00000000"
+  },
+  "roundedTargetOnly": {
+    "color": "#334d67ff",
+    "border": "#00000000"
+  }
+}

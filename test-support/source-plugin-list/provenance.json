@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-10-28T05:12:29.922Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 1200,
+  "counts": {
+    "catalog": 720,
+    "manage": 480
+  },
+  "sourceFiles": {
+    "../lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "../lib/pages/plugin_editor/plugin_view_page.dart": "815ae337aae2fd2b2744b1d02301b7a960dc5b7ec6036617ef317ad77dd1680f"
+  },
+  "copies": {
+    "probe.dart": "102dbaddb9702f3d96922497151120d8fbeedf82504c000d05010eae3fdd71de",
+    "source-catalog-method.dart": "57eab010505921feb8ebf913f2841acfd44ecd44a5b0479cbcd2d799cbff936d",
+    "source-manage-selection.dart": "034334e11a5e558877c90eb705a5e3ea2beb9ac11464a66e83459308fa6601a3",
+    "cases.json": "8316492decfb3d634d480f0852018bd0ac553202fc35f35c8310517446cb113d",
+    "results.json": "e69c76f042e17b1c9451d8dc03aecdc7f29353c7481d267ab84144b628d47aaf"
+  },
+  "scope": "Unmodified Source _visibleItems and manage build selection/reorder expression; explicit lightweight catalog-row/status/TextEditingController adapters. Actual Dart String trim/simple lower/UTF16 compareTo/List.sort. No Flutter geometry, actual controller network/storage or native input."
+}

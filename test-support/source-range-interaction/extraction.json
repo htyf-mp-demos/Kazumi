@@ -1,0 +1,15 @@
+{
+  "source": ".htyf/vendor-reference/flutter-material100/range_slider.dart",
+  "sourceSha256": "6155d8bbd87299340241459fb5f95c3fa6b105103f3a9fbee5253439b5beb765",
+  "sourceCopy": "source.dart",
+  "sourceCopySha256": "c0cf346654411b5ba9ee6e704b091fedd87c8259120b82d366e625990834b71e",
+  "methods": [
+    "_discretize",
+    "_discretizeRangeValues",
+    "_startInteraction",
+    "_handleDragUpdate",
+    "_endInteraction",
+    "_defaultRangeThumbSelector"
+  ],
+  "reference": "flutter-reference/search100-framework-source.json"
+}

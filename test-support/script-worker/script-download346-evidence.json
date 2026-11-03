@@ -1,0 +1,12 @@
+{
+  "recordedAt": "2026-11-03",
+  "simulator": "Kazumi UI 验证 (iOS 26.5)",
+  "app": "org.kazumi.orientationprobe (isolated)",
+  "source": "Synthetic drpy3 rule, real Worker and download manager, loopback HLS byte-range media",
+  "result": { "pass": true, "state": "complete", "bytes": 6787176, "flags": ["first", "second"] },
+  "serverObserved": { "userAgent": true, "referer": true, "custom": true },
+  "limitations": [
+    "The first direct-file attempt failed because the simulator could not connect to nsurlsessiond; the successful HLS byte-range attempt uses foreground file transfer.",
+    "This does not verify background transfer, process-restart resume, real providers, Android or the HTYF host."
+  ]
+}

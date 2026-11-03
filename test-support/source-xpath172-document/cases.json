@@ -1,0 +1,36 @@
+[
+  {
+    "id": "document-00",
+    "op": "query",
+    "html": "<li><a href=\"/a\">A</a></li>",
+    "expression": "/parent::node()"
+  },
+  {
+    "id": "document-01",
+    "op": "query",
+    "html": "<li><a href=\"/a\">A</a></li>",
+    "expression": "/html",
+    "context": "/parent::node()"
+  },
+  {
+    "id": "document-02",
+    "op": "query",
+    "html": "<li><a href=\"/a\">A</a></li>",
+    "expression": "[",
+    "context": "/parent::node()"
+  },
+  {
+    "id": "document-03",
+    "op": "query",
+    "html": "<li><a href=\"/a\">A</a></li>",
+    "expression": "//html",
+    "context": "/parent::node()"
+  },
+  {
+    "id": "document-04",
+    "op": "query",
+    "html": "<li><a href=\"/a\">A</a></li>",
+    "expression": "//a",
+    "context": "/parent::node()"
+  }
+]

@@ -1,0 +1,1 @@
+import 'dart:convert';import 'dart:io';void main(List<String>args){final rows=jsonDecode(File(args.single).readAsStringSync())as List;stdout.write(jsonEncode(rows.map((raw){final value=DateTime.tryParse(raw);return value==null?{'raw':raw,'ok':false}:{'raw':raw,'ok':true,'micros':value.microsecondsSinceEpoch.toString(),'year':value.year};}).toList()));}

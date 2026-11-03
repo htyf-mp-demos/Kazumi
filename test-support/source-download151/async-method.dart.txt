@@ -1,0 +1,59 @@
+  void _fetchAndCacheDanmakuAsync(
+      String recordKey, int bangumiId, int episodeNumber) {
+    Future(() async {
+      try {
+        KazumiLogger().i(
+            'DownloadController: fetching danmaku for episode $episodeNumber (async)');
+
+        // 获取 DanDan 番剧 ID
+        final danDanBangumiID =
+            await DanmakuApi.getDanDanBangumiIDByBgmBangumiID(bangumiId);
+        if (danDanBangumiID == 0) {
+          KazumiLogger().w(
+              'DownloadController: failed to get DanDan bangumiID for $bangumiId');
+          return;
+        }
+
+        // 获取弹幕列表
+        final danmakus =
+            await DanmakuApi.getDanDanmaku(danDanBangumiID, episodeNumber);
+        if (danmakus.isEmpty) {
+          KazumiLogger().i(
+              'DownloadController: no danmaku found for episode $episodeNumber');
+          return;
+        }
+
+        // 等待 downloadDirectory 就绪（下载管理器处理任务后才设置）
+        String downloadDirectory = '';
+        for (int i = 0; i < 10; i++) {
+          final record = _repository.getRecord(recordKey);
+          final episode = record?.episodes[episodeNumber];
+          if (episode == null) return;
+          if (episode.status == DownloadStatus.failed ||
+              episode.status == DownloadStatus.paused) {
+            return;
+          }
+          if (episode.downloadDirectory.isNotEmpty) {
+            downloadDirectory = episode.downloadDirectory;
+            break;
+          }
+          await Future.delayed(const Duration(seconds: 3));
+        }
+        if (downloadDirectory.isEmpty) {
+          KazumiLogger().w(
+              'DownloadController: downloadDirectory not ready for episode $episodeNumber, skipping danmaku cache');
+          return;
+        }
+
+        // 写入独立文件
+        await _writeDanmakuToFile(downloadDirectory, danmakus, danDanBangumiID);
+
+        KazumiLogger().i(
+            'DownloadController: cached ${danmakus.length} danmakus for episode $episodeNumber');
+      } catch (e) {
+        // 弹幕获取失败不影响下载
+        KazumiLogger()
+            .w('DownloadController: failed to fetch danmaku', error: e);
+      }
+    });
+  }

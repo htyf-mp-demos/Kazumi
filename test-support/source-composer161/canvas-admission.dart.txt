@@ -1,0 +1,169 @@
+  void _handleAddDanmaku(
+    DanmakuContentItem<T> content,
+    bool Function(double, double) canAdd,
+  ) {
+    bool added = false;
+
+    final paragraph = DmUtils.generateParagraph(
+      content: content,
+      fontSize: _option.fontSize,
+      fontWeight: _option.fontWeight,
+      fontFamily: _option.fontFamily,
+    );
+
+    final danmakuWidth = (content.selfSend
+            ? paragraph.maxIntrinsicWidth + 4
+            : paragraph.maxIntrinsicWidth) +
+        _option.strokeWidth;
+    final danmakuHeight = paragraph.height + _option.strokeWidth;
+
+    DanmakuItem<T> getItem(double yPos) => DanmakuItem<T>(
+        yPosition: yPos,
+        xPosition: _viewWidth,
+        width: danmakuWidth,
+        height: danmakuHeight,
+        content: content,
+        image: DmUtils.recordDanmakuImage(
+          contentParagraph: paragraph,
+          content: content,
+          fontSize: _option.fontSize,
+          fontWeight: _option.fontWeight,
+          strokeWidth: _option.strokeWidth,
+          devicePixelRatio: devicePixelRatio,
+          fontFamily: _option.fontFamily,
+        ));
+
+    for (var i = 0; i < _trackYPositions.length; i++) {
+      final yPosition = _trackYPositions[i];
+
+      if (added = canAdd(yPosition, danmakuWidth)) {
+        final item = getItem(yPosition);
+        if (content.type == DanmakuItemType.scroll) {
+          _scrollDanmakuItems.add(item);
+        } else {
+          if (_running) {
+            _staticDanmakuItems.add(item);
+          } else {
+            _staticDanmakuItems.value.add(item);
+          }
+        }
+        break;
+      }
+
+      if (content.type == DanmakuItemType.scroll &&
+          i == _trackYPositions.length - 1) {
+        if (content.selfSend) {
+          added = true;
+          _scrollDanmakuItems.add(getItem(_trackYPositions[0]));
+          break;
+        }
+
+        if (_option.massiveMode) {
+          added = true;
+          _scrollDanmakuItems.add(getItem(
+            _trackYPositions[_random.nextInt(_trackYPositions.length)],
+          ));
+          break;
+        }
+      }
+    }
+
+    paragraph.dispose();
+
+    if (_running && added) {
+      if (!_ticker.isActive) {
+        _ticker.start();
+      }
+    }
+  }
+  void _addDanmaku(DanmakuContentItem<T> content) {
+    if (!mounted) {
+      return;
+    }
+
+    switch (content.type) {
+      case DanmakuItemType.scroll:
+        if (_option.hideScroll) return;
+        _handleAddDanmaku(content, _scrollCanAddToTrack);
+        break;
+      case DanmakuItemType.top:
+        if (_option.hideTop) return;
+        _handleAddDanmaku(
+          content,
+          (yPosition, danmakuWidth) {
+            return _topCanAddToTrack(yPosition);
+          },
+        );
+        break;
+      case DanmakuItemType.bottom:
+        if (_option.hideBottom) return;
+        _handleAddDanmaku(
+          content,
+          (yPosition, danmakuWidth) {
+            if (_option.safeArea && yPosition <= _danmakuHeight) {
+              return false;
+            }
+            return _bottomCanAddToTrack(yPosition);
+          },
+        );
+        break;
+      case DanmakuItemType.special:
+        if (_option.hideSpecial) return;
+        _specialDanmakuItems.add(
+          DanmakuItem<T>(
+              width: 0,
+              height: 0,
+              content: content,
+              image: DmUtils.recordSpecialDanmakuImg(
+                content: content as SpecialDanmakuContentItem,
+                fontWeight: _option.fontWeight,
+                strokeWidth: _option.strokeWidth,
+                devicePixelRatio: devicePixelRatio,
+                fontFamily: _option.fontFamily,
+              )),
+        );
+        if (_running) {
+          if (!_ticker.isActive) {
+            _ticker.start();
+          }
+        }
+        break;
+    }
+  }
+  bool _scrollCanAddToTrack(double yPosition, double newDanmakuWidth) {
+    for (DanmakuItem item in _scrollDanmakuItems) {
+      if (item.yPosition == yPosition) {
+        final existingEndPosition = item.xPosition + item.width;
+        // 首先保证进入屏幕时不发生重叠，其次保证知道移出屏幕前不与速度慢的弹幕(弹幕宽度较小)发生重叠
+        if (_viewWidth - existingEndPosition < 0) {
+          return false;
+        }
+        if (item.width < newDanmakuWidth) {
+          if ((1 -
+                  ((_viewWidth - item.xPosition) / (item.width + _viewWidth))) >
+              ((_viewWidth) / (_viewWidth + newDanmakuWidth))) {
+            return false;
+          }
+        }
+      }
+    }
+    return true;
+  }
+  bool _topCanAddToTrack(double yPosition) {
+    for (DanmakuItem item in _staticDanmakuItems.value) {
+      if (item.content.type == DanmakuItemType.top &&
+          item.yPosition == yPosition) {
+        return false;
+      }
+    }
+    return true;
+  }
+  bool _bottomCanAddToTrack(double yPosition) {
+    for (DanmakuItem item in _staticDanmakuItems.value) {
+      if (item.content.type == DanmakuItemType.bottom &&
+          item.yPosition == yPosition) {
+        return false;
+      }
+    }
+    return true;
+  }

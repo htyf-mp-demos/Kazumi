@@ -1,0 +1,157 @@
+{
+  "kernel": ".htyf/source-reference/build/ios/iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/kernel_blob.bin",
+  "kernelSha256": "7461c2702d114f5b46a3fc3b237981957fef3ddc33f473320dcd0e4d73d08470",
+  "method": "Exact embedded source URI + length-prefixed UTF8 extraction; no package download or source mutation",
+  "files": {
+    "test-support/source-tooltip191/vendor/vector_math/lib/vector_math_64.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/vector_math_64.dart",
+      "offset": 91608155,
+      "bytes": 1711,
+      "sha256": "dc1c74957c30cf38f3308a2608fdc711192b1f83db404e77d674cff84725f089"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/aabb2.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/aabb2.dart",
+      "offset": 91610051,
+      "bytes": 4689,
+      "sha256": "5803931f6b3f015ac1f901eef9631af7477f964a6afc81214a95787afe53eed7"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/aabb3.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/aabb3.dart",
+      "offset": 91615050,
+      "bytes": 20955,
+      "sha256": "e49e9ad9354ca0fd727067598acb8a9d7403f3b7730c49da6d9caef9b11fc05d"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/colors.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/colors.dart",
+      "offset": 91636818,
+      "bytes": 32693,
+      "sha256": "002ca6f345d60abd8f60737235ac2cba80f6ccb66b39adda33037977a0836cd4"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/constants.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/constants.dart",
+      "offset": 91988516,
+      "bytes": 410,
+      "sha256": "0e22c7a458b7002ea5fca0263868b34c284c6c103f186e240f3407eab41c092b"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/error_helpers.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/error_helpers.dart",
+      "offset": 91989101,
+      "bytes": 1250,
+      "sha256": "e2ead706a5b61f02dc9e4b554615e56f38ead37e71ac174d87380722db85cf4a"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/frustum.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/frustum.dart",
+      "offset": 91670447,
+      "bytes": 6379,
+      "sha256": "107f66749f854acc42a23b0c58c876f7c20fd56754f76b8ff1a645084c3a30d1"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/intersection_result.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/intersection_result.dart",
+      "offset": 91677233,
+      "bytes": 517,
+      "sha256": "10406880f395fcb3600aa34c1bdeb7d9c74558e485d124c2d662c047e6c4fdce"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/matrix2.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/matrix2.dart",
+      "offset": 91677935,
+      "bytes": 15684,
+      "sha256": "992b8780a7088e91e1806a51cc8436ac6f6bc08fd458ef77df23511755bc856e"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/matrix3.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/matrix3.dart",
+      "offset": 91694294,
+      "bytes": 30570,
+      "sha256": "2b27dc470446b72d6e7979aa0ca4a6094417fc2c57ca10b94228ba5c5411bfa9"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/matrix4.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/matrix4.dart",
+      "offset": 91725975,
+      "bytes": 75755,
+      "sha256": "1eaaa37823617806d98e66003c3d7b25f727bcf39a8062e86b2b671389a4e988"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/obb3.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/obb3.dart",
+      "offset": 91804132,
+      "bytes": 12364,
+      "sha256": "7d25942b9c0e711324e80ea61f6576486c5bacad2670e42cfcfdfd5c4f858a88"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/opengl.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/opengl.dart",
+      "offset": 91990543,
+      "bytes": 14755,
+      "sha256": "983593b8a2e906283b3628a72de58b79291cbb9f8024d1999817ef7cd8fc5d3c"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/plane.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/plane.dart",
+      "offset": 91817028,
+      "bytes": 2330,
+      "sha256": "e76efae9643d1814a07e18c2d77435bb8378c254edadececd8b7e56d44189f73"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/quad.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/quad.dart",
+      "offset": 91819583,
+      "bytes": 3103,
+      "sha256": "337773aac5a3acbd45557aaa4313c7317b451dcd2b18e04b426a116233c31296"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/quaternion.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/quaternion.dart",
+      "offset": 91822954,
+      "bytes": 17174,
+      "sha256": "9f60041115cf76f2b5fcc5becd62174323de2b96e219b39b0ca1f13ac588dbd5"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/ray.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/ray.dart",
+      "offset": 91840791,
+      "bytes": 6101,
+      "sha256": "5c3b3b86502b423818224ea3fe0c44cc5b6b17f6504128bf8c41e2041d1029ed"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/sphere.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/sphere.dart",
+      "offset": 91847282,
+      "bytes": 1418,
+      "sha256": "bec2598cce4a0e15e115f41870dc86adbcfef1dfc0240a4930cec9e1b05d99af"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/triangle.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/triangle.dart",
+      "offset": 91848899,
+      "bytes": 1869,
+      "sha256": "dea04250d5b181b840118c94e97793c5a2201b608517b66110e65bb0f9dee36e"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/utilities.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/utilities.dart",
+      "offset": 92005924,
+      "bytes": 1365,
+      "sha256": "4853cbd918df2c87b74092d5d583fd3aba5b625bc0b7249d185256b66b3b146e"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/vector.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/vector.dart",
+      "offset": 91850991,
+      "bytes": 1891,
+      "sha256": "78389bf31e3a7a0e51d576d913bf2bbb6640253e550b4e6dbfd2d87b63f4ad3b"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/vector2.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/vector2.dart",
+      "offset": 91853112,
+      "bytes": 16522,
+      "sha256": "35d116716030d6db346b5149dbb05e6bf826b9f95bd5d4091808fd88b53b848a"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/vector3.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/vector3.dart",
+      "offset": 91870308,
+      "bytes": 36718,
+      "sha256": "de498ef06bd108ac2ff1e84188746d8c7430d54dfe90aff0718cc3313b5b4415"
+    },
+    "test-support/source-tooltip191/vendor/vector_math/lib/src/vector_math_64/vector4.dart": {
+      "uri": "file:///tmp/kazumi-pub-cache/hosted/pub.dev/vector_math-2.4.2/lib/src/vector_math_64/vector4.dart",
+      "offset": 91908180,
+      "bytes": 78148,
+      "sha256": "bf7ea73838c301d56472787839d8be759718a9774485de4affd6eae7b47b786c"
+    },
+    "test-support/source-tooltip191/vendor/matrix_utils.dart": {
+      "uri": "file:///private/tmp/kazumi-flutter-sdk/flutter/packages/flutter/lib/src/painting/matrix_utils.dart",
+      "offset": 36669078,
+      "bytes": 27610,
+      "sha256": "b5e81d6548652c664971d43bc946677078155c7e3532d448a5a90ba810c88bdb"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+  void _scheduleLogAutoScroll(int logCount) {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !_logScrollController.hasClients) {
+        return;
+      }
+      final position = _logScrollController.position;
+      if (!_logInitialScrollDone) {
+        _logInitialScrollDone = true;
+        _lastLogCount = logCount;
+        position.jumpTo(position.maxScrollExtent);
+        return;
+      }
+      if (logCount != _lastLogCount) {
+        _lastLogCount = logCount;
+        if (position.maxScrollExtent - position.pixels < 120) {
+          position.jumpTo(position.maxScrollExtent);
+        }
+      }
+    });
+  }

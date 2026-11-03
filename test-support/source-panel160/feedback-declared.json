@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T05:59:42.939575+00:00",
+  "count": 44,
+  "numericTolerance": 1e-12,
+  "casesSha256": "46dbef1cc28571794bf44bbf134d45604f1d0ac003da86f6a8bfe7b42e2edd10",
+  "limitations": "Actual complete Source build/painter/pulse/interval and pinned Cubic under recording widgets/Canvas; no Flutter layout,raster/native frames."
+}

@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-10-28T08:02:51.724Z",
+  "package": "@react-navigation/stack",
+  "version": "7.10.5",
+  "cases": 8,
+  "counts": {
+    "derivedState": 5,
+    "callbacks": 3
+  },
+  "sourceFiles": {
+    "node_modules/@react-navigation/stack/src/views/Stack/StackView.tsx": "ba2cfb513b5c05e053c6650dd0d6b50e96c965c7c85b387128d1d7cff8c82453",
+    "node_modules/@react-navigation/stack/src/views/Stack/CardStack.tsx": "0727427e4d48ab8fe4778de90d5b71cb36ae2f53a636b7903922f9a6cd15fa46",
+    "test-support/source-navigation-stack/installed-method.cjs": "3209c15abf55029d1b1278318039608a76a458acef22de579a04dca5eca17122",
+    "test-support/source-navigation-stack/router-actions.cjs": "0cd234f1ed3a18a3f6d78badbb823e8b4fa3a897f82e34c1f00adc4f76d9d158"
+  },
+  "copies": {
+    "callbacks-source.ts.txt": "f5eef8509b4c1e0ea9aa09a800016d0ae75bbe05f3d3503ca91ae91a6fdfd5da",
+    "callbacks.cjs": "fec49623ba54fc22051922a43a846d87af97d0ea948e2109f2a8b17a20949d75",
+    "cases.json": "ae05ddf395ccb4347c9c998218b1d47de67f34fce06ccb7550fbdfd816a1a2e7",
+    "callback-cases.json": "dbf3509c38d8843043d1867f7ee230b4f19cacbb1754b62e9a135f98e8585bb7"
+  },
+  "scope": "Complete installed static method and complete open/close callbacks. Native platform/route/descriptor/React instance state and navigation are explicit adapters. Expected Source retention follows pinned Navigator methods; this is not actual Flutter or native Navigator execution."
+}

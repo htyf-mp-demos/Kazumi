@@ -1,0 +1,4 @@
+import 'dart:convert';
+// Structural XmlElement adapter: reference traversal/metadata only, not raw XML parsing.
+class XmlElement {XmlElement(Map<String,dynamic> row):name=row['name'],value=row['text']??'',children=[for(final c in row['children']??[])XmlElement(Map<String,dynamic>.from(c))];final String name,value;final List<XmlElement>children;String get text=>value+children.map((c)=>c.text).join();String get local=>name.split(':').last;Iterable<XmlElement>findElements(String tag,{String?namespace})=>children.where((c)=>c.local==tag);Iterable<XmlElement>all()sync*{yield this;for(final c in children)yield*c.all();}}
+class XmlDocument {XmlDocument(this.root);final XmlElement root;factory XmlDocument.parse(String source)=>XmlDocument(XmlElement(Map<String,dynamic>.from(jsonDecode(source))));Iterable<XmlElement>findAllElements(String tag,{String?namespace})=>root.all().where((e)=>e.local==tag);}

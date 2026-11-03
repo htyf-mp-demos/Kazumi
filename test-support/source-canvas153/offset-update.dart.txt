@@ -1,0 +1,11 @@
+  void _updateOffset(double value) {
+    final offset = normalizeDanmakuTimeOffset(value);
+    if (_offset == offset) {
+      return;
+    }
+    setState(() {
+      _offset = offset;
+    });
+    GStorage.putSetting<double>(SettingsKeys.danmakuTimeOffset, offset);
+    widget.onTimelineOffsetChanged?.call();
+  }

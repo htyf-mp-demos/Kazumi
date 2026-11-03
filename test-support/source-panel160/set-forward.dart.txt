@@ -1,0 +1,4 @@
+  void setButtonForwardTime(int time) {
+    playback.buttonSkipTime = time;
+    GStorage.putSetting(SettingsKeys.buttonSkipTime, time);
+  }

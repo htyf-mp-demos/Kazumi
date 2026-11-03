@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-10-28T16:13:13.865Z",
+  "sources": {
+    "lib/app_widget.dart": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "lib/utils/theme.dart": "ba38195464e372f14bda6eefb5116dbddda88ff7a5a4bdc3878edd0d8aa70997",
+    "lib/bean/settings/theme_provider.dart": "821a0b1a8738fcfbd89296128d3e475017dbc79550eef1578da7dcfa4be7ed1a",
+    "lib/pages/settings/theme_settings_page.dart": "c8bfd35b7dd1e914162949ea8ab6b5fd64dfacdd812efe45aeb985251d1b8424"
+  },
+  "copies": {
+    "test-support/source-theme144/lib-app_widget.dart.txt": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "test-support/source-theme144/lib-utils-theme.dart.txt": "ba38195464e372f14bda6eefb5116dbddda88ff7a5a4bdc3878edd0d8aa70997",
+    "test-support/source-theme144/lib-bean-settings-theme_provider.dart.txt": "821a0b1a8738fcfbd89296128d3e475017dbc79550eef1578da7dcfa4be7ed1a",
+    "test-support/source-theme144/lib-pages-settings-theme_settings_page.dart.txt": "c8bfd35b7dd1e914162949ea8ab6b5fd64dfacdd812efe45aeb985251d1b8424"
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-theme144/material-app.dart": "f52607c80ff30a26709916fff8e6c9a5cbc4bd4377b75410f5241ea9697d1bc9",
+    ".htyf/vendor-reference/flutter-theme144/material-color_scheme.dart": "d0a41fb181073e4a0c2a38b4a4c1b41e048a3e72d6319cf547e62e294a95accc",
+    ".htyf/vendor-reference/flutter-theme144/material-constants.dart": "3735c9dcd5c942ecdf0df284b6ce92c5ae0b8a398bd92becbe431bd138857d85",
+    ".htyf/vendor-reference/flutter-theme144/material-scrollbar.dart": "4f5a94586bc52086f4662e40129015c71a40b7f1aad3dc4b464aaf85abe940b0",
+    ".htyf/vendor-reference/flutter-theme144/material-theme_data.dart": "dada21acdd5cde8e973826b572cf64a3400c20643223bf89f2d71842a23d6ba6",
+    ".htyf/vendor-reference/flutter-theme144/ui-lerp.dart": "1e6a9e6177c6f2dc770a8725d2f784e6c5af771e9284577d3161b12cba61c626",
+    ".htyf/vendor-reference/flutter-theme144/ui-math.dart": "e6efe233057d5bd3d249adb28cbceae2eb05f167a84a30838fe9c5475945d193",
+    ".htyf/vendor-reference/flutter-theme144/ui-ui.dart": "d225c09776d8d0e373523b3f237f2b6b7882c5b73ff8537ab88c88ab6294366f",
+    ".htyf/vendor-reference/flutter-text142/ui-painting.dart": "9858458e34b236815023634099223d845fe13f38bc309f330605fc5ad7a93e9e"
+  },
+  "files": {
+    "probe.dart": "436f2662978cc1dd669768406e0f86e0e93f0c5cccdf92ed370085ecb49052bd",
+    "cases.json": "983092ee175187d06e45fcf628dfc4bf8728ca063313344e17d956a424b3c21a",
+    "results.json": "c075e1386174afa2ccd73d4d2719c9dbe9ff9086349f929a548902127b39843e",
+    "fields.json": "e3f533cce2c89963da8c227c4aeaf54c6ae99098a3673440d8e8d070748bc499",
+    "framework-blocks.json": "b875f419d3bdf0063062c76e52b5eefa3e3b35c3b205bf8c3e1d7689ab292a31",
+    "README.md": "e956d766a3b442b71da6f85116180e45a075ffd2fc7dac976b88d869195fa3fa"
+  },
+  "tools": {
+    ".htyf/make-theme144-cases.mjs": "c59fe857266b62827fd3c7d4ccddbf3ac5caef67691a481dec8d8905c99e4419",
+    ".htyf/make-theme144-reference.py": "c46c41413b8f61be2683aa413ab57eb59485a11a5c0c2b598ace3b529903589e",
+    ".htyf/check-theme144-worklets.mjs": "2b3ddad4f3cbb1aff64eabe8b708071d09cbaa1c49f5fdff151debb9796301dc"
+  },
+  "hookFiles": {
+    "node_modules/react-native-reanimated/src/hook/useFrameCallback.ts": "89d0039741a68240349bfb72058a23013868a92f6dcbaa735f7f18ec652bac68",
+    "node_modules/react-native-reanimated/src/frameCallback/FrameCallbackRegistryJS.ts": "f1569a876605ce7cfa90f4648d4e7218d4f080290f58f92307e71a60be8a9a49",
+    "node_modules/react-native-reanimated/src/frameCallback/FrameCallbackRegistryUI.ts": "2bbf672b1dd636706554ba08446e556831cccd9dcaa5f56193f42237187ea464"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "cases": 21,
+  "snapshots": 152,
+  "schemeFields": 49,
+  "comparedRoles": 34,
+  "scope": "Unchanged ColorScheme.lerp/Color.lerp/_lerpDouble/toARGB32 and implicit state/simulation blocks execute. Color construction,49-field ColorScheme constructor, app role projection, ThemeData target identity, tween/controller/ticker lifecycle are explicit adapters. Cases are nonnull sRGB; mixed-space/null branch throws and is not executed. Actual full ThemeData/TextStyle/engine/JSI/native frames are not executed. Target first manual tick at each retarget uses the same controller epoch as reference adapter. Scrollbar and overlay strings are existing target adapter defaults, not Source scrollbar geometry/state/raster acceptance. Actual pinned Reanimated useFrameCallback runs with a registry-only native adapter: inline callback reproduced5registrations, stable callback retains1and unregisters1on disposal. Native JSI/registry are not executed. Root actual-App composition and manual-frame tests include shared page/dialog/overlay context, retarget/equality/reduced/system/OLED/StatusBar, reordered queued JS, new generation and disposal. Existing global palette binding/JS per-frame React projection/nested byte-to-raw widget consumers/font switches/idle frame callback remain explicit production boundaries, not full root ThemeData or native acceptance."
+}

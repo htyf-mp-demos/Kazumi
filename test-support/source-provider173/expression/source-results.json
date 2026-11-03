@@ -1,0 +1,187 @@
+[
+  {
+    "id": "double-n",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "double-r",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "double-t",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "double-b",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "double-f",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "double-v",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "vertical-tab",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "vertical-tab-not-equal",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "escape-n",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "escape-r",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "escape-t",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "escape-b",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "escape-f",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "quote-single",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "quote-double",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "A",
+        "html": "<li id=\"a\"><a href=\"/a\">A</a></li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "invalid-escape",
+    "success": false,
+    "error": "ParserException[1:6]: end of input expected"
+  }
+]

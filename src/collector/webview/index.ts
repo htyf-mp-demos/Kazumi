@@ -1,4 +1,1 @@
-export {
-  VideoSnifferHost,
-  type VideoSnifferHostRef,
-} from './VideoSnifferHost';
+export { VideoSnifferHost, type VideoSnifferHostRef } from './VideoSnifferHost';

@@ -1,0 +1,61 @@
+{
+  "declaredAt": "2026-10-28T22:10:00.710517+00:00",
+  "declaredBeforeExecution": true,
+  "sourceFiles": {
+    "lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1",
+    "lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    "lib/pages/my/my_controller.dart": "5ed545b188741acf2522597f90dc94f875009233cf0a05596bcd41779c2294df"
+  },
+  "cases": {
+    "timeline": 156,
+    "stagger": 15,
+    "scheduler": 17
+  },
+  "boundaries": [
+    "Virtual Zone timers preserve requested periodic/delayed ordering,not native deadlines/frames",
+    "Player/nativeposition/model/panel/history/audio/PiP/brightness/widget shells;non-emission periodic work no-op",
+    "Actual Source controller+MobX/Timeline/rawEntry execute;canvascontent admission/logger areexplicit adapters",
+    "PlayerItem source/color fields provided bydriver,not fullinitState/settings lifecycle;completewidget/nativecanvasnot executed",
+    "Original shieldmethod executes withdeclared rules;repositorysubscription/transportunused"
+  ],
+  "checkedAt": "2026-10-28T22:15:04.569173+00:00",
+  "actualCases": 188,
+  "expectedTimelineErrors": 26,
+  "nativeAccepted": false,
+  "fullMigrationComplete": false,
+  "driverSha256": "8093652a5c78a20721c140f820bbbfab9c27625da27b8c7ad03d78de46d280bd",
+  "packageConfigSha256": "d5ab8bce79ab6c84b7a6a4f976150919635dd672d70323679a753dfaf3f27272",
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "reference150Sha256": "3de24074e8947f9029df3eb30fbead8cd4359c63689909d1c00d1ac58eb32526",
+  "referenceTreeFiles": {
+    ".htyf/clock152-reference/lib/modules/danmaku/danmaku_ch_convert.dart": "6e98025058f4f5f0baba0837f2ebefb74d92a940d94a70c201bc1a328ee74060",
+    ".htyf/clock152-reference/lib/modules/danmaku/danmaku_episode_response.dart": "01c9242f5d89478fd624a7fd16f59b6534202563b8f26eea10733082afbdcf04",
+    ".htyf/clock152-reference/lib/modules/danmaku/danmaku_module.dart": "5026225ecb9abc024dc632baa34df316e32ecea684597e153a8f112bb82010d1",
+    ".htyf/clock152-reference/lib/modules/danmaku/danmaku_search_response.dart": "f092ff38187b9d072be2c08a8c3df48680e20b976ddb62391833fe5dbfe2ecc6",
+    ".htyf/clock152-reference/lib/pages/download/download_controller.dart": "fd879c93de03e79799447332758053fdccd6ddcb1aac4f54940702c40babb1ca",
+    ".htyf/clock152-reference/lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    ".htyf/clock152-reference/lib/pages/player/controller/player_danmaku_controller.g.dart": "926a221d65be3358f260c48e83b3e0cca7bed5bb0ed968b24f8a47d49d450ebc",
+    ".htyf/clock152-reference/lib/request/apis/danmaku_api.dart": "03a2b880a57ed6b05b9bcd7044f5ef1930c9d312d618c0d7741f102167bdf2a7",
+    ".htyf/clock152-reference/lib/request/clients/danmaku_client.dart": "ccec60e1d4fe4bb7d297f251ccdcbae4c81495439232b93ca36a0490918c2774",
+    ".htyf/clock152-reference/lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c",
+    ".htyf/clock152-reference/lib/services/logging/logger.dart": "c1ecb0fc0ed71533f0d1fef9cc5e3500eaeb43a0354756d61058d6c03c105ccd",
+    ".htyf/clock152-reference/lib/services/storage/storage.dart": "ea5ed360348f165bc994a0504d6980b6a00f588031f34e88648e531c054dfdeb",
+    ".htyf/clock152-reference/lib/utils/danmaku.dart": "920fad8459555122a36646638a583136816a4b286a1fbf342c22a631562d65ec",
+    ".htyf/clock152-reference/boundaries/canvas_danmaku/lib/canvas_danmaku.dart": "efe99d94a13723377dc6ab6b73caad76eedc10aae8b06b4fe6ac2e4ae887561a",
+    ".htyf/clock152-reference/boundaries/flutter/lib/material.dart": "2458655b0c98f8cdb555990abecd9b4932d3ba4985e9292797bf79c5afd61d3a",
+    ".htyf/clock152-reference/boundaries/flutter/lib/services.dart": "cf820ce99a0764e5964ddb75c79b35106ac62d6897589bc03e353f09abe02f59"
+  },
+  "referenceTreeNote": "Copiedreference-file hashes,not animporttrace;executed methods arelistedabove with adapters.",
+  "files": {
+    "README.md": "f100ed432cd255105419632ccb11252d9d382a97fd7842eb0742d7b3cd676d99",
+    "cases.json": "709034df26c41c8f267a3e3d94afdb721e0178a6bd69e7242e9e810c6326717c",
+    "emitter-methods.dart.txt": "30a8592d11bbe94c43203150b39f326d8432fd3c1d34a810aac95e498636d841",
+    "probe.dart": "8093652a5c78a20721c140f820bbbfab9c27625da27b8c7ad03d78de46d280bd",
+    "provenance-before.json": "a38f1766e9157b02128fd2a221a0dbc80cd5c8cdafce312ff1e31bee95ed3d05",
+    "restart-method.dart.txt": "6da132fb42072653e70967ec483637772872f9eacb16547522f106709d6596ad",
+    "results.json": "3974616bf151504a4b4999d3c24222e91fe012002f07d39a338d55615f61f865",
+    "shield-method.dart.txt": "3a24b9197dcf480d6d701117965de5653d694055408c3af7a9bdee34646f4404"
+  },
+  "extractedRestartExecuted": false
+}

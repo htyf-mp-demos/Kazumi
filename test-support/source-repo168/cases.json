@@ -1,0 +1,278 @@
+[
+  {
+    "id": "valid",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"作者\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "empty",
+    "kind": "parse",
+    "raw": "[]"
+  },
+  {
+    "id": "mixed",
+    "kind": "parse",
+    "raw": "[null, {\"name\": \"bad\"}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "root-object",
+    "kind": "parse",
+    "raw": "{}"
+  },
+  {
+    "id": "root-null",
+    "kind": "parse",
+    "raw": "null"
+  },
+  {
+    "id": "syntax",
+    "kind": "parse",
+    "raw": "[{"
+  },
+  {
+    "id": "all-invalid",
+    "kind": "parse",
+    "raw": "[null,1,[],{}]"
+  },
+  {
+    "id": "name-None",
+    "kind": "parse",
+    "raw": "[{\"name\": null, \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "name-12",
+    "kind": "parse",
+    "raw": "[{\"name\": 12, \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "version-None",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": null, \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "version-12",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": 12, \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "author-None",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": null, \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "author-12",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": 12, \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "useNativePlayer-None",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": null, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "useNativePlayer-12",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": 12, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "anti-null",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": null, \"antiCrawlerEnabled\": true}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "anti-missing",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerEnabled\": true}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "anti-false",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": false, \"antiCrawlerEnabled\": true}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "anti-map-empty",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {}, \"antiCrawlerEnabled\": true}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "anti-enabled-null",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": null}, \"antiCrawlerEnabled\": true}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "anti-enabled-string",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": \"true\"}, \"antiCrawlerEnabled\": true}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "anti-array",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": [], \"antiCrawlerEnabled\": true}, {\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "lastUpdate-double",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 1.0, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "lastUpdate-exponent",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 1e3, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "lastUpdate-null",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": null, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "lastUpdate-negative",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": -1, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "lastUpdate-unsafe",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 9007199254740993, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]",
+    "sort": true
+  },
+  {
+    "id": "lastUpdate-max",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 9223372036854775807, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "lastUpdate-overflow",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 9223372036854775808, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "lastUpdate-string",
+    "kind": "parse",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": \"123\", \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"A\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  },
+  {
+    "id": "mirror-direct-official",
+    "kind": "mirror",
+    "mode": "direct",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json?x=1"
+  },
+  {
+    "id": "mirror-direct-other",
+    "kind": "mirror",
+    "mode": "direct",
+    "url": "https://example.test/raw.json"
+  },
+  {
+    "id": "mirror-ghProxy-official",
+    "kind": "mirror",
+    "mode": "ghProxy",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json?x=1"
+  },
+  {
+    "id": "mirror-ghProxy-other",
+    "kind": "mirror",
+    "mode": "ghProxy",
+    "url": "https://example.test/raw.json"
+  },
+  {
+    "id": "mirror-ghfast-official",
+    "kind": "mirror",
+    "mode": "ghfast",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json?x=1"
+  },
+  {
+    "id": "mirror-ghfast-other",
+    "kind": "mirror",
+    "mode": "ghfast",
+    "url": "https://example.test/raw.json"
+  },
+  {
+    "id": "mirror-gitcode-official",
+    "kind": "mirror",
+    "mode": "gitcode",
+    "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json?x=1"
+  },
+  {
+    "id": "mirror-gitcode-other",
+    "kind": "mirror",
+    "mode": "gitcode",
+    "url": "https://example.test/raw.json"
+  },
+  {
+    "id": "catalog-good",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"作者\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]",
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-mixed",
+    "raw": "[null, {\"name\": \"A\", \"version\": \"2\", \"author\": \"作者\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]",
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-invalid",
+    "raw": "[null]",
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-empty204",
+    "status": 204,
+    "raw": "",
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-bad-status",
+    "status": 503,
+    "raw": "captcha body",
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-cancel",
+    "raw": "[]",
+    "headerDelay": 500,
+    "cancelMs": 100,
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-first-body-gap",
+    "raw": "[]",
+    "bodyDelay": 13000,
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-continuous",
+    "chunksMs": [
+      0,
+      9000,
+      18000
+    ],
+    "chunks": [
+      "[",
+      "{\"name\": \"A\", \"version\": \"2\", \"author\": \"作者\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}",
+      "]"
+    ],
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-slow-headers",
+    "raw": "[]",
+    "headerDelay": 13000,
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-utf8-charset",
+    "raw": "[{\"name\": \"A\", \"version\": \"2\", \"author\": \"作者\", \"useNativePlayer\": true, \"lastUpdate\": 123, \"antiCrawlerConfig\": {\"enabled\": true}}]",
+    "charset": "iso-8859-1",
+    "kind": "wire"
+  },
+  {
+    "id": "catalog-bom",
+    "raw": "﻿[]",
+    "kind": "wire"
+  },
+  {
+    "id": "sort-unsafe-adjacent",
+    "kind": "parse",
+    "sort": true,
+    "raw": "[{\"name\": \"lower\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 9007199254740992, \"antiCrawlerConfig\": {\"enabled\": true}},{\"name\": \"higher\", \"version\": \"2\", \"author\": \"\\u4f5c\\u8005\", \"useNativePlayer\": true, \"lastUpdate\": 9007199254740993, \"antiCrawlerConfig\": {\"enabled\": true}}]"
+  }
+]

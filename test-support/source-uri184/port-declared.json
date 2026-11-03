@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T19:08:21.710191+00:00",
+  "cases": 108,
+  "caseSha256": "9047ea4f47431d9e95bf9ad1df4583cf72da1b43f1c7f306c2f4ea1a383f4d07",
+  "probeSha256": "3d74a4d65a424ad5a92e9333e34d45dbe3848a71e4242f35da6f76ae3849316a",
+  "scope": "Independent additional int64 boundary/overflow/leading-zero reference cases declared after the initial232case prototype exposed15precision differences; does not overwrite those counterexamples."
+}

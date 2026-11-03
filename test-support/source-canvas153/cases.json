@@ -1,0 +1,522 @@
+{
+  "defaults": {
+    "danmakuEnabledByDefault": true,
+    "danmakuBorder": true,
+    "danmakuOpacity": 0.75,
+    "danmakuArea": 0.5,
+    "danmakuTop": true,
+    "danmakuBottom": true,
+    "danmakuScroll": true,
+    "danmakuMassive": false,
+    "danmakuColor": true,
+    "danmakuDuration": 8.0,
+    "danmakuLineHeight": 1.6,
+    "danmakuBiliBiliSource": true,
+    "danmakuGamerSource": true,
+    "danmakuDanDanSource": true,
+    "danmakuFontWeight": 4,
+    "useSystemFont": false,
+    "danmakuBorderSize": 1.5,
+    "danmakuFontSize": 20.0,
+    "danmakuFollowSpeed": true,
+    "danmakuTimeOffset": 0.0,
+    "danmakuChConvert": 0
+  },
+  "canvas": [
+    {
+      "id": "initial",
+      "ops": []
+    },
+    {
+      "id": "system-font",
+      "ops": [],
+      "settings": {
+        "useSystemFont": true
+      }
+    },
+    {
+      "id": "initial-rate2",
+      "ops": [],
+      "rate": 2
+    },
+    {
+      "id": "initial-no-follow",
+      "ops": [],
+      "settings": {
+        "danmakuFollowSpeed": false
+      },
+      "rate": 2
+    },
+    {
+      "id": "global-defaults-change",
+      "ops": [
+        {
+          "global": {
+            "danmakuFontSize": 40.0,
+            "danmakuOpacity": 0.1,
+            "danmakuColor": false,
+            "danmakuBiliBiliSource": false,
+            "danmakuTop": false,
+            "useSystemFont": true,
+            "danmakuDuration": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "duration-reread-on-rate",
+      "ops": [
+        {
+          "global": {
+            "danmakuDuration": 2.0
+          }
+        },
+        {
+          "speed": 2
+        }
+      ]
+    },
+    {
+      "id": "follow-reread-on-rate",
+      "ops": [
+        {
+          "global": {
+            "danmakuFollowSpeed": false,
+            "danmakuDuration": 12.0
+          }
+        },
+        {
+          "speed": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-fontSize-0",
+      "ops": [
+        {
+          "ui": "fontSize",
+          "value": 10
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-fontSize-1",
+      "ops": [
+        {
+          "ui": "fontSize",
+          "value": 20.99
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-fontSize-2",
+      "ops": [
+        {
+          "ui": "fontSize",
+          "value": 48
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-opacity-0",
+      "ops": [
+        {
+          "ui": "opacity",
+          "value": 0.554
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-opacity-1",
+      "ops": [
+        {
+          "ui": "opacity",
+          "value": 0.756
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-area-0",
+      "ops": [
+        {
+          "ui": "area",
+          "value": 0
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-area-1",
+      "ops": [
+        {
+          "ui": "area",
+          "value": 0.125
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-area-2",
+      "ops": [
+        {
+          "ui": "area",
+          "value": 1
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-lineHeight-0",
+      "ops": [
+        {
+          "ui": "lineHeight",
+          "value": 0
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-lineHeight-1",
+      "ops": [
+        {
+          "ui": "lineHeight",
+          "value": 1.85
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-lineHeight-2",
+      "ops": [
+        {
+          "ui": "lineHeight",
+          "value": 3
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-duration-0",
+      "ops": [
+        {
+          "ui": "duration",
+          "value": 2
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-duration-1",
+      "ops": [
+        {
+          "ui": "duration",
+          "value": 2.5
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-duration-2",
+      "ops": [
+        {
+          "ui": "duration",
+          "value": 16
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-follow-0",
+      "ops": [
+        {
+          "ui": "follow",
+          "value": false
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-follow-1",
+      "ops": [
+        {
+          "ui": "follow",
+          "value": true
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-scroll-0",
+      "ops": [
+        {
+          "ui": "scroll",
+          "value": false
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-scroll-1",
+      "ops": [
+        {
+          "ui": "scroll",
+          "value": true
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-top-0",
+      "ops": [
+        {
+          "ui": "top",
+          "value": false
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-top-1",
+      "ops": [
+        {
+          "ui": "top",
+          "value": true
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-bottom-0",
+      "ops": [
+        {
+          "ui": "bottom",
+          "value": false
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "ui-bottom-1",
+      "ops": [
+        {
+          "ui": "bottom",
+          "value": true
+        }
+      ],
+      "rate": 2
+    },
+    {
+      "id": "font-option-survives-speed",
+      "ops": [
+        {
+          "ui": "fontSize",
+          "value": 33.9
+        },
+        {
+          "global": {
+            "danmakuFontSize": 44.0,
+            "danmakuDuration": 12.0
+          }
+        },
+        {
+          "speed": 3
+        }
+      ]
+    },
+    {
+      "id": "raw-opacity-after-speed",
+      "ops": [
+        {
+          "ui": "opacity",
+          "value": 0.554
+        },
+        {
+          "speed": 2
+        }
+      ]
+    },
+    {
+      "id": "duration-then-follow",
+      "ops": [
+        {
+          "ui": "duration",
+          "value": 12
+        },
+        {
+          "ui": "follow",
+          "value": false
+        }
+      ],
+      "rate": 3
+    }
+  ],
+  "offset": [
+    {
+      "id": "offset-0",
+      "stored": "-181",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-1",
+      "stored": "-180",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-2",
+      "stored": "-1.5",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-3",
+      "stored": "-0.5",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-4",
+      "stored": "-0.49",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-5",
+      "stored": "0",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-6",
+      "stored": "0.49",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-7",
+      "stored": "0.5",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-8",
+      "stored": "1.5",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-9",
+      "stored": "179",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-10",
+      "stored": "180",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-11",
+      "stored": "181",
+      "updates": [
+        -181,
+        -179,
+        -1,
+        0,
+        1,
+        180,
+        181
+      ]
+    },
+    {
+      "id": "offset-unmounted",
+      "stored": "1.5",
+      "updates": [],
+      "disposeBeforeFrame": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Actual unchanged Flutter didUpdateWidget/_constructTweens/_createCurve/Cubic/ThreePointCubic/_InterpolationSimulation methods from Source Kernel execute in Dart. Widget, tween decoration/color/radius equality and lerp, controller lifecycle and elapsed scheduling are explicit adapters. No actual BoxDecoration/Color implementation, native clock, Flutter layout/raster, Material ink/focus or 1:1 UI acceptance.",
+  "frameworkBlocks": {
+    "didUpdateWidget": "f2f510b0384c927f94b762b200e95c6d61d9b8cbb96ee3eb22b57223023f09d3",
+    "createCurve": "d939beac4076e558521ed2e1cf3f0022991227b526caf1c6b25c08df3bd06327",
+    "constructTweens": "61014b2174496de4b895a82f2048a8cfaea01dd387523e273557fffc93064c79",
+    "Cubic": "8fb4e17d76bbc30c8acc5c7c938b2c4ca805591b7b326b0b304814ad897cbd29",
+    "ThreePointCubic": "c4f12a4ddc7a686ac26efb31b4cbba693048a16a5968616689cee55cbb48c471",
+    "simulation": "2031de6d399c81647de8d343261603a00412202feb89fb4522edee13d4a980e1"
+  },
+  "cases": 20,
+  "files": {
+    "probe.dart": "98b519be841447cdff9dfb296c7c1045e55cc37507009f21ee771527bcccb179",
+    "cases.json": "8d5457b35354dc20676a73e3d650e44ef36afdcdbbf1486de7547a0643a352ef",
+    "framework-blocks.json": "54f1a6ebf8572c897091e7f1fff7cdd85abd789deabd3d63830617c947f2d218"
+  }
+}

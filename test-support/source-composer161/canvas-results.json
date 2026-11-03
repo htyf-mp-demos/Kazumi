@@ -1,0 +1,308 @@
+[
+  {
+    "id": "0",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "1",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "2",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "3",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "4",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "5",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "6",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "7",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "8",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 102.0,
+        "text": "new"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "9",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 102.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "10",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "11",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "12",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "13",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "14",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "15",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "16",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 102.0,
+        "text": "new"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "17",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 102.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "18",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "19",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "20",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "21",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "22",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "23",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "24",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 100.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "25",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "26",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 100.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "static-notify",
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "27",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "28",
+    "items": [
+      {
+        "row": 2.0,
+        "width": 100.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "static-notify",
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "29",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "30",
+    "items": [],
+    "events": []
+  },
+  {
+    "id": "31",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 102.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "random",
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "32",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 106.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "ticker-start"
+    ]
+  },
+  {
+    "id": "33",
+    "items": [
+      {
+        "row": 0.0,
+        "width": 102.0,
+        "text": "new"
+      }
+    ],
+    "events": [
+      "static-notify",
+      "ticker-start"
+    ]
+  }
+]

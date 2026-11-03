@@ -1,6 +1,7 @@
 import URLParse from 'url-parse';
 import Clipboard from '@react-native-clipboard/clipboard';
 import { Platform } from 'react-native';
+import { HttpCancellationError } from '../http/source-site-errors';
 import {
   buildPrefixMirrorTransforms,
   getGitHubMirrorPrefixMirrors,
@@ -9,67 +10,90 @@ import {
 /** GitHub 资源 host：raw 直链与 blob 页域名 */
 const GITHUB_HOST_REGEX = /^(?:raw\.githubusercontent\.com|github\.com)$/i;
 
+/** Build the configured GitHub mirror candidates plus the original URL. */
+export function githubMirrorCandidates(url: string): string[] {
+  if (!url || !GITHUB_HOST_REGEX.test(URLParse(url, true).host)) return [url];
+  return [
+    ...new Set([
+      ...buildPrefixMirrorTransforms(getGitHubMirrorPrefixMirrors().prefixes).map(
+        transform => transform(url),
+      ),
+      url,
+    ]),
+  ];
+}
 
 /**
  * 并发测速，返回最快可访问的 URL
  */
-async function electFastest(urls: string[]): Promise<string | null> {
+async function electFastest(
+  urls: string[],
+  signal?: AbortSignal,
+): Promise<string | null> {
   const controller = new AbortController();
-
-  const testUrl = async (u: string) => {
-    const start = performance.now();
-    try {
-      const res = await fetch(u, { method: "HEAD", signal: controller.signal });
-      if (res.ok) {
-        controller.abort(); // 中断其他请求
-        return { url: u, time: performance.now() - start };
-      }
-    } catch (error) {
-      if (error instanceof Error && error.name !== 'AbortError') {
-        // 忽略非取消错误
-      }
+  return new Promise((resolve, reject) => {
+    let finished = false,
+      remaining = urls.length;
+    const finish = (selected: string | null, cancelled = false) => {
+      if (finished) return;
+      finished = true;
+      clearTimeout(timer);
+      signal?.removeEventListener('abort', abort);
+      controller.abort();
+      if (cancelled)
+        reject(
+          new HttpCancellationError(
+            urls[urls.length - 1] ?? '',
+            signal?.reason,
+          ),
+        );
+      else resolve(selected);
+    };
+    const abort = () => finish(null, true);
+    const timer = setTimeout(() => finish(null), 5000);
+    signal?.addEventListener('abort', abort, { once: true });
+    if (signal?.aborted) {
+      abort();
+      return;
     }
-    return null;
-  };
-
-  // 尝试快速获取第一个成功的结果
-  try {
-    const raceResult = await Promise.race(urls.map(u => testUrl(u)));
-    if (raceResult) return raceResult.url;
-  } catch {
-    // 忽略错误
-  }
-
-  // 如果快速模式失败，等待所有完成并选择最快的
-  const results = await Promise.allSettled(urls.map(u => testUrl(u)));
-  const valid = results
-    .filter((r): r is PromiseFulfilledResult<{ url: string; time: number } | null> => 
-      r.status === 'fulfilled' && r.value !== null
-    )
-    .map(r => r.value!)
-    .sort((a, b) => a.time - b.time);
-
-  return valid[0]?.url || null;
+    if (!remaining) {
+      finish(null);
+      return;
+    }
+    for (const url of urls) {
+      Promise.resolve()
+        .then(() =>
+          finished
+            ? undefined
+            : fetch(url, { method: 'HEAD', signal: controller.signal }),
+        )
+        .then(response => {
+          if (response?.ok) finish(url);
+        })
+        .catch(() => undefined)
+        .finally(() => {
+          if (--remaining === 0) finish(null);
+        });
+    }
+  });
 }
 
-export const getFastestURL = async (url: string): Promise<string> => {
+export const getFastestURL = async (
+  url: string,
+  signal?: AbortSignal,
+): Promise<string> => {
+  if (signal?.aborted) throw new HttpCancellationError(url, signal.reason);
   if (!url) return url;
 
-  const urlObj = URLParse(url, true);
-  
-  // 如果是GitHub资源，尝试多个镜像加速
-  if (!GITHUB_HOST_REGEX.test(urlObj.host)) return url;
-
-  const mirrors = [
-    ...buildPrefixMirrorTransforms(getGitHubMirrorPrefixMirrors().prefixes),
-    (u: string) => u, // 原始地址作为兜底
-  ];
+  const candidates = githubMirrorCandidates(url);
+  if (candidates.length === 1 && candidates[0] === url) return url;
 
   try {
-    const fastest = await electFastest(mirrors.map(fn => fn(url)));
+    const fastest = await electFastest(candidates, signal);
     return fastest || url;
   } catch (e) {
-    console.warn("获取最快URL失败，回退原始:", e);
+    if (e instanceof HttpCancellationError) throw e;
+    console.warn('获取最快URL失败，回退原始:', e);
     return url;
   }
 };

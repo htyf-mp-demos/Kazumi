@@ -1,0 +1,80 @@
+int extractEpisodeNumber(String input) {
+  final regExp = RegExp(r'第?(\d+)[话集]?');
+  final match = regExp.firstMatch(input);
+
+  if (match != null && match.group(1) != null) {
+    return int.tryParse(match.group(1)!) ?? 0;
+  }
+
+  return 0;
+}
+class EpisodeRef {
+  const EpisodeRef({
+    required this.listIndex,
+    required this.roadIndex,
+    required this.displayTitle,
+    required this.pageUrl,
+    required this.sortNumber,
+    required this.historyEpisodeNumber,
+    required this.danmakuEpisodeNumber,
+    required this.originalRoadIndex,
+  });
+
+  final int listIndex;
+  final int roadIndex;
+  final String displayTitle;
+  final String pageUrl;
+
+  /// Episode sort number.
+  /// - Online: parsed from [displayTitle] via [extractEpisodeNumber];
+  ///   null when unparsable.
+  /// - Offline: always the download record's episodeNumber.
+  final int? sortNumber;
+  final int historyEpisodeNumber;
+  final int danmakuEpisodeNumber;
+  final int originalRoadIndex;
+
+  factory EpisodeRef.online({
+    required int listIndex,
+    required int roadIndex,
+    required String displayTitle,
+    required String pageUrl,
+  }) {
+    final parsedEpisodeNumber = extractEpisodeNumber(displayTitle);
+    return EpisodeRef(
+      listIndex: listIndex,
+      roadIndex: roadIndex,
+      displayTitle: displayTitle,
+      pageUrl: pageUrl,
+      sortNumber: parsedEpisodeNumber > 0 ? parsedEpisodeNumber : null,
+      historyEpisodeNumber: listIndex,
+      danmakuEpisodeNumber:
+          parsedEpisodeNumber > 0 ? parsedEpisodeNumber : listIndex,
+      originalRoadIndex: roadIndex,
+    );
+  }
+
+  const factory EpisodeRef.offline({
+    required int listIndex,
+    required int roadIndex,
+    required String displayTitle,
+    required String pageUrl,
+    required int episodeNumber,
+    required int originalRoadIndex,
+  }) = _OfflineEpisodeRef;
+}
+
+class _OfflineEpisodeRef extends EpisodeRef {
+  const _OfflineEpisodeRef({
+    required super.listIndex,
+    required super.roadIndex,
+    required super.displayTitle,
+    required super.pageUrl,
+    required int episodeNumber,
+    required super.originalRoadIndex,
+  }) : super(
+          sortNumber: episodeNumber,
+          historyEpisodeNumber: episodeNumber,
+          danmakuEpisodeNumber: episodeNumber,
+        );
+}

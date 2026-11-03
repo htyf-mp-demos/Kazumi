@@ -26,7 +26,11 @@ export * from './models/video-source';
 
 export { CookieStore, globalCookieStore } from './http/cookie-store';
 export { HttpClient, defaultHttpClient } from './http/http-client';
-export { buildPluginHttpHeaders, getRandomUserAgent, type BuildPluginHttpHeadersOptions } from './http/headers';
+export {
+  buildPluginHttpHeaders,
+  getRandomUserAgent,
+  type BuildPluginHttpHeadersOptions,
+} from './http/headers';
 
 export {
   parseHtmlDocument,
@@ -51,10 +55,7 @@ export {
   normalizeVideoUrl,
 } from './webview/decode-video-source';
 export type { VideoSniffer } from './webview/video-sniffer-types';
-export {
-  VideoSnifferHost,
-  type VideoSnifferHostRef,
-} from './webview';
+export { VideoSnifferHost, type VideoSnifferHostRef } from './webview';
 
 export {
   BUILTIN_PLUGINS,

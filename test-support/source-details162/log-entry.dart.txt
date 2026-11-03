@@ -1,0 +1,33 @@
+class _LogEntry {
+  const _LogEntry({
+    required this.raw,
+    required this.level,
+    required this.prefix,
+    required this.message,
+  });
+
+  static final RegExp _pattern = RegExp(
+    r'^PlayerLog\(prefix: (.*?), level: (.*?), text: (.*)\)$',
+    dotAll: true,
+  );
+
+  factory _LogEntry.parse(String raw) {
+    final match = _pattern.firstMatch(raw);
+    if (match == null) {
+      return _LogEntry(raw: raw, level: '', prefix: '', message: raw);
+    }
+    return _LogEntry(
+      raw: raw,
+      level: match.group(2)!.trim(),
+      prefix: match.group(1)!.trim(),
+      message: match.group(3)!.trim(),
+    );
+  }
+
+  final String raw;
+  final String level;
+  final String prefix;
+  final String message;
+
+  bool get isProblem => level == 'fatal' || level == 'error' || level == 'warn';
+}

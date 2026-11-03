@@ -74,5 +74,5 @@ export function parsePluginList(json: unknown): PluginRule[] {
   if (!Array.isArray(json)) {
     return [];
   }
-  return json.map((item) => parsePluginRule(item as Record<string, unknown>));
+  return json.map(item => parsePluginRule(item as Record<string, unknown>));
 }

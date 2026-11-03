@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-10-27T16:18:28.624Z",
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "sourceFiles": [
+    {
+      "source": "lib/services/plugin/api_rule_strategy.dart",
+      "copy": ".htyf/api-reference/lib/services/plugin/api_rule_strategy.dart",
+      "sha256": "19eba1142614ccbc0408b1da25414b432bd2cc86c627311b56ecf7dc66f81bf6"
+    },
+    {
+      "source": "lib/services/plugin/rule_engine_models.dart",
+      "copy": ".htyf/api-reference/lib/services/plugin/rule_engine_models.dart",
+      "sha256": "fc2b6b510d926f2dc2ed0c87ffd2b4788a993bac24fcae8e02ed68a752e15438"
+    },
+    {
+      "source": "lib/plugins/api_rule_config.dart",
+      "copy": ".htyf/api-reference/lib/plugins/api_rule_config.dart",
+      "sha256": "f1f19510e7608db17830bb9618ca668680e9a7920e71fa1b3d5102bd1ffc34d7"
+    },
+    {
+      "source": "lib/plugins/anti_crawler_config.dart",
+      "copy": ".htyf/api-reference/lib/plugins/anti_crawler_config.dart",
+      "sha256": "11626830fbf4567f4c25190f492740d5e015e79b10df06db1a4c729d03afd161"
+    },
+    {
+      "source": "lib/utils/episode_url.dart",
+      "copy": ".htyf/api-reference/lib/utils/episode_url.dart",
+      "sha256": "9a69af3f78d6fdb8b9ed273d552c4c1b0f0edc3b03338fe711b4ec68e96f42e4"
+    },
+    {
+      "source": "lib/modules/roads/road_module.dart",
+      "copy": ".htyf/api-reference/lib/modules/roads/road_module.dart",
+      "sha256": "43e4ffc6d0376d2e959a566df07a56b4806b4e3b3dea5cd89008d4ff132871fc"
+    },
+    {
+      "source": "lib/modules/search/plugin_search_module.dart",
+      "copy": ".htyf/api-reference/lib/modules/search/plugin_search_module.dart",
+      "sha256": "4e2d2faf976527c040ad2081cfd302424245828dc5ed0e122e141ea5b745fd74"
+    }
+  ],
+  "sourceLockSha256": "7f14f3c58bb4165a6d38bb84d5988f16bc8a610bbb2a09d3eb3f06a0baacaa66",
+  "dependencyVersions": {
+    "async": "2.13.1",
+    "collection": "1.19.1",
+    "dio": "5.11.0",
+    "dio_web_adapter": "2.1.2",
+    "http_parser": "4.1.2",
+    "iregexp": "0.2.0",
+    "json_path": "0.9.0",
+    "maybe_just_nothing": "0.6.0",
+    "meta": "1.19.0",
+    "mime": "2.0.0",
+    "path": "1.9.1",
+    "petitparser": "7.0.2",
+    "rfc_6901": "0.2.1",
+    "source_span": "1.10.2",
+    "string_scanner": "1.4.1",
+    "term_glyph": "1.2.2",
+    "typed_data": "1.4.0",
+    "web": "1.1.1"
+  },
+  "scope": "Actual Source ApiRuleStrategy/RestrictedJsonPath with all resolved dependency versions pinned to Source lock. Dart core JSON diagnostics. No HTTP requests or account access."
+}

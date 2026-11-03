@@ -1,0 +1,236 @@
+[
+  {
+    "platform": "ios",
+    "index": 0,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "drawsAtInit": 1,
+    "drawsAfterLoads": 1,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 1,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+    "drawsAtInit": 2,
+    "drawsAfterLoads": 2,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 2,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+    "drawsAtInit": 3,
+    "drawsAfterLoads": 3,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 3,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+    "drawsAtInit": 4,
+    "drawsAfterLoads": 4,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 4,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0",
+    "drawsAtInit": 5,
+    "drawsAfterLoads": 5,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 5,
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.1",
+    "uaAfterLoads": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.1",
+    "drawsAtInit": 6,
+    "drawsAfterLoads": 6,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 6,
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15",
+    "uaAfterLoads": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15",
+    "drawsAtInit": 7,
+    "drawsAfterLoads": 7,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 7,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0",
+    "drawsAtInit": 8,
+    "drawsAfterLoads": 8,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "ios",
+    "index": 8,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0",
+    "drawsAtInit": 9,
+    "drawsAfterLoads": 9,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 0,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "drawsAtInit": 1,
+    "drawsAfterLoads": 1,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 1,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+    "drawsAtInit": 2,
+    "drawsAfterLoads": 2,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 2,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+    "drawsAtInit": 3,
+    "drawsAfterLoads": 3,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 3,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+    "drawsAtInit": 4,
+    "drawsAfterLoads": 4,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 4,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0",
+    "drawsAtInit": 5,
+    "drawsAfterLoads": 5,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 5,
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.1",
+    "uaAfterLoads": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.1",
+    "drawsAtInit": 6,
+    "drawsAfterLoads": 6,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 6,
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15",
+    "uaAfterLoads": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15",
+    "drawsAtInit": 7,
+    "drawsAfterLoads": 7,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 7,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0",
+    "drawsAtInit": 8,
+    "drawsAfterLoads": 8,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  },
+  {
+    "platform": "android",
+    "index": 8,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0",
+    "uaAfterLoads": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0",
+    "drawsAtInit": 9,
+    "drawsAfterLoads": 9,
+    "loaded": [
+      "https://page.test/one",
+      "https://page.test/two"
+    ],
+    "offset": 9
+  }
+]

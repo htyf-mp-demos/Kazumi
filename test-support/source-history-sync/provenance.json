@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-10-28T02:26:28.623Z",
+  "cases": 867,
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "sourceFiles": {
+    "../lib/modules/history/history_sync.dart": "f25b1bbb91e6f60a314ec9971f674bea42883439641e34d56eef2d09b0529b4e",
+    "../lib/modules/history/history_module.dart": "e383f18b3b7a1b88d560dba24ca7630b376ec28b0496093af068d61a1a023f52",
+    "../lib/modules/bangumi/bangumi_tag.dart": "ab044e79cc330746094f60ef841bf0748576eef8bcf15f4b15fef67d544a84ae"
+  },
+  "itemConstructorAdapterSource": "test-support/source-hive-collect/adapters.dart",
+  "copies": {
+    "history_sync.dart": "210fa4063dce706f26b394134691b92e8ef41762e543709e04047da3b0be5b6c",
+    "history_module.dart": "4dc00885aadc8c4f36620fc45d5ea6219f996a9e446e4faecb6807c7746849a0",
+    "bangumi_tag.dart": "870d7dddb4887b339f6d1cfb4faffda9987482188aa28d92c077bfd4a08ca31c",
+    "item.dart": "1caa2e58a5ba829ada46199b6997749c8c11e154eae30597315a5cf59dfb262f",
+    "probe.dart": "450da85be1777194ec9548e6e6f66caf0587a61ebf838fb2429eb983f485e354"
+  },
+  "scope": "Complete Source history JSON/JSONL codec, event/version factories, snapshot/state/direct and bounded-stream merger, actual History/Progress/Tag classes. Imports/Hive annotations removed; BangumiItem data constructor is an explicit adapter. generatedAt replaced with 0 only in output normalization. Not Flutter UI, filesystem, Hive backend or WebDAV service execution."
+}

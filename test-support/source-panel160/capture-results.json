@@ -1,0 +1,148 @@
+[
+  {
+    "id": "success",
+    "events": [
+      "feedback:0",
+      "capture",
+      "save",
+      {
+        "fileName": "1700",
+        "extension": "png",
+        "skipIfExists": false,
+        "bytes": 3
+      }
+    ],
+    "mounted": true
+  },
+  {
+    "id": "null",
+    "events": [
+      "feedback:0",
+      "capture",
+      "toast:截图失败：未获取到图像"
+    ],
+    "mounted": true
+  },
+  {
+    "id": "empty",
+    "events": [
+      "feedback:0",
+      "capture",
+      "toast:截图失败：未获取到图像"
+    ],
+    "mounted": true
+  },
+  {
+    "id": "capture-error",
+    "events": [
+      "feedback:0",
+      "capture",
+      "toast:截图失败：Bad state: capture"
+    ],
+    "mounted": true
+  },
+  {
+    "id": "save-error",
+    "events": [
+      "feedback:0",
+      "capture",
+      "save",
+      {
+        "fileName": "1700",
+        "extension": "png",
+        "skipIfExists": false,
+        "bytes": 3
+      },
+      "toast:截图失败：Bad state: save"
+    ],
+    "mounted": true
+  },
+  {
+    "id": "save-false",
+    "events": [
+      "feedback:0",
+      "capture",
+      "save",
+      {
+        "fileName": "1700",
+        "extension": "png",
+        "skipIfExists": false,
+        "bytes": 3
+      },
+      "toast:截图保存失败：denied"
+    ],
+    "mounted": true
+  },
+  {
+    "id": "save-null-error",
+    "events": [
+      "feedback:0",
+      "capture",
+      "save",
+      {
+        "fileName": "1700",
+        "extension": "png",
+        "skipIfExists": false,
+        "bytes": 3
+      },
+      "toast:截图保存失败：null"
+    ],
+    "mounted": true
+  },
+  {
+    "id": "replace-during-capture",
+    "events": [
+      "feedback:0",
+      "capture"
+    ],
+    "mounted": false
+  },
+  {
+    "id": "replace-during-save",
+    "events": [
+      "feedback:0",
+      "capture",
+      "save",
+      {
+        "fileName": "1700",
+        "extension": "png",
+        "skipIfExists": false,
+        "bytes": 3
+      }
+    ],
+    "mounted": false
+  },
+  {
+    "id": "disable",
+    "events": [
+      "capture",
+      "save",
+      {
+        "fileName": "1700",
+        "extension": "png",
+        "skipIfExists": false,
+        "bytes": 3
+      }
+    ],
+    "mounted": true
+  },
+  {
+    "id": "os-reduce",
+    "events": [
+      "capture",
+      "save",
+      {
+        "fileName": "1700",
+        "extension": "png",
+        "skipIfExists": false,
+        "bytes": 3
+      }
+    ],
+    "mounted": true
+  },
+  {
+    "id": "already-disposed",
+    "events": [],
+    "mounted": false
+  }
+]

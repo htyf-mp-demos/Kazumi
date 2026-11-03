@@ -1,0 +1,14 @@
+  void initState() {
+    super.initState();
+    final storedOffset =
+        GStorage.getSetting<double>(SettingsKeys.danmakuTimeOffset);
+    _offset = normalizeDanmakuTimeOffset(storedOffset);
+    if (_offset != storedOffset) {
+      GStorage.putSetting<double>(SettingsKeys.danmakuTimeOffset, _offset);
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) {
+          widget.onTimelineOffsetChanged?.call();
+        }
+      });
+    }
+  }

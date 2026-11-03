@@ -1,0 +1,2655 @@
+[
+  {
+    "selected": {
+      "id": "ios-fetch-unread",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "unread"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-fetch-unread",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "unread"
+        }
+      ],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-fetch-not-hls",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "<html>404</html>"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-fetch-not-hls",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "<html>404</html>"
+        }
+      ],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-fetch-hls",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/redirected.m3u8"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/redirected.m3u8"
+      ],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": " #EXTM3U\n#EXT-X-ENDLIST"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/redirected.m3u8"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-fetch-hls",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/redirected.m3u8"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/redirected.m3u8"
+      ],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": " #EXTM3U\n#EXT-X-ENDLIST"
+        }
+      ],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/redirected.m3u8"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-fetch-clone",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/redirected.m3u8"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/redirected.m3u8"
+      ],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "﻿#EXTM3U\n"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/redirected.m3u8"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-fetch-clone",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/redirected.m3u8"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/redirected.m3u8"
+      ],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "﻿#EXTM3U\n"
+        }
+      ],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/redirected.m3u8"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/redirected.m3u8"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-fetch-rejected",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": false,
+          "error": "fixture fetch failed"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-fetch-rejected",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": false,
+          "error": "fixture fetch failed"
+        }
+      ],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-extensionless-response",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/stream?id=1"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/stream?id=1"
+      ],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "#EXTM3U\n"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/stream?id=1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-extensionless-response",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/stream?id=1"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/stream?id=1"
+      ],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": true,
+          "value": "#EXTM3U\n"
+        }
+      ],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/stream?id=1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-text-rejection",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": false,
+          "error": "fixture text failed"
+        }
+      ],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-text-rejection",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [
+        {
+          "kind": "fetch",
+          "success": false,
+          "error": "fixture text failed"
+        }
+      ],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-xhr-14",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/stream?id=1"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/stream?id=1"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/stream?id=1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-xhr-14",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/stream?id=1"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/stream?id=1"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/stream?id=1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-xhr-16",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-xhr-16",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-xhr-18",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/stream?id=1"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/stream?id=1"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/stream?id=1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-xhr-18",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/stream?id=1"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/stream?id=1"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/stream?id=1"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/stream?id=1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-xhr-reopen",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/one"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/two"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/two"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one",
+        "https://cdn.test/two"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/one"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/two"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/two"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-xhr-reopen",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/one"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one"
+        },
+        {
+          "type": "log",
+          "payload": "M3U8 source found: https://cdn.test/two"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/two"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one",
+        "https://cdn.test/two"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/one"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one"
+      },
+      {
+        "type": "log",
+        "payload": "M3U8 source found: https://cdn.test/two"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/two"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-empty-video-plan",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-empty-video-plan",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-two-videos",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/one.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one.mp4"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/two.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/two.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one.mp4",
+        "https://cdn.test/two.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/one.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one.mp4"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/two.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/two.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-two-videos",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/one.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": false,
+          "disconnects": 1,
+          "target": null,
+          "options": null
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/one.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-source-child",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found (source tag): https://cdn.test/one.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found (source tag): https://cdn.test/one.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-source-child",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found (source tag): https://cdn.test/one.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": false,
+          "disconnects": 1,
+          "target": null,
+          "options": null
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found (source tag): https://cdn.test/one.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-video-rejections",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found (source tag): https://cdn.test/fallback.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/fallback.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/fallback.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found (source tag): https://cdn.test/fallback.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/fallback.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-video-rejections",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found (source tag): https://cdn.test/fallback.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/fallback.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/fallback.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": false,
+          "disconnects": 1,
+          "target": null,
+          "options": null
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found (source tag): https://cdn.test/fallback.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/fallback.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-video-attribute",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for video elements..."
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/mutated.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/mutated.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/mutated.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for video elements..."
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/mutated.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/mutated.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-video-attribute",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for video elements..."
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/mutated.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/mutated.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/mutated.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": false,
+          "disconnects": 1,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for video elements..."
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/mutated.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/mutated.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-video-added",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for video elements..."
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/added.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/added.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/added.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for video elements..."
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/added.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/added.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-video-added",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for video elements..."
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/added.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/added.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/added.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": false,
+          "disconnects": 1,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for video elements..."
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/added.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/added.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-source-attribute-only",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for video elements..."
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for video elements..."
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-source-attribute-only",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for video elements..."
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for video elements..."
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-iframe-only",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-iframe-only",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 1
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-loading-ready",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/one.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/one.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-loading-ready",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning video element for source URL"
+        },
+        {
+          "type": "log",
+          "payload": "VIDEO source found: https://cdn.test/one.mp4"
+        },
+        {
+          "type": "video",
+          "payload": "https://cdn.test/one.mp4"
+        }
+      ],
+      "videos": [
+        "https://cdn.test/one.mp4"
+      ],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": false,
+          "disconnects": 1,
+          "target": null,
+          "options": null
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning video element for source URL"
+      },
+      {
+        "type": "log",
+        "payload": "VIDEO source found: https://cdn.test/one.mp4"
+      },
+      {
+        "type": "video",
+        "payload": "https://cdn.test/one.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-legacy-existing",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "The number of iframe tags is 1"
+        },
+        {
+          "type": "legacy",
+          "payload": "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+        }
+      ],
+      "videos": [],
+      "legacy": [
+        "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+      ],
+      "outcomes": [],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "The number of iframe tags is 1"
+      },
+      {
+        "type": "legacy",
+        "payload": "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-legacy-existing",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "HTML",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-legacy-mutation",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "The number of iframe tags is 1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "The number of iframe tags is 1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-legacy-mutation",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for iframes..."
+        },
+        {
+          "type": "log",
+          "payload": "Processing iframe element"
+        },
+        {
+          "type": "legacy",
+          "payload": "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+        }
+      ],
+      "videos": [],
+      "legacy": [
+        "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+      ],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "HTML",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for iframes..."
+      },
+      {
+        "type": "log",
+        "payload": "Processing iframe element"
+      },
+      {
+        "type": "legacy",
+        "payload": "https://iframe.test/embed?url=https://cdn.test/video.mp4"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-legacy-added",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "The number of iframe tags is 0"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "The number of iframe tags is 0"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-legacy-added",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "Scanning for iframes..."
+        },
+        {
+          "type": "log",
+          "payload": "Processing iframe element"
+        },
+        {
+          "type": "legacy",
+          "payload": "https://iframe.test/new"
+        }
+      ],
+      "videos": [],
+      "legacy": [
+        "https://iframe.test/new"
+      ],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "HTML",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "JSBridgeDebug script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "Scanning for iframes..."
+      },
+      {
+        "type": "log",
+        "payload": "Processing iframe element"
+      },
+      {
+        "type": "legacy",
+        "payload": "https://iframe.test/new"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "ios-start-end-repeat",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  },
+  {
+    "selected": {
+      "id": "android-start-end-repeat",
+      "bridge": [
+        {
+          "type": "log",
+          "payload": "BlobParser script loaded: https://site.test/play/1"
+        },
+        {
+          "type": "log",
+          "payload": "VideoTagParser script loaded: https://site.test/play/1"
+        }
+      ],
+      "videos": [],
+      "legacy": [],
+      "outcomes": [],
+      "observers": [
+        {
+          "active": true,
+          "disconnects": 0,
+          "target": "BODY",
+          "options": {
+            "childList": true,
+            "subtree": true,
+            "attributes": true,
+            "attributeFilter": [
+              "src"
+            ]
+          }
+        }
+      ],
+      "intervals": [],
+      "lazyIframeCount": 0
+    },
+    "rawBridge": [
+      {
+        "type": "log",
+        "payload": "BlobParser script loaded: https://site.test/play/1"
+      },
+      {
+        "type": "log",
+        "payload": "VideoTagParser script loaded: https://site.test/play/1"
+      }
+    ]
+  }
+]

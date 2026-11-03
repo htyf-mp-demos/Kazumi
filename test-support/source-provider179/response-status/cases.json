@@ -1,0 +1,136 @@
+[
+  {
+    "id": "provider179-moonci-search",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "type": "anime",
+      "name": "moonci",
+      "version": "1.1",
+      "muliSources": true,
+      "useWebview": true,
+      "useNativePlayer": true,
+      "usePost": false,
+      "useLegacyParser": false,
+      "adBlocker": false,
+      "userAgent": "",
+      "baseURL": "https://www.moonci.com/",
+      "searchMode": "api",
+      "chapterMode": "xpath",
+      "searchApiConfig": {
+        "request": {
+          "method": "GET",
+          "url": "https://www.moonci.com/index.php/ajax/suggest",
+          "query": {
+            "mid": "1",
+            "wd": "@keyword"
+          }
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://www.moonci.com/anime/@source.html"
+      },
+      "searchURL": "",
+      "searchList": "",
+      "searchName": "",
+      "searchResult": "",
+      "chapterRoads": "//div[contains(@class, 'hl-play-source')]//ul[contains(@class, 'hl-plays-list')]",
+      "chapterResult": ".//a[contains(@href, '/play/')]",
+      "referer": "",
+      "antiCrawlerConfig": {
+        "enabled": false,
+        "captchaType": 1,
+        "captchaImage": "",
+        "captchaInput": "",
+        "captchaButton": "",
+        "captchaDetectType": 1,
+        "captchaDetectValue": "",
+        "captchaScript": ""
+      }
+    },
+    "raw": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":1,\"limit\":20,\"total\":1,\"list\":[{\"id\":2790,\"name\":\"海贼王女\",\"en\":\"vod-311310\",\"pic\":\"https:\\/\\/img2.xfmanga.top\\/pic\\/cover\\/l\\/2a\\/8e\\/311310_1NXnu.jpg\"}],\"url\":\"\\/search\\/mac_wd-------------.html\"}",
+    "responseBodyBase64": "eyJjb2RlIjoxLCJtc2ciOiLmlbDmja7liJfooagiLCJwYWdlIjoxLCJwYWdlY291bnQiOjEsImxpbWl0IjoyMCwidG90YWwiOjEsImxpc3QiOlt7ImlkIjoyNzkwLCJuYW1lIjoi5rW36LS8546L5aWzIiwiZW4iOiJ2b2QtMzExMzEwIiwicGljIjoiaHR0cHM6XC9cL2ltZzIueGZtYW5nYS50b3BcL3BpY1wvY292ZXJcL2xcLzJhXC84ZVwvMzExMzEwXzFOWG51LmpwZyJ9XSwidXJsIjoiXC9zZWFyY2hcL21hY193ZC0tLS0tLS0tLS0tLS0uaHRtbCJ9",
+    "status": 200,
+    "responseHeaders": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "keyword": "海贼王",
+    "source": "",
+    "capture": {
+      "provider": "moonci",
+      "phase": "search",
+      "file": "all/responses/target-moonci-search-0.bin",
+      "sha256": "664e4827b4982d7c3beb7009023dfcf0e35c1e026210d5e46fc145aff14b15f3",
+      "decompressedBytes": true,
+      "contentEncodingNotReplayed": true
+    }
+  },
+  {
+    "id": "provider179-moonci-chapter",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "type": "anime",
+      "name": "moonci",
+      "version": "1.1",
+      "muliSources": true,
+      "useWebview": true,
+      "useNativePlayer": true,
+      "usePost": false,
+      "useLegacyParser": false,
+      "adBlocker": false,
+      "userAgent": "",
+      "baseURL": "https://www.moonci.com/",
+      "searchMode": "api",
+      "chapterMode": "xpath",
+      "searchApiConfig": {
+        "request": {
+          "method": "GET",
+          "url": "https://www.moonci.com/index.php/ajax/suggest",
+          "query": {
+            "mid": "1",
+            "wd": "@keyword"
+          }
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://www.moonci.com/anime/@source.html"
+      },
+      "searchURL": "",
+      "searchList": "",
+      "searchName": "",
+      "searchResult": "",
+      "chapterRoads": "//div[contains(@class, 'hl-play-source')]//ul[contains(@class, 'hl-plays-list')]",
+      "chapterResult": ".//a[contains(@href, '/play/')]",
+      "referer": "",
+      "antiCrawlerConfig": {
+        "enabled": false,
+        "captchaType": 1,
+        "captchaImage": "",
+        "captchaInput": "",
+        "captchaButton": "",
+        "captchaDetectType": 1,
+        "captchaDetectValue": "",
+        "captchaScript": ""
+      }
+    },
+    "raw": "<html><meta charset=\"utf-8\" /><title></title><div></div></html>\n<script> window.location.href =\"/anime/2790.html\"; </script>\n",
+    "responseBodyBase64": "PGh0bWw+PG1ldGEgY2hhcnNldD0idXRmLTgiIC8+PHRpdGxlPjwvdGl0bGU+PGRpdj48L2Rpdj48L2h0bWw+CjxzY3JpcHQ+IHdpbmRvdy5sb2NhdGlvbi5ocmVmID0iL2FuaW1lLzI3OTAuaHRtbCI7IDwvc2NyaXB0Pgo=",
+    "status": 403,
+    "responseHeaders": {
+      "content-type": "text/html;charset=utf8"
+    },
+    "keyword": "海贼王",
+    "source": "https://www.moonci.com/anime/2790.html",
+    "capture": {
+      "provider": "moonci",
+      "phase": "chapter",
+      "file": "all/responses/target-moonci-chapter-0.bin",
+      "sha256": "2ee5c24f79fe6953ab68ed00012edf9066c8061312b5801319e8fa2aa4c7e3cc",
+      "decompressedBytes": true,
+      "contentEncodingNotReplayed": true
+    }
+  }
+]

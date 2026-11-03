@@ -1,10 +1,11 @@
+import { useThemeColors } from '@/theme/colors';
+import { AppText as Text } from '@/components/AppText';
 import { useCallback, useEffect, useState } from 'react';
 import {
   ActivityIndicator,
   Pressable,
   ScrollView,
   StyleSheet,
-  Text,
   TextInput,
   View,
 } from 'react-native';
@@ -14,7 +15,6 @@ import { SafeAreaView, SafeAreaProvider } from 'react-native-safe-area-context';
 import Video from 'react-native-video';
 import { PluginPickerSheet } from '@/components/PluginPickerSheet';
 import { copyToClipboard } from '@/utils/copy-to-clipboard';
-
 import {
   buildKazumiRuleUrl,
   DEFAULT_RULE_URL,
@@ -26,10 +26,10 @@ import {
   type Road,
   useCollector,
 } from '@/collector';
-
 export function CollectorTestPage() {
+  useThemeColors();
+  const styles = useStyles();
   const { getRuleEngine } = useCollector();
-
   const [ruleUrl, setRuleUrl] = useState(DEFAULT_RULE_URL);
   const [keyword, setKeyword] = useState('从零开始的异世界生活');
   const [rule, setRule] = useState<PluginRule | null>(null);
@@ -45,11 +45,9 @@ export function CollectorTestPage() {
   const [selectedPlugin, setSelectedPlugin] = useState<string | null>('7sefun');
   const [listLoading, setListLoading] = useState(false);
   const [searchedOnce, setSearchedOnce] = useState(false);
-
   const appendLog = useCallback((message: string) => {
-    setLog((prev) => `${message}\n${prev}`.slice(0, 6000));
+    setLog(prev => `${message}\n${prev}`.slice(0, 6000));
   }, []);
-
   const copyVideoUrl = useCallback(async () => {
     if (!videoUrl) {
       return;
@@ -57,9 +55,7 @@ export function CollectorTestPage() {
     const ok = await copyToClipboard(videoUrl);
     appendLog(ok ? '已复制视频地址' : '复制失败');
   }, [appendLog, videoUrl]);
-
   const getEngine = useCallback(() => getRuleEngine(), [getRuleEngine]);
-
   const loadPluginList = useCallback(async () => {
     setListLoading(true);
     try {
@@ -74,7 +70,6 @@ export function CollectorTestPage() {
       setListLoading(false);
     }
   }, [appendLog]);
-
   const selectPlugin = useCallback(
     (item: KazumiPluginListItem) => {
       const url = buildKazumiRuleUrl(item.name);
@@ -89,11 +84,9 @@ export function CollectorTestPage() {
     },
     [appendLog],
   );
-
   useEffect(() => {
     void loadPluginList();
   }, [loadPluginList]);
-
   const loadRule = useCallback(async () => {
     setLoading(true);
     setSearchResult(null);
@@ -114,7 +107,6 @@ export function CollectorTestPage() {
       setLoading(false);
     }
   }, [appendLog, ruleUrl]);
-
   const runSearch = useCallback(async () => {
     if (!rule) {
       appendLog('请先加载规则');
@@ -132,15 +124,12 @@ export function CollectorTestPage() {
       setSearchStatus('success');
       appendLog(`搜索成功: ${response.data.length} 条结果`);
     } catch (error) {
-      setSearchStatus(
-        error instanceof Error ? error.name : 'error',
-      );
+      setSearchStatus(error instanceof Error ? error.name : 'error');
       appendLog(`搜索失败: ${String(error)}`);
     } finally {
       setLoading(false);
     }
   }, [appendLog, getEngine, keyword, rule]);
-
   const loadRoads = useCallback(
     async (href: string) => {
       if (!rule) {
@@ -164,11 +153,9 @@ export function CollectorTestPage() {
     },
     [appendLog, getEngine, rule],
   );
-
   const hasRule = Boolean(rule);
   const searchDisabled = !hasRule || loading;
   const loadRuleDisabled = loading || !ruleUrl.trim();
-
   const resolveEpisode = useCallback(
     async (episodeHref: string) => {
       if (!rule) {
@@ -178,7 +165,7 @@ export function CollectorTestPage() {
       try {
         appendLog(`嗅探: ${episodeHref}`);
         const source = await getEngine().resolveVideo(rule, episodeHref, {
-          timeoutMs: 45_000,
+          timeoutMs: 45000,
         });
         setVideoUrl(source.url);
         appendLog(`视频 URL: ${source.url.slice(0, 160)}`);
@@ -190,7 +177,6 @@ export function CollectorTestPage() {
     },
     [appendLog, getEngine, rule],
   );
-
   return (
     <SafeAreaProvider>
       <GestureHandlerRootView style={styles.root}>
@@ -203,8 +189,8 @@ export function CollectorTestPage() {
             >
               <Text style={styles.title}>Kazumi 采集引擎测试</Text>
               <Text style={styles.subtitle}>
-                从 KazumiRules 聚合列表选择源，或手动输入 JSON 地址，依次测试：加载规则
-                → 搜索 → 线路 → 嗅探
+                从 KazumiRules 聚合列表选择源，或手动输入 JSON
+                地址，依次测试：加载规则 → 搜索 → 线路 → 嗅探
               </Text>
 
               <PluginPickerSheet
@@ -226,10 +212,16 @@ export function CollectorTestPage() {
                 multiline
               />
               <Pressable
-                style={[styles.btnPrimary, loadRuleDisabled && styles.btnDisabled]}
+                style={[
+                  styles.btnPrimary,
+                  loadRuleDisabled && styles.btnDisabled,
+                ]}
                 disabled={loadRuleDisabled}
-                onPress={() => void loadRule()}>
-                <Text style={styles.btnText}>{loading ? '加载中...' : '加载规则'}</Text>
+                onPress={() => void loadRule()}
+              >
+                <Text style={styles.btnText}>
+                  {loading ? '加载中...' : '加载规则'}
+                </Text>
               </Pressable>
 
               {rule ? (
@@ -254,10 +246,16 @@ export function CollectorTestPage() {
                 autoCapitalize="none"
               />
               <Pressable
-                style={[styles.btnPrimary, searchDisabled && styles.btnDisabled]}
+                style={[
+                  styles.btnPrimary,
+                  searchDisabled && styles.btnDisabled,
+                ]}
                 disabled={searchDisabled}
-                onPress={() => void runSearch()}>
-                <Text style={styles.btnText}>{loading ? '搜索中...' : '搜索'}</Text>
+                onPress={() => void runSearch()}
+              >
+                <Text style={styles.btnText}>
+                  {loading ? '搜索中...' : '搜索'}
+                </Text>
               </Pressable>
 
               {loading ? <ActivityIndicator style={styles.loader} /> : null}
@@ -272,8 +270,11 @@ export function CollectorTestPage() {
                     <Pressable
                       key={`search-${index}`}
                       style={styles.row}
-                      onPress={() => void loadRoads(item.src)}>
-                      <Text style={styles.rowTitle}>{item.name || '(无标题)'}</Text>
+                      onPress={() => void loadRoads(item.src)}
+                    >
+                      <Text style={styles.rowTitle}>
+                        {item.name || '(无标题)'}
+                      </Text>
                       <Text style={styles.rowSub} numberOfLines={2}>
                         {item.src}
                       </Text>
@@ -299,9 +300,11 @@ export function CollectorTestPage() {
                     <Pressable
                       key={`${roadIndex}-${episodeIndex}`}
                       style={styles.row}
-                      onPress={() => void resolveEpisode(href)}>
+                      onPress={() => void resolveEpisode(href)}
+                    >
                       <Text style={styles.rowTitle}>
-                        {road.identifier[episodeIndex] ?? `第 ${episodeIndex + 1} 集`}
+                        {road.identifier[episodeIndex] ??
+                          `第 ${episodeIndex + 1} 集`}
                       </Text>
                       <Text style={styles.rowSub} numberOfLines={2}>
                         {href}
@@ -323,14 +326,25 @@ export function CollectorTestPage() {
                 <View style={styles.videoBox}>
                   <View style={styles.videoUrlHeader}>
                     <Text style={styles.blockTitle}>嗅探结果</Text>
-                    <Pressable style={styles.btnGhost} onPress={() => void copyVideoUrl()}>
+                    <Pressable
+                      style={styles.btnGhost}
+                      onPress={() => void copyVideoUrl()}
+                    >
                       <Text style={styles.btnGhostText}>复制</Text>
                     </Pressable>
                   </View>
                   <Text style={styles.videoUrl} selectable>
                     {videoUrl}
                   </Text>
-                  <Video controls source={{ uri: videoUrl }} style={{ width: '100%', height: 200, backgroundColor: '#000' }} />
+                  <Video
+                    controls
+                    source={{ uri: videoUrl }}
+                    style={{
+                      width: '100%',
+                      height: 200,
+                      backgroundColor: '#000',
+                    }}
+                  />
                 </View>
               ) : null}
 
@@ -338,7 +352,8 @@ export function CollectorTestPage() {
                 <Text style={styles.label}>日志</Text>
                 <Pressable
                   style={styles.btnGhost}
-                  onPress={() => setLog('已清空日志')}>
+                  onPress={() => setLog('已清空日志')}
+                >
                   <Text style={styles.btnGhostText}>清空</Text>
                 </Pressable>
               </View>
@@ -352,171 +367,171 @@ export function CollectorTestPage() {
     </SafeAreaProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  root: {
-    flex: 1,
-  },
-  safe: {
-    flex: 1,
-    backgroundColor: '#f2f2f7',
-  },
-  scroll: {
-    flex: 1,
-  },
-  content: {
-    padding: 16,
-    paddingBottom: 40,
-    gap: 8,
-  },
-  title: {
-    fontSize: 22,
-    fontWeight: '700',
-    color: '#111',
-  },
-  subtitle: {
-    fontSize: 13,
-    color: '#666',
-    marginBottom: 8,
-  },
-  label: {
-    fontSize: 13,
-    color: '#666',
-    marginTop: 4,
-  },
-  input: {
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: '#ccc',
-    borderRadius: 10,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    fontSize: 14,
-    backgroundColor: '#fff',
-  },
-  inputMultiline: {
-    minHeight: 72,
-    textAlignVertical: 'top',
-  },
-  btnPrimary: {
-    marginTop: 4,
-    paddingVertical: 12,
-    borderRadius: 10,
-    backgroundColor: '#007aff',
-    alignItems: 'center',
-  },
-  btnDisabled: {
-    opacity: 0.45,
-  },
-  btnText: {
-    color: '#fff',
-    fontSize: 15,
-    fontWeight: '600',
-  },
-  ruleCard: {
-    padding: 12,
-    borderRadius: 10,
-    backgroundColor: '#e8f1ff',
-    gap: 4,
-  },
-  ruleTitle: {
-    fontSize: 16,
-    fontWeight: '700',
-    color: '#003d99',
-  },
-  ruleMeta: {
-    fontSize: 12,
-    color: '#335',
-  },
-  loader: {
-    marginVertical: 8,
-  },
-  tipBox: {
-    marginTop: 8,
-    paddingVertical: 10,
-    paddingHorizontal: 12,
-    borderRadius: 10,
-    backgroundColor: '#fff4e5',
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: '#ffd29d',
-  },
-  tipText: {
-    color: '#8a5200',
-    fontSize: 12,
-  },
-  block: {
-    marginTop: 8,
-    padding: 10,
-    borderRadius: 10,
-    backgroundColor: '#fff',
-    gap: 4,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: '#e5e5ea',
-  },
-  blockTitle: {
-    fontSize: 14,
-    fontWeight: '600',
-    color: '#111',
-    marginBottom: 4,
-  },
-  row: {
-    paddingVertical: 8,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-    borderBottomColor: '#eee',
-  },
-  rowTitle: {
-    fontSize: 14,
-    color: '#000',
-  },
-  rowSub: {
-    fontSize: 11,
-    color: '#666',
-    marginTop: 2,
-  },
-  videoBox: {
-    marginTop: 8,
-    padding: 10,
-    borderRadius: 10,
-    backgroundColor: '#e8f5e9',
-  },
-  videoUrlHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    marginBottom: 4,
-  },
-  videoUrl: {
-    fontSize: 11,
-    fontFamily: 'Menlo',
-    color: '#1b5e20',
-  },
-  logHeader: {
-    marginTop: 4,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-  },
-  btnGhost: {
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 8,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: '#c8c7cc',
-    backgroundColor: '#fff',
-  },
-  btnGhostText: {
-    fontSize: 12,
-    color: '#444',
-    fontWeight: '500',
-  },
-  log: {
-    minHeight: 120,
-    fontSize: 11,
-    fontFamily: 'Menlo',
-    color: '#333',
-    backgroundColor: '#fff',
-    padding: 10,
-    borderRadius: 10,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: '#ddd',
-  },
-});
+const useStyles = () =>
+  StyleSheet.create({
+    root: {
+      flex: 1,
+    },
+    safe: {
+      flex: 1,
+      backgroundColor: '#f2f2f7',
+    },
+    scroll: {
+      flex: 1,
+    },
+    content: {
+      padding: 16,
+      paddingBottom: 40,
+      gap: 8,
+    },
+    title: {
+      fontSize: 22,
+      fontWeight: '700',
+      color: '#111',
+    },
+    subtitle: {
+      fontSize: 13,
+      color: '#666',
+      marginBottom: 8,
+    },
+    label: {
+      fontSize: 13,
+      color: '#666',
+      marginTop: 4,
+    },
+    input: {
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: '#ccc',
+      borderRadius: 10,
+      paddingHorizontal: 12,
+      paddingVertical: 10,
+      fontSize: 14,
+      backgroundColor: '#fff',
+    },
+    inputMultiline: {
+      minHeight: 72,
+      textAlignVertical: 'top',
+    },
+    btnPrimary: {
+      marginTop: 4,
+      paddingVertical: 12,
+      borderRadius: 10,
+      backgroundColor: '#007aff',
+      alignItems: 'center',
+    },
+    btnDisabled: {
+      opacity: 0.45,
+    },
+    btnText: {
+      color: '#fff',
+      fontSize: 15,
+      fontWeight: '600',
+    },
+    ruleCard: {
+      padding: 12,
+      borderRadius: 10,
+      backgroundColor: '#e8f1ff',
+      gap: 4,
+    },
+    ruleTitle: {
+      fontSize: 16,
+      fontWeight: '700',
+      color: '#003d99',
+    },
+    ruleMeta: {
+      fontSize: 12,
+      color: '#335',
+    },
+    loader: {
+      marginVertical: 8,
+    },
+    tipBox: {
+      marginTop: 8,
+      paddingVertical: 10,
+      paddingHorizontal: 12,
+      borderRadius: 10,
+      backgroundColor: '#fff4e5',
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: '#ffd29d',
+    },
+    tipText: {
+      color: '#8a5200',
+      fontSize: 12,
+    },
+    block: {
+      marginTop: 8,
+      padding: 10,
+      borderRadius: 10,
+      backgroundColor: '#fff',
+      gap: 4,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: '#e5e5ea',
+    },
+    blockTitle: {
+      fontSize: 14,
+      fontWeight: '600',
+      color: '#111',
+      marginBottom: 4,
+    },
+    row: {
+      paddingVertical: 8,
+      borderBottomWidth: StyleSheet.hairlineWidth,
+      borderBottomColor: '#eee',
+    },
+    rowTitle: {
+      fontSize: 14,
+      color: '#000',
+    },
+    rowSub: {
+      fontSize: 11,
+      color: '#666',
+      marginTop: 2,
+    },
+    videoBox: {
+      marginTop: 8,
+      padding: 10,
+      borderRadius: 10,
+      backgroundColor: '#e8f5e9',
+    },
+    videoUrlHeader: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+      marginBottom: 4,
+    },
+    videoUrl: {
+      fontSize: 11,
+      fontFamily: 'Menlo',
+      color: '#1b5e20',
+    },
+    logHeader: {
+      marginTop: 4,
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+    },
+    btnGhost: {
+      paddingHorizontal: 10,
+      paddingVertical: 6,
+      borderRadius: 8,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: '#c8c7cc',
+      backgroundColor: '#fff',
+    },
+    btnGhostText: {
+      fontSize: 12,
+      color: '#444',
+      fontWeight: '500',
+    },
+    log: {
+      minHeight: 120,
+      fontSize: 11,
+      fontFamily: 'Menlo',
+      color: '#333',
+      backgroundColor: '#fff',
+      padding: 10,
+      borderRadius: 10,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: '#ddd',
+    },
+  });

@@ -1,0 +1,8 @@
+{
+  "declaredAt": "2026-10-29T14:40:09.966554+00:00",
+  "cases": 31,
+  "casesSha256": "611408dc58763e2850cfd9277be0d547b13cbaa383c24798aacb8e911e816c39",
+  "probeSha256": "14ef0f1606ddfe4d9a59f66b98e53c4e4930ee97e0b28493eeae8112d6a90969",
+  "scope": "Same captured public live response bytes/status/selectedheaders replayed via actual original full default executor/Dio and current target Fetch/RN-XHR-JS with NodeHTTPbridge. Live target issued33requests;2networkfailures have noHTTPbody and are explicitlyexcluded,not faked as HTTP. Captures are already decoded content-encoding bytes;no gzip/TLS/cache/profile/native/clock equivalence claim. RawruleJSON frompublicupstream,chapterinput usesactualfirstsearchresult. Sourceheaderport=originalpool0;targetMath.random0.",
+  "nativeAccepted": false
+}

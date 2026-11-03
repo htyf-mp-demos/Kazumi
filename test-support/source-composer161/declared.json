@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T06:42:58.659177+00:00",
+  "cases": 36,
+  "casesSha256": "275e886593d6cb788bca99edecc5f53585b6083d032b3fb16bc72ecadb0c7a03",
+  "scope": "Complete original submit/focus/ownership/resume getters. Explicit focus-manager/media/route/lifecycle/timer/dialog/chat/canvas adapters; no actual widget/IME/native focus/ticker/raster acceptance."
+}

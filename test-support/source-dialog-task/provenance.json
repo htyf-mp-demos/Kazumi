@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-10-28T08:27:01.594Z",
+  "cases": 13,
+  "sourceFiles": {
+    "../lib/bean/dialog/dialog_task.dart": "1f967d267d77d8c672b3e25fdc6d293a7e4366d9f7934691b7a68b4327b97fe2",
+    "../lib/bean/dialog/dialog.dart": "5600e8b226fb4bd24dbad9dcd3e0b76788d1019210b4edf88c687da094a0b26c"
+  },
+  "extractions": [
+    {
+      "source": "../lib/bean/dialog/dialog_task.dart",
+      "offset": 855,
+      "length": 4900,
+      "file": "source-classes.dart.txt"
+    },
+    {
+      "source": "../lib/bean/dialog/dialog.dart",
+      "offset": 263,
+      "length": 492,
+      "file": "source-handle.dart.txt"
+    }
+  ],
+  "copies": {
+    "source-classes.dart.txt": "9b5ae064b957e20e6fc12597277944fe7eab79dd31cf9cbef48df43086c4fdfb",
+    "source-handle.dart.txt": "801a65e0ae4956c6cd382773e42b599dca5e18745467cfded05d81462f8f7493",
+    "boundaries.dart.txt": "6b1aa130d5b6864a394d8b71480bdeb9d751d936e63ffd7e9b8cc32899f38ed9",
+    "scenarios.dart.txt": "86e556a3a399983ef0d8a9843a54d7bdeeaa6382278a07b5cc0e7b593f69bea4",
+    "probe.dart": "a0c4ee4037ca24b4a0bb4b52e5b04a2c15d6e2097544cf49b9202aa322bedce8"
+  },
+  "scope": "Unchanged original app controller/task/cancellation and handle classes executed by actual Dart. Flutter context/notifier/route/render and toast/log boundaries are explicit adapters; no Flutter widget tree, scheduler frame or native UI is executed.",
+  "resultFiles": {
+    "results.json": "19c186569bf3b5165d2bc9ec3bacf45c0ca8a0ca51dc960f47f67fc433078879"
+  },
+  "dartVersion": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "resultsCount": 13
+}

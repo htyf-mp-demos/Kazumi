@@ -1,3 +1,16 @@
+import {
+  parseSourceApiSearch,
+  parseSourceApiChapter,
+  sourceApiSearchToJson,
+  sourceApiChapterToJson,
+} from './source-rule-config';
+import {
+  sourceRuleBool,
+  sourceRuleString,
+  sourceRuleValueText,
+} from '../parse/source-rule-values';
+import type { ApiSearchConfig, ApiChapterConfig } from '../engine/api-stage';
+import { PLUGIN_API_LEVEL } from '../constants';
 /**
  * 插件规则模型，对应 Kazumi 规则 JSON（KazumiRules 仓库格式）。
  *
@@ -5,13 +18,19 @@
  * searchURL 中的 `@keyword` 会在搜索时替换为 encodeURIComponent 后的关键词。
  */
 import {
-  emptyAntiCrawlerConfig,
   parseAntiCrawlerConfig,
+  antiCrawlerConfigToJson,
   type AntiCrawlerConfig,
 } from './anti-crawler-config';
 
 /** Kazumi 插件规则，序列化字段名见 pluginRuleToJson */
 export type PluginRule = {
+  /** Script source, persisted only by the target's local rule codec. */
+  scriptSource?: { format: 'drpy3'; code: string; sourceUrl?: string; localBundle?: {entry:string; files:{path:string; base64:string}[]} };
+  searchMode?: 'xpath' | 'api';
+  chapterMode?: 'xpath' | 'api';
+  searchApiConfig?: ApiSearchConfig;
+  chapterApiConfig?: ApiChapterConfig;
   /**
    * 规则 API 版本号（字符串形式的整数）。
    * 需 <= PLUGIN_API_LEVEL，否则 RuleEngine.isPluginCompatible 返回 false。
@@ -66,36 +85,39 @@ export type PluginRule = {
   antiCrawlerConfig: AntiCrawlerConfig;
 };
 
-/** 从规则 JSON 对象解析，兼容 baseURL / baseUrl 两种字段名 */
+/** Source Plugin.fromJson; target local persisted baseUrl is adapted by its storage codec. */
 export function parsePluginRule(json: Record<string, unknown>): PluginRule {
   return {
-    api: String(json.api ?? '1'),
-    type: String(json.type ?? 'anime'),
-    name: String(json.name ?? ''),
-    version: String(json.version ?? ''),
-    muliSources: Boolean(json.muliSources ?? true),
-    useWebview: Boolean(json.useWebview ?? true),
-    useNativePlayer: Boolean(json.useNativePlayer ?? true),
-    usePost: Boolean(json.usePost ?? false),
-    useLegacyParser: Boolean(json.useLegacyParser ?? false),
-    adBlocker: Boolean(json.adBlocker ?? false),
-    userAgent: String(json.userAgent ?? ''),
-    baseUrl: String(json.baseURL ?? json.baseUrl ?? ''),
-    searchURL: String(json.searchURL ?? ''),
-    searchList: String(json.searchList ?? ''),
-    searchName: String(json.searchName ?? ''),
-    searchResult: String(json.searchResult ?? ''),
-    chapterRoads: String(json.chapterRoads ?? ''),
-    chapterResult: String(json.chapterResult ?? ''),
-    referer: String(json.referer ?? ''),
-    antiCrawlerConfig: parseAntiCrawlerConfig(
-      json.antiCrawlerConfig as Record<string, unknown> | undefined,
-    ),
+    api: json.api == null ? '1' : sourceRuleValueText(json.api),
+    type: sourceRuleString(json.type, 'anime'),
+    name: sourceRuleString(json.name),
+    version: json.version == null ? '' : sourceRuleValueText(json.version),
+    muliSources: sourceRuleBool(json.muliSources, true, true),
+    useWebview: sourceRuleBool(json.useWebview, true, true),
+    useNativePlayer: sourceRuleBool(json.useNativePlayer, true, true),
+    usePost: sourceRuleBool(json.usePost, false),
+    useLegacyParser: sourceRuleBool(json.useLegacyParser, false),
+    adBlocker: sourceRuleBool(json.adBlocker, false),
+    userAgent: sourceRuleString(json.userAgent),
+    baseUrl: sourceRuleString(json.baseURL),
+    searchURL: sourceRuleString(json.searchURL),
+    searchList: sourceRuleString(json.searchList),
+    searchName: sourceRuleString(json.searchName),
+    searchResult: sourceRuleString(json.searchResult),
+    chapterRoads: sourceRuleString(json.chapterRoads),
+    chapterResult: sourceRuleString(json.chapterResult),
+    referer: sourceRuleString(json.referer, '', false),
+    searchMode: json.searchMode === 'api' ? 'api' : 'xpath',
+    chapterMode: json.chapterMode === 'api' ? 'api' : 'xpath',
+    searchApiConfig: parseSourceApiSearch(json.searchApiConfig),
+    chapterApiConfig: parseSourceApiChapter(json.chapterApiConfig),
+    antiCrawlerConfig: parseAntiCrawlerConfig(json.antiCrawlerConfig),
   };
 }
-
-/** 序列化为 Kazumi 规则 JSON 格式（baseUrl → baseURL） */
+/** Source Plugin.toJson keeps configured inactive API sides and canonical key order. */
 export function pluginRuleToJson(rule: PluginRule): Record<string, unknown> {
+  const search = rule.searchApiConfig ?? parseSourceApiSearch(null),
+    chapter = rule.chapterApiConfig ?? parseSourceApiChapter(null);
   return {
     api: rule.api,
     type: rule.type,
@@ -116,32 +138,18 @@ export function pluginRuleToJson(rule: PluginRule): Record<string, unknown> {
     chapterRoads: rule.chapterRoads,
     chapterResult: rule.chapterResult,
     referer: rule.referer,
-    antiCrawlerConfig: rule.antiCrawlerConfig,
+    searchMode: rule.searchMode ?? 'xpath',
+    chapterMode: rule.chapterMode ?? 'xpath',
+    ...(rule.searchMode === 'api' || search.request.url.length
+      ? { searchApiConfig: sourceApiSearchToJson(search) }
+      : {}),
+    ...(rule.chapterMode === 'api' || chapter.request.url.length
+      ? { chapterApiConfig: sourceApiChapterToJson(chapter) }
+      : {}),
+    antiCrawlerConfig: antiCrawlerConfigToJson(rule.antiCrawlerConfig),
   };
 }
-
-/** 创建空白模板规则，供编辑器或测试使用 */
+/** Source Plugin.fromTemplate uses the current API level. */
 export function createEmptyPluginRule(): PluginRule {
-  return {
-    api: '1',
-    type: 'anime',
-    name: '',
-    version: '',
-    muliSources: true,
-    useWebview: true,
-    useNativePlayer: true,
-    usePost: false,
-    useLegacyParser: false,
-    adBlocker: false,
-    userAgent: '',
-    baseUrl: '',
-    searchURL: '',
-    searchList: '',
-    searchName: '',
-    searchResult: '',
-    chapterRoads: '',
-    chapterResult: '',
-    referer: '',
-    antiCrawlerConfig: emptyAntiCrawlerConfig(),
-  };
+  return parsePluginRule({ api: String(PLUGIN_API_LEVEL) });
 }

@@ -1,0 +1,47 @@
+import 'dart:async';
+class NativeFixture {
+ static final events=<String>[];static final scripts=<UserScript>[];static final evaluations=<String>[];
+ static PlatformInAppWebViewController? controller;static PlatformHeadlessInAppWebViewCreationParams? params;
+ static List<String> html=['<result/>'];static List<NativeCookie> cookies=[NativeCookie('clearance','fixture')];static String agent='SourceCaptchaFixture/134';
+ static FutureOr<dynamic> Function(String)? evaluate;static Future<void> Function()? cookieRead;
+ static void reset(){events.clear();scripts.clear();evaluations.clear();controller=null;params=null;html=['<result/>'];cookies=[NativeCookie('clearance','fixture')];agent='SourceCaptchaFixture/134';evaluate=null;cookieRead=null;}
+ static Future<void> bridge(String name,[String value=''])async{controller?.handlers[name]?.call([value]);}
+ static void navigation(){params?.onLoadStop?.call(controller!,WebUri('https://fixture.test/result'));}
+}
+class WebUri {WebUri(this.value);final String value;@override String toString()=>value;}
+class URLRequest {URLRequest({required this.url});final WebUri url;}
+enum UserScriptInjectionTime {AT_DOCUMENT_START,AT_DOCUMENT_END}
+class UserScript {UserScript({required this.source,required this.injectionTime});final String source;final UserScriptInjectionTime injectionTime;}
+class InAppWebViewSettings {InAppWebViewSettings({String?userAgent,bool?mediaPlaybackRequiresUserGesture,bool?cacheEnabled,bool?blockNetworkImage,bool?loadsImagesAutomatically,bool?upgradeKnownHostsToHTTPS,bool?safeBrowsingEnabled});}
+class PlatformHeadlessInAppWebViewCreationParams {
+ PlatformHeadlessInAppWebViewCreationParams({this.initialSettings,this.onWebViewCreated,this.onLoadStart,this.onLoadStop,this.onReceivedError});
+ final InAppWebViewSettings?initialSettings;final void Function(PlatformInAppWebViewController)?onWebViewCreated;
+ final void Function(PlatformInAppWebViewController,WebUri?)?onLoadStart,onLoadStop;
+ final void Function(dynamic,dynamic,dynamic)?onReceivedError;
+}
+class PlatformHeadlessInAppWebView {
+ PlatformHeadlessInAppWebView(this.params);final PlatformHeadlessInAppWebViewCreationParams params;
+ Future<void>run()async{NativeFixture.events.add('init');NativeFixture.params=params;final c=NativeFixture.controller=PlatformInAppWebViewController();params.onWebViewCreated?.call(c);}
+ void dispose(){NativeFixture.events.add('dispose');}
+}
+class PlatformInAppWebViewController {
+ final handlers=<String,dynamic Function(List<dynamic>)>{};
+ void addJavaScriptHandler({required String handlerName,required dynamic Function(List<dynamic>) callback}){handlers[handlerName]=callback;}
+ Future<void>removeAllUserScripts()async{NativeFixture.scripts.clear();}
+ Future<void>addUserScripts({required List<UserScript>userScripts})async{NativeFixture.scripts.addAll(userScripts);}
+ Future<void>loadUrl({required URLRequest urlRequest})async{NativeFixture.events.add(urlRequest.url.value=='about:blank'?'unload':'load');}
+ Future<dynamic>evaluateJavascript({required String source})async{
+  NativeFixture.evaluations.add(source);
+  if(NativeFixture.evaluate!=null)return await NativeFixture.evaluate!(source);
+  if(source.startsWith('document.readyState')){NativeFixture.events.add('html');return NativeFixture.html.length>1?NativeFixture.html.removeAt(0):NativeFixture.html.single;}
+  if(source=='navigator.userAgent;'){NativeFixture.events.add('ua');return NativeFixture.agent;}
+  NativeFixture.events.add('submit');return null;
+ }
+}
+class PlatformCookieManagerCreationParams {const PlatformCookieManagerCreationParams();}
+class NativeCookie {NativeCookie(this.name,this.value);final String name,value;}
+class PlatformCookieManager {
+ PlatformCookieManager(PlatformCookieManagerCreationParams params);
+ Future<void>deleteAllCookies()async{NativeFixture.events.add('clear-native-cookies');}
+ Future<List<NativeCookie>>getCookies({required WebUri url})async{NativeFixture.events.add('cookies');await NativeFixture.cookieRead?.call();return NativeFixture.cookies;}
+}

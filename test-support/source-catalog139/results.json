@@ -1,0 +1,4323 @@
+[
+  {
+    "id": "state-0-0",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": null,
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-1",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": null,
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-2",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-3",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-4",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": "#1d192b14",
+      "elevation": 1.0
+    }
+  },
+  {
+    "id": "state-0-5",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": "#1d192b14",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-6",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-7",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-8",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-9",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-10",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-11",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-12",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": "#1d192b14",
+      "elevation": 1.0
+    }
+  },
+  {
+    "id": "state-0-13",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": "#1d192b14",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-14",
+    "state": {
+      "background": "#e8def8ff",
+      "foreground": "#1d192bff",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-0-15",
+    "state": {
+      "background": "#1d1b201f",
+      "foreground": "#1d1b2061",
+      "overlay": "#1d192b1a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "action-0-install-False",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": true,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "icon",
+            "name": "add",
+            "size": 18.0,
+            "color": null
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "安装",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-0-install-True",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": false,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "loader",
+            "size": 20.0
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "安装中",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-0-update-False",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": true,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "icon",
+            "name": "sync",
+            "size": 18.0,
+            "color": null
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "更新",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-0-update-True",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": false,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "loader",
+            "size": 20.0
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "更新中",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-0-installed-False",
+    "tree": {
+      "type": "padding",
+      "padding": [
+        16.0,
+        14.0
+      ],
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "icon",
+            "name": "check",
+            "size": 18.0,
+            "color": "#49454fff"
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "已安装",
+            "color": "#49454fff"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-0-installed-True",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": false,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "loader",
+            "size": 20.0
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "更新中",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "state-1-0",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": null,
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-1",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": null,
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-2",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-3",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-4",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": "#e8def814",
+      "elevation": 1.0
+    }
+  },
+  {
+    "id": "state-1-5",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": "#e8def814",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-6",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-7",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-8",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-9",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-10",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-11",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-12",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": "#e8def814",
+      "elevation": 1.0
+    }
+  },
+  {
+    "id": "state-1-13",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": "#e8def814",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-14",
+    "state": {
+      "background": "#4a4458ff",
+      "foreground": "#e8def8ff",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "state-1-15",
+    "state": {
+      "background": "#e6e0e91f",
+      "foreground": "#e6e0e961",
+      "overlay": "#e8def81a",
+      "elevation": 0.0
+    }
+  },
+  {
+    "id": "action-1-install-False",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": true,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "icon",
+            "name": "add",
+            "size": 18.0,
+            "color": null
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "安装",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-1-install-True",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": false,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "loader",
+            "size": 20.0
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "安装中",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-1-update-False",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": true,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "icon",
+            "name": "sync",
+            "size": 18.0,
+            "color": null
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "更新",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-1-update-True",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": false,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "loader",
+            "size": 20.0
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "更新中",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-1-installed-False",
+    "tree": {
+      "type": "padding",
+      "padding": [
+        16.0,
+        14.0
+      ],
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "icon",
+            "name": "check",
+            "size": 18.0,
+            "color": "#cac4d0ff"
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "已安装",
+            "color": "#cac4d0ff"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "action-1-installed-True",
+    "tree": {
+      "type": "button",
+      "style": {
+        "minimum": [
+          108.0,
+          48.0
+        ],
+        "padding": [
+          16.0,
+          0.0
+        ]
+      },
+      "enabled": false,
+      "child": {
+        "type": "row",
+        "children": [
+          {
+            "type": "loader",
+            "size": 20.0
+          },
+          {
+            "type": "gap",
+            "width": 6.0
+          },
+          {
+            "type": "text",
+            "label": "更新中",
+            "color": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ripple-left-hold",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.317825108766556,
+          "cy": 12.081146836280823,
+          "r": 18.04147650307507,
+          "alpha": 5
+        },
+        "clocks": [
+          0.2,
+          0.015,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 8.045524504035711,
+          "cy": 12.26694242656231,
+          "r": 18.759347354468122,
+          "alpha": 13
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 9.78705711364746,
+          "cy": 12.711589050292968,
+          "r": 20.477358260232762,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.075,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 9.928637152910232,
+          "cy": 12.747737145423889,
+          "r": 20.617026073599895,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.076,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 12.172197264432906,
+          "cy": 13.320561003684997,
+          "r": 22.830283935130144,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.11,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 23.5565125502646,
+          "cy": 16.227194693684577,
+          "r": 34.06083896911382,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.225,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 53.9999697539839,
+          "cy": 23.99999227761291,
+          "r": 64.09311697327303,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.999,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-left-confirm",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.631647831201553,
+          "cy": 12.161271786689758,
+          "r": 18.351060634112546,
+          "alpha": 9
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.631647831201553,
+          "cy": 12.161271786689758,
+          "r": 18.351060634112546,
+          "alpha": 9
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.631647831201553,
+          "cy": 12.161271786689758,
+          "r": 18.351060634112546,
+          "alpha": 9
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 14.443554729223251,
+          "cy": 13.900482058525085,
+          "r": 25.07096370986585,
+          "alpha": 17
+        },
+        "clocks": [
+          0.6666666666666667,
+          0.13611111111111113,
+          0.06666666666666667
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 36.14653901457787,
+          "cy": 19.4416695356369,
+          "r": 46.48082045563776,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.35833333333333334,
+          0.19999999999999998
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.5973333333333334
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.6
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.9973333333333333
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-left-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 8.045524504035711,
+          "cy": 12.26694242656231,
+          "r": 18.759347354468122,
+          "alpha": 13
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 8.045524504035711,
+          "cy": 12.26694242656231,
+          "r": 18.759347354468122,
+          "alpha": 26
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.5
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 8.045524504035711,
+          "cy": 12.26694242656231,
+          "r": 18.759347354468122,
+          "alpha": 26
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.5
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 8.521297883987426,
+          "cy": 12.388416481018066,
+          "r": 19.228694784954524,
+          "alpha": 26
+        },
+        "clocks": [
+          0.5,
+          0.05,
+          0.5833333333333334
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 9.78705711364746,
+          "cy": 12.711589050292968,
+          "r": 20.477358260232762,
+          "alpha": 16
+        },
+        "clocks": [
+          0.5,
+          0.075,
+          0.75
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 12.349982833862306,
+          "cy": 13.365953063964843,
+          "r": 23.005668275039447,
+          "alpha": 0
+        },
+        "clocks": [
+          0.5,
+          0.1125,
+          1.0
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 12.439696819335222,
+          "cy": 13.38885876238346,
+          "r": 23.09417055434873,
+          "alpha": 0
+        },
+        "clocks": [
+          0.5,
+          0.113,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-left-cancel-confirm",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.631647831201553,
+          "cy": 12.161271786689758,
+          "r": 18.351060634112546,
+          "alpha": 9
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.631647831201553,
+          "cy": 12.161271786689758,
+          "r": 18.351060634112546,
+          "alpha": 22
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.6666666666666666
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.631647831201553,
+          "cy": 12.161271786689758,
+          "r": 18.351060634112546,
+          "alpha": 22
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.6666666666666666
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.94811113551259,
+          "cy": 12.24207092821598,
+          "r": 18.66324968247144,
+          "alpha": 19
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.94811113551259,
+          "cy": 12.24207092821598,
+          "r": 18.66324968247144,
+          "alpha": 9
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.94811113551259,
+          "cy": 12.24207092821598,
+          "r": 18.66324968247144,
+          "alpha": 9
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 33.30695838928223,
+          "cy": 18.71667022705078,
+          "r": 43.67959212656073,
+          "alpha": 16
+        },
+        "clocks": [
+          1.0,
+          0.3238888888888889,
+          0.7611851851851851
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-left-early-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-right-hold",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 167.43873438239098,
+          "cy": 64.78698955476284,
+          "r": 27.875271027872934,
+          "alpha": 4
+        },
+        "clocks": [
+          0.2,
+          0.015,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.15364821627736,
+          "cy": 64.29927613027394,
+          "r": 28.942888101845078,
+          "alpha": 10
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 163.07817573547362,
+          "cy": 63.13207874298096,
+          "r": 31.497912829072,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          0.075,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 162.8281514108181,
+          "cy": 63.03718999326229,
+          "r": 31.705626712350238,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          0.076,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 158.8661197245121,
+          "cy": 61.53352736532688,
+          "r": 34.997182397453585,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          0.11,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 138.76190336868166,
+          "cy": 53.903613929077984,
+          "r": 51.69925670677815,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          0.225,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.00005341317737,
+          "cy": 33.50002027126611,
+          "r": 96.36324146852093,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          0.999,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-right-confirm",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.88453680872917,
+          "cy": 64.57666155993938,
+          "r": 28.335684350805682,
+          "alpha": 7
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.88453680872917,
+          "cy": 64.57666155993938,
+          "r": 28.335684350805682,
+          "alpha": 7
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.88453680872917,
+          "cy": 64.57666155993938,
+          "r": 28.335684350805682,
+          "alpha": 7
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 154.8549990952015,
+          "cy": 60.01123459637165,
+          "r": 38.329519934448975,
+          "alpha": 13
+        },
+        "clocks": [
+          0.6666666666666667,
+          0.13611111111111113,
+          0.06666666666666667
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 116.52845237851143,
+          "cy": 45.465617468953134,
+          "r": 70.17024528041908,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          0.35833333333333334,
+          0.19999999999999998
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.5973333333333334
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 20
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.6
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.9973333333333333
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-right-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.15364821627736,
+          "cy": 64.29927613027394,
+          "r": 28.942888101845078,
+          "alpha": 10
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.15364821627736,
+          "cy": 64.29927613027394,
+          "r": 28.942888101845078,
+          "alpha": 20
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.5
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.15364821627736,
+          "cy": 64.29927613027394,
+          "r": 28.942888101845078,
+          "alpha": 20
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.5
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 165.31345267295836,
+          "cy": 63.98040673732758,
+          "r": 29.640901302185878,
+          "alpha": 20
+        },
+        "clocks": [
+          0.5,
+          0.05,
+          0.5833333333333334
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 163.07817573547362,
+          "cy": 63.13207874298096,
+          "r": 31.497912829072,
+          "alpha": 13
+        },
+        "clocks": [
+          0.5,
+          0.075,
+          0.75
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 158.55215797424316,
+          "cy": 61.41437320709228,
+          "r": 35.258013876306855,
+          "alpha": 0
+        },
+        "clocks": [
+          0.5,
+          0.1125,
+          1.0
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 158.39372689351438,
+          "cy": 61.354245748743416,
+          "r": 35.389634409850856,
+          "alpha": 0
+        },
+        "clocks": [
+          0.5,
+          0.113,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-right-cancel-confirm",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.88453680872917,
+          "cy": 64.57666155993938,
+          "r": 28.335684350805682,
+          "alpha": 7
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.88453680872917,
+          "cy": 64.57666155993938,
+          "r": 28.335684350805682,
+          "alpha": 17
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.6666666666666666
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.88453680872917,
+          "cy": 64.57666155993938,
+          "r": 28.335684350805682,
+          "alpha": 17
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.6666666666666666
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.32567607983947,
+          "cy": 64.36456381343305,
+          "r": 28.799971705123383,
+          "alpha": 14
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.32567607983947,
+          "cy": 64.36456381343305,
+          "r": 28.799971705123383,
+          "alpha": 7
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 166.32567607983947,
+          "cy": 64.36456381343305,
+          "r": 28.799971705123383,
+          "alpha": 7
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 121.54303092956543,
+          "cy": 47.3687406539917,
+          "r": 66.00426028964577,
+          "alpha": 12
+        },
+        "clocks": [
+          1.0,
+          0.3238888888888889,
+          0.7611851851851851
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 85.0,
+          "cy": 33.5,
+          "r": 96.36328584283733,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-right-early-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 168.0,
+          "cy": 65.0,
+          "r": 27.408985752851198,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-center-hold",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.04147650307507,
+          "alpha": 51
+        },
+        "clocks": [
+          0.2,
+          0.015,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.759347354468122,
+          "alpha": 128
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 20.477358260232762,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          0.075,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 20.617026073599895,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          0.076,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 22.830283935130144,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          0.11,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 34.06083896911382,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          0.225,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09311697327303,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          0.999,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-center-confirm",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.351060634112546,
+          "alpha": 85
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.351060634112546,
+          "alpha": 85
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.351060634112546,
+          "alpha": 85
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 25.07096370986585,
+          "alpha": 170
+        },
+        "clocks": [
+          0.6666666666666667,
+          0.13611111111111113,
+          0.06666666666666667
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 46.48082045563776,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          0.35833333333333334,
+          0.19999999999999998
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.5973333333333334
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 255
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.6
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 2
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.9973333333333333
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-center-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.759347354468122,
+          "alpha": 128
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.759347354468122,
+          "alpha": 255
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.5
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.759347354468122,
+          "alpha": 255
+        },
+        "clocks": [
+          0.5,
+          0.0375,
+          0.5
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 19.228694784954524,
+          "alpha": 255
+        },
+        "clocks": [
+          0.5,
+          0.05,
+          0.5833333333333334
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 20.477358260232762,
+          "alpha": 159
+        },
+        "clocks": [
+          0.5,
+          0.075,
+          0.75
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 23.005668275039447,
+          "alpha": 0
+        },
+        "clocks": [
+          0.5,
+          0.1125,
+          1.0
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 23.09417055434873,
+          "alpha": 0
+        },
+        "clocks": [
+          0.5,
+          0.113,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-center-cancel-confirm",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.351060634112546,
+          "alpha": 85
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.351060634112546,
+          "alpha": 213
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.6666666666666666
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.351060634112546,
+          "alpha": 213
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.025,
+          0.6666666666666666
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.66324968247144,
+          "alpha": 184
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.66324968247144,
+          "alpha": 85
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 18.66324968247144,
+          "alpha": 85
+        },
+        "clocks": [
+          0.33333333333333337,
+          0.035,
+          0.711111111111111
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 43.67959212656073,
+          "alpha": 152
+        },
+        "clocks": [
+          1.0,
+          0.3238888888888889,
+          0.7611851851851851
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-center-early-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 24.0,
+          "cy": 54.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-reduced-hold",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 36.06255683898926,
+          "cy": 23.515204238891602,
+          "r": 41.61549304614009,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.3,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 52.54033102886751,
+          "cy": 23.96054948726669,
+          "r": 62.26401578861313,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.7499999999999999,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-reduced-confirm",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 46.67371345162392,
+          "cy": 23.801992255449296,
+          "r": 54.912477585139214,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.5,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 46.67371345162392,
+          "cy": 23.801992255449296,
+          "r": 54.912477585139214,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.5,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 46.67371345162392,
+          "cy": 23.801992255449296,
+          "r": 54.912477585139214,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.5,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-reduced-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 52.54033102886751,
+          "cy": 23.96054948726669,
+          "r": 62.26401578861313,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.7499999999999999,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 52.54033102886751,
+          "cy": 23.96054948726669,
+          "r": 62.26401578861313,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.7499999999999999,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 52.54033102886751,
+          "cy": 23.96054948726669,
+          "r": 62.26401578861313,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.7499999999999999,
+          0.0
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 54.0,
+          "cy": 24.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-reduced-early-cancel",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 17.0,
+          "cy": 23.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ripple-live-resize",
+    "snapshots": [
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.0,
+          "cy": 12.0,
+          "r": 17.727944043232988,
+          "alpha": 0
+        },
+        "clocks": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 7.807784765958786,
+          "cy": 12.2062429189682,
+          "r": 18.524818606343878,
+          "alpha": 10
+        },
+        "clocks": [
+          0.4,
+          0.03,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 8.667130261659622,
+          "cy": 12.618728756904602,
+          "r": 18.524818606343878,
+          "alpha": 10
+        },
+        "clocks": [
+          0.4,
+          0.03,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 10.615705490112305,
+          "cy": 13.341911315917969,
+          "r": 19.456221550416263,
+          "alpha": 19
+        },
+        "clocks": [
+          0.7333333333333334,
+          0.055,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 10.615705490112305,
+          "cy": 13.341911315917969,
+          "r": 19.456221550416263,
+          "alpha": 19
+        },
+        "clocks": [
+          0.7333333333333334,
+          0.055,
+          0.0
+        ],
+        "running": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": false,
+        "paint": {
+          "cx": 47.79184625744819,
+          "cy": 27.139241909980775,
+          "r": 37.2261112905428,
+          "alpha": 26
+        },
+        "clocks": [
+          1.0,
+          0.255,
+          0.12
+        ],
+        "running": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "disposed": true,
+        "paint": {
+          "cx": 104.0,
+          "cy": 48.0,
+          "r": 64.09314681077663,
+          "alpha": 0
+        },
+        "clocks": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "running": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T07:45:45.986013+00:00",
+  "cases": 37,
+  "casesSha256": "16987da59bda507313d3db4ed70c2ef3732f55e6aec077dea07c21ec65eab972",
+  "scope": "Complete original LogEntry and complete original scheduled auto-scroll method under explicit post-frame/scroll-controller adapters; no real Flutter Widget/native layout or frame acceptance."
+}

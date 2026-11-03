@@ -1,0 +1,20 @@
+  bool isDanmakuBlocked(String? danmaku) {
+    if (danmaku == null || danmaku.isEmpty) return false;
+    for (String item in shieldList) {
+      if (item.isEmpty) continue;
+      if (item.startsWith('/') && item.endsWith('/')) {
+        if (item.length <= 2) continue;
+        String pattern = item.substring(1, item.length - 1);
+        try {
+          if (RegExp(pattern).hasMatch(danmaku)) return true;
+        } catch (_) {
+          KazumiLogger()
+              .e('Danmaku: invalid danmaku shield regex pattern: $pattern');
+          continue;
+        }
+      } else {
+        if (danmaku.contains(item)) return true;
+      }
+    }
+    return false;
+  }

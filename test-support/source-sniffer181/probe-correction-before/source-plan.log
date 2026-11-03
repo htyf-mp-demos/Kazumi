@@ -1,0 +1,14 @@
+Unhandled exception:
+NoSuchMethodError: Class 'UserScriptInjectionTime' has no instance getter 'name'.
+Receiver: Instance of 'UserScriptInjectionTime'
+Tried calling: name
+#0      Object.noSuchMethod (dart:core-patch/object_patch.dart:38:5)
+#1      main.<anonymous closure> (file:///Users/dgz/code/github/Kazumi/htyf/test-support/source-sniffer181/probe.dart:273:382)
+#2      MappedListIterable.elementAt (dart:_internal/iterable.dart:443:31)
+#3      ListIterator.moveNext (dart:_internal/iterable.dart:372:26)
+#4      new _GrowableList._ofEfficientLengthIterable (dart:core-patch/growable_array.dart:194:27)
+#5      new _GrowableList.of (dart:core-patch/growable_array.dart:154:28)
+#6      new List.of (dart:core-patch/array_patch.dart:39:18)
+#7      ListIterable.toList (dart:_internal/iterable.dart:224:7)
+#8      main (file:///Users/dgz/code/github/Kazumi/htyf/test-support/source-sniffer181/probe.dart:273:435)
+<asynchronous suspension>

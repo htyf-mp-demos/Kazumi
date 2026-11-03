@@ -1,0 +1,536 @@
+[
+  {
+    "id": "playing",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "paused",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "buffering",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "zero-position",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        0,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "loading",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "no-identity",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "identity-cannot-record",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "paused-completed",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "toast",
+        "正在加载第2集"
+      ],
+      "cancel",
+      [
+        "change",
+        2,
+        0
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": true
+  },
+  {
+    "id": "completed",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      [
+        "toast",
+        "正在加载第2集"
+      ],
+      "cancel",
+      [
+        "change",
+        2,
+        0
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": true
+  },
+  {
+    "id": "completed-no-autonext",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "completed-last",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "completed-no-next-ref",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "cancel",
+      [
+        "change",
+        2,
+        0
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": true
+  },
+  {
+    "id": "completed-while-loading",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "near-end",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "restart",
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "near-end-no-next",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "restart",
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "near-end-playing",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "desktop",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      [
+        "volume",
+        45.0
+      ],
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "desktop-volume-held",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "mobile-volume-held",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "mobile-brightness-held",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "desktop-brightness-held",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      [
+        "volume",
+        45.0
+      ],
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "unmount-before-brightness",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      "syncplay"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "completed-unmount-before-brightness",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        8000
+      ],
+      [
+        "toast",
+        "正在加载第2集"
+      ],
+      "cancel",
+      [
+        "change",
+        2,
+        0
+      ],
+      "syncplay"
+    ],
+    "cancelled": true
+  },
+  {
+    "id": "history-raw-precision",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2250,
+        8123
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "history-no-duration",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        2200,
+        0
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "history-negative-position",
+    "events": [
+      "sync",
+      "pip",
+      "audio",
+      "danmaku",
+      "read-brightness",
+      [
+        "history",
+        -1,
+        8000
+      ],
+      "syncplay",
+      [
+        "brightness",
+        0.7
+      ]
+    ],
+    "cancelled": false
+  }
+]

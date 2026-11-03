@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ios-child-webkit-fetch",
+    "platform": "ios",
+    "legacy": false,
+    "frame": "child",
+    "bridge": "webkit",
+    "steps": [
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "fetch",
+        "url": "https://cdn.test/stream",
+        "responseUrl": "https://cdn.test/stream",
+        "body": "#EXTM3U\n",
+        "consume": "clone",
+        "headers": {
+          "X-Media-Key": "frame-fixture"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ios-child-webkit-video",
+    "platform": "ios",
+    "legacy": false,
+    "frame": "child",
+    "bridge": "webkit",
+    "steps": [
+      {
+        "action": "html",
+        "html": "<iframe src=\"https://nested.test/\" loading=\"lazy\"></iframe><video src=\"https://cdn.test/frame.mp4\"></video>"
+      },
+      {
+        "action": "phase",
+        "phase": "start"
+      },
+      {
+        "action": "phase",
+        "phase": "end"
+      }
+    ]
+  }
+]

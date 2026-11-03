@@ -1,0 +1,6 @@
+  void didUpdateWidget(_CopyButton oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.value != widget.value) {
+      _copied = false;
+    }
+  }

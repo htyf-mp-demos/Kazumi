@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-10-28T04:51:20.505Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 634,
+  "uppercase": {
+    "scalarsChecked": 1112064,
+    "changed": 1031,
+    "sha256": "cee7f509e9b35a1a0b79cae16b2f74aa2ca11fc80ddeef562a1e67f9604347c5"
+  },
+  "counts": {
+    "template": 1,
+    "dto": 543,
+    "import": 44,
+    "decode": 40,
+    "encode": 6
+  },
+  "sourceFiles": {
+    "../lib/plugins/plugins.dart": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
+    "../lib/plugins/api_rule_config.dart": "f1f19510e7608db17830bb9618ca668680e9a7920e71fa1b3d5102bd1ffc34d7",
+    "../lib/plugins/anti_crawler_config.dart": "11626830fbf4567f4c25190f492740d5e015e79b10df06db1a4c729d03afd161",
+    "../lib/services/plugin/plugin_import_parser.dart": "b02e374b1271f0a0a7a02e751aa9b8b1bff19a721a7efc09c4a829f0e04f51f3",
+    "../lib/utils/encoding.dart": "8d29add4887e09b4e1ef83e8c73bdc36515fa1335a43bf2bdc1ef945c2827c6d",
+    "../lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c"
+  },
+  "copies": {
+    "probe.dart": "751e9d77c5d36b7106a798ebd7bc810da651bdff93d011b7db06fbbccfa1815f",
+    "uppercase-probe.dart": "be008f06a26a2d2fa467aef5d1b00418be5c763f0b373fd974e1b139f0bb8e31",
+    "source-plugin-model.dart": "68bf5b92760b5ed23248576e3e52443dd538407bd34bf1efb0a5a0b0c62d91ae",
+    "source-api-config.dart": "7c1e8233be806a2130bea7018520eb25cb6cec2485cb06da38cd07b9509a9fb2",
+    "source-anti-config.dart": "1cdff3c914e2a20367be9acbd590f3478683cd13d0226e0b8ec5cde875b6e7cd",
+    "source-import.dart": "a113343cdc44517e64a374f25d9672a41bb8716942e013579d308543f494040e",
+    "source-encoding.dart": "363d9b0d5545fb0616b7bec141b2e595d9fd6fce14a63c63049364d7d1109476"
+  },
+  "sdkSources": {
+    ".htyf/tools/dart-3.13.7/dart-sdk/lib/_internal/vm_shared/lib/integers_patch.dart": "3798e3f5a4c0597ac45d3603abcb7316e8868ad0584c958a9730254cd123a625",
+    ".htyf/tools/dart-3.13.7/dart-sdk/lib/convert/base64.dart": "db95fe2459011ca9e8a2478d60b0d133376984687493dfdf0d01b14f7b7669ee",
+    ".htyf/tools/dart-3.13.7/dart-sdk/lib/core/exceptions.dart": "a80c35bd587a82119aad78082ca42e80c04c391aa38da0c6f8cc610c8e0e84f3"
+  },
+  "scope": "Actual complete Plugin model constructors/fromJson/fromTemplate/toJson/getters, API/anti-crawler config classes, encoding.dart and PluginImportParser. Non-model network methods/static engine excluded at the declared RuleExecutionConfig seam; only ApiEndpoints constant adapter. No model-field adapters, network, native UI or storage execution."
+}

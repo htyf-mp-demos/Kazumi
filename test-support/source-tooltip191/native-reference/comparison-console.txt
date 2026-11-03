@@ -1,0 +1,68 @@
+ios {"affine":{"total":18,"passesAt1e6":18,"maxError":1.1368683772161603e-13,"matchesAt1e4":18,"matchesAt1e3":18,"oldMismatches":12},"singular":{"total":2,"passesAt1e6":2,"maxError":0,"matchesAt1e4":2,"matchesAt1e3":2,"oldMismatches":0},"projective":{"total":10,"passesAt1e6":3,"maxError":4.261500000000041,"matchesAt1e4":3,"matchesAt1e3":3,"oldMismatches":10},"noncoplanar-open":{"total":1,"passesAt1e6":1,"maxError":0,"matchesAt1e4":1,"matchesAt1e3":1,"oldMismatches":1}}
+{
+  "id": "identity--perspective",
+  "category": "projective",
+  "floatBytes": 8,
+  "sourceVisible": true,
+  "metricFrame": {
+    "width": 402,
+    "height": 800,
+    "target": [
+      128.224,
+      205.824
+    ]
+  },
+  "metricPosition": [
+    100.22399999999999,
+    229.824
+  ],
+  "sourceTarget": [
+    125.78125000000001,
+    201.5625
+  ],
+  "sourcePosition": [
+    97.78125000000001,
+    225.5625
+  ],
+  "error": 4.261500000000012,
+  "oldPosition": [
+    100.22399999999999,
+    229.824
+  ],
+  "oldError": 4.261500000000012,
+  "passes": false
+}
+android {"affine":{"total":18,"passesAt1e6":2,"maxError":0.00004281278302187275,"matchesAt1e4":18,"matchesAt1e3":18,"oldMismatches":16},"singular":{"total":2,"passesAt1e6":2,"maxError":0,"matchesAt1e4":2,"matchesAt1e3":2,"oldMismatches":0},"projective":{"total":10,"passesAt1e6":0,"maxError":4.261521559495179,"matchesAt1e4":3,"matchesAt1e3":3,"oldMismatches":10},"noncoplanar-open":{"total":1,"passesAt1e6":0,"maxError":0.0000036502106155467118,"matchesAt1e4":1,"matchesAt1e3":1,"oldMismatches":1}}
+{
+  "id": "identity--perspective",
+  "category": "projective",
+  "floatBytes": 4,
+  "sourceVisible": true,
+  "metricFrame": {
+    "width": 402,
+    "height": 800,
+    "target": [
+      128.2239990234375,
+      205.82400512695312
+    ]
+  },
+  "metricPosition": [
+    100.2239990234375,
+    229.82400512695312
+  ],
+  "sourceTarget": [
+    125.78125000000001,
+    201.5625
+  ],
+  "sourcePosition": [
+    97.78125000000001,
+    225.5625
+  ],
+  "error": 4.261505126953125,
+  "oldPosition": [
+    100.2239990234375,
+    229.82400512695312
+  ],
+  "oldError": 4.261505126953125,
+  "passes": false
+}

@@ -1,0 +1,8 @@
+  void _playScreenshotFeedback() {
+    if (!mounted ||
+        widget.disableAnimations ||
+        MediaQuery.disableAnimationsOf(context)) {
+      return;
+    }
+    _screenshotFeedbackController.forward(from: 0);
+  }

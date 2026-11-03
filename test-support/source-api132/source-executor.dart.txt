@@ -1,0 +1,70 @@
+abstract interface class RuleRequestExecutor {
+  Future<String> execute(
+    PreparedRuleRequest request,
+    RuleExecutionConfig config, {
+    CancelToken? cancelToken,
+  });
+}
+
+class _DefaultRuleRequestExecutor implements RuleRequestExecutor {
+  @override
+  Future<String> execute(
+    PreparedRuleRequest request,
+    RuleExecutionConfig config, {
+    CancelToken? cancelToken,
+  }) async {
+    final cookieHeader = request.includeCookies
+        ? await _cookieHeaderFor(config.pluginName, request.url)
+        : '';
+    final verifiedUserAgent = cookieHeader.isNotEmpty
+        ? PluginCookieManager.instance.userAgentFor(config.pluginName)
+        : null;
+    // Header names are lowercased so a rule-supplied 'User-Agent' collides
+    // with ours instead of being sent as a second, conflicting header.
+    final headers = <String, dynamic>{
+      'referer': '${config.baseUrl}/',
+      if (cookieHeader.isNotEmpty) 'cookie': cookieHeader,
+      for (final entry in request.headers.entries)
+        entry.key.toLowerCase(): entry.value,
+      // Clearance cookies are bound to the User-Agent they were issued to,
+      // so the verified UA overrides the rule's own; sending a different one
+      // would make the site serve the challenge page again.
+      if (verifiedUserAgent != null) 'user-agent': verifiedUserAgent,
+    };
+    if (request.method == 'POST') {
+      switch (request.bodyType) {
+        case ApiBodyType.json:
+          headers.putIfAbsent('content-type', () => 'application/json');
+          break;
+        case ApiBodyType.form:
+          headers.putIfAbsent(
+            'content-type',
+            () => 'application/x-www-form-urlencoded',
+          );
+          break;
+      }
+    }
+    return PluginSiteClient.instance.requestText(
+      request.url,
+      method: request.method,
+      headers: headers,
+      queryParameters: request.query,
+      data: request.method == 'POST' ? request.body : null,
+      cancelToken: cancelToken,
+    );
+  }
+
+  Future<String> _cookieHeaderFor(String pluginName, String url) async {
+    final uri = Uri.tryParse(url);
+    if (uri == null) return '';
+    try {
+      final cookies =
+          await PluginCookieManager.instance.loadForRequest(pluginName, uri);
+      return cookies
+          .map((cookie) => '${cookie.name}=${cookie.value}')
+          .join('; ');
+    } catch (_) {
+      return '';
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "declaredAt": "2026-10-29T18:24:43.801913+00:00",
+  "cases": 20,
+  "caseSha256": "98df33d075cdcf3591fb763b7c02b61738598038ca15d371c71701f5b1306bd6",
+  "probeSha256": "dcc895aef7525ee0c8dc84c2b7fa614afd23c8f2beabe670a39468d8409d3b35",
+  "inheritedCompleteMethodsFrom": "test-support/source-media180/extended/probe.dart",
+  "inheritedProbeSha256": "6203318ae060cdef8cfaa0767017a44087bf2a397da7443ad7b61d23a1534b47",
+  "scope": "Complete unchanged original callback registration method, actual Dart VM, recording controller/event ports. Selected modern bridge acceptance and raw returned URL; not native controller/bridge."
+}

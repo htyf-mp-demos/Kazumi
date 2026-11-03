@@ -1,0 +1,156 @@
+import React from 'react';
+import Renderer from 'react-test-renderer';
+import { View as MockView } from 'react-native';
+import { PlayerScreen } from '@/screens/PlayerScreen';
+import { VideoPlayer } from '@/components/VideoPlayer';
+import { parseBangumiItem } from '@/types/bangumi';
+import { createEmptyPluginRule } from '@/collector/models/plugin-rule';
+import { useSettingsStore } from '@/stores/settings-store';
+import { useHistoryStore } from '@/stores/history-store';
+import { useCollectStore } from '@/stores/collect-store';
+import { useSourceBangumiConnection } from '@/services/source-collect-sync';
+const mockItem = parseBangumiItem({ id: 42, name: '状态测试' }),
+  mockParams = {
+    bangumi: mockItem,
+    rule: createEmptyPluginRule(),
+    pluginName: 'source',
+    roadIndex: 0,
+    episodeIndex: 0,
+    episodeHref: 'https://fixture.test/1',
+    videoUrl: 'https://fixture.test/one.mp4',
+    roads: [
+      {
+        name: '线路',
+        data: ['https://fixture.test/1', 'https://fixture.test/2'],
+        identifier: ['第1集', '第2集'],
+      },
+    ],
+  };
+const mockEngine = {
+    resolveVideo: jest.fn(async () => ({
+      url: 'https://fixture.test/two.mp4',
+      headers: {},
+    })),
+    cancelResolve: jest.fn(),
+  },
+  mockNav = {
+    addListener: () => () => {},
+    goBack: jest.fn(),
+    navigate: jest.fn(),
+  };
+// Native file and preparation boundaries;Source FileIO runs separately in Dart.
+jest.mock('@dr.pogodin/react-native-fs', () => ({
+  DocumentDirectoryPath: '/docs',
+  readFile: jest.fn(async () => ''),
+  writeFile: jest.fn(async () => undefined),
+}));
+jest.mock('@react-navigation/native', () => ({
+  useNavigation: () => mockNav,
+  useRoute: () => ({ params: mockParams }),
+  useIsFocused: () => true,
+}));
+jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaInsetsContext: require('react').createContext({
+    top: 62,
+    bottom: 34,
+    left: 0,
+    right: 0,
+  }),
+  useSafeAreaInsets: () => ({ top: 62, bottom: 34, left: 0, right: 0 }),
+}));
+jest.mock('@/collector', () => ({
+  useCollector: () => ({ getRuleEngine: () => mockEngine }),
+}));
+jest.mock('@/components/VideoPlayer', () => {
+  const React = require('react');
+  return {
+    VideoPlayer: React.forwardRef((p: any, ref: any) => {
+      React.useImperativeHandle(
+        ref,
+        () => ({ seek: jest.fn(), resume: jest.fn() }),
+        [],
+      );
+      return <MockView testID="player" {...p} />;
+    }),
+  };
+});
+jest.mock('@/components/DanmakuSourceSheet', () => ({
+  showDanmakuSourceSheet: jest.fn(async () => undefined),
+}));
+jest.mock('@/components/PlayerEpisodes', () => ({
+  PlayerContentTabs: () => null,
+  PlayerEpisodes: () => null,
+}));
+// Discussion rendering has separate owner/route/retention regressions.
+jest.mock('@/components/SourceEpisodeComments', () => ({
+  SourceEpisodeComments: () => null,
+}));
+jest.mock('react-native-reanimated', () => ({
+  ...require('../test-support/image-field-native-mock.cjs'),
+  runOnJS: (fn: Function) => fn,
+}));
+jest.mock('@/components/AppSheet', () => ({ AppSheet: () => null }));
+jest.mock('@/components/DownloadEpisodeSheet', () => ({
+  DownloadEpisodeSheet: () => null,
+}));
+jest.mock('@/components/FlutterLoadingIndicator', () => ({
+  FlutterLoadingIndicator: () => null,
+}));
+jest.mock('@/components/FlutterText', () => ({
+  FlutterText: require('react-native').Text,
+}));
+jest.mock('@/components/FlutterLabel', () => ({
+  FlutterLabel: require('react-native').Text,
+}));
+jest.mock('@/components/PageOverlay', () => ({
+  PageOverlay: (p: any) => p.children,
+}));
+jest.mock('@/hooks/useReducedMotion', () => ({ useReducedMotion: () => true }));
+let tree: Renderer.ReactTestRenderer;
+beforeEach(() => {
+  jest.clearAllMocks();
+  jest
+    .spyOn(require('react-native'), 'useWindowDimensions')
+    .mockReturnValue({ width: 800, height: 400, scale: 1, fontScale: 1 });
+  useSettingsStore.getState().reset();
+  useSettingsStore.setState({
+    settings: {
+      ...useSettingsStore.getState().settings,
+      bangumiSyncEnable: true,
+      bangumiAccessToken: 'player-test',
+    },
+  });
+  useHistoryStore.setState({ items: [], changes: {} });
+  useCollectStore.setState({
+    items: [{ bangumi: mockItem, type: 1, updatedAt: 100, progress: 2 }],
+    changes: {},
+  });
+  useSourceBangumiConnection.setState({
+    verifiedToken: 'player-test',
+    username: 'user',
+  });
+});
+afterEach(async () => {
+  await Renderer.act(async () => tree?.unmount());
+  jest.restoreAllMocks();
+  useSettingsStore.getState().reset();
+  useHistoryStore.setState({ items: [], changes: {} });
+  useCollectStore.setState({ items: [], changes: {} });
+});
+
+test('native progress updates raw history position without writing; the periodic history port writes each tick and auto-next retains the old episode identity', async () => {
+  await Renderer.act(async () => {
+    tree = Renderer.create(<PlayerScreen />);
+  });
+  const p = () => tree.root.findByType(VideoPlayer).props;
+  await Renderer.act(async () => p().onLoad({ duration: 120 }));
+  const before = JSON.stringify(useHistoryStore.getState().items);
+  await Renderer.act(async () => p().onProgressMs(2500));
+  expect(JSON.stringify(useHistoryStore.getState().items)).toBe(before);
+  await Renderer.act(async () => p().onHistoryTick(2500, 120000));
+  expect(useHistoryStore.getState().items[0].progresses?.[0]).toBe(2500);
+  await Renderer.act(async () => p().onAutoNext());
+  expect(tree.root.findByType(VideoPlayer).props.uri).toBe(
+    'https://fixture.test/two.mp4',
+  );
+});

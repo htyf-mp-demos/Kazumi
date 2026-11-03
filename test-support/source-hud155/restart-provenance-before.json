@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T02:20:28.460100+00:00",
+  "declaredBeforeExecution": true,
+  "cases": 3,
+  "adapter": "Unchanged original _restartPlayerTimer executes. getPlayerTimer keeps the Source Timer.periodic(1s) constructor with a recording callback instead of its media/PiP/audio/history/brightness/episode/sync body. Full player polling/services not accepted."
+}

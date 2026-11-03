@@ -1,0 +1,54 @@
+{
+  "declaredAt": "2026-10-28T22:51:41.368695+00:00",
+  "declaredBeforeExecution": true,
+  "cases": {
+    "canvas": 32,
+    "offset": 13
+  },
+  "sources": {
+    "lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1",
+    "lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    "lib/pages/settings/danmaku/danmaku_settings_sheet.dart": "f5ae9e03e346c00da005fc06f5681cfac0571ab5311216737b1385bd53260d4c",
+    "lib/pages/settings/danmaku/danmaku_time_offset_sheet.dart": "d62b0606fbdc123838d9492bd37ea9c17452a56aa32a8e9286c2eadc7096a990",
+    "pubspec.lock": "7f14f3c58bb4165a6d38bb84d5988f16bc8a610bbb2a09d3eb3f06a0baacaa66"
+  },
+  "pureOptionSource": ".htyf/tools/pub-cache/hosted/pub.dev/canvas_danmaku-0.3.3/lib/models/danmaku_option.dart",
+  "pureOptionSha256": "ba9c8f70e3e16c32499de7c226b608d46f5eeb40f19f2248bae1597952bdba15",
+  "dependencyReceipt": "canvas153-dependency.json",
+  "boundaries": [
+    "ActualextractedSourceinit/constructor/speed/sheetcallbacks/offsetmethods andunchangedpureDanmakuOptionexecute;not fullFlutterWidget/canvas",
+    "GStorage/context/frame queue/setState/controlleroptionbridge areexplicitadapters",
+    "Fontcontext/fontfamily identity suppliedbydriver;not actualTypeface/Paragraph/trackmetric/raster/frame/native/lifecycle/performance proof",
+    "Canvas_updateOption invalidation/nativepainting notexecutedbythisscalarprobe"
+  ],
+  "checkedAt": "2026-10-28T23:05:40.059335+00:00",
+  "actualCases": 45,
+  "nativeAccepted": false,
+  "files": {
+    "speed-method.dart.txt": "f8d9567764ea0d303b9c45c62dbb0e900b3c28f2136cb231ae342265d4d925d6",
+    "danmaku_option.dart": "ba9c8f70e3e16c32499de7c226b608d46f5eeb40f19f2248bae1597952bdba15",
+    "sheet-apply.dart.txt": "9de25f050476ab0314e85d4b2bc90d49a7bb16b9b8853d9d6a38376b6498f987",
+    "results.json": "bac9f5cd9d3f3b6e5c4558739896a8faf877ffc8d7a6f25c3220c09447bcd28a",
+    "option-expression.dart.txt": "5854981c9ce52e2b16e5b56428eb01cca9608766908e0e4fdf892e861e3e5fcf",
+    "probe.dart": "68043cc40c51dbee6d70dd51aca531186ad7d2bd04f1e45d75100fbf2f1519ca",
+    "item-font-getter.dart.txt": "5794aa5fd58afa6f69939513a56371acf0ec6cbeeeb4af79a0e13475cf5093d7",
+    "offset-update.dart.txt": "d241cba605a4ee82cf1a4f09fcb7d99063de02727af9c33215ff4e7bc5ecdf88",
+    "offset-helpers.dart.txt": "814722b17829ae1978c1da35398628a83da7986f2e252c18fa52b2ca95ede705",
+    "provenance-before.json": "b7024f5e2098c0600ce0d16bb692739e5d023e5b2fe5e21480fc97c3404117e6",
+    "cases.json": "1c21bd2e093fc06a2566fb6d6dbea3e72d78d9689706d1b6735af60237d686dc",
+    "item-init.dart.txt": "88f1a71afac0ef75534d8f2d77d3f48933587c18127a4914a357d01c2ba048b8",
+    "offset-init.dart.txt": "c8585196ef54581ef41e4006ff9f85732a0529ed25c3b6e92ed1911a413e2aa8",
+    "sheet-callbacks.json": "856bb6e8da3ba0207ae1fcc343c1efb06b75cbdca517fcb324a78681ccabbb14",
+    "README.md": "0fd17687c26d086a41f43a807cd5ca96d64526acfd2b8f2518181a9236d70c3d"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "referenceReplay": {
+    "checkedAt": "2026-10-28T23:14:05.402277+00:00",
+    "command": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart test-support/source-canvas153/probe.dart test-support/source-canvas153/cases.json .htyf/canvas153-replay.json",
+    "exitCode": 0,
+    "byteIdentical": true,
+    "outputSha256": "bac9f5cd9d3f3b6e5c4558739896a8faf877ffc8d7a6f25c3220c09447bcd28a",
+    "log": ".htyf/canvas153-replay.log"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "reference": "flutter-reference/search100-framework-source.json",
+  "parts": {
+    "dropdown-source.dart": {
+      "sourceFile": "dropdown.dart",
+      "sourceSha256": "636ffac59f7bb56782a8f6d1cc5feb35b33ac01caedaf5b5509179bcbf3d9a71",
+      "fileSha256": "bd8d9656d0aa044d8cee556560fe2a7560129bf09920f846bd4b5b8ebf325273",
+      "methods": [
+        "  double getItemOffset(",
+        "  _MenuLimits getMenuLimits("
+      ]
+    },
+    "range_slider-source.dart": {
+      "sourceFile": "range_slider.dart",
+      "sourceSha256": "6155d8bbd87299340241459fb5f95c3fa6b105103f3a9fbee5253439b5beb765",
+      "fileSha256": "3bedfc990fe6c2a8ae709a08c9def0183fe03e029e179c9218a29ae03e8727e1",
+      "methods": [
+        "  Thumb? _defaultRangeThumbSelector(",
+        "  double _discretize("
+      ]
+    },
+    "date_picker-source.dart": {
+      "sourceFile": "date_picker.dart",
+      "sourceSha256": "8e9e6f990cf537db3ead6505fd0920683458d0d9bdb176eccc967922cab660af",
+      "fileSha256": "7017b7f76a7405a56b2ee090e23fc425c088dab31b896a770aac9a56b9d9d382",
+      "methods": [
+        "  void _updateSelection("
+      ]
+    }
+  }
+}

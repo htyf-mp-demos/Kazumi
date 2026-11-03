@@ -1,0 +1,1124 @@
+{
+  "timeline": [
+    {
+      "id": "time-0-0",
+      "second": "-9223372036854"
+    },
+    {
+      "id": "time-0-1",
+      "second": null
+    },
+    {
+      "id": "time-0-2",
+      "second": null
+    },
+    {
+      "id": "time-0-3",
+      "second": null
+    },
+    {
+      "id": "time-0-4",
+      "second": null
+    },
+    {
+      "id": "time-0-5",
+      "second": null
+    },
+    {
+      "id": "time-0-6",
+      "second": null
+    },
+    {
+      "id": "time-0-7",
+      "second": null
+    },
+    {
+      "id": "time-0-8",
+      "second": null
+    },
+    {
+      "id": "time-0-9",
+      "second": "-9223372036854"
+    },
+    {
+      "id": "time-0-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-0-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-1-0",
+      "second": "-2"
+    },
+    {
+      "id": "time-1-1",
+      "second": null
+    },
+    {
+      "id": "time-1-2",
+      "second": null
+    },
+    {
+      "id": "time-1-3",
+      "second": null
+    },
+    {
+      "id": "time-1-4",
+      "second": null
+    },
+    {
+      "id": "time-1-5",
+      "second": null
+    },
+    {
+      "id": "time-1-6",
+      "second": null
+    },
+    {
+      "id": "time-1-7",
+      "second": null
+    },
+    {
+      "id": "time-1-8",
+      "second": null
+    },
+    {
+      "id": "time-1-9",
+      "second": "-1"
+    },
+    {
+      "id": "time-1-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-1-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-2-0",
+      "second": "0"
+    },
+    {
+      "id": "time-2-1",
+      "second": "1"
+    },
+    {
+      "id": "time-2-2",
+      "second": "0"
+    },
+    {
+      "id": "time-2-3",
+      "second": null
+    },
+    {
+      "id": "time-2-4",
+      "second": null
+    },
+    {
+      "id": "time-2-5",
+      "second": null
+    },
+    {
+      "id": "time-2-6",
+      "second": null
+    },
+    {
+      "id": "time-2-7",
+      "second": null
+    },
+    {
+      "id": "time-2-8",
+      "second": null
+    },
+    {
+      "id": "time-2-9",
+      "second": null
+    },
+    {
+      "id": "time-2-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-2-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-3-0",
+      "second": null
+    },
+    {
+      "id": "time-3-1",
+      "second": "1"
+    },
+    {
+      "id": "time-3-2",
+      "second": "0"
+    },
+    {
+      "id": "time-3-3",
+      "second": "0"
+    },
+    {
+      "id": "time-3-4",
+      "second": "0"
+    },
+    {
+      "id": "time-3-5",
+      "second": "0"
+    },
+    {
+      "id": "time-3-6",
+      "second": null
+    },
+    {
+      "id": "time-3-7",
+      "second": null
+    },
+    {
+      "id": "time-3-8",
+      "second": null
+    },
+    {
+      "id": "time-3-9",
+      "second": null
+    },
+    {
+      "id": "time-3-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-3-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-4-0",
+      "second": null
+    },
+    {
+      "id": "time-4-1",
+      "second": "1"
+    },
+    {
+      "id": "time-4-2",
+      "second": "0"
+    },
+    {
+      "id": "time-4-3",
+      "second": "0"
+    },
+    {
+      "id": "time-4-4",
+      "second": "0"
+    },
+    {
+      "id": "time-4-5",
+      "second": "0"
+    },
+    {
+      "id": "time-4-6",
+      "second": null
+    },
+    {
+      "id": "time-4-7",
+      "second": null
+    },
+    {
+      "id": "time-4-8",
+      "second": null
+    },
+    {
+      "id": "time-4-9",
+      "second": null
+    },
+    {
+      "id": "time-4-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-4-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-5-0",
+      "second": null
+    },
+    {
+      "id": "time-5-1",
+      "second": "1"
+    },
+    {
+      "id": "time-5-2",
+      "second": "0"
+    },
+    {
+      "id": "time-5-3",
+      "second": "0"
+    },
+    {
+      "id": "time-5-4",
+      "second": "0"
+    },
+    {
+      "id": "time-5-5",
+      "second": "0"
+    },
+    {
+      "id": "time-5-6",
+      "second": null
+    },
+    {
+      "id": "time-5-7",
+      "second": null
+    },
+    {
+      "id": "time-5-8",
+      "second": null
+    },
+    {
+      "id": "time-5-9",
+      "second": null
+    },
+    {
+      "id": "time-5-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-5-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-6-0",
+      "second": null
+    },
+    {
+      "id": "time-6-1",
+      "second": "1"
+    },
+    {
+      "id": "time-6-2",
+      "second": "0"
+    },
+    {
+      "id": "time-6-3",
+      "second": "0"
+    },
+    {
+      "id": "time-6-4",
+      "second": "0"
+    },
+    {
+      "id": "time-6-5",
+      "second": "0"
+    },
+    {
+      "id": "time-6-6",
+      "second": null
+    },
+    {
+      "id": "time-6-7",
+      "second": null
+    },
+    {
+      "id": "time-6-8",
+      "second": null
+    },
+    {
+      "id": "time-6-9",
+      "second": null
+    },
+    {
+      "id": "time-6-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-6-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-7-0",
+      "second": null
+    },
+    {
+      "id": "time-7-1",
+      "second": "1"
+    },
+    {
+      "id": "time-7-2",
+      "second": "0"
+    },
+    {
+      "id": "time-7-3",
+      "second": "0"
+    },
+    {
+      "id": "time-7-4",
+      "second": "0"
+    },
+    {
+      "id": "time-7-5",
+      "second": "0"
+    },
+    {
+      "id": "time-7-6",
+      "second": null
+    },
+    {
+      "id": "time-7-7",
+      "second": null
+    },
+    {
+      "id": "time-7-8",
+      "second": null
+    },
+    {
+      "id": "time-7-9",
+      "second": null
+    },
+    {
+      "id": "time-7-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-7-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-8-0",
+      "second": null
+    },
+    {
+      "id": "time-8-1",
+      "second": "1"
+    },
+    {
+      "id": "time-8-2",
+      "second": "0"
+    },
+    {
+      "id": "time-8-3",
+      "second": "0"
+    },
+    {
+      "id": "time-8-4",
+      "second": "0"
+    },
+    {
+      "id": "time-8-5",
+      "second": "0"
+    },
+    {
+      "id": "time-8-6",
+      "second": "0"
+    },
+    {
+      "id": "time-8-7",
+      "second": null
+    },
+    {
+      "id": "time-8-8",
+      "second": null
+    },
+    {
+      "id": "time-8-9",
+      "second": null
+    },
+    {
+      "id": "time-8-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-8-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-9-0",
+      "second": null
+    },
+    {
+      "id": "time-9-1",
+      "second": "3"
+    },
+    {
+      "id": "time-9-2",
+      "second": "2"
+    },
+    {
+      "id": "time-9-3",
+      "second": "1"
+    },
+    {
+      "id": "time-9-4",
+      "second": "1"
+    },
+    {
+      "id": "time-9-5",
+      "second": "1"
+    },
+    {
+      "id": "time-9-6",
+      "second": "1"
+    },
+    {
+      "id": "time-9-7",
+      "second": "0"
+    },
+    {
+      "id": "time-9-8",
+      "second": "0"
+    },
+    {
+      "id": "time-9-9",
+      "second": null
+    },
+    {
+      "id": "time-9-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-9-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-10-0",
+      "second": null
+    },
+    {
+      "id": "time-10-1",
+      "second": "3"
+    },
+    {
+      "id": "time-10-2",
+      "second": "2"
+    },
+    {
+      "id": "time-10-3",
+      "second": "2"
+    },
+    {
+      "id": "time-10-4",
+      "second": "2"
+    },
+    {
+      "id": "time-10-5",
+      "second": "2"
+    },
+    {
+      "id": "time-10-6",
+      "second": "1"
+    },
+    {
+      "id": "time-10-7",
+      "second": "1"
+    },
+    {
+      "id": "time-10-8",
+      "second": "0"
+    },
+    {
+      "id": "time-10-9",
+      "second": null
+    },
+    {
+      "id": "time-10-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-10-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-11-0",
+      "second": null
+    },
+    {
+      "id": "time-11-1",
+      "second": "4"
+    },
+    {
+      "id": "time-11-2",
+      "second": "3"
+    },
+    {
+      "id": "time-11-3",
+      "second": "2"
+    },
+    {
+      "id": "time-11-4",
+      "second": "2"
+    },
+    {
+      "id": "time-11-5",
+      "second": "2"
+    },
+    {
+      "id": "time-11-6",
+      "second": "2"
+    },
+    {
+      "id": "time-11-7",
+      "second": "1"
+    },
+    {
+      "id": "time-11-8",
+      "second": "1"
+    },
+    {
+      "id": "time-11-9",
+      "second": null
+    },
+    {
+      "id": "time-11-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-11-11",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-12-0",
+      "second": null
+    },
+    {
+      "id": "time-12-1",
+      "second": "-9223372036853"
+    },
+    {
+      "id": "time-12-2",
+      "second": "-9223372036854"
+    },
+    {
+      "id": "time-12-3",
+      "second": "9223372036854"
+    },
+    {
+      "id": "time-12-4",
+      "second": "9223372036854"
+    },
+    {
+      "id": "time-12-5",
+      "second": "9223372036854"
+    },
+    {
+      "id": "time-12-6",
+      "second": "9223372036854"
+    },
+    {
+      "id": "time-12-7",
+      "second": "9223372036853"
+    },
+    {
+      "id": "time-12-8",
+      "second": "9223372036853"
+    },
+    {
+      "id": "time-12-9",
+      "second": null
+    },
+    {
+      "id": "time-12-10",
+      "error": "UnsupportedError"
+    },
+    {
+      "id": "time-12-11",
+      "error": "UnsupportedError"
+    }
+  ],
+  "stagger": [
+    {
+      "index": 0,
+      "total": 0,
+      "delay": 0
+    },
+    {
+      "index": 0,
+      "total": -1,
+      "delay": 0
+    },
+    {
+      "index": 0,
+      "total": 1,
+      "delay": 0
+    },
+    {
+      "index": 0,
+      "total": 3,
+      "delay": 0
+    },
+    {
+      "index": 1,
+      "total": 3,
+      "delay": 333
+    },
+    {
+      "index": 2,
+      "total": 3,
+      "delay": 666
+    },
+    {
+      "index": 0,
+      "total": 7,
+      "delay": 0
+    },
+    {
+      "index": 1,
+      "total": 7,
+      "delay": 142
+    },
+    {
+      "index": 6,
+      "total": 7,
+      "delay": 857
+    },
+    {
+      "index": 0,
+      "total": 33,
+      "delay": 0
+    },
+    {
+      "index": 1,
+      "total": 33,
+      "delay": 30
+    },
+    {
+      "index": 32,
+      "total": 33,
+      "delay": 969
+    },
+    {
+      "index": 0,
+      "total": 1001,
+      "delay": 0
+    },
+    {
+      "index": 1,
+      "total": 1001,
+      "delay": 0
+    },
+    {
+      "index": 1000,
+      "total": 1001,
+      "delay": 999
+    }
+  ],
+  "scheduler": [
+    {
+      "id": "normal",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "buffer-at-tick",
+      "emitted": [
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "pause-before-second",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "pause-after-second",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "shield-at-due",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "source-at-due",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "color-at-due",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ffffff"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "seek-invalidate",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": [
+        1200
+      ]
+    },
+    {
+      "id": "hud-clear",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": [
+        1200
+      ]
+    },
+    {
+      "id": "disable-enable",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "dispose",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "buffer-around-due",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "zero-position",
+      "emitted": [],
+      "clears": []
+    },
+    {
+      "id": "submillisecond-positive",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "offset-rounded",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 2000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "offset-after-schedule",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    },
+    {
+      "id": "replace-after-schedule",
+      "emitted": [
+        {
+          "at": 1000,
+          "text": "first",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1333,
+          "text": "second",
+          "type": "top",
+          "color": "ff0000"
+        },
+        {
+          "at": 1666,
+          "text": "third",
+          "type": "top",
+          "color": "ff0000"
+        }
+      ],
+      "clears": []
+    }
+  ]
+}

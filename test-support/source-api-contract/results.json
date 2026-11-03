@@ -1,0 +1,3103 @@
+{
+  "paths": [
+    {
+      "id": "0",
+      "expression": "$",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "*": "literal-star",
+            "0": "object-zero",
+            "a": [
+              10,
+              20,
+              {
+                "name": "three"
+              }
+            ],
+            "a-b": "hyphen",
+            "a$b": "dollar",
+            "_x": "underscore",
+            "a]b": "bracket",
+            "a\nb": "newline",
+            "ab": "unicode",
+            "😀": "emoji",
+            "data": [
+              {
+                "odd-key": {
+                  "name": "match"
+                }
+              }
+            ],
+            "items": [
+              {
+                "x": true,
+                "n": 1,
+                "s": "Alpha",
+                "a": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "x": false,
+                "n": 2,
+                "s": "Beta",
+                "a": []
+              },
+              {
+                "n": 3,
+                "s": "A\rB"
+              }
+            ],
+            "unicode": [
+              {
+                "s": "😀"
+              },
+              {
+                "s": "a😀"
+              },
+              {
+                "s": "abc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1",
+      "expression": "$.data[*][\"odd-key\"].name",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "match"
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "expression": "$[\"*\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "literal-star"
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "expression": "$['*']",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "literal-star"
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "expression": "$[*]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "literal-star",
+          "object-zero",
+          [
+            10,
+            20,
+            {
+              "name": "three"
+            }
+          ],
+          "hyphen",
+          "dollar",
+          "underscore",
+          "bracket",
+          "newline",
+          "unicode",
+          "emoji",
+          [
+            {
+              "odd-key": {
+                "name": "match"
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "expression": "$[0]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "6",
+      "expression": "$[\"0\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "object-zero"
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "expression": "$.length",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "8",
+      "expression": "$.0",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.0: ParserException[1:2]: end of input expected"
+      }
+    },
+    {
+      "id": "9",
+      "expression": "$.01",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.01: ParserException[1:2]: end of input expected"
+      }
+    },
+    {
+      "id": "10",
+      "expression": "$.a-b",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a-b: ParserException[1:4]: end of input expected"
+      }
+    },
+    {
+      "id": "11",
+      "expression": "$.a$b",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a$b: ParserException[1:4]: end of input expected"
+      }
+    },
+    {
+      "id": "12",
+      "expression": "$._x",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "underscore"
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "expression": "$.a[000]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a[000]: ParserException[1:4]: end of input expected"
+      }
+    },
+    {
+      "id": "14",
+      "expression": "$.a[01]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a[01]: ParserException[1:4]: end of input expected"
+      }
+    },
+    {
+      "id": "15",
+      "expression": "$.a[ 1 ]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          20
+        ]
+      }
+    },
+    {
+      "id": "16",
+      "expression": "$.a[999999999999999999999999999999999999]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a[999999999999999999999999999999999999]: FormatException: Positive input exceeds the limit of integer\n999999999999999999999999999999999999"
+      }
+    },
+    {
+      "id": "17",
+      "expression": "$.a[-1]",
+      "validation": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: [-1]"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: [-1]"
+      }
+    },
+    {
+      "id": "18",
+      "expression": "$.a[1:2]",
+      "validation": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: [1:2]"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: [1:2]"
+      }
+    },
+    {
+      "id": "19",
+      "expression": "$.a[?(@.x)]",
+      "validation": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: [?(@.x)]"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: [?(@.x)]"
+      }
+    },
+    {
+      "id": "20",
+      "expression": "$[\"a]b\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "bracket"
+        ]
+      }
+    },
+    {
+      "id": "21",
+      "expression": "$[\"a\\nb\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "newline"
+        ]
+      }
+    },
+    {
+      "id": "22",
+      "expression": "$['a\\nb']",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "newline"
+        ]
+      }
+    },
+    {
+      "id": "23",
+      "expression": "$['a\\\"b']",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $['a\\\"b']: ParserException[1:2]: end of input expected"
+      }
+    },
+    {
+      "id": "24",
+      "expression": "$[\"a\\'b\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $[\"a\\'b\"]: ParserException[1:2]: end of input expected"
+      }
+    },
+    {
+      "id": "25",
+      "expression": "$[\"a\\u0062\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "unicode"
+        ]
+      }
+    },
+    {
+      "id": "26",
+      "expression": "$['a\\u0062']",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "unicode"
+        ]
+      }
+    },
+    {
+      "id": "27",
+      "expression": "$[\"\\uD83D\\uDE00\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          "emoji"
+        ]
+      }
+    },
+    {
+      "id": "28",
+      "expression": "$[\"\\uD800\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $[\"\\uD800\"]: FormatException: Invalid UTF code units in childSelector."
+      }
+    },
+    {
+      "id": "29",
+      "expression": "$[\"a\\xb\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $[\"a\\xb\"]: ParserException[1:2]: end of input expected"
+      }
+    },
+    {
+      "id": "30",
+      "expression": "$[\"a\nb\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $[\"a\nb\"]: ParserException[1:2]: end of input expected"
+      }
+    },
+    {
+      "id": "31",
+      "expression": "$[\"a\\\"]",
+      "validation": {
+        "error": "ApiRuleFormatException: JSONPath 缺少 ]: $[\"a\\\"]"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 缺少 ]: $[\"a\\\"]"
+      }
+    },
+    {
+      "id": "32",
+      "expression": "$[\"a\"]x",
+      "validation": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath: $[\"a\"]x"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath: $[\"a\"]x"
+      }
+    },
+    {
+      "id": "33",
+      "expression": "$[1",
+      "validation": {
+        "error": "ApiRuleFormatException: JSONPath 缺少 ]: $[1"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 缺少 ]: $[1"
+      }
+    },
+    {
+      "id": "34",
+      "expression": "$[",
+      "validation": {
+        "error": "ApiRuleFormatException: JSONPath 缺少 ]: $["
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 缺少 ]: $["
+      }
+    },
+    {
+      "id": "35",
+      "expression": "$[]",
+      "validation": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: []"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath 片段: []"
+      }
+    },
+    {
+      "id": "36",
+      "expression": "$.a..b",
+      "validation": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath: $.a..b"
+      },
+      "read": {
+        "error": "ApiRuleFormatException: 不支持的 JSONPath: $.a..b"
+      }
+    },
+    {
+      "id": "37",
+      "expression": "$.a[\"x\", \"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "38",
+      "expression": "$.a[\"x\" \"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a[\"x\" \"y\"]: ParserException[1:4]: end of input expected"
+      }
+    },
+    {
+      "id": "39",
+      "expression": "$[\"a\",\"data\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          [
+            10,
+            20,
+            {
+              "name": "three"
+            }
+          ],
+          [
+            {
+              "odd-key": {
+                "name": "match"
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "40",
+      "expression": "$[\"a\",\"a\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          [
+            10,
+            20,
+            {
+              "name": "three"
+            }
+          ],
+          [
+            10,
+            20,
+            {
+              "name": "three"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "41",
+      "expression": "$.items[\"x\",0,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "42",
+      "expression": "$.items[\"x\",*,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "43",
+      "expression": "$.items[\"x\",?@.x,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "44",
+      "expression": "$.items[\"x\",?@.n>1,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "45",
+      "expression": "$.items[\"x\",?match(@.s,\"A.*\"),\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "46",
+      "expression": "$.items[\"x\",?search(@.s,\"A.*\"),\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "47",
+      "expression": "$.items[\"x\",?count(@.a)>0,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "48",
+      "expression": "$.items[\"x\",?unknown(@.x),\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.items[\"x\",?unknown(@.x),\"y\"]: ParserException[1:8]: end of input expected"
+      }
+    },
+    {
+      "id": "49",
+      "expression": "$.items[\"x\",?length(),\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.items[\"x\",?length(),\"y\"]: ParserException[1:8]: end of input expected"
+      }
+    },
+    {
+      "id": "50",
+      "expression": "$.items[\"x\",?count(1)>0,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.items[\"x\",?count(1)>0,\"y\"]: ParserException[1:8]: end of input expected"
+      }
+    },
+    {
+      "id": "51",
+      "expression": "$.items[\"x\",?length(@.*)>1,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.items[\"x\",?length(@.*)>1,\"y\"]: ParserException[1:8]: end of input expected"
+      }
+    },
+    {
+      "id": "52",
+      "expression": "$.items[\"x\",?length(@.s)>1,\"y\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "53",
+      "expression": "$.a[9007199254740991]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "54",
+      "expression": "$.a[9007199254740992]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a[9007199254740992]: ParserException[1:4]: end of input expected"
+      }
+    },
+    {
+      "id": "55",
+      "expression": "$.a[9223372036854775807]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a[9223372036854775807]: ParserException[1:4]: end of input expected"
+      }
+    },
+    {
+      "id": "56",
+      "expression": "$.a[9223372036854775808]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $.a[9223372036854775808]: FormatException: Positive input exceeds the limit of integer\n9223372036854775808"
+      }
+    },
+    {
+      "id": "57",
+      "expression": "$[\"a\",-9223372036854775809,\"b\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "error": "ApiRuleFormatException: JSONPath 解析失败 $[\"a\",-9223372036854775809,\"b\"]: FormatException: Negative input exceeds the limit of integer\n-9223372036854775809"
+      }
+    },
+    {
+      "id": "58",
+      "expression": "$.unicode[\"none\",?length(@.s)==2,\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "😀"
+          }
+        ]
+      }
+    },
+    {
+      "id": "59",
+      "expression": "$.unicode[\"none\",?length(@.s)==3,\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "60",
+      "expression": "$.items[\"none\",?value(@.*)==@.missing,\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "61",
+      "expression": "$.items[\"none\",-1,\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "62",
+      "expression": "$.items[\"none\",0:2,\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "63",
+      "expression": "$.items[\"none\",::-1,\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "n": 3,
+            "s": "A\rB"
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "64",
+      "expression": "$.regex[\"none\",?match(@.s,\".\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          }
+        ]
+      }
+    },
+    {
+      "id": "65",
+      "expression": "$.regex[\"none\",?search(@.s,\".\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "66",
+      "expression": "$.regex[\"none\",?match(@.s,\"..\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "ab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "67",
+      "expression": "$.regex[\"none\",?search(@.s,\"..\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "68",
+      "expression": "$.regex[\"none\",?match(@.s,\"a.b.c\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "69",
+      "expression": "$.regex[\"none\",?search(@.s,\"a.b.c\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "70",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\d+\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "71",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\d+\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "72",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\w\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "73",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\w\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "74",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\p{L}+\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "É"
+          }
+        ]
+      }
+    },
+    {
+      "id": "75",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\p{L}+\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "76",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\p{Script=Latin}\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "77",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\p{Script=Latin}\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "78",
+      "expression": "$.regex[\"none\",?match(@.s,\"(?=a)\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "79",
+      "expression": "$.regex[\"none\",?search(@.s,\"(?=a)\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "80",
+      "expression": "$.regex[\"none\",?match(@.s,\"^a\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "81",
+      "expression": "$.regex[\"none\",?search(@.s,\"^a\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "82",
+      "expression": "$.regex[\"none\",?match(@.s,\"a$\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "83",
+      "expression": "$.regex[\"none\",?search(@.s,\"a$\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "84",
+      "expression": "$.regex[\"none\",?match(@.s,\"a|b\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "85",
+      "expression": "$.regex[\"none\",?search(@.s,\"a|b\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "86",
+      "expression": "$.regex[\"none\",?match(@.s,\"a.*b.*c\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "87",
+      "expression": "$.regex[\"none\",?search(@.s,\"a.*b.*c\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "88",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "89",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "90",
+      "expression": "$.regex[\"none\",?match(@.s,\"[]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "91",
+      "expression": "$.regex[\"none\",?search(@.s,\"[]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "92",
+      "expression": "$.regex[\"none\",?match(@.s,\"[^]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          }
+        ]
+      }
+    },
+    {
+      "id": "93",
+      "expression": "$.regex[\"none\",?search(@.s,\"[^]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "94",
+      "expression": "$.regex[\"none\",?match(@.s,\"[a-z]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "95",
+      "expression": "$.regex[\"none\",?search(@.s,\"[a-z]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "96",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\\\\n]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "97",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\\\\n]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\nb\nc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "98",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\\\\d]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "99",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\\\\d]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "100",
+      "expression": "$.regex[\"none\",?match(@.s,\"a{1,2}\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "101",
+      "expression": "$.regex[\"none\",?search(@.s,\"a{1,2}\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "102",
+      "expression": "$.regex[\"none\",?match(@.s,\"a{2,1}\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "103",
+      "expression": "$.regex[\"none\",?search(@.s,\"a{2,1}\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "104",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\/\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "105",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\/\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "106",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\$\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "107",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\$\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "108",
+      "expression": "$.regex[\"none\",?match(@.s,\"a**\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "109",
+      "expression": "$.regex[\"none\",?search(@.s,\"a**\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "110",
+      "expression": "$.regex[\"none\",?match(@.s,\"(a|b)+\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "111",
+      "expression": "$.regex[\"none\",?search(@.s,\"(a|b)+\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "112",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\n\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "113",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\n\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": [
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\nb\nc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "114",
+      "expression": "$.regex[\"none\",?match(@.s,\"[[]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "115",
+      "expression": "$.regex[\"none\",?search(@.s,\"[[]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "116",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\\\\[]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    },
+    {
+      "id": "117",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\\\\[]\"),\"missing\"]",
+      "validation": {
+        "value": null
+      },
+      "read": {
+        "value": []
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "url-0",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/%E6%B5%8B%E8%AF%95%20%2F%3F",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-1",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: http:example.com"
+      }
+    },
+    {
+      "id": "url-2",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: https:///example.com"
+      }
+    },
+    {
+      "id": "url-3",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: https://"
+      }
+    },
+    {
+      "id": "url-4",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: /relative"
+      }
+    },
+    {
+      "id": "url-5",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: //example.com/path"
+      }
+    },
+    {
+      "id": "url-6",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "ftp://example.com/path",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-7",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "custom://host/path",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-8",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://exa mple.com/path",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-9",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: https://example.com:abc/path"
+      }
+    },
+    {
+      "id": "url-10",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: https://[bad]/"
+      }
+    },
+    {
+      "id": "url-11",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/%zz",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-12",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com\\path",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-13",
+      "result": {
+        "error": "ApiRuleFormatException: 缺少模板变量 @example"
+      }
+    },
+    {
+      "id": "url-14",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: https://user@:80"
+      }
+    },
+    {
+      "id": "url-15",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://例子.测试/路径",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-16",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://host:9999999999",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "url-17",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://host:-1",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "GET-none",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/test",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "GET-json",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/test",
+          "headers": {},
+          "query": {},
+          "bodyType": "json",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "GET-form",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/test",
+          "headers": {},
+          "query": {},
+          "bodyType": "form",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "POST-none",
+      "result": {
+        "value": {
+          "method": "POST",
+          "url": "https://example.com/test",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "POST-json",
+      "result": {
+        "error": "ApiRuleFormatException: 缺少模板变量 @missing"
+      }
+    },
+    {
+      "id": "POST-form",
+      "result": {
+        "error": "ApiRuleFormatException: 缺少模板变量 @missing"
+      }
+    },
+    {
+      "id": "DELETE-none",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为 DELETE"
+      }
+    },
+    {
+      "id": "DELETE-json",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为 DELETE"
+      }
+    },
+    {
+      "id": "DELETE-form",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为 DELETE"
+      }
+    },
+    {
+      "id": "get-none",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/test",
+          "headers": {},
+          "query": {},
+          "bodyType": "none",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "get-json",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/test",
+          "headers": {},
+          "query": {},
+          "bodyType": "json",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": "get-form",
+      "result": {
+        "value": {
+          "method": "GET",
+          "url": "https://example.com/test",
+          "headers": {},
+          "query": {},
+          "bodyType": "form",
+          "body": null,
+          "includeCookies": true
+        }
+      }
+    },
+    {
+      "id": " post -none",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为  POST "
+      }
+    },
+    {
+      "id": " post -json",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为  POST "
+      }
+    },
+    {
+      "id": " post -form",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为  POST "
+      }
+    },
+    {
+      "id": "-none",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为 "
+      }
+    },
+    {
+      "id": "-json",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为 "
+      }
+    },
+    {
+      "id": "-form",
+      "result": {
+        "error": "ApiRuleFormatException: 仅支持 GET/POST，当前为 "
+      }
+    },
+    {
+      "id": "headers-before-query",
+      "result": {
+        "error": "ApiRuleFormatException: 缺少模板变量 @missingHeader"
+      }
+    },
+    {
+      "id": "url-before-map",
+      "result": {
+        "error": "ApiRuleFormatException: API 请求 URL 无效: /invalid"
+      }
+    }
+  ],
+  "json": [
+    {
+      "id": "0",
+      "text": "",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected end of input",
+            "offset": 0,
+            "display": "FormatException: Unexpected end of input (at character 1)\n\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "1",
+      "text": "{",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected end of input",
+            "offset": 1,
+            "display": "FormatException: Unexpected end of input (at character 2)\n{\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "2",
+      "text": "[",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected end of input",
+            "offset": 1,
+            "display": "FormatException: Unexpected end of input (at character 2)\n[\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "3",
+      "text": "[1,]",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 3,
+            "display": "FormatException: Unexpected character (at character 4)\n[1,]\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "4",
+      "text": "{\"a\":}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 5,
+            "display": "FormatException: Unexpected character (at character 6)\n{\"a\":}\n     ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "5",
+      "text": "{\"a\" 1}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 5,
+            "display": "FormatException: Unexpected character (at character 6)\n{\"a\" 1}\n     ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "6",
+      "text": "{\"a\":1,}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 7,
+            "display": "FormatException: Unexpected character (at character 8)\n{\"a\":1,}\n       ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "7",
+      "text": "{\"a\":1} x",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 8,
+            "display": "FormatException: Unexpected character (at character 9)\n{\"a\":1} x\n        ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "8",
+      "text": "[1 2]",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 3,
+            "display": "FormatException: Unexpected character (at character 4)\n[1 2]\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "9",
+      "text": "[1,2",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected end of input",
+            "offset": 4,
+            "display": "FormatException: Unexpected end of input (at character 5)\n[1,2\n    ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "10",
+      "text": "{\"a\":1",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected end of input",
+            "offset": 6,
+            "display": "FormatException: Unexpected end of input (at character 7)\n{\"a\":1\n      ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "11",
+      "text": "\"abc",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unterminated string",
+            "offset": 4,
+            "display": "FormatException: Unterminated string (at character 5)\n\"abc\n    ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "12",
+      "text": "\"a\\x\"",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unrecognized string escape",
+            "offset": 4,
+            "display": "FormatException: Unrecognized string escape (at character 5)\n\"a\\x\"\n    ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "13",
+      "text": "\"a\\u01xz\"",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Invalid unicode escape",
+            "offset": 3,
+            "display": "FormatException: Invalid unicode escape (at character 4)\n\"a\\u01xz\"\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "14",
+      "text": "\"a\\u123\"",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Invalid unicode escape",
+            "offset": 3,
+            "display": "FormatException: Invalid unicode escape (at character 4)\n\"a\\u123\"\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "15",
+      "text": "\"a\nb\"",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Control character in string",
+            "offset": 2,
+            "display": "FormatException: Control character in string (at character 3)\n\"a\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "16",
+      "text": "\"a\u0000b\"",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Control character in string",
+            "offset": 2,
+            "display": "FormatException: Control character in string (at character 3)\n\"a\u0000b\"\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "17",
+      "text": "01",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 1,
+            "display": "FormatException: Unexpected character (at character 2)\n01\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "18",
+      "text": "-01",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 2,
+            "display": "FormatException: Unexpected character (at character 3)\n-01\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "19",
+      "text": "1.",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unterminated number literal",
+            "offset": 2,
+            "display": "FormatException: Unterminated number literal (at character 3)\n1.\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "20",
+      "text": "1e",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unterminated number literal",
+            "offset": 2,
+            "display": "FormatException: Unterminated number literal (at character 3)\n1e\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "21",
+      "text": "1e+",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unterminated number literal",
+            "offset": 3,
+            "display": "FormatException: Unterminated number literal (at character 4)\n1e+\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "22",
+      "text": ".1",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\n.1\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "23",
+      "text": "+",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\n+\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "24",
+      "text": "-",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unterminated number literal",
+            "offset": 1,
+            "display": "FormatException: Unterminated number literal (at character 2)\n-\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "25",
+      "text": "t",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected end of input",
+            "offset": 1,
+            "display": "FormatException: Unexpected end of input (at character 2)\nt\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "26",
+      "text": "tru",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected end of input",
+            "offset": 3,
+            "display": "FormatException: Unexpected end of input (at character 4)\ntru\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "27",
+      "text": "trux",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\ntrux\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "28",
+      "text": "True",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\nTrue\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "29",
+      "text": "nullx",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 4,
+            "display": "FormatException: Unexpected character (at character 5)\nnullx\n    ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "30",
+      "text": "NaN",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\nNaN\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "31",
+      "text": "Infinity",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\nInfinity\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "32",
+      "text": "﻿{}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\n﻿{}\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "33",
+      "text": "  {\n  \"a\": 1,\n  }",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 16,
+            "display": "FormatException: Unexpected character (at line 3, character 3)\n  }\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "34",
+      "text": "{\r\n \"a\":\r\n}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 10,
+            "display": "FormatException: Unexpected character (at line 3, character 1)\n}\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "35",
+      "text": "{\n \"中文\":\n nope\n}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 10,
+            "display": "FormatException: Unexpected character (at line 3, character 2)\n nope\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "36",
+      "text": "{\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\":}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 104,
+            "display": "FormatException: Unexpected character (at character 105)\n...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\":}\n                                                                             ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "37",
+      "text": "[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 121,
+            "display": "FormatException: Unexpected character (at character 122)\n...1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]\n                                                                             ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "38",
+      "text": "-x",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Missing expected digit",
+            "offset": 1,
+            "display": "FormatException: Missing expected digit (at character 2)\n-x\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "39",
+      "text": "-.1",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Missing expected digit",
+            "offset": 1,
+            "display": "FormatException: Missing expected digit (at character 2)\n-.1\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "40",
+      "text": "- 1",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Missing expected digit",
+            "offset": 1,
+            "display": "FormatException: Missing expected digit (at character 2)\n- 1\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "41",
+      "text": "1.e1",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 2,
+            "display": "FormatException: Unexpected character (at character 3)\n1.e1\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "42",
+      "text": "1eX",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Missing expected digit",
+            "offset": 2,
+            "display": "FormatException: Missing expected digit (at character 3)\n1eX\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "43",
+      "text": "1e-}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Missing expected digit",
+            "offset": 3,
+            "display": "FormatException: Missing expected digit (at character 4)\n1e-}\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "44",
+      "text": "[1e]",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Missing expected digit",
+            "offset": 3,
+            "display": "FormatException: Missing expected digit (at character 4)\n[1e]\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "45",
+      "text": "[truef]",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 5,
+            "display": "FormatException: Unexpected character (at character 6)\n[truef]\n     ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "46",
+      "text": "tX",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\ntX\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "47",
+      "text": "falsX",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\nfalsX\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "48",
+      "text": "nulX",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 0,
+            "display": "FormatException: Unexpected character (at character 1)\nnulX\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "49",
+      "text": "\"\\",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unterminated string",
+            "offset": 2,
+            "display": "FormatException: Unterminated string (at character 3)\n\"\\\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "50",
+      "text": "\"\\u\"",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Invalid unicode escape",
+            "offset": 2,
+            "display": "FormatException: Invalid unicode escape (at character 3)\n\"\\u\"\n  ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "51",
+      "text": "\"\\u1234",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unterminated string",
+            "offset": 7,
+            "display": "FormatException: Unterminated string (at character 8)\n\"\\u1234\n       ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "52",
+      "text": "\"\\qabc\"",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unrecognized string escape",
+            "offset": 3,
+            "display": "FormatException: Unrecognized string escape (at character 4)\n\"\\qabc\"\n   ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "53",
+      "text": "{\"a\":1}\n x",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 9,
+            "display": "FormatException: Unexpected character (at line 2, character 2)\n x\n ^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "54",
+      "text": "[1,\n]",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 4,
+            "display": "FormatException: Unexpected character (at line 2, character 1)\n]\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "55",
+      "text": "{\r \"a\":1,\r}",
+      "result": {
+        "value": {
+          "jsonError": {
+            "message": "Unexpected character",
+            "offset": 10,
+            "display": "FormatException: Unexpected character (at line 3, character 1)\n}\n^\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "56",
+      "text": "{}",
+      "result": {
+        "value": {
+          "jsonValue": {}
+        }
+      }
+    },
+    {
+      "id": "57",
+      "text": "[]",
+      "result": {
+        "value": {
+          "jsonValue": []
+        }
+      }
+    },
+    {
+      "id": "58",
+      "text": "null",
+      "result": {
+        "value": {
+          "jsonValue": null
+        }
+      }
+    },
+    {
+      "id": "59",
+      "text": "true",
+      "result": {
+        "value": {
+          "jsonValue": true
+        }
+      }
+    },
+    {
+      "id": "60",
+      "text": "false",
+      "result": {
+        "value": {
+          "jsonValue": false
+        }
+      }
+    },
+    {
+      "id": "61",
+      "text": "-0",
+      "result": {
+        "value": {
+          "jsonValue": 0
+        }
+      }
+    },
+    {
+      "id": "62",
+      "text": "1e309",
+      "result": {
+        "value": {
+          "jsonValue": {
+            "nonFinite": "Infinity"
+          }
+        }
+      }
+    },
+    {
+      "id": "63",
+      "text": "{\"2\":\"two\",\"1\":\"one\",\"*\":\"star\"}",
+      "result": {
+        "value": {
+          "jsonValue": {
+            "2": "two",
+            "1": "one",
+            "*": "star"
+          }
+        }
+      }
+    },
+    {
+      "id": "64",
+      "text": "{\"__proto__\":{\"x\":1},\"constructor\":\"field\"}",
+      "result": {
+        "value": {
+          "jsonValue": {
+            "__proto__": {
+              "x": 1
+            },
+            "constructor": "field"
+          }
+        }
+      }
+    }
+  ]
+}

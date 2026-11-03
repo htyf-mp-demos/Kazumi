@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T05:59:42.941390+00:00",
+  "count": 11,
+  "numericTolerance": 1e-12,
+  "casesSha256": "a753be5b8bf2254c7d299f23fefae05c30f3fab432b9d6fd40ee5b9c35f28723",
+  "limitations": "Pinned complete original framework painter/data/interpolator on Dart with recording Canvas/Path and explicit ui.Color/lerp/Offset adapters. No native raster/widget/ticker proof."
+}

@@ -1,0 +1,17 @@
+DanmakuOption(
+                          hideTop: _hideTop,
+                          hideScroll: _hideScroll,
+                          hideBottom: _hideBottom,
+                          area: _danmakuArea,
+                          opacity: _opacity,
+                          fontSize: _fontSize,
+                          // Speed scaling is applied after canvas creation.
+                          duration: _danmakuDuration,
+                          lineHeight: _danmakuLineHeight,
+                          strokeWidth: _border ? _danmakuBorderSize : 0.0,
+                          fontWeight: _danmakuFontWeight,
+                          massiveMode: _massiveMode,
+                          fontFamily: _danmakuUseSystemFont
+                              ? null
+                              : customAppFontFamily,
+                        )

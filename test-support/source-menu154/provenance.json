@@ -1,0 +1,52 @@
+{
+  "declaredAt": "2026-10-28T23:32:55.553344+00:00",
+  "declaredBeforeExecution": true,
+  "cases": {
+    "timer": 13,
+    "menu": 12
+  },
+  "sourceFiles": {
+    "lib/services/player/timed_shutdown_service.dart": "8c6b6364e3306947cb086988a08cbc76213608d20136f8c4657b87ed1e944ce0",
+    "lib/pages/player/player_item_panel.dart": "2390726c314e0b7c59bc2f714b25cde48f32c0481fb215c17292207616f43616",
+    "lib/pages/player/controller/player_aspect_ratio.dart": "31b8810e192b5e2b103b1ffd388ce7dde64a8a069abd9f5173a9857819dcbe73",
+    "lib/pages/player/controller/player_super_resolution.dart": "77db823185890b3faa32368524661792cffa925b41397b5175c11bdc3c2f5e33",
+    "lib/utils/constants.dart": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507"
+  },
+  "adapters": [
+    "Zone virtual timers/notifier counts/dialog widgets/logger/remote completer explicitly replace platform/Flutter boundaries.",
+    "Unchanged complete Source timer service, exact custom confirm and more-menu expression/choice methods/enums/list execute.",
+    "Menu destination callbacks merely record requests; not actual Syncplay/DLNA/external/GPU/video-info implementations.",
+    "No real Flutter widgets, native popup/wheel/geometry/frame/gesture/physical clock acceptance."
+  ],
+  "virtualTimerAdapterSha256": "e54623f91200e72bb8e8289194c4a0ca713c4e31a98c5f1e82652150edf419c0",
+  "checkedAt": "2026-10-29T00:12:44.318985+00:00",
+  "actualCases": 25,
+  "nativeAccepted": false,
+  "initializationExcerptExecuted": false,
+  "initializationSourceSha256": "8fc73e96de01a10ba5e839007bd2c777a9778e5b352a69fd5b1a6cc692e28ae2",
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "files": {
+    "action-entries.dart.txt": "0ef6e76cd732ccd87e908481a4f4f73cc0c0757ddaf3e11ebb161fb561347f7d",
+    "initialization-defaults.dart.txt": "5d39e8b60da0a4ae6b08145b13ad18738cd0996a921663052c22e7fe25259513",
+    "results.json": "4561266bf5ce13e619e2a71ee8a0d9f93d0416e5dfce60c39bcc529bf09ed060",
+    "probe.dart": "5116d91f84a0da000f2b674a589f73ec5a123a120ff03816b0d3950447a32c36",
+    "aspect.dart.txt": "0fc6dc14b96196de54360f80bfeea28b181154bf33ff675bd0d5f0584239f26e",
+    "custom-confirm.dart.txt": "5f124db0c27e2c6a7b5af25b8b64e785f5747ae4a32d4f6938a2c2ed894b3540",
+    "provenance-before.json": "b29bfad1a9a0382acc93e631bd66741340fa36abbe5d1b89f6a1a6984336677e",
+    "cases.json": "1b4de8450eeb755dc698f2d75c41391916f3306f2a3d147ca5b476e4bef99e29",
+    "menu-expression.dart.txt": "86489dc9f4d863dd1c8fd9cf4c925a39b9f9d707352bf72d61a89ffc9e614300",
+    "super-resolution.dart.txt": "77db823185890b3faa32368524661792cffa925b41397b5175c11bdc3c2f5e33",
+    "choice-methods.dart.txt": "98fdc9421737d14e979e47dc4bb25a1f8abd5122d96da080cc48de44d823e31b",
+    "service.dart.txt": "3a9bca90265b74759f1b5eb31aeb7080929e9e1af3d7b15c3599a29ae888534a",
+    "speeds.dart.txt": "bbd4b35bc6b78e442d27443fa308d8581ffa536767d908afc3ffb49d1952b6f5",
+    "README.md": "0ff6326eaf7e1151487d76a0e08b7eb992aa3a5d0c5f80b36e7d942304175693"
+  },
+  "referenceReplay": {
+    "at": "2026-10-29T00:29:46.700501+00:00",
+    "command": "dart test-support/source-menu154/probe.dart test-support/source-menu154/cases.json .htyf/menu154-replay.json",
+    "exitCode": 0,
+    "byteIdentical": true,
+    "sha256": "4561266bf5ce13e619e2a71ee8a0d9f93d0416e5dfce60c39bcc529bf09ed060"
+  }
+}

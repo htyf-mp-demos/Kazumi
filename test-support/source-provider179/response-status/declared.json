@@ -1,0 +1,8 @@
+{
+  "declaredAt": "2026-10-29T17:01:42.853786+00:00",
+  "cases": 2,
+  "casesSha256": "8ffab91ad8f62e5efaaf29b2401661bde4f3bb95588e0a855f44893615e0a313",
+  "probeSha256": "14ef0f1606ddfe4d9a59f66b98e53c4e4930ee97e0b28493eeae8112d6a90969",
+  "scope": "Matched target moonci search200/chapter403captures through unchanged actualSource completeengine/Dio andtwoTargetbranches. Isolates parser/error handling from separate liveSource403search response. Content-decoded bytes/status/selectedheaders;notTLS/captcha/native/fullprovider parity.",
+  "nativeAccepted": false
+}

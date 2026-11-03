@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-10-28T00:02:02.931Z",
+  "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
+  "cases": 254,
+  "counts": {
+    "codec": 160,
+    "repository": 54,
+    "commit": 40
+  },
+  "sourceFiles": {
+    "lib/modules/danmaku/danmaku_shield_rule.dart": "40cacf2832f6f83217ca82e6d00a39d33995468e9687e2c55e099667823faed5",
+    "lib/modules/danmaku/danmaku_shield_sync.dart": "cf7dd667a4d66e0e42cdb977bc08791e3208b7f02a37afd563463850269e1b11",
+    "lib/repositories/danmaku_shield_repository.dart": "029f0a180c8796db05df05bf39783624f8e6f13939a2fc3680f39f5376f6cb65",
+    "lib/utils/async_serial_queue.dart": "b52e003aaab2f396b144681df2ab6aeb498d2b4b60b23776424de415bcf6b70c",
+    "lib/services/sync/webdav_remote_file_commit.dart": "9d500cb6079d7a90aecc761a116a7036503abb0befd5d280fddaecb46421f23e"
+  },
+  "copies": {
+    "source-rule.dart": "40cacf2832f6f83217ca82e6d00a39d33995468e9687e2c55e099667823faed5",
+    "source-state.dart": "5bf265ef4eaa8d63d88f0714ec24834e0876a384fdb4783ab76902de1ebcaed0",
+    "source-repository.dart": "1eabdcde7fbd23334249d2b88313592459a79057c374ce37a1d272ed308043ac",
+    "source-queue.dart": "b52e003aaab2f396b144681df2ab6aeb498d2b4b60b23776424de415bcf6b70c",
+    "source-commit.dart": "9d500cb6079d7a90aecc761a116a7036503abb0befd5d280fddaecb46421f23e",
+    "probe.dart": "5cade27468d67c5b52ba735b61a9d87dac2b794786c993734e3f8dccfea87c32",
+    "adapters.dart": "dca8920cb022d82f7eec891c0ec1bf85e7a1dadcd21bf0b97ef69e1b3ea7d928"
+  },
+  "scope": "Complete Source state/rule/repository/serial-queue/remote-committer bodies. Explicit in-memory Hive/settings/logger and fixed-clock adapters; supplied stable device ID means native Random.secure is not executed. No real WebDAV/Dio/Flutter widget/native crypto."
+}

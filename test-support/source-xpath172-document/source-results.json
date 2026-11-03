@@ -1,0 +1,74 @@
+[
+  {
+    "id": "document-00",
+    "success": true,
+    "nodes": [
+      {
+        "type": 9,
+        "name": null,
+        "text": "",
+        "html": "",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "document-01",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "A",
+        "html": "<html><head></head><body><li><a href=\"/a\">A</a></li></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "document-02",
+    "success": true,
+    "nodes": [
+      {
+        "type": 9,
+        "name": null,
+        "text": "",
+        "html": "",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "document-03",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "html",
+        "text": "A",
+        "html": "<html><head></head><body><li><a href=\"/a\">A</a></li></body></html>",
+        "attributes": {}
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "document-04",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "a",
+        "text": "A",
+        "html": "<a href=\"/a\">A</a>",
+        "attributes": {
+          "href": "/a"
+        }
+      }
+    ],
+    "attrs": []
+  }
+]

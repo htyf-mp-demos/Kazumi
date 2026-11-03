@@ -1,0 +1,117 @@
+[
+  {
+    "id": "fast",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 82
+  },
+  {
+    "id": "slow-headers",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": false,
+    "dioType": "receiveTimeout",
+    "type": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "body": null,
+    "rawErrorIsDio": true,
+    "elapsedMs": 12053
+  },
+  {
+    "id": "continuous-body",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": true,
+    "status": 200,
+    "body": "chunk0|chunk1|chunk2|",
+    "elapsedMs": 27054
+  },
+  {
+    "id": "quiet-body-gap",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": false,
+    "dioType": "receiveTimeout",
+    "type": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "body": null,
+    "rawErrorIsDio": true,
+    "elapsedMs": 12071
+  },
+  {
+    "id": "first-body-gap",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": false,
+    "dioType": "receiveTimeout",
+    "type": "receiveTimeout",
+    "message": "响应超时，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.receiveTimeout: 响应超时，请稍后重试！",
+    "status": null,
+    "body": null,
+    "rawErrorIsDio": true,
+    "elapsedMs": 12071
+  },
+  {
+    "id": "cancel-headers",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": false,
+    "dioType": "cancel",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "rawErrorIsDio": true,
+    "elapsedMs": 103
+  },
+  {
+    "id": "cancel-body",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": false,
+    "dioType": "cancel",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "rawErrorIsDio": true,
+    "elapsedMs": 103
+  },
+  {
+    "id": "bad-response",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": false,
+    "dioType": "badResponse",
+    "type": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "body": "captcha-body",
+    "rawErrorIsDio": true,
+    "elapsedMs": 76
+  },
+  {
+    "id": "post-form",
+    "ioBoundary": "actual DartIO loopback HTTP",
+    "success": true,
+    "status": 200,
+    "body": "POST:q=%E4%B8%AD%E6%96%87+two&empty=",
+    "elapsedMs": 76
+  },
+  {
+    "id": "connection-open-delay",
+    "ioBoundary": "controlled-open Future; actual Dio timeout timer",
+    "success": false,
+    "dioType": "connectionTimeout",
+    "type": "connectionTimeout",
+    "message": "网络连接超时，请检查网络设置",
+    "text": "NetworkException.NetworkExceptionType.connectionTimeout: 网络连接超时，请检查网络设置",
+    "status": null,
+    "body": null,
+    "rawErrorIsDio": true,
+    "elapsedMs": 12047
+  }
+]

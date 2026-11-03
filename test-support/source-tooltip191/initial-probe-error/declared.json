@@ -1,0 +1,13 @@
+{
+  "scope": "Complete original RawTooltip._buildTooltipOverlay, MatrixUtils.transformPoint and positionDependentBox with unchanged vector_math2.4.2 from Source kernel; UI/widget ports explicit. Selected planar/projective cases; noncoplanar4D counterexample retained open.",
+  "cases": 31,
+  "planarCases": 30,
+  "unresolvedCases": 1,
+  "casesSha256": "2b191e23f773f06a04cc17521d546845e5ecfa4015800ad658be82970b0b13a3",
+  "probeSha256": "b6c78bc466e335c254e4b10f1e24df275ea6752cc34206cf4df8dff326ae5206",
+  "methodHashes": {
+    "rawTooltip": "189d2194134bed50954ccfa405ff0faeda45a282a810876d5d34870f30336913",
+    "transformPoint": "7fd0189a84a0ca9480fdee18d928e415b9db2fd39b6133c3ad118cfe0a7e0f04",
+    "position": "f0c73c950bb34798a47c4c0b93a9343cf4000e4fcdc53d8b1049e810b3478a1f"
+  }
+}

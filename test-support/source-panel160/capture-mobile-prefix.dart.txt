@@ -1,0 +1,7 @@
+  Future<void> handleScreenshot() async {
+    if (!mounted) return;
+    if (!isDesktop()) {
+      await _saveScreenshotToGallery();
+      return;
+    }
+  }

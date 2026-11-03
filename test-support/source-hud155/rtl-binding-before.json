@@ -1,0 +1,19 @@
+{
+  "declaredAt": "2026-10-29T04:24:12.376990+00:00",
+  "casesUnchanged": "8f7715862eee38aee1926c1e6ea09ad60dc5238b47741c11073e87b146cc02c7",
+  "previousProbeSha256": "ba084f2beb41a4de982117ef7739fb900790d78d971c5c98f497250a4b7f98ce",
+  "previousResultsSha256": "d5d66a1993c20922f5499730b54bec1db296e08b4a3124009df56df7f89379c5",
+  "reason": "Prior geometry driver supplied LTR thumb coordinates even for RTL cases. Correct the adapter using exact pinned Slider.paint visual-position binding. Shape body and declared cases unchanged. Prior outputs are retained and not evidence for the corrected binding.",
+  "bindingSha256": "9610b7dd1935080fcfd6be213c8be24042d893aea87119578de27aa922c42b7c",
+  "framework": {
+    "kernel": ".htyf/source-reference/build/ios/iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/kernel_blob.bin",
+    "kernelSha256": "7461c2702d114f5b46a3fc3b237981957fef3ddc33f473320dcd0e4d73d08470",
+    "sourceUri": "file:///private/tmp/kazumi-flutter-sdk/flutter/packages/flutter/lib/src/material/slider.dart",
+    "offset": 34719593,
+    "bytes": 82784,
+    "sourceSha256": "4d52bfb5b453c9dbba63849ab4611d95ab6f56e72d639196d7575c49ef862838",
+    "extraction": "Dart kernel embedded source length-prefix; source bytes unchanged",
+    "rasterAccepted": false
+  },
+  "nativeAccepted": false
+}

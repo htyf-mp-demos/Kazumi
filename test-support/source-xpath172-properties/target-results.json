@@ -1,0 +1,62 @@
+[
+  {
+    "id": "property-00",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "x",
+        "html": "<li id=\"a\">x</li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": [
+      null
+    ]
+  },
+  {
+    "id": "property-01",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "x",
+        "html": "<li id=\"a\">x</li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": [
+      null
+    ]
+  },
+  {
+    "id": "property-02",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": "x",
+        "html": "<li id=\"a\">x</li>",
+        "attributes": {
+          "id": "a"
+        }
+      }
+    ],
+    "attrs": [
+      null
+    ]
+  },
+  {
+    "id": "property-03",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  }
+]

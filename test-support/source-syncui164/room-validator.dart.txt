@@ -1,0 +1,10 @@
+{
+        final String text = (value ?? '').trim();
+        if (text.isEmpty) {
+          return '请输入房间号';
+        }
+        if (!RegExp(r'^[0-9]{6,10}$').hasMatch(text)) {
+          return '房间号为 6-10 位数字';
+        }
+        return null;
+      }

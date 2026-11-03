@@ -1,0 +1,5884 @@
+{
+  "paths": [
+    {
+      "id": "0",
+      "expression": "$",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ],
+        "unicode": [
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1",
+      "expression": "$.data[*][\"odd-key\"].name",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "expression": "$[\"*\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "expression": "$['*']",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "expression": "$[*]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "expression": "$[0]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "6",
+      "expression": "$[\"0\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "expression": "$.length",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8",
+      "expression": "$.0",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "expression": "$.01",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "expression": "$.a-b",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "expression": "$.a$b",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "expression": "$._x",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "expression": "$.a[000]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "expression": "$.a[01]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "15",
+      "expression": "$.a[ 1 ]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "16",
+      "expression": "$.a[999999999999999999999999999999999999]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "17",
+      "expression": "$.a[-1]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "18",
+      "expression": "$.a[1:2]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "19",
+      "expression": "$.a[?(@.x)]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "20",
+      "expression": "$[\"a]b\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "21",
+      "expression": "$[\"a\\nb\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "22",
+      "expression": "$['a\\nb']",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "23",
+      "expression": "$['a\\\"b']",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "24",
+      "expression": "$[\"a\\'b\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "25",
+      "expression": "$[\"a\\u0062\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "26",
+      "expression": "$['a\\u0062']",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "27",
+      "expression": "$[\"\\uD83D\\uDE00\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "28",
+      "expression": "$[\"\\uD800\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "29",
+      "expression": "$[\"a\\xb\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "30",
+      "expression": "$[\"a\nb\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "31",
+      "expression": "$[\"a\\\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "32",
+      "expression": "$[\"a\"]x",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "33",
+      "expression": "$[1",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "34",
+      "expression": "$[",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "35",
+      "expression": "$[]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "36",
+      "expression": "$.a..b",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "37",
+      "expression": "$.a[\"x\", \"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "38",
+      "expression": "$.a[\"x\" \"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "39",
+      "expression": "$[\"a\",\"data\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "40",
+      "expression": "$[\"a\",\"a\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "41",
+      "expression": "$.items[\"x\",0,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "42",
+      "expression": "$.items[\"x\",*,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "43",
+      "expression": "$.items[\"x\",?@.x,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "44",
+      "expression": "$.items[\"x\",?@.n>1,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "45",
+      "expression": "$.items[\"x\",?match(@.s,\"A.*\"),\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "46",
+      "expression": "$.items[\"x\",?search(@.s,\"A.*\"),\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "47",
+      "expression": "$.items[\"x\",?count(@.a)>0,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "48",
+      "expression": "$.items[\"x\",?unknown(@.x),\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "49",
+      "expression": "$.items[\"x\",?length(),\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "50",
+      "expression": "$.items[\"x\",?count(1)>0,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "51",
+      "expression": "$.items[\"x\",?length(@.*)>1,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "52",
+      "expression": "$.items[\"x\",?length(@.s)>1,\"y\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "53",
+      "expression": "$.a[9007199254740991]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "54",
+      "expression": "$.a[9007199254740992]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "55",
+      "expression": "$.a[9223372036854775807]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "56",
+      "expression": "$.a[9223372036854775808]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "57",
+      "expression": "$[\"a\",-9223372036854775809,\"b\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "58",
+      "expression": "$.unicode[\"none\",?length(@.s)==2,\"missing\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ],
+        "unicode": [
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "59",
+      "expression": "$.unicode[\"none\",?length(@.s)==3,\"missing\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ],
+        "unicode": [
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "60",
+      "expression": "$.items[\"none\",?value(@.*)==@.missing,\"missing\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ],
+        "unicode": [
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "61",
+      "expression": "$.items[\"none\",-1,\"missing\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ],
+        "unicode": [
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "62",
+      "expression": "$.items[\"none\",0:2,\"missing\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ],
+        "unicode": [
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "63",
+      "expression": "$.items[\"none\",::-1,\"missing\"]",
+      "document": {
+        "*": "literal-star",
+        "0": "object-zero",
+        "a": [
+          10,
+          20,
+          {
+            "name": "three"
+          }
+        ],
+        "a-b": "hyphen",
+        "a$b": "dollar",
+        "_x": "underscore",
+        "a]b": "bracket",
+        "a\nb": "newline",
+        "ab": "unicode",
+        "😀": "emoji",
+        "data": [
+          {
+            "odd-key": {
+              "name": "match"
+            }
+          }
+        ],
+        "items": [
+          {
+            "x": true,
+            "n": 1,
+            "s": "Alpha",
+            "a": [
+              1,
+              2
+            ]
+          },
+          {
+            "x": false,
+            "n": 2,
+            "s": "Beta",
+            "a": []
+          },
+          {
+            "n": 3,
+            "s": "A\rB"
+          }
+        ],
+        "unicode": [
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a😀"
+          },
+          {
+            "s": "abc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "64",
+      "expression": "$.regex[\"none\",?match(@.s,\".\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "65",
+      "expression": "$.regex[\"none\",?search(@.s,\".\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "66",
+      "expression": "$.regex[\"none\",?match(@.s,\"..\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "67",
+      "expression": "$.regex[\"none\",?search(@.s,\"..\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "68",
+      "expression": "$.regex[\"none\",?match(@.s,\"a.b.c\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "69",
+      "expression": "$.regex[\"none\",?search(@.s,\"a.b.c\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "70",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\d+\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "71",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\d+\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "72",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\w\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "73",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\w\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "74",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\p{L}+\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "75",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\p{L}+\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "76",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\p{Script=Latin}\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "77",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\p{Script=Latin}\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "78",
+      "expression": "$.regex[\"none\",?match(@.s,\"(?=a)\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "79",
+      "expression": "$.regex[\"none\",?search(@.s,\"(?=a)\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "80",
+      "expression": "$.regex[\"none\",?match(@.s,\"^a\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "81",
+      "expression": "$.regex[\"none\",?search(@.s,\"^a\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "82",
+      "expression": "$.regex[\"none\",?match(@.s,\"a$\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "83",
+      "expression": "$.regex[\"none\",?search(@.s,\"a$\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "84",
+      "expression": "$.regex[\"none\",?match(@.s,\"a|b\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "85",
+      "expression": "$.regex[\"none\",?search(@.s,\"a|b\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "86",
+      "expression": "$.regex[\"none\",?match(@.s,\"a.*b.*c\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "87",
+      "expression": "$.regex[\"none\",?search(@.s,\"a.*b.*c\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "88",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "89",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "90",
+      "expression": "$.regex[\"none\",?match(@.s,\"[]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "91",
+      "expression": "$.regex[\"none\",?search(@.s,\"[]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "92",
+      "expression": "$.regex[\"none\",?match(@.s,\"[^]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "93",
+      "expression": "$.regex[\"none\",?search(@.s,\"[^]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "94",
+      "expression": "$.regex[\"none\",?match(@.s,\"[a-z]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "95",
+      "expression": "$.regex[\"none\",?search(@.s,\"[a-z]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "96",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\\\\n]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "97",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\\\\n]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "98",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\\\\d]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "99",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\\\\d]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "100",
+      "expression": "$.regex[\"none\",?match(@.s,\"a{1,2}\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "101",
+      "expression": "$.regex[\"none\",?search(@.s,\"a{1,2}\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "102",
+      "expression": "$.regex[\"none\",?match(@.s,\"a{2,1}\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "103",
+      "expression": "$.regex[\"none\",?search(@.s,\"a{2,1}\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "104",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\/\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "105",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\/\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "106",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\$\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "107",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\$\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "108",
+      "expression": "$.regex[\"none\",?match(@.s,\"a**\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "109",
+      "expression": "$.regex[\"none\",?search(@.s,\"a**\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "110",
+      "expression": "$.regex[\"none\",?match(@.s,\"(a|b)+\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "111",
+      "expression": "$.regex[\"none\",?search(@.s,\"(a|b)+\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "112",
+      "expression": "$.regex[\"none\",?match(@.s,\"\\\\n\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "113",
+      "expression": "$.regex[\"none\",?search(@.s,\"\\\\n\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "114",
+      "expression": "$.regex[\"none\",?match(@.s,\"[[]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "115",
+      "expression": "$.regex[\"none\",?search(@.s,\"[[]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "116",
+      "expression": "$.regex[\"none\",?match(@.s,\"[\\\\[]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "117",
+      "expression": "$.regex[\"none\",?search(@.s,\"[\\\\[]\"),\"missing\"]",
+      "document": {
+        "regex": [
+          {
+            "s": ""
+          },
+          {
+            "s": "a"
+          },
+          {
+            "s": "b"
+          },
+          {
+            "s": "ab"
+          },
+          {
+            "s": "abc"
+          },
+          {
+            "s": "a\n"
+          },
+          {
+            "s": "a\r"
+          },
+          {
+            "s": "😀"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "a b"
+          },
+          {
+            "s": "1"
+          },
+          {
+            "s": "É"
+          },
+          {
+            "s": "a\nb\nc"
+          },
+          {
+            "s": "a\rb\rc"
+          }
+        ]
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "url-0",
+      "config": {
+        "url": "https://example.com/@keyword"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-1",
+      "config": {
+        "url": "http:example.com"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-2",
+      "config": {
+        "url": "https:///example.com"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-3",
+      "config": {
+        "url": "https://"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-4",
+      "config": {
+        "url": "/relative"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-5",
+      "config": {
+        "url": "//example.com/path"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-6",
+      "config": {
+        "url": "ftp://example.com/path"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-7",
+      "config": {
+        "url": "custom://host/path"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-8",
+      "config": {
+        "url": "https://exa mple.com/path"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-9",
+      "config": {
+        "url": "https://example.com:abc/path"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-10",
+      "config": {
+        "url": "https://[bad]/"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-11",
+      "config": {
+        "url": "https://example.com/%zz"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-12",
+      "config": {
+        "url": "https://example.com\\path"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-13",
+      "config": {
+        "url": "https://@example.com"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-14",
+      "config": {
+        "url": "https://user@:80"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-15",
+      "config": {
+        "url": "https://例子.测试/路径"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-16",
+      "config": {
+        "url": "https://host:9999999999"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "url-17",
+      "config": {
+        "url": "https://host:-1"
+      },
+      "variables": {
+        "keyword": "测试 /?"
+      }
+    },
+    {
+      "id": "GET-none",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "GET",
+        "bodyType": "none",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "GET-json",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "GET",
+        "bodyType": "json",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "GET-form",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "GET",
+        "bodyType": "form",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "POST-none",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "POST",
+        "bodyType": "none",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "POST-json",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "POST",
+        "bodyType": "json",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "POST-form",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "POST",
+        "bodyType": "form",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "DELETE-none",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "DELETE",
+        "bodyType": "none",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "DELETE-json",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "DELETE",
+        "bodyType": "json",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "DELETE-form",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "DELETE",
+        "bodyType": "form",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "get-none",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "get",
+        "bodyType": "none",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "get-json",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "get",
+        "bodyType": "json",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "get-form",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "get",
+        "bodyType": "form",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": " post -none",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": " post ",
+        "bodyType": "none",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": " post -json",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": " post ",
+        "bodyType": "json",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": " post -form",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": " post ",
+        "bodyType": "form",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "-none",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "",
+        "bodyType": "none",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "-json",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "",
+        "bodyType": "json",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "-form",
+      "config": {
+        "url": "https://example.com/@keyword",
+        "method": "",
+        "bodyType": "form",
+        "body": {
+          "unused": "@missing"
+        }
+      },
+      "variables": {
+        "keyword": "test"
+      }
+    },
+    {
+      "id": "headers-before-query",
+      "config": {
+        "url": "https://example.com",
+        "headers": {
+          "X": "@missingHeader"
+        },
+        "query": {
+          "q": "@missingQuery"
+        }
+      },
+      "variables": {}
+    },
+    {
+      "id": "url-before-map",
+      "config": {
+        "url": "/invalid",
+        "headers": {
+          "X": "@missingHeader"
+        }
+      },
+      "variables": {}
+    }
+  ],
+  "json": [
+    {
+      "id": "0",
+      "text": ""
+    },
+    {
+      "id": "1",
+      "text": "{"
+    },
+    {
+      "id": "2",
+      "text": "["
+    },
+    {
+      "id": "3",
+      "text": "[1,]"
+    },
+    {
+      "id": "4",
+      "text": "{\"a\":}"
+    },
+    {
+      "id": "5",
+      "text": "{\"a\" 1}"
+    },
+    {
+      "id": "6",
+      "text": "{\"a\":1,}"
+    },
+    {
+      "id": "7",
+      "text": "{\"a\":1} x"
+    },
+    {
+      "id": "8",
+      "text": "[1 2]"
+    },
+    {
+      "id": "9",
+      "text": "[1,2"
+    },
+    {
+      "id": "10",
+      "text": "{\"a\":1"
+    },
+    {
+      "id": "11",
+      "text": "\"abc"
+    },
+    {
+      "id": "12",
+      "text": "\"a\\x\""
+    },
+    {
+      "id": "13",
+      "text": "\"a\\u01xz\""
+    },
+    {
+      "id": "14",
+      "text": "\"a\\u123\""
+    },
+    {
+      "id": "15",
+      "text": "\"a\nb\""
+    },
+    {
+      "id": "16",
+      "text": "\"a\u0000b\""
+    },
+    {
+      "id": "17",
+      "text": "01"
+    },
+    {
+      "id": "18",
+      "text": "-01"
+    },
+    {
+      "id": "19",
+      "text": "1."
+    },
+    {
+      "id": "20",
+      "text": "1e"
+    },
+    {
+      "id": "21",
+      "text": "1e+"
+    },
+    {
+      "id": "22",
+      "text": ".1"
+    },
+    {
+      "id": "23",
+      "text": "+"
+    },
+    {
+      "id": "24",
+      "text": "-"
+    },
+    {
+      "id": "25",
+      "text": "t"
+    },
+    {
+      "id": "26",
+      "text": "tru"
+    },
+    {
+      "id": "27",
+      "text": "trux"
+    },
+    {
+      "id": "28",
+      "text": "True"
+    },
+    {
+      "id": "29",
+      "text": "nullx"
+    },
+    {
+      "id": "30",
+      "text": "NaN"
+    },
+    {
+      "id": "31",
+      "text": "Infinity"
+    },
+    {
+      "id": "32",
+      "text": "﻿{}"
+    },
+    {
+      "id": "33",
+      "text": "  {\n  \"a\": 1,\n  }"
+    },
+    {
+      "id": "34",
+      "text": "{\r\n \"a\":\r\n}"
+    },
+    {
+      "id": "35",
+      "text": "{\n \"中文\":\n nope\n}"
+    },
+    {
+      "id": "36",
+      "text": "{\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\":}"
+    },
+    {
+      "id": "37",
+      "text": "[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]"
+    },
+    {
+      "id": "38",
+      "text": "-x"
+    },
+    {
+      "id": "39",
+      "text": "-.1"
+    },
+    {
+      "id": "40",
+      "text": "- 1"
+    },
+    {
+      "id": "41",
+      "text": "1.e1"
+    },
+    {
+      "id": "42",
+      "text": "1eX"
+    },
+    {
+      "id": "43",
+      "text": "1e-}"
+    },
+    {
+      "id": "44",
+      "text": "[1e]"
+    },
+    {
+      "id": "45",
+      "text": "[truef]"
+    },
+    {
+      "id": "46",
+      "text": "tX"
+    },
+    {
+      "id": "47",
+      "text": "falsX"
+    },
+    {
+      "id": "48",
+      "text": "nulX"
+    },
+    {
+      "id": "49",
+      "text": "\"\\"
+    },
+    {
+      "id": "50",
+      "text": "\"\\u\""
+    },
+    {
+      "id": "51",
+      "text": "\"\\u1234"
+    },
+    {
+      "id": "52",
+      "text": "\"\\qabc\""
+    },
+    {
+      "id": "53",
+      "text": "{\"a\":1}\n x"
+    },
+    {
+      "id": "54",
+      "text": "[1,\n]"
+    },
+    {
+      "id": "55",
+      "text": "{\r \"a\":1,\r}"
+    },
+    {
+      "id": "56",
+      "text": "{}"
+    },
+    {
+      "id": "57",
+      "text": "[]"
+    },
+    {
+      "id": "58",
+      "text": "null"
+    },
+    {
+      "id": "59",
+      "text": "true"
+    },
+    {
+      "id": "60",
+      "text": "false"
+    },
+    {
+      "id": "61",
+      "text": "-0"
+    },
+    {
+      "id": "62",
+      "text": "1e309"
+    },
+    {
+      "id": "63",
+      "text": "{\"2\":\"two\",\"1\":\"one\",\"*\":\"star\"}"
+    },
+    {
+      "id": "64",
+      "text": "{\"__proto__\":{\"x\":1},\"constructor\":\"field\"}"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "declaredAt": "2026-10-29T15:35:32.470928+00:00",
+  "cases": 78,
+  "controllerCases": 24,
+  "positionCases": 54,
+  "casesSha256": "e1ba5914cde6bbb20de131e067585c4b8a3ce84291bc4e6e1a434bfb9fdfea22",
+  "probeSha256": "edc508cc410b2b476b55b01529737e9d1f6e9e0a038ce5a803d20bc37868e001",
+  "frameworkSource": {
+    ".htyf/vendor-reference/flutter-tooltip176/widgets-raw_tooltip.dart": "e860f66fb1947b97dfdcc40474cb8893e357735ab2ee0d2deb3c856fd4db9e70",
+    ".htyf/vendor-reference/flutter-tooltip176/material-tooltip.dart": "01ab1d1929f40e2d38756bf40398efb0a9d2a08cf677752f8d4f9b4a56b2d482",
+    ".htyf/vendor-reference/flutter-tooltip176/painting-geometry.dart": "0af4b0653f970ae57ee5a446851324f5ff1485a74f47001095c8b64b9134bb0b"
+  },
+  "scope": "Unchanged selected RawTooltip state methods/global opened-tooltip logic and entire positionDependentBox execute in Dart. Explicit Timer,linear animation/status/frame,Widget/config,semantics/feedback/overlay ports. No full Flutter widget,gesture recognizer/arena,engine frame/curve/raster/native pointer or tooltip speech/haptic execution. Timer boundaries and animation-port sampling are deliberately declared;nativeanimation/timer delivery remains open.",
+  "initialDeclarationSha256": "a2375fe868fef9b8b265a6ce09414b9ca0dfe3aad7379b9c8f5d136f7806194b",
+  "initialProbeSha256": "63d77aced9c4755410be86b41c96e534a32002458a0466ee06cb55cd46031703",
+  "correctedBeforeExecutionAt": "2026-10-29T15:35:50.903931+00:00",
+  "setupCorrection": "Explicit RawTooltipState=Probe typealias supplies original method type names;selected original method bodies unchanged.Initial compile failed before any case ran,retained separately."
+}

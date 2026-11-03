@@ -1,0 +1,6 @@
+import 'dart:convert';import 'dart:io';part 'source-catalog-method.dart';part 'source-manage-selection.dart';
+enum _CatalogFilter {all,installed,updates} enum _CatalogSort{lastUpdate,name} enum PluginCatalogItemStatus {install,update,installed} enum PluginUpdateAvailability {unknown,notInCatalog,latest,updatable}
+class Search{final String text;Search(this.text);}
+class PluginHTTPItem{final int id,lastUpdate;final String name,author,baseUrl;final PluginCatalogItemStatus status;PluginHTTPItem(Map m):id=m['id'],lastUpdate=m['lastUpdate'],name=m['name'],author=m['author'],baseUrl=m['baseUrl'],status=PluginCatalogItemStatus.values.byName(m['status']);}
+class Controller{final List<PluginHTTPItem> pluginHTTPList;Controller(List items):pluginHTTPList=[for(final row in items)PluginHTTPItem(row)];PluginCatalogItemStatus pluginStatus(PluginHTTPItem item)=>item.status;PluginUpdateAvailability pluginUpdateStatus(PluginHTTPItem item)=>item.status==PluginCatalogItemStatus.update?PluginUpdateAvailability.updatable:PluginUpdateAvailability.latest;}
+Future<void> main()async{final cases=jsonDecode(await stdin.transform(utf8.decoder).join()) as List;stdout.write(jsonEncode([for(final c in cases)c['kind']=='catalog'?[for(final p in CatalogHarness(c)._visibleItems())p.id]:manageSelection(c)]));}

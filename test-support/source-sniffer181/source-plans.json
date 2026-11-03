@@ -1,0 +1,71 @@
+{
+  "plans": [
+    {
+      "platform": "ios",
+      "legacy": false,
+      "logs": [
+        "Adding VideoBridgeDebug UserScripts"
+      ],
+      "scripts": [
+        {
+          "source": "        window.flutter_inappwebview.callHandler('LogBridge', 'BlobParser script loaded: ' + window.location.href);\n        const _r_text = window.Response.prototype.text;\n        window.Response.prototype.text = function () {\n            return new Promise((resolve, reject) => {\n                _r_text.call(this).then((text) => {\n                    resolve(text);\n                    if (text.trim().startsWith(\"#EXTM3U\")) {\n                        window.flutter_inappwebview.callHandler('LogBridge', 'M3U8 source found: ' + this.url);\n                        window.flutter_inappwebview.callHandler('VideoBridgeDebug', this.url);\n                    }\n                }).catch(reject);\n            });\n        }\n\n        const _open = window.XMLHttpRequest.prototype.open;\n        window.XMLHttpRequest.prototype.open = function (...args) {\n            this.addEventListener(\"load\", () => {\n                try {\n                    let content = this.responseText;\n                    if (content.trim().startsWith(\"#EXTM3U\")) {\n                        window.flutter_inappwebview.callHandler('LogBridge', 'M3U8 source found: ' + args[1]);\n                        window.flutter_inappwebview.callHandler('VideoBridgeDebug', args[1]);\n                    };\n                } catch {}\n            });\n            return _open.apply(this, args);\n        };\n      ",
+          "phase": "AT_DOCUMENT_START",
+          "explicitForMainFrameOnly": false
+        },
+        {
+          "source": "        window.flutter_inappwebview.callHandler('LogBridge', 'VideoTagParser script loaded: ' + window.location.href);\n        function processVideoElement(video) {\n          window.flutter_inappwebview.callHandler('LogBridge', 'Scanning video element for source URL');\n          let src = video.getAttribute('src');\n          if (src && src.trim() !== '' && !src.startsWith('blob:') && !src.includes('googleads')) {\n            window.flutter_inappwebview.callHandler('LogBridge', 'VIDEO source found: ' + src);\n            window.flutter_inappwebview.callHandler('VideoBridgeDebug', src);\n            return;\n          }\n          const sources = video.getElementsByTagName('source');\n          for (let source of sources) {\n            src = source.getAttribute('src');\n            if (src && src.trim() !== '' && !src.startsWith('blob:') && !src.includes('googleads')) {\n              window.flutter_inappwebview.callHandler('LogBridge', 'VIDEO source found (source tag): ' + src);\n              window.flutter_inappwebview.callHandler('VideoBridgeDebug', src);\n              return;\n            }\n          }\n        }\n\n        document.querySelectorAll('video').forEach(processVideoElement);\n\n        const _observer = new MutationObserver((mutations) => {\n          window.flutter_inappwebview.callHandler('LogBridge', 'Scanning for video elements...');\n          mutations.forEach(mutation => {\n            if (mutation.type === 'attributes' && mutation.target.nodeName === 'VIDEO') {\n              processVideoElement(mutation.target);\n            }\n            mutation.addedNodes.forEach(node => {\n              if (node.nodeName === 'VIDEO') processVideoElement(node);\n              if (node.querySelectorAll) {\n                node.querySelectorAll('video').forEach(processVideoElement);\n              }\n            });\n          });  \n        });\n\n        _observer.observe(document.body, {\n          childList: true,\n          subtree: true,\n          attributes: true,\n          attributeFilter: ['src']\n        });\n    ",
+          "phase": "AT_DOCUMENT_END",
+          "explicitForMainFrameOnly": false
+        }
+      ]
+    },
+    {
+      "platform": "ios",
+      "legacy": true,
+      "logs": [
+        "Adding JSBridgeDebug UserScript"
+      ],
+      "scripts": [
+        {
+          "source": "        window.flutter_inappwebview.callHandler('LogBridge', 'JSBridgeDebug script loaded: ' + window.location.href);\n        var iframes = document.getElementsByTagName('iframe');\n        window.flutter_inappwebview.callHandler('LogBridge', 'The number of iframe tags is ' + iframes.length);\n        for (var i = 0; i < iframes.length; i++) {\n            var iframe = iframes[i];\n            var src = iframe.getAttribute('src');\n            if (src) {\n              window.flutter_inappwebview.callHandler('JSBridgeDebug', src);\n            }\n        }\n      ",
+          "phase": "AT_DOCUMENT_END",
+          "explicitForMainFrameOnly": false
+        }
+      ]
+    },
+    {
+      "platform": "android",
+      "legacy": false,
+      "logs": [
+        "Adding VideoBridgeDebug UserScripts"
+      ],
+      "scripts": [
+        {
+          "source": "        window.flutter_inappwebview.callHandler('LogBridge', 'BlobParser script loaded: ' + window.location.href);\n        const _r_text = window.Response.prototype.text;\n        window.Response.prototype.text = function () {\n            return new Promise((resolve, reject) => {\n                _r_text.call(this).then((text) => {\n                    resolve(text);\n                    if (text.trim().startsWith(\"#EXTM3U\")) {\n                        window.flutter_inappwebview.callHandler('LogBridge', 'M3U8 source found: ' + this.url);\n                        window.flutter_inappwebview.callHandler('VideoBridgeDebug', this.url);\n                    }\n                }).catch(reject);\n            });\n        }\n\n        const _open = window.XMLHttpRequest.prototype.open;\n        window.XMLHttpRequest.prototype.open = function (...args) {\n            this.addEventListener(\"load\", () => {\n                try {\n                    let content = this.responseText;\n                    if (content.trim().startsWith(\"#EXTM3U\")) {\n                        window.flutter_inappwebview.callHandler('LogBridge', 'M3U8 source found: ' + args[1]);\n                        window.flutter_inappwebview.callHandler('VideoBridgeDebug', args[1]);\n                    };\n                } catch {}\n            });\n            return _open.apply(this, args);\n        };\n      ",
+          "phase": "AT_DOCUMENT_START",
+          "explicitForMainFrameOnly": null
+        },
+        {
+          "source": "        window.flutter_inappwebview.callHandler('LogBridge', 'VideoTagParser script loaded: ' + window.location.href);\n        const _observer = new MutationObserver((mutations) => {\n          window.flutter_inappwebview.callHandler('LogBridge', 'Scanning for video elements...');\n          for (const mutation of mutations) {\n            if (mutation.type === \"attributes\" && mutation.target.nodeName === \"VIDEO\") {\n              if (processVideoElement(mutation.target)) return;\n              continue;\n            }\n            for (const node of mutation.addedNodes) {\n              if (node.nodeName === \"VIDEO\") {\n                if (processVideoElement(node)) return;\n              }\n              if (node.querySelectorAll) {\n                for (const video of node.querySelectorAll(\"video\")) {\n                  if (processVideoElement(video)) return;\n                }\n              }\n            }\n          }\n        });\n        function processVideoElement(video) {\n          window.flutter_inappwebview.callHandler('LogBridge', 'Scanning video element for source URL');\n          let src = video.getAttribute('src');\n          if (src && src.trim() !== '' && !src.startsWith('blob:') && !src.includes('googleads')) {\n            _observer.disconnect();\n            window.flutter_inappwebview.callHandler('LogBridge', 'VIDEO source found: ' + src);\n            window.flutter_inappwebview.callHandler('VideoBridgeDebug', src);\n            return true;\n          }\n          const sources = video.getElementsByTagName('source');\n          for (let source of sources) {\n            src = source.getAttribute('src');\n            if (src && src.trim() !== '' && !src.startsWith('blob:') && !src.includes('googleads')) {\n              _observer.disconnect();\n              window.flutter_inappwebview.callHandler('LogBridge', 'VIDEO source found (source tag): ' + src);\n              window.flutter_inappwebview.callHandler('VideoBridgeDebug', src);\n              return true;\n            }\n          }\n        }\n\n        function setupVideoProcessing() {\n          for (const video of document.querySelectorAll(\"video\")) {\n            if (processVideoElement(video)) return;\n          }\n          _observer.observe(document.body, {\n            childList: true,\n            subtree: true,\n            attributes: true,\n            attributeFilter: ['src']\n          });\n        }\n        if (document.readyState === 'loading') {\n          document.addEventListener('DOMContentLoaded', setupVideoProcessing);\n        } else {\n          setupVideoProcessing();\n        }\n    ",
+          "phase": "AT_DOCUMENT_START",
+          "explicitForMainFrameOnly": null
+        }
+      ]
+    },
+    {
+      "platform": "android",
+      "legacy": true,
+      "logs": [
+        "Adding JSBridgeDebug UserScript"
+      ],
+      "scripts": [
+        {
+          "source": "        window.flutter_inappwebview.callHandler('LogBridge', 'JSBridgeDebug script loaded: ' + window.location.href);\n        function processIframeElement(iframe) {\n          window.flutter_inappwebview.callHandler('LogBridge', 'Processing iframe element');\n          let src = iframe.getAttribute('src');\n          if (src) {\n            window.flutter_inappwebview.callHandler('JSBridgeDebug', src);\n          }\n        }\n\n        const _observer = new MutationObserver((mutations) => {\n          window.flutter_inappwebview.callHandler('LogBridge', 'Scanning for iframes...');\n          mutations.forEach(mutation => {\n            if (mutation.type === 'attributes' && mutation.target.nodeName === 'IFRAME') {\n              processIframeElement(mutation.target);\n            } else {\n              mutation.addedNodes.forEach(node => {\n                if (node.nodeName === 'IFRAME') processIframeElement(node);\n                if (node.querySelectorAll) {\n                  node.querySelectorAll('iframe').forEach(processIframeElement);\n                }\n              });\n            }\n          });  \n        });\n\n        _observer.observe(document.documentElement, {\n          childList: true,\n          subtree: true,\n          attributes: true,\n          attributeFilter: ['src']\n        });\n      ",
+          "phase": "AT_DOCUMENT_START",
+          "explicitForMainFrameOnly": null
+        }
+      ]
+    }
+  ],
+  "appleInitialScript": "            function removeLazyLoading() {\n              document.querySelectorAll('iframe[loading=\"lazy\"]').forEach(iframe => {\n                console.log('Removing lazy loading from:', iframe.src);\n                iframe.removeAttribute('loading');\n              });\n            }\n            if (document.readyState === 'loading') {\n              document.addEventListener('DOMContentLoaded', removeLazyLoading);\n            } else {\n              removeLazyLoading();\n            }\n          "
+}

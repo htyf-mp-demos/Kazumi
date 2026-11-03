@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-01T11:57:43.351794+00:00",
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "dartSdk": "3.13.7 (existing target-local SDK)",
+  "references": {
+    "../lib/webview/video/impl/video_webview_apple_impl.dart": {
+      "sha256": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
+      "completeMethodsSha256": "da3c84b48e94bd9f5268c4f413d73402108630229077c2dd918fc3907d8ed4b6"
+    },
+    "../lib/webview/video/impl/video_webview_android_impl.dart": {
+      "sha256": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a",
+      "completeMethodsSha256": "864cdc8dedb9e545a246090463789b69c73f5311a7d246fb7a68d1430a62f26f"
+    },
+    "../lib/plugins/plugins.dart": {
+      "sha256": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
+      "completeMethodSha256": "1d017e2b5ac8c07b0198b87f33aa47df0bcfd291728352f5f8c2f7e7001a605f"
+    },
+    "../lib/utils/http_headers.dart": {
+      "sha256": "9131cfee0b9c9a2228383b7952a7dbded99ed39c00530c49008d12078fc10063"
+    },
+    "../lib/utils/constants.dart": {
+      "sha256": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507"
+    },
+    "../lib/services/video_source/webview_video_source_service.dart": {
+      "sha256": "f29c9e39369298c73683371279026af55a8dc983dd1bda6c7478a5ba98d55157"
+    }
+  },
+  "controllerCases": 18,
+  "timeoutCases": 3,
+  "playbackHeaderCases": 2,
+  "ports": "Complete Source init/loadUrl and buildHttpHeaders methods unchanged; RNG and native/WebView methods explicit ports. Complete original service and two supporting Source files byte-exact; controller event port replaces native implementation. Actual Dart VM, not native WebView/Hermes/browser/network.",
+  "servicePortManifest": "service-port/provenance.json",
+  "files": {
+    "playback-header-probe.dart": "f2109c06f772847107527a7f013ba3c4abc6be23f4068835aeecb8e80b412416",
+    "controller-probe.dart": "985852c2e01a72ed3df585d6d7fdd165a76e7758c137f512eb83d3455b085e3f",
+    "playback-header-source-results.json": "81b9720ed09b7500ab947f3464c959695da6cdf7abfb7c736872de32539b3ae3",
+    "README.md": "ff51d8c2d5e3e6eaec79bc206e2a7b30ee0f9113da4dbaba82ecb7027748a8e5",
+    "service-timeout-probe.dart": "c31c4ce4f9b2f9819664654fc7aed8595b916d98ad779dd2e15e7988c6c8f3d6",
+    "service-timeout-source-results.json": "f43190051fcb71c6420a6819a681184246d92185c1f9bdd75c0b07d6b5ab50fe",
+    "declared.json": "0a86fdc31918ed6e8485baf6328b282b4c6cc5fde7ab84f914867917260e2326",
+    "controller-source-results.json": "f0933a0c09e6b8dd8fc4166d75c9f618991676535b332e951a646c7a15deb3c8",
+    "service-port/provenance.json": "dfedb7a0881e2651d501a7b1c61d90ef1cc3988462e95861dde21bf0aaedb57d",
+    "service-port/packages.json": "4b23a0decf4378a92bdc67eb663c32b7ffe3bd255b3b162becacdb6a0f0a1929",
+    "service-port/kazumi/lib/services/video_source/webview_video_source_service.dart": "f29c9e39369298c73683371279026af55a8dc983dd1bda6c7478a5ba98d55157",
+    "service-port/kazumi/lib/services/video_source/video_source_format.dart": "dc618a4814b5fd9ac0a325e458622227f1802c9723b7fab5d40b45409fd82436",
+    "service-port/kazumi/lib/services/video_source/video_source_service.dart": "6c603097f8fdd9d104a5430825363ad19256bff969792e6a025b092af5fdf474",
+    "service-port/kazumi/lib/webview/video/video_webview_controller.dart": "229bce7ee191c1e1d5abe36e15b0ae9f42227d8f0cdb018bf479d5d48c70d045"
+  }
+}

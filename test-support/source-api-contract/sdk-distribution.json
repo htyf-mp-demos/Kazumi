@@ -1,0 +1,7 @@
+{
+  "version": "3.13.7",
+  "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.7/sdk/dartsdk-macos-arm64-release.zip",
+  "sha256": "9f972ee1e1139cb4f845f35c7c77bef269dd2ec727b239fb17a2ebcb66d0fb2f",
+  "verifiedAt": "2026-10-27T15:40:15.094743+00:00",
+  "restoredInsideTarget": ".htyf/tools/dart-3.13.7"
+}

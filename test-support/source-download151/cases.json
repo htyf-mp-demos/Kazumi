@@ -1,0 +1,229 @@
+[
+  {
+    "id": "ready-downloading",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "ready-complete",
+    "steps": [
+      {
+        "state": "complete",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "ready-queued",
+    "steps": [
+      {
+        "state": "queued",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "ready-paused",
+    "steps": [
+      {
+        "state": "paused",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "ready-failed",
+    "steps": [
+      {
+        "state": "failed",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "ready-removed",
+    "steps": [
+      {
+        "state": "removed",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "tenth-ready",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "complete",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "too-late",
+    "steps": [
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "queued",
+        "ready": false
+      },
+      {
+        "state": "complete",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "waiting-paused",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "paused",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "waiting-failed",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "failed",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "waiting-removed",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": false
+      },
+      {
+        "state": "removed",
+        "ready": true
+      }
+    ]
+  },
+  {
+    "id": "zero-mapping",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": true
+      }
+    ],
+    "mapping": 0
+  },
+  {
+    "id": "empty-comments",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": true
+      }
+    ],
+    "empty": true
+  },
+  {
+    "id": "malformed-comments",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": true
+      }
+    ],
+    "malformed": true
+  },
+  {
+    "id": "write-error",
+    "steps": [
+      {
+        "state": "downloading",
+        "ready": true
+      }
+    ],
+    "writeError": true
+  }
+]

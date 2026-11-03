@@ -1,0 +1,24 @@
+{
+  "declaredAt": "2026-10-28T22:51:41.368695+00:00",
+  "declaredBeforeExecution": true,
+  "cases": {
+    "canvas": 32,
+    "offset": 13
+  },
+  "sources": {
+    "lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1",
+    "lib/pages/player/controller/player_danmaku_controller.dart": "b7d6baa79b3166ec0b8b6265c3625d20c4fdaf00fcfff49ccddbf4d7d7fc5119",
+    "lib/pages/settings/danmaku/danmaku_settings_sheet.dart": "f5ae9e03e346c00da005fc06f5681cfac0571ab5311216737b1385bd53260d4c",
+    "lib/pages/settings/danmaku/danmaku_time_offset_sheet.dart": "d62b0606fbdc123838d9492bd37ea9c17452a56aa32a8e9286c2eadc7096a990",
+    "pubspec.lock": "7f14f3c58bb4165a6d38bb84d5988f16bc8a610bbb2a09d3eb3f06a0baacaa66"
+  },
+  "pureOptionSource": ".htyf/tools/pub-cache/hosted/pub.dev/canvas_danmaku-0.3.3/lib/models/danmaku_option.dart",
+  "pureOptionSha256": "ba9c8f70e3e16c32499de7c226b608d46f5eeb40f19f2248bae1597952bdba15",
+  "dependencyReceipt": "canvas153-dependency.json",
+  "boundaries": [
+    "ActualextractedSourceinit/constructor/speed/sheetcallbacks/offsetmethods andunchangedpureDanmakuOptionexecute;not fullFlutterWidget/canvas",
+    "GStorage/context/frame queue/setState/controlleroptionbridge areexplicitadapters",
+    "Fontcontext/fontfamily identity suppliedbydriver;not actualTypeface/Paragraph/trackmetric/raster/frame/native/lifecycle/performance proof",
+    "Canvas_updateOption invalidation/nativepainting notexecutedbythisscalarprobe"
+  ]
+}

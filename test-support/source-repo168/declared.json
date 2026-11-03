@@ -1,0 +1,38 @@
+{
+  "declaredAt": "2026-10-29T12:27:41.523648+00:00",
+  "casesSha256": "3db75520ba15a2785aa90cd3b399a7e37345b28502e2a1f77070345eb809799c",
+  "cases": 50,
+  "parseCases": 31,
+  "mirrorCases": 8,
+  "wireCases": 11,
+  "compare": "Exact public outcome fields,serialized catalog integers/skipped count,mirror URL/ECH marker,network error public type/message. Slow headers is an expected retained contradiction. Actual DartIO and NodeFetch; no mobile runtime or ECH execution.",
+  "nativeAccepted": false,
+  "adapters": {
+    "lib/plugins/plugins.dart": "class Plugin { factory Plugin.fromJson(Map<String,dynamic> json)=>throw StateError('Plugin.fromJson not covered by this reference'); }",
+    "lib/services/logging/logger.dart": "import 'dart:async';class KazumiLogger {void w(String message){(Zone.current[#warnings] as List?)?.add(message);}}\n",
+    "lib/request/core/dio_factory.dart": "import 'dart:async'; import 'package:dio/dio.dart'; class DioFactory { static Dio get rulesRepoDio=>Zone.current[#dio] as Dio; }",
+    "lib/request/config/api_endpoints.dart": "class ApiEndpoints {static const pluginShop='https://raw.githubusercontent.com/Predidit/KazumiRules/main/';static const ghProxyMirror='https://gh-proxy.org/';static const ghfastMirror='https://ghfast.top/';static const gitcodeMirror='https://raw.gitcode.com/gh_mirrors/ka/KazumiRules/raw/main/';static const bangumiPublicApiHosts={'api.bgm.tv','next.bgm.tv'};static const bangumiMirrorDomain='https://api.kazumi.fyi';}",
+    "lib/services/network/rules_mirror.dart": "import 'dart:async'; enum RulesMirror {ghProxy,ghfast,gitcode,direct;static RulesMirror get current=>Zone.current[#mirror] as RulesMirror;}",
+    "lib/services/network/bangumi_acceleration.dart": "enum BangumiAcceleration {direct,ech,mirror;static BangumiAcceleration get current=>direct;}",
+    "lib/request/core/ech_adapter.dart": "import 'package:dio/dio.dart'; extension EchRequestOptions on RequestOptions {void requireEch()=>extra['ech']=true;}"
+  },
+  "timeoutCriterion": {
+    "receiveMs": 12000,
+    "rangeMs": [
+      11500,
+      13500
+    ],
+    "continuousMinimumMs": 17500
+  },
+  "additionalScope": "Actual original getPluginList executes RulesRepoClient for10wire cases with explicit endpointrewrite interceptor.100mscaller-cancel case executes original RulesRepoClient.getText then same parser because catalog API has no cancel parameter. Original parser returns unmodifiable list;sort expression must operate on a copy as actual UI does. Capture-only mirror interceptor8cases proves URL/ECH marker only,not ECH networking. Full original Plugin.fromJson is not covered here.",
+  "probeSha256": "aaacf714151fa32a6e4f9ce1612ff941be32ffb9a8c8475de1b531d5afddb51d",
+  "wireComparisonFields": [
+    "success",
+    "items",
+    "warnings",
+    "errorType",
+    "message",
+    "text",
+    "statusOnError"
+  ]
+}

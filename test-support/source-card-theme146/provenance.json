@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-10-28T17:37:43.723Z",
+  "sources": {
+    "lib/bean/card/rule_card.dart": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "lib/pages/plugin_editor/plugin_view_page.dart": "815ae337aae2fd2b2744b1d02301b7a960dc5b7ec6036617ef317ad77dd1680f",
+    "lib/app_widget.dart": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "lib/bean/settings/theme_provider.dart": "821a0b1a8738fcfbd89296128d3e475017dbc79550eef1578da7dcfa4be7ed1a"
+  },
+  "copies": {
+    "test-support/source-card-theme146/lib-bean-card-rule_card.dart.txt": "f6294f67b7f363924a9deea339b07611c6c7504359ba13fef61af562af938e04",
+    "test-support/source-card-theme146/lib-pages-plugin_editor-plugin_catalog_view.dart.txt": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "test-support/source-card-theme146/lib-pages-plugin_editor-plugin_view_page.dart.txt": "815ae337aae2fd2b2744b1d02301b7a960dc5b7ec6036617ef317ad77dd1680f",
+    "test-support/source-card-theme146/lib-app_widget.dart.txt": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "test-support/source-card-theme146/lib-bean-settings-theme_provider.dart.txt": "821a0b1a8738fcfbd89296128d3e475017dbc79550eef1578da7dcfa4be7ed1a"
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-rule-card138/painting-box_decoration.dart": "1b1261231ea9529c4b7081e90b5dd505f487a7b92637cf8b9ec682e562f29b18",
+    ".htyf/vendor-reference/flutter-rule-card138/widgets-implicit_animations.dart": "19662e957701e3fc372e1c9e6ed423f4ddb7b180c1981e621d34ae03051e439b",
+    ".htyf/vendor-reference/flutter-theme144/material-color_scheme.dart": "d0a41fb181073e4a0c2a38b4a4c1b41e048a3e72d6319cf547e62e294a95accc",
+    ".htyf/vendor-reference/flutter-button-foreground141/painting-text_style.dart": "a4e7d90cc94bc49e61a4c5c22de6ff219791132f0900030c544e7a2e97a69116",
+    ".htyf/vendor-reference/flutter-rule-card138/painting-border_radius.dart": "5066bece14692c59ae1671887f6378b166000a22bd0546763c2b340a638c1aa9",
+    ".htyf/vendor-reference/flutter-rule-card138/animation-curves.dart": "01129ef26351bd289d7e123e5ef759145a44666dc496e9ae70e17e92a9f97059",
+    ".htyf/vendor-reference/flutter-text142/ui-painting.dart": "9858458e34b236815023634099223d845fe13f38bc309f330605fc5ad7a93e9e",
+    "test-support/source-catalog-theme145/probe.dart": "5091439d4539228050c39e23cb078ce4570a30ffd80187ee0ccfb824aa051112",
+    "test-support/source-catalog-theme145/ui.dart": "ddb8850aff04f84b8aa7a04ca65d416188d96c3f923bd34b25376d0f66b07a7d",
+    "test-support/source-theme144/cases.json": "983092ee175187d06e45fcf628dfc4bf8728ca063313344e17d956a424b3c21a"
+  },
+  "hookFiles": {
+    "node_modules/react-native-reanimated/src/hook/useFrameCallback.ts": "89d0039741a68240349bfb72058a23013868a92f6dcbaa735f7f18ec652bac68",
+    "node_modules/react-native-reanimated/src/frameCallback/FrameCallbackRegistryJS.ts": "f1569a876605ce7cfa90f4648d4e7218d4f080290f58f92307e71a60be8a9a49",
+    "node_modules/react-native-reanimated/src/frameCallback/FrameCallbackRegistryUI.ts": "2bbf672b1dd636706554ba08446e556831cccd9dcaa5f56193f42237187ea464"
+  },
+  "files": {
+    "probe.dart": "8fd32441b07f7faf95bbabf9e6b1d8319f2a35d3e6ee805c3f98cfc4451dfd19",
+    "ui.dart": "ddb8850aff04f84b8aa7a04ca65d416188d96c3f923bd34b25376d0f66b07a7d",
+    "cases.json": "310c2c6028226a256088d514fc3cbb32f8e8321fe15fe930edf38f2519d2c268",
+    "results.json": "0095e46f5264367bf0bf730d86da8d01bff626ab7c6c43c33c2dc1dd33c6ae22",
+    "raw-input.dart": "2fca679e24580389a10a365585b93270fd14083b244e889a672eb2fc4ccaa26b",
+    "raw-input-results.json": "a16ed2876c1b6e2b6c9bd2fb3180f46dba487b6618abe88e2187b35da2ed3ff7",
+    "raw-input-sensitive-results.json": "fa001d002853e6146bfe79a874ccd985bf93d95643b0a8a3cabbba10f3896241",
+    "framework-blocks.json": "b14f6c16e79fe4e69713acdc69578fec1649dbcac1a4796ce5bac9295135c722",
+    "README.md": "6598c893482d78fe1d2ca92190b696129a00aa19357927246b186b3e317ec579"
+  },
+  "tools": {
+    ".htyf/make-card-theme146-reference.py": "95da8aa5675fa3658635fb2bbe4fbe7761b373a2812f02e4f733ec3ee6d44cc2",
+    ".htyf/check-card-theme146-worklets.mjs": "2b6eb9034af996d55ff91ac23585a678953e4ef753ad09c26e28b3776adf4c0c",
+    "test-support/theme144-native-mock.cjs": "8b3dd9e27ccd16a9e23f0b642834b5a156c2667edd6421a72e7a03d6b945dfc2",
+    "test-support/theme144-frame-registry.cjs": "e2d5cd638b077a2feda064a191e4ee294d764cc727a524130f4379ecd46857d1"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "cases": 26,
+  "composedCases": 24,
+  "rawInputCases": 2,
+  "composedSnapshots": 327,
+  "snapshots": 329,
+  "scope": "31new regressions;24actual unchanged root→BoxDecoration/curve/implicit traces327snapshots plus2raw-input cases,329primary snapshots total. Actual BoxDecoration.lerp/equality,BorderRadiusGeometry.lerp,ThreePointCubic and inherited ColorScheme/Color/TextStyle/implicit/simulation blocks execute. Constructors/uniform scalar radius operators/fixed2point border color/null optional fields/root ThemeData projection/identity/Widget/Tween/controller/ticker and system-family sentinel are explicit adapters. Raw/radius tolerance1e-11;family and8bit output projection exact. Actual Reanimated hook replaces native registry;component/native renderer mocks do not prove actual glyph/layout/JSI/clock/paint/performance. Final RN8bit colors remain distinct from Flutter Float32 box Paint;no native raster acceptance."
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "dispose-pending",
+    "values": [
+      {
+        "success": false,
+        "type": "VideoSourceCancelledException",
+        "error": "VideoSourceCancelledException: Resolution was cancelled"
+      }
+    ],
+    "controllerEvents": [
+      "init",
+      "load:https://page.test/one",
+      "unload",
+      "dispose"
+    ]
+  },
+  {
+    "id": "cancel-pending",
+    "values": [
+      {
+        "success": false,
+        "type": "VideoSourceCancelledException",
+        "error": "VideoSourceCancelledException: Resolution was cancelled"
+      }
+    ],
+    "controllerEvents": [
+      "init",
+      "load:https://page.test/one",
+      "unload",
+      "dispose"
+    ]
+  },
+  {
+    "id": "replace-pending",
+    "values": [
+      {
+        "success": false,
+        "type": "VideoSourceCancelledException",
+        "error": "VideoSourceCancelledException: Resolution was cancelled"
+      },
+      {
+        "success": true,
+        "url": "https://cdn.test/two.mp4",
+        "offset": 9
+      }
+    ],
+    "controllerEvents": [
+      "init",
+      "load:https://page.test/one",
+      "unload",
+      "load:https://page.test/two",
+      "unload",
+      "dispose"
+    ]
+  },
+  {
+    "id": "resolve-after-dispose",
+    "values": [
+      {
+        "success": false,
+        "type": "VideoSourceCancelledException",
+        "error": "VideoSourceCancelledException: Resolution was cancelled"
+      }
+    ],
+    "controllerEvents": []
+  },
+  {
+    "id": "successful-offset",
+    "values": [
+      {
+        "success": true,
+        "url": "https://cdn.test/one.mp4",
+        "offset": 7
+      }
+    ],
+    "controllerEvents": [
+      "init",
+      "load:https://page.test/one",
+      "unload",
+      "dispose"
+    ]
+  }
+]

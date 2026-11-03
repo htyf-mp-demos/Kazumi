@@ -1,0 +1,5993 @@
+[
+  {
+    "id": "uri187-0-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740991/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-1-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740991/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-2-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740991/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-3-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740991/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-4-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740991/plain"
+  },
+  {
+    "id": "uri187-5-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740991/plain"
+  },
+  {
+    "id": "uri187-6-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740991/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-7-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740991/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-8-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740991/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-9-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740991/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-10-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740991/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-11-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740991/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-12-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740991/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-13-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740991/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-14-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740991/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-15-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740991/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-16-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740991/a/../b"
+  },
+  {
+    "id": "uri187-17-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740991/a/../b"
+  },
+  {
+    "id": "uri187-18-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-19-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-20-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-21-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740992/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-22-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740992/plain"
+  },
+  {
+    "id": "uri187-23-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740992/plain"
+  },
+  {
+    "id": "uri187-24-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-25-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-26-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-27-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-28-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-29-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740992/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-30-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-31-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-32-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-33-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740992/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-34-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740992/a/../b"
+  },
+  {
+    "id": "uri187-35-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740992/a/../b"
+  },
+  {
+    "id": "uri187-36-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740993/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-37-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-38-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740993/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-39-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-40-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-41-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-42-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740993/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-43-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-44-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740993/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-45-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-46-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-47-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-48-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740993/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-49-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-50-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740993/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-51-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-52-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-53-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-54-dio",
+    "op": "dio",
+    "value": "https://fixture.test:+9007199254740993/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-55-episode",
+    "op": "episode",
+    "value": "https://fixture.test:+9007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-56-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:+9007199254740993/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-57-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:+9007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-58-host",
+    "op": "host",
+    "value": "https://fixture.test:+9007199254740993/plain"
+  },
+  {
+    "id": "uri187-59-http",
+    "op": "http",
+    "value": "https://fixture.test:+9007199254740993/plain"
+  },
+  {
+    "id": "uri187-60-dio",
+    "op": "dio",
+    "value": "https://fixture.test:+9007199254740993/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-61-episode",
+    "op": "episode",
+    "value": "https://fixture.test:+9007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-62-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:+9007199254740993/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-63-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:+9007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-64-host",
+    "op": "host",
+    "value": "https://fixture.test:+9007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-65-http",
+    "op": "http",
+    "value": "https://fixture.test:+9007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-66-dio",
+    "op": "dio",
+    "value": "https://fixture.test:+9007199254740993/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-67-episode",
+    "op": "episode",
+    "value": "https://fixture.test:+9007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-68-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:+9007199254740993/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-69-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:+9007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-70-host",
+    "op": "host",
+    "value": "https://fixture.test:+9007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-71-http",
+    "op": "http",
+    "value": "https://fixture.test:+9007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-72-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9007199254740993/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-73-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-74-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9007199254740993/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-75-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-76-host",
+    "op": "host",
+    "value": "https://fixture.test:-9007199254740993/plain"
+  },
+  {
+    "id": "uri187-77-http",
+    "op": "http",
+    "value": "https://fixture.test:-9007199254740993/plain"
+  },
+  {
+    "id": "uri187-78-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9007199254740993/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-79-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-80-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9007199254740993/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-81-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-82-host",
+    "op": "host",
+    "value": "https://fixture.test:-9007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-83-http",
+    "op": "http",
+    "value": "https://fixture.test:-9007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-84-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9007199254740993/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-85-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-86-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9007199254740993/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-87-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-88-host",
+    "op": "host",
+    "value": "https://fixture.test:-9007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-89-http",
+    "op": "http",
+    "value": "https://fixture.test:-9007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-90-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-91-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-92-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-93-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-94-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "uri187-95-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "uri187-96-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-97-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-98-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-99-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-100-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-101-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775807/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-102-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-103-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-104-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-105-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-106-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775807/a/../b"
+  },
+  {
+    "id": "uri187-107-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775807/a/../b"
+  },
+  {
+    "id": "uri187-108-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-109-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-110-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-111-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775808/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-112-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-113-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-114-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-115-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-116-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-117-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-118-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-119-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775808/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-120-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-121-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-122-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-123-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775808/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-124-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775808/a/../b"
+  },
+  {
+    "id": "uri187-125-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775808/a/../b"
+  },
+  {
+    "id": "uri187-126-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9223372036854775808/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-127-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9223372036854775808/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-128-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9223372036854775808/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-129-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9223372036854775808/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-130-host",
+    "op": "host",
+    "value": "https://fixture.test:-9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-131-http",
+    "op": "http",
+    "value": "https://fixture.test:-9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-132-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9223372036854775808/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-133-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-134-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9223372036854775808/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-135-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9223372036854775808/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-136-host",
+    "op": "host",
+    "value": "https://fixture.test:-9223372036854775808/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-137-http",
+    "op": "http",
+    "value": "https://fixture.test:-9223372036854775808/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-138-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9223372036854775808/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-139-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9223372036854775808/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-140-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9223372036854775808/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-141-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9223372036854775808/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-142-host",
+    "op": "host",
+    "value": "https://fixture.test:-9223372036854775808/a/../b"
+  },
+  {
+    "id": "uri187-143-http",
+    "op": "http",
+    "value": "https://fixture.test:-9223372036854775808/a/../b"
+  },
+  {
+    "id": "uri187-144-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9223372036854775809/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-145-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9223372036854775809/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-146-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9223372036854775809/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-147-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9223372036854775809/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-148-host",
+    "op": "host",
+    "value": "https://fixture.test:-9223372036854775809/plain"
+  },
+  {
+    "id": "uri187-149-http",
+    "op": "http",
+    "value": "https://fixture.test:-9223372036854775809/plain"
+  },
+  {
+    "id": "uri187-150-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9223372036854775809/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-151-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9223372036854775809/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-152-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9223372036854775809/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-153-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9223372036854775809/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-154-host",
+    "op": "host",
+    "value": "https://fixture.test:-9223372036854775809/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-155-http",
+    "op": "http",
+    "value": "https://fixture.test:-9223372036854775809/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-156-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-9223372036854775809/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-157-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-9223372036854775809/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-158-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-9223372036854775809/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-159-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-9223372036854775809/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-160-host",
+    "op": "host",
+    "value": "https://fixture.test:-9223372036854775809/a/../b"
+  },
+  {
+    "id": "uri187-161-http",
+    "op": "http",
+    "value": "https://fixture.test:-9223372036854775809/a/../b"
+  },
+  {
+    "id": "uri187-162-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x20000000000001/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-163-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x20000000000001/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-164-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x20000000000001/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-165-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x20000000000001/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-166-host",
+    "op": "host",
+    "value": "https://fixture.test:0x20000000000001/plain"
+  },
+  {
+    "id": "uri187-167-http",
+    "op": "http",
+    "value": "https://fixture.test:0x20000000000001/plain"
+  },
+  {
+    "id": "uri187-168-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x20000000000001/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-169-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x20000000000001/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-170-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x20000000000001/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-171-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x20000000000001/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-172-host",
+    "op": "host",
+    "value": "https://fixture.test:0x20000000000001/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-173-http",
+    "op": "http",
+    "value": "https://fixture.test:0x20000000000001/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-174-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x20000000000001/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-175-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x20000000000001/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-176-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x20000000000001/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-177-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x20000000000001/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-178-host",
+    "op": "host",
+    "value": "https://fixture.test:0x20000000000001/a/../b"
+  },
+  {
+    "id": "uri187-179-http",
+    "op": "http",
+    "value": "https://fixture.test:0x20000000000001/a/../b"
+  },
+  {
+    "id": "uri187-180-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x7fffffffffffffff/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-181-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x7fffffffffffffff/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-182-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x7fffffffffffffff/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-183-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x7fffffffffffffff/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-184-host",
+    "op": "host",
+    "value": "https://fixture.test:0x7fffffffffffffff/plain"
+  },
+  {
+    "id": "uri187-185-http",
+    "op": "http",
+    "value": "https://fixture.test:0x7fffffffffffffff/plain"
+  },
+  {
+    "id": "uri187-186-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x7fffffffffffffff/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-187-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x7fffffffffffffff/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-188-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x7fffffffffffffff/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-189-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x7fffffffffffffff/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-190-host",
+    "op": "host",
+    "value": "https://fixture.test:0x7fffffffffffffff/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-191-http",
+    "op": "http",
+    "value": "https://fixture.test:0x7fffffffffffffff/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-192-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x7fffffffffffffff/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-193-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x7fffffffffffffff/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-194-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x7fffffffffffffff/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-195-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x7fffffffffffffff/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-196-host",
+    "op": "host",
+    "value": "https://fixture.test:0x7fffffffffffffff/a/../b"
+  },
+  {
+    "id": "uri187-197-http",
+    "op": "http",
+    "value": "https://fixture.test:0x7fffffffffffffff/a/../b"
+  },
+  {
+    "id": "uri187-198-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x8000000000000000/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-199-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x8000000000000000/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-200-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x8000000000000000/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-201-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x8000000000000000/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-202-host",
+    "op": "host",
+    "value": "https://fixture.test:0x8000000000000000/plain"
+  },
+  {
+    "id": "uri187-203-http",
+    "op": "http",
+    "value": "https://fixture.test:0x8000000000000000/plain"
+  },
+  {
+    "id": "uri187-204-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x8000000000000000/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-205-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x8000000000000000/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-206-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x8000000000000000/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-207-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x8000000000000000/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-208-host",
+    "op": "host",
+    "value": "https://fixture.test:0x8000000000000000/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-209-http",
+    "op": "http",
+    "value": "https://fixture.test:0x8000000000000000/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-210-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x8000000000000000/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-211-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x8000000000000000/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-212-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x8000000000000000/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-213-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x8000000000000000/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-214-host",
+    "op": "host",
+    "value": "https://fixture.test:0x8000000000000000/a/../b"
+  },
+  {
+    "id": "uri187-215-http",
+    "op": "http",
+    "value": "https://fixture.test:0x8000000000000000/a/../b"
+  },
+  {
+    "id": "uri187-216-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0xffffffffffffffff/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-217-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0xffffffffffffffff/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-218-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0xffffffffffffffff/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-219-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0xffffffffffffffff/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-220-host",
+    "op": "host",
+    "value": "https://fixture.test:0xffffffffffffffff/plain"
+  },
+  {
+    "id": "uri187-221-http",
+    "op": "http",
+    "value": "https://fixture.test:0xffffffffffffffff/plain"
+  },
+  {
+    "id": "uri187-222-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0xffffffffffffffff/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-223-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0xffffffffffffffff/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-224-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0xffffffffffffffff/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-225-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0xffffffffffffffff/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-226-host",
+    "op": "host",
+    "value": "https://fixture.test:0xffffffffffffffff/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-227-http",
+    "op": "http",
+    "value": "https://fixture.test:0xffffffffffffffff/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-228-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0xffffffffffffffff/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-229-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0xffffffffffffffff/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-230-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0xffffffffffffffff/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-231-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0xffffffffffffffff/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-232-host",
+    "op": "host",
+    "value": "https://fixture.test:0xffffffffffffffff/a/../b"
+  },
+  {
+    "id": "uri187-233-http",
+    "op": "http",
+    "value": "https://fixture.test:0xffffffffffffffff/a/../b"
+  },
+  {
+    "id": "uri187-234-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x10000000000000000/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-235-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x10000000000000000/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-236-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x10000000000000000/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-237-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x10000000000000000/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-238-host",
+    "op": "host",
+    "value": "https://fixture.test:0x10000000000000000/plain"
+  },
+  {
+    "id": "uri187-239-http",
+    "op": "http",
+    "value": "https://fixture.test:0x10000000000000000/plain"
+  },
+  {
+    "id": "uri187-240-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x10000000000000000/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-241-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x10000000000000000/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-242-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x10000000000000000/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-243-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x10000000000000000/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-244-host",
+    "op": "host",
+    "value": "https://fixture.test:0x10000000000000000/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-245-http",
+    "op": "http",
+    "value": "https://fixture.test:0x10000000000000000/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-246-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x10000000000000000/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-247-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x10000000000000000/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-248-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x10000000000000000/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-249-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x10000000000000000/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-250-host",
+    "op": "host",
+    "value": "https://fixture.test:0x10000000000000000/a/../b"
+  },
+  {
+    "id": "uri187-251-http",
+    "op": "http",
+    "value": "https://fixture.test:0x10000000000000000/a/../b"
+  },
+  {
+    "id": "uri187-252-dio",
+    "op": "dio",
+    "value": "https://fixture.test:+0x20000000000001/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-253-episode",
+    "op": "episode",
+    "value": "https://fixture.test:+0x20000000000001/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-254-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:+0x20000000000001/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-255-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:+0x20000000000001/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-256-host",
+    "op": "host",
+    "value": "https://fixture.test:+0x20000000000001/plain"
+  },
+  {
+    "id": "uri187-257-http",
+    "op": "http",
+    "value": "https://fixture.test:+0x20000000000001/plain"
+  },
+  {
+    "id": "uri187-258-dio",
+    "op": "dio",
+    "value": "https://fixture.test:+0x20000000000001/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-259-episode",
+    "op": "episode",
+    "value": "https://fixture.test:+0x20000000000001/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-260-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:+0x20000000000001/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-261-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:+0x20000000000001/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-262-host",
+    "op": "host",
+    "value": "https://fixture.test:+0x20000000000001/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-263-http",
+    "op": "http",
+    "value": "https://fixture.test:+0x20000000000001/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-264-dio",
+    "op": "dio",
+    "value": "https://fixture.test:+0x20000000000001/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-265-episode",
+    "op": "episode",
+    "value": "https://fixture.test:+0x20000000000001/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-266-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:+0x20000000000001/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-267-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:+0x20000000000001/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-268-host",
+    "op": "host",
+    "value": "https://fixture.test:+0x20000000000001/a/../b"
+  },
+  {
+    "id": "uri187-269-http",
+    "op": "http",
+    "value": "https://fixture.test:+0x20000000000001/a/../b"
+  },
+  {
+    "id": "uri187-270-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-0x20000000000001/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-271-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-0x20000000000001/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-272-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-0x20000000000001/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-273-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-0x20000000000001/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-274-host",
+    "op": "host",
+    "value": "https://fixture.test:-0x20000000000001/plain"
+  },
+  {
+    "id": "uri187-275-http",
+    "op": "http",
+    "value": "https://fixture.test:-0x20000000000001/plain"
+  },
+  {
+    "id": "uri187-276-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-0x20000000000001/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-277-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-0x20000000000001/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-278-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-0x20000000000001/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-279-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-0x20000000000001/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-280-host",
+    "op": "host",
+    "value": "https://fixture.test:-0x20000000000001/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-281-http",
+    "op": "http",
+    "value": "https://fixture.test:-0x20000000000001/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-282-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-0x20000000000001/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-283-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-0x20000000000001/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-284-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-0x20000000000001/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-285-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-0x20000000000001/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-286-host",
+    "op": "host",
+    "value": "https://fixture.test:-0x20000000000001/a/../b"
+  },
+  {
+    "id": "uri187-287-http",
+    "op": "http",
+    "value": "https://fixture.test:-0x20000000000001/a/../b"
+  },
+  {
+    "id": "uri187-288-dio",
+    "op": "dio",
+    "value": "https://fixture.test: 9007199254740993 /plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-289-episode",
+    "op": "episode",
+    "value": "https://fixture.test: 9007199254740993 /plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-290-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test: 9007199254740993 /plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-291-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test: 9007199254740993 /plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-292-host",
+    "op": "host",
+    "value": "https://fixture.test: 9007199254740993 /plain"
+  },
+  {
+    "id": "uri187-293-http",
+    "op": "http",
+    "value": "https://fixture.test: 9007199254740993 /plain"
+  },
+  {
+    "id": "uri187-294-dio",
+    "op": "dio",
+    "value": "https://fixture.test: 9007199254740993 /\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-295-episode",
+    "op": "episode",
+    "value": "https://fixture.test: 9007199254740993 /\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-296-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test: 9007199254740993 /\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-297-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test: 9007199254740993 /\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-298-host",
+    "op": "host",
+    "value": "https://fixture.test: 9007199254740993 /\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-299-http",
+    "op": "http",
+    "value": "https://fixture.test: 9007199254740993 /\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-300-dio",
+    "op": "dio",
+    "value": "https://fixture.test: 9007199254740993 /a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-301-episode",
+    "op": "episode",
+    "value": "https://fixture.test: 9007199254740993 /a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-302-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test: 9007199254740993 /a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-303-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test: 9007199254740993 /a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-304-host",
+    "op": "host",
+    "value": "https://fixture.test: 9007199254740993 /a/../b"
+  },
+  {
+    "id": "uri187-305-http",
+    "op": "http",
+    "value": "https://fixture.test: 9007199254740993 /a/../b"
+  },
+  {
+    "id": "uri187-306-dio",
+    "op": "dio",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-307-episode",
+    "op": "episode",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-308-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-309-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-310-host",
+    "op": "host",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/plain"
+  },
+  {
+    "id": "uri187-311-http",
+    "op": "http",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/plain"
+  },
+  {
+    "id": "uri187-312-dio",
+    "op": "dio",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-313-episode",
+    "op": "episode",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-314-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-315-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-316-host",
+    "op": "host",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-317-http",
+    "op": "http",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-318-dio",
+    "op": "dio",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-319-episode",
+    "op": "episode",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-320-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-321-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-322-host",
+    "op": "host",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/a/../b"
+  },
+  {
+    "id": "uri187-323-http",
+    "op": "http",
+    "value": "https://fixture.test:\u00859007199254740993\u0085/a/../b"
+  },
+  {
+    "id": "uri187-324-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-325-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-326-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-327-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0009007199254740993/plain",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-328-host",
+    "op": "host",
+    "value": "https://fixture.test:0009007199254740993/plain"
+  },
+  {
+    "id": "uri187-329-http",
+    "op": "http",
+    "value": "https://fixture.test:0009007199254740993/plain"
+  },
+  {
+    "id": "uri187-330-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-331-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-332-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-333-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-334-host",
+    "op": "host",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-335-http",
+    "op": "http",
+    "value": "https://fixture.test:0009007199254740993/\u4e2d\u6587?q=[x]"
+  },
+  {
+    "id": "uri187-336-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-337-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-338-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-339-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0009007199254740993/a/../b",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-340-host",
+    "op": "host",
+    "value": "https://fixture.test:0009007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-341-http",
+    "op": "http",
+    "value": "https://fixture.test:0009007199254740993/a/../b"
+  },
+  {
+    "id": "uri187-342-dio",
+    "op": "dio",
+    "value": "\u0085https://fixture.test:9007199254740993/a/../b/\u0085",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-343-episode",
+    "op": "episode",
+    "value": "\u0085https://fixture.test:9007199254740993/a/../b/\u0085",
+    "base": "\u0085http://fixture.test:9007199254740993/root/\u0085"
+  },
+  {
+    "id": "uri187-344-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\u0085https://fixture.test:9007199254740993/a/../b/\u0085",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-345-resolve",
+    "op": "resolve",
+    "value": "\u0085https://fixture.test:9007199254740993/a/../b/\u0085",
+    "base": "\u0085http://fixture.test:9007199254740993/root/\u0085"
+  },
+  {
+    "id": "uri187-346-host",
+    "op": "host",
+    "value": "\u0085https://fixture.test:9007199254740993/a/../b/\u0085"
+  },
+  {
+    "id": "uri187-347-http",
+    "op": "http",
+    "value": "\u0085https://fixture.test:9007199254740993/a/../b/\u0085"
+  },
+  {
+    "id": "uri187-348-dio",
+    "op": "dio",
+    "value": "\u0085https://fixture.test:9223372036854775807/a/../b/\u0085",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-349-episode",
+    "op": "episode",
+    "value": "\u0085https://fixture.test:9223372036854775807/a/../b/\u0085",
+    "base": "\u0085http://fixture.test:9223372036854775807/root/\u0085"
+  },
+  {
+    "id": "uri187-350-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\u0085https://fixture.test:9223372036854775807/a/../b/\u0085",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-351-resolve",
+    "op": "resolve",
+    "value": "\u0085https://fixture.test:9223372036854775807/a/../b/\u0085",
+    "base": "\u0085http://fixture.test:9223372036854775807/root/\u0085"
+  },
+  {
+    "id": "uri187-352-host",
+    "op": "host",
+    "value": "\u0085https://fixture.test:9223372036854775807/a/../b/\u0085"
+  },
+  {
+    "id": "uri187-353-http",
+    "op": "http",
+    "value": "\u0085https://fixture.test:9223372036854775807/a/../b/\u0085"
+  },
+  {
+    "id": "uri187-354-dio",
+    "op": "dio",
+    "value": "\u0085https://fixture.test:0x20000000000001/a/../b/\u0085",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-355-episode",
+    "op": "episode",
+    "value": "\u0085https://fixture.test:0x20000000000001/a/../b/\u0085",
+    "base": "\u0085http://fixture.test:0x20000000000001/root/\u0085"
+  },
+  {
+    "id": "uri187-356-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\u0085https://fixture.test:0x20000000000001/a/../b/\u0085",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-357-resolve",
+    "op": "resolve",
+    "value": "\u0085https://fixture.test:0x20000000000001/a/../b/\u0085",
+    "base": "\u0085http://fixture.test:0x20000000000001/root/\u0085"
+  },
+  {
+    "id": "uri187-358-host",
+    "op": "host",
+    "value": "\u0085https://fixture.test:0x20000000000001/a/../b/\u0085"
+  },
+  {
+    "id": "uri187-359-http",
+    "op": "http",
+    "value": "\u0085https://fixture.test:0x20000000000001/a/../b/\u0085"
+  },
+  {
+    "id": "uri187-360-dio",
+    "op": "dio",
+    "value": " \u0085\thttps://fixture.test:9007199254740993/a/../b/ \u0085\t",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-361-episode",
+    "op": "episode",
+    "value": " \u0085\thttps://fixture.test:9007199254740993/a/../b/ \u0085\t",
+    "base": " \u0085\thttp://fixture.test:9007199254740993/root/ \u0085\t"
+  },
+  {
+    "id": "uri187-362-replaceQuery",
+    "op": "replaceQuery",
+    "value": " \u0085\thttps://fixture.test:9007199254740993/a/../b/ \u0085\t",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-363-resolve",
+    "op": "resolve",
+    "value": " \u0085\thttps://fixture.test:9007199254740993/a/../b/ \u0085\t",
+    "base": " \u0085\thttp://fixture.test:9007199254740993/root/ \u0085\t"
+  },
+  {
+    "id": "uri187-364-host",
+    "op": "host",
+    "value": " \u0085\thttps://fixture.test:9007199254740993/a/../b/ \u0085\t"
+  },
+  {
+    "id": "uri187-365-http",
+    "op": "http",
+    "value": " \u0085\thttps://fixture.test:9007199254740993/a/../b/ \u0085\t"
+  },
+  {
+    "id": "uri187-366-dio",
+    "op": "dio",
+    "value": " \u0085\thttps://fixture.test:9223372036854775807/a/../b/ \u0085\t",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-367-episode",
+    "op": "episode",
+    "value": " \u0085\thttps://fixture.test:9223372036854775807/a/../b/ \u0085\t",
+    "base": " \u0085\thttp://fixture.test:9223372036854775807/root/ \u0085\t"
+  },
+  {
+    "id": "uri187-368-replaceQuery",
+    "op": "replaceQuery",
+    "value": " \u0085\thttps://fixture.test:9223372036854775807/a/../b/ \u0085\t",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-369-resolve",
+    "op": "resolve",
+    "value": " \u0085\thttps://fixture.test:9223372036854775807/a/../b/ \u0085\t",
+    "base": " \u0085\thttp://fixture.test:9223372036854775807/root/ \u0085\t"
+  },
+  {
+    "id": "uri187-370-host",
+    "op": "host",
+    "value": " \u0085\thttps://fixture.test:9223372036854775807/a/../b/ \u0085\t"
+  },
+  {
+    "id": "uri187-371-http",
+    "op": "http",
+    "value": " \u0085\thttps://fixture.test:9223372036854775807/a/../b/ \u0085\t"
+  },
+  {
+    "id": "uri187-372-dio",
+    "op": "dio",
+    "value": " \u0085\thttps://fixture.test:0x20000000000001/a/../b/ \u0085\t",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-373-episode",
+    "op": "episode",
+    "value": " \u0085\thttps://fixture.test:0x20000000000001/a/../b/ \u0085\t",
+    "base": " \u0085\thttp://fixture.test:0x20000000000001/root/ \u0085\t"
+  },
+  {
+    "id": "uri187-374-replaceQuery",
+    "op": "replaceQuery",
+    "value": " \u0085\thttps://fixture.test:0x20000000000001/a/../b/ \u0085\t",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-375-resolve",
+    "op": "resolve",
+    "value": " \u0085\thttps://fixture.test:0x20000000000001/a/../b/ \u0085\t",
+    "base": " \u0085\thttp://fixture.test:0x20000000000001/root/ \u0085\t"
+  },
+  {
+    "id": "uri187-376-host",
+    "op": "host",
+    "value": " \u0085\thttps://fixture.test:0x20000000000001/a/../b/ \u0085\t"
+  },
+  {
+    "id": "uri187-377-http",
+    "op": "http",
+    "value": " \u0085\thttps://fixture.test:0x20000000000001/a/../b/ \u0085\t"
+  },
+  {
+    "id": "uri187-378-dio",
+    "op": "dio",
+    "value": "\u00a0https://fixture.test:9007199254740993/a/../b/\u00a0",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-379-episode",
+    "op": "episode",
+    "value": "\u00a0https://fixture.test:9007199254740993/a/../b/\u00a0",
+    "base": "\u00a0http://fixture.test:9007199254740993/root/\u00a0"
+  },
+  {
+    "id": "uri187-380-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\u00a0https://fixture.test:9007199254740993/a/../b/\u00a0",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-381-resolve",
+    "op": "resolve",
+    "value": "\u00a0https://fixture.test:9007199254740993/a/../b/\u00a0",
+    "base": "\u00a0http://fixture.test:9007199254740993/root/\u00a0"
+  },
+  {
+    "id": "uri187-382-host",
+    "op": "host",
+    "value": "\u00a0https://fixture.test:9007199254740993/a/../b/\u00a0"
+  },
+  {
+    "id": "uri187-383-http",
+    "op": "http",
+    "value": "\u00a0https://fixture.test:9007199254740993/a/../b/\u00a0"
+  },
+  {
+    "id": "uri187-384-dio",
+    "op": "dio",
+    "value": "\u00a0https://fixture.test:9223372036854775807/a/../b/\u00a0",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-385-episode",
+    "op": "episode",
+    "value": "\u00a0https://fixture.test:9223372036854775807/a/../b/\u00a0",
+    "base": "\u00a0http://fixture.test:9223372036854775807/root/\u00a0"
+  },
+  {
+    "id": "uri187-386-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\u00a0https://fixture.test:9223372036854775807/a/../b/\u00a0",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-387-resolve",
+    "op": "resolve",
+    "value": "\u00a0https://fixture.test:9223372036854775807/a/../b/\u00a0",
+    "base": "\u00a0http://fixture.test:9223372036854775807/root/\u00a0"
+  },
+  {
+    "id": "uri187-388-host",
+    "op": "host",
+    "value": "\u00a0https://fixture.test:9223372036854775807/a/../b/\u00a0"
+  },
+  {
+    "id": "uri187-389-http",
+    "op": "http",
+    "value": "\u00a0https://fixture.test:9223372036854775807/a/../b/\u00a0"
+  },
+  {
+    "id": "uri187-390-dio",
+    "op": "dio",
+    "value": "\u00a0https://fixture.test:0x20000000000001/a/../b/\u00a0",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-391-episode",
+    "op": "episode",
+    "value": "\u00a0https://fixture.test:0x20000000000001/a/../b/\u00a0",
+    "base": "\u00a0http://fixture.test:0x20000000000001/root/\u00a0"
+  },
+  {
+    "id": "uri187-392-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\u00a0https://fixture.test:0x20000000000001/a/../b/\u00a0",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-393-resolve",
+    "op": "resolve",
+    "value": "\u00a0https://fixture.test:0x20000000000001/a/../b/\u00a0",
+    "base": "\u00a0http://fixture.test:0x20000000000001/root/\u00a0"
+  },
+  {
+    "id": "uri187-394-host",
+    "op": "host",
+    "value": "\u00a0https://fixture.test:0x20000000000001/a/../b/\u00a0"
+  },
+  {
+    "id": "uri187-395-http",
+    "op": "http",
+    "value": "\u00a0https://fixture.test:0x20000000000001/a/../b/\u00a0"
+  },
+  {
+    "id": "uri187-396-dio",
+    "op": "dio",
+    "value": "\ufeffhttps://fixture.test:9007199254740993/a/../b/\ufeff",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-397-episode",
+    "op": "episode",
+    "value": "\ufeffhttps://fixture.test:9007199254740993/a/../b/\ufeff",
+    "base": "\ufeffhttp://fixture.test:9007199254740993/root/\ufeff"
+  },
+  {
+    "id": "uri187-398-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\ufeffhttps://fixture.test:9007199254740993/a/../b/\ufeff",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-399-resolve",
+    "op": "resolve",
+    "value": "\ufeffhttps://fixture.test:9007199254740993/a/../b/\ufeff",
+    "base": "\ufeffhttp://fixture.test:9007199254740993/root/\ufeff"
+  },
+  {
+    "id": "uri187-400-host",
+    "op": "host",
+    "value": "\ufeffhttps://fixture.test:9007199254740993/a/../b/\ufeff"
+  },
+  {
+    "id": "uri187-401-http",
+    "op": "http",
+    "value": "\ufeffhttps://fixture.test:9007199254740993/a/../b/\ufeff"
+  },
+  {
+    "id": "uri187-402-dio",
+    "op": "dio",
+    "value": "\ufeffhttps://fixture.test:9223372036854775807/a/../b/\ufeff",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-403-episode",
+    "op": "episode",
+    "value": "\ufeffhttps://fixture.test:9223372036854775807/a/../b/\ufeff",
+    "base": "\ufeffhttp://fixture.test:9223372036854775807/root/\ufeff"
+  },
+  {
+    "id": "uri187-404-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\ufeffhttps://fixture.test:9223372036854775807/a/../b/\ufeff",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-405-resolve",
+    "op": "resolve",
+    "value": "\ufeffhttps://fixture.test:9223372036854775807/a/../b/\ufeff",
+    "base": "\ufeffhttp://fixture.test:9223372036854775807/root/\ufeff"
+  },
+  {
+    "id": "uri187-406-host",
+    "op": "host",
+    "value": "\ufeffhttps://fixture.test:9223372036854775807/a/../b/\ufeff"
+  },
+  {
+    "id": "uri187-407-http",
+    "op": "http",
+    "value": "\ufeffhttps://fixture.test:9223372036854775807/a/../b/\ufeff"
+  },
+  {
+    "id": "uri187-408-dio",
+    "op": "dio",
+    "value": "\ufeffhttps://fixture.test:0x20000000000001/a/../b/\ufeff",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-409-episode",
+    "op": "episode",
+    "value": "\ufeffhttps://fixture.test:0x20000000000001/a/../b/\ufeff",
+    "base": "\ufeffhttp://fixture.test:0x20000000000001/root/\ufeff"
+  },
+  {
+    "id": "uri187-410-replaceQuery",
+    "op": "replaceQuery",
+    "value": "\ufeffhttps://fixture.test:0x20000000000001/a/../b/\ufeff",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-411-resolve",
+    "op": "resolve",
+    "value": "\ufeffhttps://fixture.test:0x20000000000001/a/../b/\ufeff",
+    "base": "\ufeffhttp://fixture.test:0x20000000000001/root/\ufeff"
+  },
+  {
+    "id": "uri187-412-host",
+    "op": "host",
+    "value": "\ufeffhttps://fixture.test:0x20000000000001/a/../b/\ufeff"
+  },
+  {
+    "id": "uri187-413-http",
+    "op": "http",
+    "value": "\ufeffhttps://fixture.test:0x20000000000001/a/../b/\ufeff"
+  },
+  {
+    "id": "uri187-414-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-415-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-416-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-417-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-418-host",
+    "op": "host",
+    "value": "https://fixture.test:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-419-http",
+    "op": "http",
+    "value": "https://fixture.test:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-420-dio",
+    "op": "dio",
+    "value": "https://fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-421-episode",
+    "op": "episode",
+    "value": "https://fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-422-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-423-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-424-host",
+    "op": "host",
+    "value": "https://fixture.test:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-425-http",
+    "op": "http",
+    "value": "https://fixture.test:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-426-dio",
+    "op": "dio",
+    "value": "https://fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-427-episode",
+    "op": "episode",
+    "value": "https://fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-428-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-429-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-430-host",
+    "op": "host",
+    "value": "https://fixture.test:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-431-http",
+    "op": "http",
+    "value": "https://fixture.test:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-432-dio",
+    "op": "dio",
+    "value": "https://fixture.test:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-433-episode",
+    "op": "episode",
+    "value": "https://fixture.test:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-434-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-435-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-436-host",
+    "op": "host",
+    "value": "https://fixture.test:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-437-http",
+    "op": "http",
+    "value": "https://fixture.test:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-438-dio",
+    "op": "dio",
+    "value": "https://fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-439-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-440-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-441-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-442-host",
+    "op": "host",
+    "value": "https://fixture.test:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-443-http",
+    "op": "http",
+    "value": "https://fixture.test:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-444-dio",
+    "op": "dio",
+    "value": "https://Fixture.TEST.:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-445-episode",
+    "op": "episode",
+    "value": "https://Fixture.TEST.:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-446-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://Fixture.TEST.:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-447-resolve",
+    "op": "resolve",
+    "value": "https://Fixture.TEST.:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-448-host",
+    "op": "host",
+    "value": "https://Fixture.TEST.:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-449-http",
+    "op": "http",
+    "value": "https://Fixture.TEST.:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-450-dio",
+    "op": "dio",
+    "value": "https://Fixture.TEST.:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-451-episode",
+    "op": "episode",
+    "value": "https://Fixture.TEST.:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-452-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://Fixture.TEST.:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-453-resolve",
+    "op": "resolve",
+    "value": "https://Fixture.TEST.:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-454-host",
+    "op": "host",
+    "value": "https://Fixture.TEST.:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-455-http",
+    "op": "http",
+    "value": "https://Fixture.TEST.:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-456-dio",
+    "op": "dio",
+    "value": "https://Fixture.TEST.:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-457-episode",
+    "op": "episode",
+    "value": "https://Fixture.TEST.:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-458-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://Fixture.TEST.:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-459-resolve",
+    "op": "resolve",
+    "value": "https://Fixture.TEST.:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-460-host",
+    "op": "host",
+    "value": "https://Fixture.TEST.:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-461-http",
+    "op": "http",
+    "value": "https://Fixture.TEST.:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-462-dio",
+    "op": "dio",
+    "value": "https://Fixture.TEST.:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-463-episode",
+    "op": "episode",
+    "value": "https://Fixture.TEST.:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-464-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://Fixture.TEST.:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-465-resolve",
+    "op": "resolve",
+    "value": "https://Fixture.TEST.:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-466-host",
+    "op": "host",
+    "value": "https://Fixture.TEST.:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-467-http",
+    "op": "http",
+    "value": "https://Fixture.TEST.:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-468-dio",
+    "op": "dio",
+    "value": "https://Fixture.TEST.:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-469-episode",
+    "op": "episode",
+    "value": "https://Fixture.TEST.:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-470-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://Fixture.TEST.:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-471-resolve",
+    "op": "resolve",
+    "value": "https://Fixture.TEST.:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-472-host",
+    "op": "host",
+    "value": "https://Fixture.TEST.:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-473-http",
+    "op": "http",
+    "value": "https://Fixture.TEST.:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-474-dio",
+    "op": "dio",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-475-episode",
+    "op": "episode",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-476-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-477-resolve",
+    "op": "resolve",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-478-host",
+    "op": "host",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-479-http",
+    "op": "http",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-480-dio",
+    "op": "dio",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-481-episode",
+    "op": "episode",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-482-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-483-resolve",
+    "op": "resolve",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-484-host",
+    "op": "host",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-485-http",
+    "op": "http",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-486-dio",
+    "op": "dio",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-487-episode",
+    "op": "episode",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-488-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-489-resolve",
+    "op": "resolve",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-490-host",
+    "op": "host",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-491-http",
+    "op": "http",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-492-dio",
+    "op": "dio",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-493-episode",
+    "op": "episode",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-494-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-495-resolve",
+    "op": "resolve",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-496-host",
+    "op": "host",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-497-http",
+    "op": "http",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-498-dio",
+    "op": "dio",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-499-episode",
+    "op": "episode",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-500-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-501-resolve",
+    "op": "resolve",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-502-host",
+    "op": "host",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-503-http",
+    "op": "http",
+    "value": "https://\u4e2d\u6587.\u6d4b\u8bd5:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-504-dio",
+    "op": "dio",
+    "value": "https://[::1]:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-505-episode",
+    "op": "episode",
+    "value": "https://[::1]:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-506-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[::1]:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-507-resolve",
+    "op": "resolve",
+    "value": "https://[::1]:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-508-host",
+    "op": "host",
+    "value": "https://[::1]:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-509-http",
+    "op": "http",
+    "value": "https://[::1]:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-510-dio",
+    "op": "dio",
+    "value": "https://[::1]:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-511-episode",
+    "op": "episode",
+    "value": "https://[::1]:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-512-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[::1]:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-513-resolve",
+    "op": "resolve",
+    "value": "https://[::1]:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-514-host",
+    "op": "host",
+    "value": "https://[::1]:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-515-http",
+    "op": "http",
+    "value": "https://[::1]:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-516-dio",
+    "op": "dio",
+    "value": "https://[::1]:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-517-episode",
+    "op": "episode",
+    "value": "https://[::1]:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-518-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[::1]:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-519-resolve",
+    "op": "resolve",
+    "value": "https://[::1]:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-520-host",
+    "op": "host",
+    "value": "https://[::1]:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-521-http",
+    "op": "http",
+    "value": "https://[::1]:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-522-dio",
+    "op": "dio",
+    "value": "https://[::1]:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-523-episode",
+    "op": "episode",
+    "value": "https://[::1]:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-524-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[::1]:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-525-resolve",
+    "op": "resolve",
+    "value": "https://[::1]:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-526-host",
+    "op": "host",
+    "value": "https://[::1]:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-527-http",
+    "op": "http",
+    "value": "https://[::1]:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-528-dio",
+    "op": "dio",
+    "value": "https://[::1]:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-529-episode",
+    "op": "episode",
+    "value": "https://[::1]:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-530-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[::1]:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-531-resolve",
+    "op": "resolve",
+    "value": "https://[::1]:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-532-host",
+    "op": "host",
+    "value": "https://[::1]:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-533-http",
+    "op": "http",
+    "value": "https://[::1]:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-534-dio",
+    "op": "dio",
+    "value": "https://[v1.x]:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-535-episode",
+    "op": "episode",
+    "value": "https://[v1.x]:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-536-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[v1.x]:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-537-resolve",
+    "op": "resolve",
+    "value": "https://[v1.x]:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-538-host",
+    "op": "host",
+    "value": "https://[v1.x]:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-539-http",
+    "op": "http",
+    "value": "https://[v1.x]:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-540-dio",
+    "op": "dio",
+    "value": "https://[v1.x]:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-541-episode",
+    "op": "episode",
+    "value": "https://[v1.x]:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-542-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[v1.x]:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-543-resolve",
+    "op": "resolve",
+    "value": "https://[v1.x]:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-544-host",
+    "op": "host",
+    "value": "https://[v1.x]:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-545-http",
+    "op": "http",
+    "value": "https://[v1.x]:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-546-dio",
+    "op": "dio",
+    "value": "https://[v1.x]:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-547-episode",
+    "op": "episode",
+    "value": "https://[v1.x]:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-548-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[v1.x]:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-549-resolve",
+    "op": "resolve",
+    "value": "https://[v1.x]:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-550-host",
+    "op": "host",
+    "value": "https://[v1.x]:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-551-http",
+    "op": "http",
+    "value": "https://[v1.x]:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-552-dio",
+    "op": "dio",
+    "value": "https://[v1.x]:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-553-episode",
+    "op": "episode",
+    "value": "https://[v1.x]:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-554-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[v1.x]:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-555-resolve",
+    "op": "resolve",
+    "value": "https://[v1.x]:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-556-host",
+    "op": "host",
+    "value": "https://[v1.x]:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-557-http",
+    "op": "http",
+    "value": "https://[v1.x]:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-558-dio",
+    "op": "dio",
+    "value": "https://[v1.x]:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-559-episode",
+    "op": "episode",
+    "value": "https://[v1.x]:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-560-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://[v1.x]:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-561-resolve",
+    "op": "resolve",
+    "value": "https://[v1.x]:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-562-host",
+    "op": "host",
+    "value": "https://[v1.x]:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-563-http",
+    "op": "http",
+    "value": "https://[v1.x]:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-564-dio",
+    "op": "dio",
+    "value": "https://name:pass@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-565-episode",
+    "op": "episode",
+    "value": "https://name:pass@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-566-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://name:pass@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-567-resolve",
+    "op": "resolve",
+    "value": "https://name:pass@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-568-host",
+    "op": "host",
+    "value": "https://name:pass@fixture.test:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-569-http",
+    "op": "http",
+    "value": "https://name:pass@fixture.test:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-570-dio",
+    "op": "dio",
+    "value": "https://name:pass@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-571-episode",
+    "op": "episode",
+    "value": "https://name:pass@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-572-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://name:pass@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-573-resolve",
+    "op": "resolve",
+    "value": "https://name:pass@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-574-host",
+    "op": "host",
+    "value": "https://name:pass@fixture.test:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-575-http",
+    "op": "http",
+    "value": "https://name:pass@fixture.test:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-576-dio",
+    "op": "dio",
+    "value": "https://name:pass@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-577-episode",
+    "op": "episode",
+    "value": "https://name:pass@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-578-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://name:pass@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-579-resolve",
+    "op": "resolve",
+    "value": "https://name:pass@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-580-host",
+    "op": "host",
+    "value": "https://name:pass@fixture.test:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-581-http",
+    "op": "http",
+    "value": "https://name:pass@fixture.test:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-582-dio",
+    "op": "dio",
+    "value": "https://name:pass@fixture.test:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-583-episode",
+    "op": "episode",
+    "value": "https://name:pass@fixture.test:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-584-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://name:pass@fixture.test:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-585-resolve",
+    "op": "resolve",
+    "value": "https://name:pass@fixture.test:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-586-host",
+    "op": "host",
+    "value": "https://name:pass@fixture.test:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-587-http",
+    "op": "http",
+    "value": "https://name:pass@fixture.test:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-588-dio",
+    "op": "dio",
+    "value": "https://name:pass@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-589-episode",
+    "op": "episode",
+    "value": "https://name:pass@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-590-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://name:pass@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-591-resolve",
+    "op": "resolve",
+    "value": "https://name:pass@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-592-host",
+    "op": "host",
+    "value": "https://name:pass@fixture.test:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-593-http",
+    "op": "http",
+    "value": "https://name:pass@fixture.test:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-594-dio",
+    "op": "dio",
+    "value": "https://a%40b@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-595-episode",
+    "op": "episode",
+    "value": "https://a%40b@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-596-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://a%40b@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-597-resolve",
+    "op": "resolve",
+    "value": "https://a%40b@fixture.test:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-598-host",
+    "op": "host",
+    "value": "https://a%40b@fixture.test:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-599-http",
+    "op": "http",
+    "value": "https://a%40b@fixture.test:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-600-dio",
+    "op": "dio",
+    "value": "https://a%40b@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-601-episode",
+    "op": "episode",
+    "value": "https://a%40b@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-602-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://a%40b@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-603-resolve",
+    "op": "resolve",
+    "value": "https://a%40b@fixture.test:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-604-host",
+    "op": "host",
+    "value": "https://a%40b@fixture.test:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-605-http",
+    "op": "http",
+    "value": "https://a%40b@fixture.test:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-606-dio",
+    "op": "dio",
+    "value": "https://a%40b@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-607-episode",
+    "op": "episode",
+    "value": "https://a%40b@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-608-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://a%40b@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-609-resolve",
+    "op": "resolve",
+    "value": "https://a%40b@fixture.test:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-610-host",
+    "op": "host",
+    "value": "https://a%40b@fixture.test:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-611-http",
+    "op": "http",
+    "value": "https://a%40b@fixture.test:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-612-dio",
+    "op": "dio",
+    "value": "https://a%40b@fixture.test:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-613-episode",
+    "op": "episode",
+    "value": "https://a%40b@fixture.test:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-614-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://a%40b@fixture.test:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-615-resolve",
+    "op": "resolve",
+    "value": "https://a%40b@fixture.test:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-616-host",
+    "op": "host",
+    "value": "https://a%40b@fixture.test:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-617-http",
+    "op": "http",
+    "value": "https://a%40b@fixture.test:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-618-dio",
+    "op": "dio",
+    "value": "https://a%40b@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-619-episode",
+    "op": "episode",
+    "value": "https://a%40b@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-620-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://a%40b@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-621-resolve",
+    "op": "resolve",
+    "value": "https://a%40b@fixture.test:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-622-host",
+    "op": "host",
+    "value": "https://a%40b@fixture.test:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-623-http",
+    "op": "http",
+    "value": "https://a%40b@fixture.test:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-624-dio",
+    "op": "dio",
+    "value": "https://:9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-625-episode",
+    "op": "episode",
+    "value": "https://:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-626-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://:9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-627-resolve",
+    "op": "resolve",
+    "value": "https://:9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-628-host",
+    "op": "host",
+    "value": "https://:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-629-http",
+    "op": "http",
+    "value": "https://:9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-630-dio",
+    "op": "dio",
+    "value": "https://:+9007199254740993/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-631-episode",
+    "op": "episode",
+    "value": "https://:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-632-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://:+9007199254740993/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-633-resolve",
+    "op": "resolve",
+    "value": "https://:+9007199254740993/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-634-host",
+    "op": "host",
+    "value": "https://:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-635-http",
+    "op": "http",
+    "value": "https://:+9007199254740993/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-636-dio",
+    "op": "dio",
+    "value": "https://:0x20000000000001/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-637-episode",
+    "op": "episode",
+    "value": "https://:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-638-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://:0x20000000000001/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-639-resolve",
+    "op": "resolve",
+    "value": "https://:0x20000000000001/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-640-host",
+    "op": "host",
+    "value": "https://:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-641-http",
+    "op": "http",
+    "value": "https://:0x20000000000001/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-642-dio",
+    "op": "dio",
+    "value": "https://:-1/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-643-episode",
+    "op": "episode",
+    "value": "https://:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-644-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://:-1/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-645-resolve",
+    "op": "resolve",
+    "value": "https://:-1/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-646-host",
+    "op": "host",
+    "value": "https://:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-647-http",
+    "op": "http",
+    "value": "https://:-1/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-648-dio",
+    "op": "dio",
+    "value": "https://:9223372036854775808/a/../\u4e2d?z=%41",
+    "query": {
+      "q": "a[b]",
+      "2": "first",
+      "nil": null
+    }
+  },
+  {
+    "id": "uri187-649-episode",
+    "op": "episode",
+    "value": "https://:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-650-replaceQuery",
+    "op": "replaceQuery",
+    "value": "https://:9223372036854775808/a/../\u4e2d?z=%41",
+    "entries": [
+      [
+        "q",
+        "two words"
+      ],
+      [
+        "a",
+        ""
+      ],
+      [
+        "2",
+        "new"
+      ]
+    ]
+  },
+  {
+    "id": "uri187-651-resolve",
+    "op": "resolve",
+    "value": "https://:9223372036854775808/a/../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/base/root/"
+  },
+  {
+    "id": "uri187-652-host",
+    "op": "host",
+    "value": "https://:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-653-http",
+    "op": "http",
+    "value": "https://:9223372036854775808/a/../\u4e2d?z=%41"
+  },
+  {
+    "id": "uri187-654-resolve",
+    "op": "resolve",
+    "value": "../b//",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-655-episode",
+    "op": "episode",
+    "value": "../b//",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-656-resolve",
+    "op": "resolve",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-657-episode",
+    "op": "episode",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-658-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-659-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-660-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-661-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-662-resolve",
+    "op": "resolve",
+    "value": "?a=1&a=2",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-663-episode",
+    "op": "episode",
+    "value": "?a=1&a=2",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-664-resolve",
+    "op": "resolve",
+    "value": "../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-665-episode",
+    "op": "episode",
+    "value": "../\u4e2d?z=%41",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-666-resolve",
+    "op": "resolve",
+    "value": "#",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-667-episode",
+    "op": "episode",
+    "value": "#",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-668-resolve",
+    "op": "resolve",
+    "value": "",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-669-episode",
+    "op": "episode",
+    "value": "",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-670-resolve",
+    "op": "resolve",
+    "value": "\u0085../b\u0085",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-671-episode",
+    "op": "episode",
+    "value": "\u0085../b\u0085",
+    "base": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-672-resolve",
+    "op": "resolve",
+    "value": "../b//",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-673-episode",
+    "op": "episode",
+    "value": "../b//",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-674-resolve",
+    "op": "resolve",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-675-episode",
+    "op": "episode",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-676-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-677-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-678-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-679-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-680-resolve",
+    "op": "resolve",
+    "value": "?a=1&a=2",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-681-episode",
+    "op": "episode",
+    "value": "?a=1&a=2",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-682-resolve",
+    "op": "resolve",
+    "value": "../\u4e2d?z=%41",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-683-episode",
+    "op": "episode",
+    "value": "../\u4e2d?z=%41",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-684-resolve",
+    "op": "resolve",
+    "value": "#",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-685-episode",
+    "op": "episode",
+    "value": "#",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-686-resolve",
+    "op": "resolve",
+    "value": "",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-687-episode",
+    "op": "episode",
+    "value": "",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-688-resolve",
+    "op": "resolve",
+    "value": "\u0085../b\u0085",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-689-episode",
+    "op": "episode",
+    "value": "\u0085../b\u0085",
+    "base": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-690-resolve",
+    "op": "resolve",
+    "value": "../b//",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-691-episode",
+    "op": "episode",
+    "value": "../b//",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-692-resolve",
+    "op": "resolve",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-693-episode",
+    "op": "episode",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-694-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-695-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-696-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-697-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-698-resolve",
+    "op": "resolve",
+    "value": "?a=1&a=2",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-699-episode",
+    "op": "episode",
+    "value": "?a=1&a=2",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-700-resolve",
+    "op": "resolve",
+    "value": "../\u4e2d?z=%41",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-701-episode",
+    "op": "episode",
+    "value": "../\u4e2d?z=%41",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-702-resolve",
+    "op": "resolve",
+    "value": "#",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-703-episode",
+    "op": "episode",
+    "value": "#",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-704-resolve",
+    "op": "resolve",
+    "value": "",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-705-episode",
+    "op": "episode",
+    "value": "",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-706-resolve",
+    "op": "resolve",
+    "value": "\u0085../b\u0085",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-707-episode",
+    "op": "episode",
+    "value": "\u0085../b\u0085",
+    "base": "https://fixture.test:443/a/"
+  },
+  {
+    "id": "uri187-708-resolve",
+    "op": "resolve",
+    "value": "../b//",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-709-episode",
+    "op": "episode",
+    "value": "../b//",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-710-resolve",
+    "op": "resolve",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-711-episode",
+    "op": "episode",
+    "value": "//fixture.test:9007199254740993/b/",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-712-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-713-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9007199254740993/b",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-714-resolve",
+    "op": "resolve",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-715-episode",
+    "op": "episode",
+    "value": "https://fixture.test:9223372036854775807/b",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-716-resolve",
+    "op": "resolve",
+    "value": "?a=1&a=2",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-717-episode",
+    "op": "episode",
+    "value": "?a=1&a=2",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-718-resolve",
+    "op": "resolve",
+    "value": "../\u4e2d?z=%41",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-719-episode",
+    "op": "episode",
+    "value": "../\u4e2d?z=%41",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-720-resolve",
+    "op": "resolve",
+    "value": "#",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-721-episode",
+    "op": "episode",
+    "value": "#",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-722-resolve",
+    "op": "resolve",
+    "value": "",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-723-episode",
+    "op": "episode",
+    "value": "",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-724-resolve",
+    "op": "resolve",
+    "value": "\u0085../b\u0085",
+    "base": "invalid"
+  },
+  {
+    "id": "uri187-725-episode",
+    "op": "episode",
+    "value": "\u0085../b\u0085",
+    "base": "invalid"
+  }
+]

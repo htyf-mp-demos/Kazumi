@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T09:01:33.268578+00:00",
+  "cases": 82,
+  "casesSha256": "11c40359757cb2698dc6b5738867eca9abd660129df6eb3b506e07fd4edaaa64",
+  "scope": "Complete original endpoint functions,validator bodies,room/name generator methods and copy/update methods. Deterministic Random.draw and manual Future.delayed/clipboard/mounted boundaries; no real Flutter widget,OS randomness,clipboard/keyboard/native UI acceptance."
+}

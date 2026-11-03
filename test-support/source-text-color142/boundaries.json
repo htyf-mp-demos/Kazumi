@@ -1,0 +1,26 @@
+{
+  "scope": "Four unchanged official Flutter3.47.8 _floatToInt8/toARGB32/value/_encodeTextStyle blocks execute in Dart. Explicit Color RGBA construction and unused optional-style class adapters. Official tag Material bytes exactly match original app Kernel Material, and original build plugin metadata records3.47.8; dart:ui itself is not in original Kernel. Not actual dart:ui engine/native glyph/JSI or full optional TextStyle execution. Only color is supplied; all other optional style arguments null.",
+  "frameworkBlocks": {
+    "floatToInt8": "8209cfc1238adca5fe5c01abe1c47fd40851a3fbac401a1306e477c986577b95",
+    "toARGB32": "cbf48433df63e8db0020d540582a76adba67ec84b3c6db39b6cf6cf6c93f96e3",
+    "value": "3475ae008166d75075046259d92ba1de7ce2de9c8ac83e455ca11d1f78457efd",
+    "encodeTextStyle": "30dee5c820f1690062d829c0ca1d0dfbe16b26a95542e6e7eddb1926b497b6d7"
+  },
+  "cases": 1045,
+  "groups": {
+    "bytes": 256,
+    "boundaries": 765,
+    "explicit": 7,
+    "transitions": 17
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-text142/ui-text.dart": "8c3d7b5825becde3cfcaf3df407dbffb26229fd931cf3df8449597f65e785987",
+    ".htyf/vendor-reference/flutter-text142/ui-painting.dart": "9858458e34b236815023634099223d845fe13f38bc309f330605fc5ad7a93e9e",
+    ".htyf/vendor-reference/flutter-text142/material.dart": "f6c58ae99ccf87bb76cca323eec89288fef6fc4f27ee95e2db837cb1c82874db"
+  },
+  "files": {
+    "probe.dart": "c877ec67957e15474df45935cd6381f6dd153414f7187e8aec8c860b95e7fa0a",
+    "cases.json": "c1908838eba41c7c1855eee8e45f29127c8d094523d8420065fce9f3e9c3ebd1",
+    "framework-blocks.json": "c9a8ab348c7eac57d225e7dc2b64d0354842a4aad56efa871a2f9fa0d6fc050d"
+  }
+}

@@ -63,9 +63,9 @@ describe('url helpers', () => {
 describe('resolveRuleUrl', () => {
   it('classifies root-relative urls explicitly for the React Native URL implementation', () => {
     expect('/detail/18677/').not.toMatch(/^https?:\/\//i);
-    expect(
-      resolveRuleUrl('https://www.mxdm6.com/', '/detail/18677/'),
-    ).toBe('https://www.mxdm6.com/detail/18677/');
+    expect(resolveRuleUrl('https://www.mxdm6.com/', '/detail/18677/')).toBe(
+      'https://www.mxdm6.com/detail/18677',
+    );
   });
 
   it('resolves root-relative, path-relative and absolute episode urls', () => {
@@ -83,13 +83,11 @@ describe('resolveRuleUrl', () => {
     ).toBe('http://media.example.net/1.m3u8');
   });
 
-  it('preserves ports and rejects invalid base urls', () => {
+  it('preserves ports and follows Flutter passthrough for an absent base URL', () => {
     expect(resolveRuleUrl('http://localhost:8080/site/', '../play/1')).toBe(
       'http://localhost:8080/play/1',
     );
-    expect(() => resolveRuleUrl('', '/play/1')).toThrow(
-      '规则缺少有效的 baseUrl',
-    );
+    expect(resolveRuleUrl('', '/play/1')).toBe('/play/1');
   });
 
   it('upgrades same-host detail urls to the secure scheme used by the rule', () => {
@@ -117,7 +115,7 @@ describe('iOS-compatible plugin requests', () => {
     ).toEqual([['User-Agent', 'Kazumi-iOS']]);
   });
 
-  it('reuses cookies and the configured user agent for the detail request', async () => {
+  it('keeps XPath chapter requests free of stored cookies and playback UA as in Source', async () => {
     const getText = jest.fn().mockResolvedValue({
       status: 200,
       text: '<html><body></body></html>',
@@ -139,11 +137,13 @@ describe('iOS-compatible plugin requests', () => {
 
     await stage.fetchRoads(rule, '/detail/1');
 
-    expect(getText).toHaveBeenCalledWith('https://example.com/detail/1', {
-      referer: 'https://example.com/',
-      'user-agent': 'Kazumi-iOS',
-      Cookie: 'clearance=ok',
-    });
+    expect(getText).toHaveBeenCalledWith(
+      'https://example.com/detail/1',
+      {
+        referer: 'https://example.com//',
+      },
+      undefined,
+    );
   });
 
   it('keeps episodes whose anchor has no title, like the Flutter source', () => {
@@ -169,59 +169,51 @@ describe('iOS-compatible plugin requests', () => {
     ]);
   });
 
-  it('retries an iOS native network failure with system-managed headers', async () => {
-    const originalFetch = globalThis.fetch;
-    const fetchMock = jest
-      .fn()
-      .mockRejectedValueOnce(new TypeError('Network request failed'))
-      .mockResolvedValueOnce({
-        status: 200,
-        text: jest.fn().mockResolvedValue('<html>ok</html>'),
-      });
-    globalThis.fetch = fetchMock as never;
+  it('preserves Source single-attempt behavior and verified headers on a native network failure', async () => {
+    const failure = new TypeError('Network request failed');
+    const request = jest.spyOn(globalThis, 'fetch').mockRejectedValue(failure);
     try {
       await expect(
         new HttpClient().getText('https://example.com/detail/1', {
           referer: 'https://example.com/',
           Cookie: 'clearance=ok',
+          'User-Agent': 'Verified/137',
         }),
-      ).resolves.toEqual({ status: 200, text: '<html>ok</html>' });
-
-      expect(fetchMock).toHaveBeenNthCalledWith(2,
-        'https://example.com/detail/1',
-        {
-          method: 'GET',
-          headers: {
-            Accept: 'text/html,*/*;q=0.8',
-            referer: 'https://example.com/',
-            Cookie: 'clearance=ok',
-          },
-        },
-      );
+      ).rejects.toBe(failure);
+      expect(request).toHaveBeenCalledTimes(1);
+      expect(request.mock.calls[0][1]?.headers).toMatchObject({
+        Cookie: 'clearance=ok',
+        'User-Agent': 'Verified/137',
+        Connection: 'keep-alive',
+      });
     } finally {
-      globalThis.fetch = originalFetch;
+      request.mockRestore();
     }
   });
 });
 
 describe('RuleEngine.resolveVideo', () => {
-  it('returns direct episode urls without invoking the WebView sniffer', async () => {
+  it('uses the sniffer even when the legacy useWebview flag is false', async () => {
     const sniffer = {
-      resolve: jest.fn(),
+      resolve: jest.fn(async () => ({
+        url: 'https://cdn.example.com/resolved.m3u8',
+        offset: 0,
+        type: 'online' as const,
+      })),
       cancel: jest.fn(),
     };
     const engine = new RuleEngine(undefined, undefined, undefined, sniffer);
     const rule = parsePluginRule({
-      name: 'DIRECT',
+      name: 'LEGACY',
       baseURL: 'https://example.com/base/',
       useWebview: false,
     });
-
-    await expect(engine.resolveVideo(rule, '/media/1.m3u8')).resolves.toEqual({
-      url: 'https://example.com/media/1.m3u8',
-      offset: 0,
-      type: 'online',
+    await expect(engine.resolveVideo(rule, '/episode')).resolves.toMatchObject({
+      url: 'https://cdn.example.com/resolved.m3u8',
     });
-    expect(sniffer.resolve).not.toHaveBeenCalled();
+    expect(sniffer.resolve).toHaveBeenCalledWith(
+      'https://example.com/episode',
+      expect.objectContaining({ useLegacyParser: false }),
+    );
   });
 });

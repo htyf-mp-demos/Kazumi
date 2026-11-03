@@ -1,0 +1,282 @@
+[
+  {
+    "id": "0",
+    "milliseconds": 120,
+    "current": 0,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "1",
+    "milliseconds": 120,
+    "current": 0,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "2",
+    "milliseconds": 120,
+    "current": 0,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "3",
+    "milliseconds": 120,
+    "current": 0,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "4",
+    "milliseconds": 120,
+    "current": 0.123456789,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "5",
+    "milliseconds": 120,
+    "current": 0.123456789,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "6",
+    "milliseconds": 120,
+    "current": 0.123456789,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "7",
+    "milliseconds": 120,
+    "current": 0.123456789,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "8",
+    "milliseconds": 120,
+    "current": 0.5,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "9",
+    "milliseconds": 120,
+    "current": 0.5,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "10",
+    "milliseconds": 120,
+    "current": 0.5,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "11",
+    "milliseconds": 120,
+    "current": 0.5,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "12",
+    "milliseconds": 120,
+    "current": 0.999999,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "13",
+    "milliseconds": 120,
+    "current": 0.999999,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "14",
+    "milliseconds": 120,
+    "current": 0.999999,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "15",
+    "milliseconds": 120,
+    "current": 0.999999,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "16",
+    "milliseconds": 120,
+    "current": 1,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "17",
+    "milliseconds": 120,
+    "current": 1,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "18",
+    "milliseconds": 120,
+    "current": 1,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "19",
+    "milliseconds": 120,
+    "current": 1,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "20",
+    "milliseconds": 300,
+    "current": 0,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "21",
+    "milliseconds": 300,
+    "current": 0,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "22",
+    "milliseconds": 300,
+    "current": 0,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "23",
+    "milliseconds": 300,
+    "current": 0,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "24",
+    "milliseconds": 300,
+    "current": 0.123456789,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "25",
+    "milliseconds": 300,
+    "current": 0.123456789,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "26",
+    "milliseconds": 300,
+    "current": 0.123456789,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "27",
+    "milliseconds": 300,
+    "current": 0.123456789,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "28",
+    "milliseconds": 300,
+    "current": 0.5,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "29",
+    "milliseconds": 300,
+    "current": 0.5,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "30",
+    "milliseconds": 300,
+    "current": 0.5,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "31",
+    "milliseconds": 300,
+    "current": 0.5,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "32",
+    "milliseconds": 300,
+    "current": 0.999999,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "33",
+    "milliseconds": 300,
+    "current": 0.999999,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "34",
+    "milliseconds": 300,
+    "current": 0.999999,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "35",
+    "milliseconds": 300,
+    "current": 0.999999,
+    "target": 1,
+    "reduced": true
+  },
+  {
+    "id": "36",
+    "milliseconds": 300,
+    "current": 1,
+    "target": 0,
+    "reduced": false
+  },
+  {
+    "id": "37",
+    "milliseconds": 300,
+    "current": 1,
+    "target": 0,
+    "reduced": true
+  },
+  {
+    "id": "38",
+    "milliseconds": 300,
+    "current": 1,
+    "target": 1,
+    "reduced": false
+  },
+  {
+    "id": "39",
+    "milliseconds": 300,
+    "current": 1,
+    "target": 1,
+    "reduced": true
+  }
+]

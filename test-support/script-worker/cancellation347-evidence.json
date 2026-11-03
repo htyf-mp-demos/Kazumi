@@ -1,0 +1,12 @@
+{
+  "recordedAt": "2026-11-03",
+  "simulator": "Kazumi UI 验证 (iOS 26.5)",
+  "app": "org.kazumi.orientationprobe (isolated)",
+  "scenario": "Two simultaneous episode resolutions for one synthetic script using the real Worker; cancel the first after its host request starts",
+  "result": { "pass": true, "started": true, "first": "rejected", "second": "fulfilled" },
+  "retestedAfterSessionReservation": true,
+  "limitations": [
+    "This verifies resolution and cancellation, not a completed media download or playback.",
+    "Android and the HTYF host were not tested."
+  ]
+}

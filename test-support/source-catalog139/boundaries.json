@@ -1,0 +1,22 @@
+{
+  "scope": "Actual unchanged Source _CatalogRuleAction build method, four Flutter FilledTonalButton getter bodies and InkRipple class/targetRadius/clip callback/Cubic/Interval/_InterpolationSimulation execute in Dart. Widget/color/canvas/animation-controller lifecycle and scheduling are explicit adapters. No actual layout, engine Color, full controller/ticker/gesture/focus/ink raster or Android InkSparkle execution.",
+  "frameworkBlocks": {
+    "targetRadius": "733c5f87cce4d92cba3b11f87f23dd0b3881faa827c4992424a40fa64b804701",
+    "clipCallback": "b4653d4136552fd3f504163d40178e212696f009de00b7c99073ea6c25426150",
+    "InkRipple": "fa9e0f35f879ad5fcbf5af34f4d2908346a7ef286daed2bc685e425001decc3f",
+    "Cubic": "8fb4e17d76bbc30c8acc5c7c938b2c4ca805591b7b326b0b304814ad897cbd29",
+    "Interval": "7313f34c129ceba649ce5249ca210e36007cfde85f0becddd7832860b42e6803",
+    "simulation": "2031de6d399c81647de8d343261603a00412202feb89fb4522edee13d4a980e1",
+    "action": "1f5222358aefbea40dbca5b9db0e723a9bdcea3bc481b7d8311be4070a23c497",
+    "backgroundColor": "03999b89b98f56055438964242c5dc2f36aa3a51f09b86874fb23312b4a4af16",
+    "foregroundColor": "26e542d75269361820dfe880463595bcfed839b40cdb0c1b2026a5c2ebedeb9a",
+    "overlayColor": "22eb1bc166e24675dc0f16c8a7ecfd74012aa03d7884b7a4fe16c9ea61785109",
+    "elevation": "171c16e9136aac70d447b387fc640fe2855cc6d5ca677942fd2b03523a5b93b6"
+  },
+  "cases": 64,
+  "files": {
+    "probe.dart": "a2fa2ff11d264ed9b731f92350928ef158110fd54b07e21fc9b1f69f24ef24e3",
+    "framework-blocks.json": "f83845b65b81fd8db944fbd138e5055c897dac9afae0d766a98ac59a4ff4150c",
+    "cases.json": "70c3f1295b816969bc14dfda3e1a9b1a0f287ab9c51ca2507ec0d96866e10cef"
+  }
+}

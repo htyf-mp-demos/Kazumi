@@ -1,0 +1,6137 @@
+{
+  "timer": [
+    {
+      "id": "idle",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 1000
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "zero",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 1000
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "negative",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "one-minute-expiry-repeat",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 60,
+          "minutes": 1,
+          "ticks": 0,
+          "formatted": "01:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 1,
+          "minutes": 1,
+          "ticks": 0,
+          "formatted": "00:01",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            60,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 59999
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 1,
+          "formatted": "00:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": true,
+          "notifications": [
+            61,
+            2,
+            1
+          ],
+          "expired": 1,
+          "at": 60000
+        },
+        {
+          "active": true,
+          "remaining": 60,
+          "minutes": 1,
+          "ticks": 1,
+          "formatted": "01:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            62,
+            3,
+            1
+          ],
+          "expired": 1,
+          "at": 60000
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 2,
+          "formatted": "00:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": true,
+          "notifications": [
+            122,
+            4,
+            2
+          ],
+          "expired": 2,
+          "at": 120000
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 2,
+          "formatted": "00:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            122,
+            4,
+            2
+          ],
+          "expired": 2,
+          "at": 120000
+        }
+      ],
+      "events": [
+        {
+          "event": "expired-callback"
+        },
+        {
+          "event": "show-expiry",
+          "mask": false
+        },
+        {
+          "event": "dismiss"
+        },
+        {
+          "event": "toast",
+          "message": "已重新开始 1 分钟定时"
+        },
+        {
+          "event": "expired-callback"
+        },
+        {
+          "event": "show-expiry",
+          "mask": false
+        },
+        {
+          "event": "dismiss"
+        }
+      ]
+    },
+    {
+      "id": "cancel-active",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 900,
+          "minutes": 15,
+          "ticks": 0,
+          "formatted": "15:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 899,
+          "minutes": 15,
+          "ticks": 0,
+          "formatted": "14:59",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 1900
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            3,
+            2,
+            0
+          ],
+          "expired": 0,
+          "at": 1900
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            3,
+            2,
+            0
+          ],
+          "expired": 0,
+          "at": 21900
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "restart-resets-phase",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 1800,
+          "minutes": 30,
+          "ticks": 0,
+          "formatted": "30:00",
+          "display": "30 分钟",
+          "last": 30,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 1799,
+          "minutes": 30,
+          "ticks": 0,
+          "formatted": "29:59",
+          "display": "30 分钟",
+          "last": 30,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 1999
+        },
+        {
+          "active": true,
+          "remaining": 900,
+          "minutes": 15,
+          "ticks": 0,
+          "formatted": "15:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            4,
+            3,
+            0
+          ],
+          "expired": 0,
+          "at": 1999
+        },
+        {
+          "active": true,
+          "remaining": 899,
+          "minutes": 15,
+          "ticks": 0,
+          "formatted": "14:59",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            5,
+            3,
+            0
+          ],
+          "expired": 0,
+          "at": 2999
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            6,
+            4,
+            0
+          ],
+          "expired": 0,
+          "at": 2999
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "cancel-expiry",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 60,
+          "minutes": 1,
+          "ticks": 0,
+          "formatted": "01:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 1,
+          "formatted": "00:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": true,
+          "notifications": [
+            61,
+            2,
+            1
+          ],
+          "expired": 1,
+          "at": 60000
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 1,
+          "formatted": "00:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            61,
+            2,
+            1
+          ],
+          "expired": 1,
+          "at": 60000
+        }
+      ],
+      "events": [
+        {
+          "event": "expired-callback"
+        },
+        {
+          "event": "show-expiry",
+          "mask": false
+        },
+        {
+          "event": "dismiss"
+        }
+      ]
+    },
+    {
+      "id": "callback-throws",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 60,
+          "minutes": 1,
+          "ticks": 0,
+          "formatted": "01:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 1,
+          "formatted": "00:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": true,
+          "notifications": [
+            61,
+            2,
+            1
+          ],
+          "expired": 1,
+          "at": 60000
+        },
+        {
+          "active": true,
+          "remaining": 60,
+          "minutes": 1,
+          "ticks": 1,
+          "formatted": "01:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            62,
+            3,
+            1
+          ],
+          "expired": 1,
+          "at": 60000
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 2,
+          "formatted": "00:00",
+          "display": "1 分钟",
+          "last": 1,
+          "callback": true,
+          "expiryActive": true,
+          "notifications": [
+            122,
+            4,
+            2
+          ],
+          "expired": 2,
+          "at": 120000
+        }
+      ],
+      "events": [
+        {
+          "event": "expired-callback"
+        },
+        {
+          "event": "log",
+          "message": "TimedShutdownService: onExpired callback failed"
+        },
+        {
+          "event": "show-expiry",
+          "mask": false
+        },
+        {
+          "event": "dismiss"
+        },
+        {
+          "event": "toast",
+          "message": "已重新开始 1 分钟定时"
+        },
+        {
+          "event": "expired-callback"
+        },
+        {
+          "event": "log",
+          "message": "TimedShutdownService: onExpired callback failed"
+        },
+        {
+          "event": "show-expiry",
+          "mask": false
+        }
+      ]
+    },
+    {
+      "id": "custom-zero-does-not-cancel",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 1800,
+          "minutes": 30,
+          "ticks": 0,
+          "formatted": "30:00",
+          "display": "30 分钟",
+          "last": 30,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 1800,
+          "minutes": 30,
+          "ticks": 0,
+          "formatted": "30:00",
+          "display": "30 分钟",
+          "last": 30,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 1799,
+          "minutes": 30,
+          "ticks": 0,
+          "formatted": "29:59",
+          "display": "30 分钟",
+          "last": 30,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 1000
+        }
+      ],
+      "events": [
+        {
+          "event": "toast",
+          "message": "请选择有效的时间"
+        }
+      ]
+    },
+    {
+      "id": "custom-hours-minutes",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 5040,
+          "minutes": 84,
+          "ticks": 0,
+          "formatted": "84:00",
+          "display": "1 小时 24 分钟",
+          "last": 84,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 5039,
+          "minutes": 84,
+          "ticks": 0,
+          "formatted": "83:59",
+          "display": "1 小时 24 分钟",
+          "last": 84,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 1000
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "1 小时 24 分钟",
+          "last": 84,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            3,
+            2,
+            0
+          ],
+          "expired": 0,
+          "at": 1000
+        }
+      ],
+      "events": [
+        {
+          "event": "toast",
+          "message": "已设置 1 小时 24 分钟 后定时关闭"
+        }
+      ]
+    },
+    {
+      "id": "custom-largest",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 89940,
+          "minutes": 1499,
+          "ticks": 0,
+          "formatted": "1499:00",
+          "display": "24 小时 59 分钟",
+          "last": 1499,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 89939,
+          "minutes": 1499,
+          "ticks": 0,
+          "formatted": "1498:59",
+          "display": "24 小时 59 分钟",
+          "last": 1499,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 1000
+        }
+      ],
+      "events": [
+        {
+          "event": "toast",
+          "message": "已设置 24 小时 59 分钟 后定时关闭"
+        }
+      ]
+    },
+    {
+      "id": "cancel-on-page-dispose",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 900,
+          "minutes": 15,
+          "ticks": 0,
+          "formatted": "15:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 900,
+          "minutes": 15,
+          "ticks": 0,
+          "formatted": "15:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 500
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            2,
+            0
+          ],
+          "expired": 0,
+          "at": 500
+        },
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "15 分钟",
+          "last": 15,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            2,
+            0
+          ],
+          "expired": 0,
+          "at": 900500
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "format-hours",
+      "snapshots": [
+        {
+          "active": false,
+          "remaining": 0,
+          "minutes": 0,
+          "ticks": 0,
+          "formatted": "00:00",
+          "display": "0 分钟",
+          "last": 0,
+          "callback": false,
+          "expiryActive": false,
+          "notifications": [
+            0,
+            0,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 7500,
+          "minutes": 125,
+          "ticks": 0,
+          "formatted": "125:00",
+          "display": "2 小时 5 分钟",
+          "last": 125,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            1,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 0
+        },
+        {
+          "active": true,
+          "remaining": 7499,
+          "minutes": 125,
+          "ticks": 0,
+          "formatted": "124:59",
+          "display": "2 小时 5 分钟",
+          "last": 125,
+          "callback": true,
+          "expiryActive": false,
+          "notifications": [
+            2,
+            1,
+            0
+          ],
+          "expired": 0,
+          "at": 1000
+        }
+      ],
+      "events": []
+    }
+  ],
+  "menu": [
+    {
+      "id": "compact-1.0",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "compact-1.75",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": false
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": true
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.75,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "wide-1.0",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "wide-1.75",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.75,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "choice-actions",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": false
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": true
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 4,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": false
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": true
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": false
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": true
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 4,
+          "rate": 1.75,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": false
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": true
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": false
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": true
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 4,
+          "rate": 1.75,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": [
+        {
+          "event": "super-request",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "destinations",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": [
+        {
+          "event": "destination",
+          "name": "sync"
+        },
+        {
+          "event": "destination",
+          "name": "source"
+        },
+        {
+          "event": "destination",
+          "name": "settings"
+        },
+        {
+          "event": "destination",
+          "name": "info"
+        },
+        {
+          "event": "destination",
+          "name": "external"
+        }
+      ]
+    },
+    {
+      "id": "timer-presets",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭 (15:00)",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": false
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": true
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": true,
+            "remaining": 900,
+            "minutes": 15,
+            "ticks": 0,
+            "formatted": "15:00",
+            "display": "15 分钟",
+            "last": 15,
+            "callback": true,
+            "expiryActive": false,
+            "notifications": [
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭 (14:59)",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": false
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": true
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": true,
+            "remaining": 899,
+            "minutes": 15,
+            "ticks": 0,
+            "formatted": "14:59",
+            "display": "15 分钟",
+            "last": 15,
+            "callback": true,
+            "expiryActive": false,
+            "notifications": [
+              2,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "15 分钟",
+            "last": 15,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              3,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "15 分钟",
+            "last": 15,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              3,
+              2,
+              0
+            ]
+          }
+        }
+      ],
+      "events": [
+        {
+          "event": "toast",
+          "message": "已设置 15 分钟 后定时关闭"
+        },
+        {
+          "event": "show-custom"
+        }
+      ]
+    },
+    {
+      "id": "remote-resume",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": false,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": [
+        {
+          "event": "pause"
+        },
+        {
+          "event": "cast",
+          "video": "https://source.invalid/video",
+          "referer": "https://source.invalid/"
+        },
+        {
+          "event": "play"
+        }
+      ]
+    },
+    {
+      "id": "remote-was-paused",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": false,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": false,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": false,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": [
+        {
+          "event": "pause"
+        },
+        {
+          "event": "cast",
+          "video": "https://source.invalid/video",
+          "referer": "https://source.invalid/"
+        }
+      ]
+    },
+    {
+      "id": "remote-unmounted",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": false,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": false,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "视频比例",
+              "children": [
+                {
+                  "label": "自动",
+                  "selected": true
+                },
+                {
+                  "label": "裁切填充",
+                  "selected": false
+                },
+                {
+                  "label": "拉伸填充",
+                  "selected": false
+                },
+                {
+                  "label": "4:3",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "倍速",
+              "children": [
+                {
+                  "label": "0.25x",
+                  "selected": false
+                },
+                {
+                  "label": "0.5x",
+                  "selected": false
+                },
+                {
+                  "label": "0.75x",
+                  "selected": false
+                },
+                {
+                  "label": "1.0x",
+                  "selected": true
+                },
+                {
+                  "label": "1.25x",
+                  "selected": false
+                },
+                {
+                  "label": "1.5x",
+                  "selected": false
+                },
+                {
+                  "label": "1.75x",
+                  "selected": false
+                },
+                {
+                  "label": "2.0x",
+                  "selected": false
+                },
+                {
+                  "label": "2.25x",
+                  "selected": false
+                },
+                {
+                  "label": "2.5x",
+                  "selected": false
+                },
+                {
+                  "label": "2.75x",
+                  "selected": false
+                },
+                {
+                  "label": "3.0x",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "超分辨率",
+              "children": [
+                {
+                  "label": "关闭",
+                  "selected": true
+                },
+                {
+                  "label": "效率档",
+                  "selected": false
+                },
+                {
+                  "label": "质量档",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            },
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "弹幕设置",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": false,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": [
+        {
+          "event": "pause"
+        },
+        {
+          "event": "cast",
+          "video": "https://source.invalid/video",
+          "referer": "https://source.invalid/"
+        }
+      ]
+    },
+    {
+      "id": "running-timer-label",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭 (60:00)",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": false
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": true
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": true,
+            "remaining": 3600,
+            "minutes": 60,
+            "ticks": 0,
+            "formatted": "60:00",
+            "display": "1 小时",
+            "last": 60,
+            "callback": true,
+            "expiryActive": false,
+            "notifications": [
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭 (59:59)",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": false
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": true
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": true,
+            "remaining": 3599,
+            "minutes": 60,
+            "ticks": 0,
+            "formatted": "59:59",
+            "display": "1 小时",
+            "last": 60,
+            "callback": true,
+            "expiryActive": false,
+            "notifications": [
+              2,
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "wide-last-sync",
+      "snapshots": [
+        {
+          "items": [
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "items": [
+            {
+              "label": "弹幕切换",
+              "selected": null
+            },
+            {
+              "label": "视频详情",
+              "selected": null
+            },
+            {
+              "label": "远程投屏",
+              "selected": null
+            },
+            {
+              "label": "外部播放",
+              "selected": null
+            },
+            {
+              "label": "定时关闭",
+              "children": [
+                {
+                  "label": "不开启",
+                  "selected": true
+                },
+                {
+                  "label": "15 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "30 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "60 分钟",
+                  "selected": false
+                },
+                {
+                  "label": "自定义",
+                  "selected": null
+                }
+              ]
+            },
+            {
+              "label": "一起看",
+              "selected": null
+            }
+          ],
+          "aspect": 1,
+          "rate": 1.0,
+          "playing": true,
+          "timer": {
+            "active": false,
+            "remaining": 0,
+            "minutes": 0,
+            "ticks": 0,
+            "formatted": "00:00",
+            "display": "0 分钟",
+            "last": 0,
+            "callback": false,
+            "expiryActive": false,
+            "notifications": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "events": [
+        {
+          "event": "destination",
+          "name": "sync"
+        }
+      ]
+    }
+  ]
+}

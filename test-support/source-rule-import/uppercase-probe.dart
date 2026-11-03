@@ -1,0 +1,1 @@
+import 'dart:convert';import 'dart:io';void main(){final rows=<List<int>>[];for(var n=0;n<=0x10ffff;n++){if(n>=0xd800&&n<=0xdfff)continue;final c=String.fromCharCode(n),upper=c.toUpperCase();if(c!=upper){if(upper.runes.length!=1)throw StateError('expansion');rows.add([n,upper.runes.single]);}}stdout.write(jsonEncode(rows));}

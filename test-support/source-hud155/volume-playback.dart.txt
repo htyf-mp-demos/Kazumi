@@ -1,0 +1,26 @@
+void updateVolume(double value) {
+    value = value.clamp(0.0, 100.0);
+    preciseVolume = value;
+    if (volume.toInt() == value.toInt()) {
+      return;
+    }
+    volume = value;
+  }
+void applyExternalVolume(double value) {
+    value = value.clamp(0.0, 100.0);
+    preciseVolume = -1;
+    volume = value;
+  }
+void invalidatePreciseVolume() {
+    preciseVolume = -1;
+  }
+Future<void> syncVolumeToDevice([double? value]) async {
+    final vol = (value ?? volume).clamp(0.0, 100.0);
+    try {
+      if (isDesktop()) {
+        await mediaPlayer!.setVolume(vol);
+      } else {
+        await FlutterVolumeController.setVolume(vol / 100);
+      }
+    } catch (_) {}
+  }

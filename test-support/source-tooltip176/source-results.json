@@ -1,0 +1,4661 @@
+[
+  {
+    "id": "hold-release",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "release-during-enter",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "short-tap-cancel",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "outside-dismiss",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "own-pointer-retains",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "global-up-retains",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dismiss-disabled",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hover-exit",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hover-wait-cancel",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": true,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": true,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "hover-reenter",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "multiple-mice",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              1
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              1,
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hover-holds-release",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "feedback-once",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "feedback-disabled",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tap-timeout",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "tap"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "tap"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "tap"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "tap"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tap-hover-hold",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": true,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manual-repeat",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ],
+          [
+            "ensure",
+            "a",
+            false
+          ],
+          [
+            "hide",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "ensure",
+            "a",
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reverse-retrigger",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "trigger",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zero-touch-delay",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dispose-pending",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": true,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": false,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [],
+        "events": []
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": false,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [],
+        "events": []
+      }
+    ]
+  },
+  {
+    "id": "dispose-open",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": false,
+            "visible": false,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": false,
+            "visible": false,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": false,
+            "visible": false,
+            "status": "forward",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "feedback",
+            "a",
+            "longPress"
+          ],
+          [
+            "trigger",
+            "a"
+          ],
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "dismissAll",
+            false
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hover-handoff",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          },
+          "b": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          },
+          "b": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "a",
+          "b"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "b"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [
+          "b"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ],
+          [
+            "hide",
+            "a"
+          ],
+          [
+            "dismissAll",
+            true
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": [
+              0
+            ]
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ],
+          [
+            "hide",
+            "a"
+          ],
+          [
+            "dismissAll",
+            true
+          ],
+          [
+            "hide",
+            "b"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hover-two-devices-two-owners",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              1
+            ]
+          },
+          "b": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              1
+            ]
+          },
+          "b": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a",
+          "b"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              1
+            ]
+          },
+          "b": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a",
+          "b"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": true,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a",
+          "b"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [
+          "a",
+          "b"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ],
+          [
+            "dismissAll",
+            true
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          },
+          "b": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": [
+              2
+            ]
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "show",
+            "b"
+          ],
+          [
+            "announce",
+            "b",
+            "b"
+          ],
+          [
+            "dismissAll",
+            true
+          ],
+          [
+            "hide",
+            "a"
+          ],
+          [
+            "hide",
+            "b"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "global-clears-mice",
+    "snapshots": [
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "forward",
+            "timerActive": false,
+            "hover": [
+              1
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "completed",
+            "timerActive": false,
+            "hover": [
+              1
+            ]
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": true,
+            "status": "reverse",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [
+          "a"
+        ],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ]
+        ]
+      },
+      {
+        "owners": {
+          "a": {
+            "mounted": true,
+            "visible": false,
+            "status": "dismissed",
+            "timerActive": false,
+            "hover": []
+          }
+        },
+        "opened": [],
+        "events": [
+          [
+            "show",
+            "a"
+          ],
+          [
+            "announce",
+            "a",
+            "a"
+          ],
+          [
+            "hide",
+            "a"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position-0-0-0-True",
+    "position": [
+      173.0,
+      424.0
+    ]
+  },
+  {
+    "id": "position-0-0-0-False",
+    "position": [
+      173.0,
+      344.0
+    ]
+  },
+  {
+    "id": "position-0-0-1-True",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-0-0-1-False",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-0-0-2-True",
+    "position": [
+      336.0,
+      743.0
+    ]
+  },
+  {
+    "id": "position-0-0-2-False",
+    "position": [
+      336.0,
+      743.0
+    ]
+  },
+  {
+    "id": "position-0-1-0-True",
+    "position": [
+      51.0,
+      424.0
+    ]
+  },
+  {
+    "id": "position-0-1-0-False",
+    "position": [
+      51.0,
+      344.0
+    ]
+  },
+  {
+    "id": "position-0-1-1-True",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-0-1-1-False",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-0-1-2-True",
+    "position": [
+      92.0,
+      743.0
+    ]
+  },
+  {
+    "id": "position-0-1-2-False",
+    "position": [
+      92.0,
+      743.0
+    ]
+  },
+  {
+    "id": "position-0-2-0-True",
+    "position": [
+      -49.0,
+      424.0
+    ]
+  },
+  {
+    "id": "position-0-2-0-False",
+    "position": [
+      -49.0,
+      296.0
+    ]
+  },
+  {
+    "id": "position-0-2-1-True",
+    "position": [
+      -49.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-0-2-1-False",
+    "position": [
+      -49.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-0-2-2-True",
+    "position": [
+      -49.0,
+      695.0
+    ]
+  },
+  {
+    "id": "position-0-2-2-False",
+    "position": [
+      -49.0,
+      695.0
+    ]
+  },
+  {
+    "id": "position-1-0-0-True",
+    "position": [
+      372.0,
+      225.0
+    ]
+  },
+  {
+    "id": "position-1-0-0-False",
+    "position": [
+      372.0,
+      145.0
+    ]
+  },
+  {
+    "id": "position-1-0-1-True",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-1-0-1-False",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-1-0-2-True",
+    "position": [
+      734.0,
+      345.0
+    ]
+  },
+  {
+    "id": "position-1-0-2-False",
+    "position": [
+      734.0,
+      345.0
+    ]
+  },
+  {
+    "id": "position-1-1-0-True",
+    "position": [
+      250.0,
+      225.0
+    ]
+  },
+  {
+    "id": "position-1-1-0-False",
+    "position": [
+      250.0,
+      145.0
+    ]
+  },
+  {
+    "id": "position-1-1-1-True",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-1-1-1-False",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-1-1-2-True",
+    "position": [
+      490.0,
+      345.0
+    ]
+  },
+  {
+    "id": "position-1-1-2-False",
+    "position": [
+      490.0,
+      345.0
+    ]
+  },
+  {
+    "id": "position-1-2-0-True",
+    "position": [
+      150.0,
+      225.0
+    ]
+  },
+  {
+    "id": "position-1-2-0-False",
+    "position": [
+      150.0,
+      97.0
+    ]
+  },
+  {
+    "id": "position-1-2-1-True",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-1-2-1-False",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-1-2-2-True",
+    "position": [
+      290.0,
+      297.0
+    ]
+  },
+  {
+    "id": "position-1-2-2-False",
+    "position": [
+      290.0,
+      297.0
+    ]
+  },
+  {
+    "id": "position-2-0-0-True",
+    "position": [
+      12.0,
+      30.0
+    ]
+  },
+  {
+    "id": "position-2-0-0-False",
+    "position": [
+      12.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-0-1-True",
+    "position": [
+      10.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-2-0-1-False",
+    "position": [
+      10.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-0-2-True",
+    "position": [
+      14.0,
+      30.0
+    ]
+  },
+  {
+    "id": "position-2-0-2-False",
+    "position": [
+      14.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-1-0-True",
+    "position": [
+      -110.0,
+      30.0
+    ]
+  },
+  {
+    "id": "position-2-1-0-False",
+    "position": [
+      -110.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-1-1-True",
+    "position": [
+      -110.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-2-1-1-False",
+    "position": [
+      -110.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-1-2-True",
+    "position": [
+      -110.0,
+      30.0
+    ]
+  },
+  {
+    "id": "position-2-1-2-False",
+    "position": [
+      -110.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-2-0-True",
+    "position": [
+      -210.0,
+      30.0
+    ]
+  },
+  {
+    "id": "position-2-2-0-False",
+    "position": [
+      -210.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-2-1-True",
+    "position": [
+      -210.0,
+      24.0
+    ]
+  },
+  {
+    "id": "position-2-2-1-False",
+    "position": [
+      -210.0,
+      10.0
+    ]
+  },
+  {
+    "id": "position-2-2-2-True",
+    "position": [
+      -210.0,
+      30.0
+    ]
+  },
+  {
+    "id": "position-2-2-2-False",
+    "position": [
+      -210.0,
+      10.0
+    ]
+  }
+]

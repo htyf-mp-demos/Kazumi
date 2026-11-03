@@ -1,0 +1,36 @@
+{
+  "methods": [
+    {
+      "signature": "Rect Transform::applyWithCenter(",
+      "source": "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
+      "startLine": 460,
+      "sha256": "b6a7a90d4149d0997476de1977852d221b0502c0bfe762d847cc9150bcca4617",
+      "byteExactInProbe": true
+    },
+    {
+      "signature": "Vector operator*(const Transform& transform, const Vector& vector)",
+      "source": "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
+      "startLine": 488,
+      "sha256": "3543d01da1227666864b79b2ff77d6ea50066f0763bfddb598ba7254d31bbce8",
+      "byteExactInProbe": true
+    },
+    {
+      "signature": "Transform Transform::operator*(",
+      "source": "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
+      "startLine": 359,
+      "sha256": "dbd1c2a95ab070c1366685c2e864fbd0017bf360ee3993bce3cb3bb5badb6e11",
+      "byteExactInProbe": true
+    }
+  ],
+  "sourceSha256": "ae7718e1702be80d6d5075e7291ab21a355f67d6afdaeef02f9fbbb03732b00b",
+  "probeSha256": "4ce8646a8873ae31a20074cf582c3551b9af7c2d920662bd70bdd001bfdaab88",
+  "casesSha256": "2b191e23f773f06a04cc17521d546845e5ecfa4015800ad658be82970b0b13a3",
+  "ports": [
+    "Minimum Point/Size/Rect/Transform declarations; actual iOS/Android Float header included",
+    "Rect::boundingRect copied complete byte exact",
+    "Matrix multiplication copied complete byte exact; empty operations lists and matrix equality port",
+    "Explicit tree chain child then overlay, roots pass overlay only; every step uses native applyWithCenter and discards z/w",
+    "transformOrigin=(0,0,0) compensation T(-center)*M*T(center) using native multiplication; child center24,24; overlay201,400",
+    "No layout origins (fixture matrices include translation); no scrolling/viewport/rounding/clipping/native UI/runtime"
+  ]
+}

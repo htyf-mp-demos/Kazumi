@@ -1,0 +1,20 @@
+{
+  "scope": "Unchanged Flutter InkSparkle class/clip/radius helpers, TweenSequence/TweenSequenceItem/_Interval/Cubic/_InterpolationSimulation execute in Dart. Controller/ticker scheduling, animation/tween/Vector2/color/geometry/canvas and ui FragmentProgram/Shader are explicit adapters; captured shader values are double setFloat inputs, not native float32 writes or actual native render/layout. Source confirm/cancel inherit no-op. Shader-ready and disposal are modeled, not full Flutter engine execution.",
+  "frameworkBlocks": {
+    "InkSparkle": "f5118f1687351b21eaef02f4d70653b2a8d85508c910e75bdd69cbd1689f9e05",
+    "targetRadius": "733c5f87cce4d92cba3b11f87f23dd0b3881faa827c4992424a40fa64b804701",
+    "clipCallback": "b4653d4136552fd3f504163d40178e212696f009de00b7c99073ea6c25426150",
+    "TweenSequence": "72d164df9556d77c621ab2852ef8c396e86bfbe1489e2b93cadf6e5f6cfc02c0",
+    "TweenSequenceItem": "61ffc7f359dde968ab14ee38e0d0f1c92cbf6abc2b810ac113d8963eeae15af1",
+    "sequenceInterval": "c052098937d2baccdf96274662b75cbb509d0ab1342981e563f03f40c3d0f54d",
+    "Cubic": "8fb4e17d76bbc30c8acc5c7c938b2c4ca805591b7b326b0b304814ad897cbd29",
+    "simulation": "2031de6d399c81647de8d343261603a00412202feb89fb4522edee13d4a980e1"
+  },
+  "cases": 20,
+  "files": {
+    "probe.dart": "c625d2aa250240359052de7da35eba6d82ed3223806ececb3429a85883161d28",
+    "ui.dart": "ac4582f244efff4ac0b2ae6989f7ebd12f3cf9f94fddce841aa4124bcb23f527",
+    "framework-blocks.json": "2fa59888f3a924b923b10ce9ed7bf66bf7f864d386f5a5dfc42e7c3ec5beeb47",
+    "cases.json": "b5da877a4c844348c7361b0f0d822a3c2bbbeef74d99c0f2fdd1f5cb5d854eef"
+  }
+}

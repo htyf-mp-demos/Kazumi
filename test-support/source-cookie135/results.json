@@ -1,0 +1,404 @@
+[
+  {
+    "id": "same-host",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": "Verified/1"
+      }
+    ]
+  },
+  {
+    "id": "scheme-port-path",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "domain-children",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "",
+        "ua": null
+      },
+      {
+        "header": "",
+        "ua": null
+      },
+      {
+        "header": "",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "domain-parent-sibling",
+    "reads": [
+      {
+        "header": "",
+        "ua": null
+      },
+      {
+        "header": "",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "rule-isolation",
+    "reads": [
+      {
+        "header": "",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": "UA/a"
+      },
+      {
+        "header": "b=2",
+        "ua": "UA/b"
+      }
+    ]
+  },
+  {
+    "id": "overwrite-order",
+    "reads": [
+      {
+        "header": "a=3; b=2; c=4",
+        "ua": null
+      },
+      {
+        "header": "a=3; b=last; c=4; d=5",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "domain-order",
+    "reads": [
+      {
+        "header": "a=parent; a=child",
+        "ua": null
+      },
+      {
+        "header": "a=updated; a=child",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "child-saved-first",
+    "reads": [
+      {
+        "header": "a=child; a=parent",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "agent-per-rule",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": "Second"
+      },
+      {
+        "header": "b=2",
+        "ua": "Second"
+      },
+      {
+        "header": "",
+        "ua": "Second"
+      }
+    ]
+  },
+  {
+    "id": "empty-cookie-agent",
+    "reads": [
+      {
+        "header": "",
+        "ua": "UA/empty"
+      },
+      {
+        "header": "a=1",
+        "ua": "UA/empty"
+      }
+    ]
+  },
+  {
+    "id": "blank-agent-keeps-prior",
+    "reads": [
+      {
+        "header": "a=2",
+        "ua": "UA/first"
+      }
+    ]
+  },
+  {
+    "id": "null-agent-keeps-prior",
+    "reads": [
+      {
+        "header": "a=2",
+        "ua": "UA/first"
+      }
+    ]
+  },
+  {
+    "id": "invalid-url-agent-first",
+    "reads": [
+      {
+        "header": "",
+        "ua": "UA/bad"
+      }
+    ]
+  },
+  {
+    "id": "relative-url",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": "UA/relative"
+      },
+      {
+        "header": "",
+        "ua": "UA/relative"
+      }
+    ]
+  },
+  {
+    "id": "empty-url",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": "UA/emptyurl"
+      },
+      {
+        "header": "",
+        "ua": "UA/emptyurl"
+      }
+    ]
+  },
+  {
+    "id": "ipv4",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "ipv6",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "case-host",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "leading-dot-host",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "trailing-dot-host",
+    "reads": [
+      {
+        "header": "",
+        "ua": null
+      },
+      {
+        "header": "a=1",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "escaped-ascii-host",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-trim",
+    "reads": [
+      {
+        "header": "a=x=y==; b=; c=three",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-source-whitespace",
+    "reads": [
+      {
+        "header": "a=b; c=d",
+        "ua": "UA/source"
+      }
+    ]
+  },
+  {
+    "id": "cookie-non-ascii",
+    "reads": [
+      {
+        "header": "valid=ok",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-name-controls",
+    "reads": [
+      {
+        "header": "good=ok",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-name-separators",
+    "reads": [
+      {
+        "header": "good=5",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-value-controls",
+    "reads": [
+      {
+        "header": "c=valid",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-value-space-comma-slash",
+    "reads": [
+      {
+        "header": "c=x/y; e=ok",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-values-quotes",
+    "reads": [
+      {
+        "header": "a=\"abc\"; b=\"\"; c=\"x=y\"; f=last",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-attribute-like-pairs",
+    "reads": [
+      {
+        "header": "a=1; Path=/; Domain=.example.test; Max-Age=0; SameSite=None",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "last-invalid-keeps-old",
+    "reads": [
+      {
+        "header": "a=valid; b=\"new\"",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "cookie-name-case",
+    "reads": [
+      {
+        "header": "A=1; a=2",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "no-cookies",
+    "reads": [
+      {
+        "header": "",
+        "ua": null
+      },
+      {
+        "header": "",
+        "ua": null
+      }
+    ]
+  },
+  {
+    "id": "session-restart",
+    "reads": [
+      {
+        "header": "a=1",
+        "ua": "UA/old"
+      },
+      {
+        "header": "",
+        "ua": null
+      }
+    ]
+  }
+]

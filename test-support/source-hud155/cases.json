@@ -1,0 +1,1122 @@
+{
+  "hud": [
+    {
+      "id": "brightness-0",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": -1
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": -1
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "brightness-1",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": 0
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "brightness-2",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": 0.08
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 0.08
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "brightness-3",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": 0.085
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 0.085
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "brightness-4",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": 0.54
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 0.54
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "brightness-5",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": 0.55
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 0.55
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "brightness-6",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": 1
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 1
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "brightness-7",
+      "kind": "brightness",
+      "initial": {
+        "visible": false,
+        "value": 2
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 2
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-0",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": -1
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": -1
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-1",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": 0
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-2",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": 1
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 1
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-3",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": 44
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 44
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-4",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": 44.5
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 44.5
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-5",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": 45
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 45
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-6",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": 100
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 100
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "volume-7",
+      "kind": "volume",
+      "initial": {
+        "visible": false,
+        "value": 150
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 150
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": false,
+          "value": 1
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "seek-0",
+      "kind": "seek",
+      "initial": {
+        "current": 0,
+        "player": 0,
+        "duration": 0,
+        "direction": 0,
+        "cancel": false
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "seek-1",
+      "kind": "seek",
+      "initial": {
+        "current": 5000,
+        "player": 4000,
+        "duration": 10000,
+        "direction": -1,
+        "cancel": false
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "seek-2",
+      "kind": "seek",
+      "initial": {
+        "current": 4000,
+        "player": 5000,
+        "duration": 10000,
+        "direction": 1,
+        "cancel": false
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "seek-3",
+      "kind": "seek",
+      "initial": {
+        "current": 5000,
+        "player": 5000,
+        "duration": 10000,
+        "direction": -1,
+        "cancel": true
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "seek-4",
+      "kind": "seek",
+      "initial": {
+        "current": 3600000,
+        "player": 0,
+        "duration": 7200000,
+        "direction": 1,
+        "cancel": false
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "seek-5",
+      "kind": "seek",
+      "initial": {
+        "current": 86401000,
+        "player": 0,
+        "duration": 86402000,
+        "direction": 0,
+        "cancel": false
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "seek-6",
+      "kind": "seek",
+      "initial": {
+        "current": -1000,
+        "player": 0,
+        "duration": 10000,
+        "direction": 0,
+        "cancel": false
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "seek-7",
+      "kind": "seek",
+      "initial": {
+        "current": 5000,
+        "player": 0,
+        "duration": -1,
+        "direction": 1,
+        "cancel": false
+      },
+      "steps": [
+        {
+          "visible": true
+        },
+        {
+          "visible": false,
+          "current": 0
+        },
+        {
+          "visible": true,
+          "current": 0
+        }
+      ]
+    },
+    {
+      "id": "speed-0",
+      "kind": "speed",
+      "initial": {
+        "visible": false,
+        "value": 0.25
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 0.25
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-1",
+      "kind": "speed",
+      "initial": {
+        "visible": false,
+        "value": 1
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 1
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-2",
+      "kind": "speed",
+      "initial": {
+        "visible": false,
+        "value": 1.25
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 1.25
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-3",
+      "kind": "speed",
+      "initial": {
+        "visible": false,
+        "value": 2.75
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 2.75
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-4",
+      "kind": "speed",
+      "initial": {
+        "visible": false,
+        "value": 3
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 3
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-5",
+      "kind": "speed",
+      "initial": {
+        "visible": false,
+        "value": 99.95
+      },
+      "steps": [
+        {
+          "visible": true,
+          "value": 99.95
+        },
+        {
+          "visible": false,
+          "value": 0
+        },
+        {
+          "visible": true,
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "seek": [
+    {
+      "id": "direct-normalize",
+      "playing": true,
+      "steps": [
+        {
+          "op": "seek",
+          "value": -1
+        },
+        {
+          "op": "seek",
+          "value": 15000
+        }
+      ]
+    },
+    {
+      "id": "unknown-duration",
+      "duration": 0,
+      "steps": [
+        {
+          "op": "seek",
+          "value": 15000
+        }
+      ]
+    },
+    {
+      "id": "no-player",
+      "player": false,
+      "steps": [
+        {
+          "op": "seek",
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "finish-False-False",
+      "playing": false,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 8000
+        },
+        {
+          "op": "finish",
+          "cancel": false
+        },
+        {
+          "op": "finish",
+          "cancel": true
+        }
+      ]
+    },
+    {
+      "id": "finish-False-True",
+      "playing": false,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 8000
+        },
+        {
+          "op": "finish",
+          "cancel": true
+        },
+        {
+          "op": "finish",
+          "cancel": false
+        }
+      ]
+    },
+    {
+      "id": "finish-True-False",
+      "playing": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 8000
+        },
+        {
+          "op": "finish",
+          "cancel": false
+        },
+        {
+          "op": "finish",
+          "cancel": true
+        }
+      ]
+    },
+    {
+      "id": "finish-True-True",
+      "playing": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 8000
+        },
+        {
+          "op": "finish",
+          "cancel": true
+        },
+        {
+          "op": "finish",
+          "cancel": false
+        }
+      ]
+    },
+    {
+      "id": "overlap-original-playing",
+      "playing": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 5000
+        },
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 6000
+        },
+        {
+          "op": "finish",
+          "cancel": true
+        }
+      ]
+    },
+    {
+      "id": "invalidate",
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 7000
+        },
+        {
+          "op": "invalidate"
+        },
+        {
+          "op": "finish"
+        }
+      ]
+    },
+    {
+      "id": "replace-during-pause",
+      "deferPause": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 7000
+        },
+        {
+          "op": "finish"
+        },
+        {
+          "op": "replace"
+        },
+        {
+          "op": "resolvePause"
+        }
+      ]
+    },
+    {
+      "id": "replace-during-seek",
+      "deferSeek": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 7000
+        },
+        {
+          "op": "finish"
+        },
+        {
+          "op": "replace"
+        },
+        {
+          "op": "resolveSeek"
+        }
+      ]
+    },
+    {
+      "id": "duplicate-pending",
+      "deferSeek": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 7000
+        },
+        {
+          "op": "finish"
+        },
+        {
+          "op": "finish",
+          "cancel": true
+        },
+        {
+          "op": "resolveSeek"
+        }
+      ]
+    },
+    {
+      "id": "serialized-direct",
+      "deferSeek": true,
+      "steps": [
+        {
+          "op": "seek",
+          "value": 3000
+        },
+        {
+          "op": "seek",
+          "value": 4000
+        },
+        {
+          "op": "resolveSeek"
+        },
+        {
+          "op": "resolveSeek"
+        }
+      ]
+    },
+    {
+      "id": "seek-error-resumes",
+      "failSeek": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 7000
+        },
+        {
+          "op": "finish"
+        }
+      ]
+    },
+    {
+      "id": "completion-error-swallowed",
+      "failCompletion": true,
+      "steps": [
+        {
+          "op": "seek",
+          "value": 3000
+        },
+        {
+          "op": "seek",
+          "value": 4000
+        }
+      ]
+    },
+    {
+      "id": "stale-queued-native",
+      "deferSeek": true,
+      "steps": [
+        {
+          "op": "seek",
+          "value": 3000
+        },
+        {
+          "op": "seek",
+          "value": 4000
+        },
+        {
+          "op": "replace"
+        },
+        {
+          "op": "resolveSeek"
+        }
+      ]
+    },
+    {
+      "id": "update-after-finish",
+      "deferSeek": true,
+      "steps": [
+        {
+          "op": "begin"
+        },
+        {
+          "op": "update",
+          "value": 6000
+        },
+        {
+          "op": "finish"
+        },
+        {
+          "op": "update",
+          "value": 9000
+        },
+        {
+          "op": "resolveSeek"
+        }
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "width": 140,
+      "height": 40,
+      "progress": -1,
+      "rtl": false
+    },
+    {
+      "width": 140,
+      "height": 40,
+      "progress": 0,
+      "rtl": false
+    },
+    {
+      "width": 140,
+      "height": 40,
+      "progress": 0.01,
+      "rtl": false
+    },
+    {
+      "width": 140,
+      "height": 40,
+      "progress": 0.5,
+      "rtl": false
+    },
+    {
+      "width": 140,
+      "height": 40,
+      "progress": 0.99,
+      "rtl": false
+    },
+    {
+      "width": 140,
+      "height": 40,
+      "progress": 1,
+      "rtl": false
+    },
+    {
+      "width": 140,
+      "height": 40,
+      "progress": 2,
+      "rtl": false
+    },
+    {
+      "width": 10,
+      "height": 40,
+      "progress": 0.5,
+      "rtl": false
+    },
+    {
+      "width": 140,
+      "height": 40,
+      "progress": 0.25,
+      "rtl": true
+    }
+  ]
+}

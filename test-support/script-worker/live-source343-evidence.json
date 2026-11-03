@@ -1,0 +1,14 @@
+{
+  "recordedAtUtc": "2026-11-03T12:43:53Z",
+  "simulator": "Kazumi UI 验证 (iOS 26.5)",
+  "rule": {
+    "path": "docs/央视频-dr3.js",
+    "upstreamCommit": "e5b89fd779de2a7552feec74d5bd020962ccd2f2",
+    "sha256": "e33fa9f28f224bb06167bbfb7b2ac985eacbbc557d5da2110ef91a71ad654616"
+  },
+  "initialDefaultRuntime": {"pass":true,"hadCache":false,"hasCache":true,"results":11,"episodes":100,"media":true},
+  "restartDefaultRuntime": {"pass":true,"hadCache":true,"hasCache":true,"engineSource":"cache","results":11,"episodes":100,"media":true},
+  "installAndPlay": {"pass":true,"results":11,"episodes":100,"progressMs":3000,"loads":1},
+  "restoreAndPlay": {"pass":true,"restored":true,"results":11,"episodes":100,"progressMs":3000,"loads":1},
+  "limits": ["Live results may change", "No system file picker, visual UI or fullscreen interaction was tested", "No Android, production host, local proxy, WASM media decryption or other source was verified"]
+}

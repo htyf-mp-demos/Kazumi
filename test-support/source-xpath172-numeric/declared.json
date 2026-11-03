@@ -1,0 +1,7 @@
+{
+  "declaredAt": "2026-10-29T13:49:20.331554+00:00",
+  "cases": 8,
+  "casesSha256": "abf53baf75ec3ff0cd0a1746b4e58908ad5877f46afe4582a8c53c7a30fac608",
+  "probeSha256": "57bd29cc1a5af58be1920c3669085945491ccffa5822f58e6a397bdc27e27f46",
+  "scope": "Additional separately declared SourceVM expressions numeric boundaries:unsafe int/double equality,64bit arithmetic wrap,intliteral fallback and Euclidean modulo. Original earlier204cases remain unchanged."
+}

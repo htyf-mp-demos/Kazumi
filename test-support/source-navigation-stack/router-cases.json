@@ -1,0 +1,294 @@
+[
+  {
+    "id": "push-root-dialog",
+    "operation": "push",
+    "dialogId": 7,
+    "before": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 0,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        }
+      ]
+    },
+    "action": {
+      "type": "PUSH",
+      "payload": {
+        "name": "KazumiDialog",
+        "params": {
+          "dialogId": 7
+        }
+      },
+      "target": "root"
+    },
+    "after": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 1,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        },
+        {
+          "key": "dialog-7",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 7
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pop-current-dialog",
+    "operation": "remove",
+    "dialogId": 7,
+    "before": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 1,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        },
+        {
+          "key": "dialog-7",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 7
+          }
+        }
+      ]
+    },
+    "action": {
+      "type": "POP",
+      "payload": {
+        "count": 1
+      },
+      "source": "dialog-7",
+      "target": "root"
+    },
+    "after": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 0,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "remove-covered-dialog",
+    "operation": "remove",
+    "dialogId": 7,
+    "before": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 2,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        },
+        {
+          "key": "dialog-7",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 7
+          }
+        },
+        {
+          "key": "page-PluginShop",
+          "name": "PluginShop"
+        }
+      ]
+    },
+    "action": {
+      "type": "RESET",
+      "payload": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 1,
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "PluginShop"
+        ],
+        "preloadedRoutes": [],
+        "routes": [
+          {
+            "key": "page-MainTabs",
+            "name": "MainTabs"
+          },
+          {
+            "key": "page-PluginShop",
+            "name": "PluginShop"
+          }
+        ]
+      },
+      "target": "root"
+    },
+    "after": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 1,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        },
+        {
+          "key": "page-PluginShop",
+          "name": "PluginShop"
+        }
+      ]
+    }
+  },
+  {
+    "id": "removed-id-is-noop",
+    "operation": "remove",
+    "dialogId": 999,
+    "before": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 2,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        },
+        {
+          "key": "dialog-7",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 7
+          }
+        },
+        {
+          "key": "page-PluginShop",
+          "name": "PluginShop"
+        }
+      ]
+    },
+    "action": {
+      "type": "RESET",
+      "payload": {
+        "stale": false,
+        "type": "stack",
+        "key": "root",
+        "index": 2,
+        "routeNames": [
+          "MainTabs",
+          "KazumiDialog",
+          "PluginShop"
+        ],
+        "preloadedRoutes": [],
+        "routes": [
+          {
+            "key": "page-MainTabs",
+            "name": "MainTabs"
+          },
+          {
+            "key": "dialog-7",
+            "name": "KazumiDialog",
+            "params": {
+              "dialogId": 7
+            }
+          },
+          {
+            "key": "page-PluginShop",
+            "name": "PluginShop"
+          }
+        ]
+      },
+      "target": "root"
+    },
+    "after": {
+      "stale": false,
+      "type": "stack",
+      "key": "root",
+      "index": 2,
+      "routeNames": [
+        "MainTabs",
+        "KazumiDialog",
+        "PluginShop"
+      ],
+      "preloadedRoutes": [],
+      "routes": [
+        {
+          "key": "page-MainTabs",
+          "name": "MainTabs"
+        },
+        {
+          "key": "dialog-7",
+          "name": "KazumiDialog",
+          "params": {
+            "dialogId": 7
+          }
+        },
+        {
+          "key": "page-PluginShop",
+          "name": "PluginShop"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-10-28T09:51:31.723105+00:00",
+  "cases": 162,
+  "resultsCount": 162,
+  "framework": "flutter-reference/rule-listtile125-framework-source.json",
+  "sourceFiles": {
+    ".htyf/vendor-reference/flutter-rule-listtile125/material-list_tile.dart": "6c5fc3ce062a971d2e17e278dc1de8a723a4cd68ed54cd877ec79cbde67228ab"
+  },
+  "copies": {
+    "source-listtile.dart": "c07f9499c29c77b2d26369e9310157de77a2adca5dcd04897e7d075532c03c36",
+    "source-alignment.dart": "2bbd0e5f0193cad37a6e0afc5c0ee7de6938d905136df68d0a164e05c3096561",
+    "probe.dart": "54934b4d95cc264277500ebf27b2ab8e06fc38e509aa16519ce7d4e59f79ed23"
+  },
+  "resultFiles": {
+    "cases.json": "267874b3491bafb30779d643eb90c91aa210f9b1bec5c4cc1742511e9c324aee",
+    "results.json": "78b887027a9b74fa3213eab83c75432df55feaca67aae546dca5c155e08074b1"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "scope": "Complete unchanged extracted installed RenderListTile/TitleAlignment methods from pinned Flutter Kernel and identical prior probe.162actual Dart layout/dry/baseline cases for EpisodeCommentsPicker no-leading/24trailing/8minimum vertical, labelLarge title/bodyLarge subtitle, widths/scales/single-line/multiline/baseline/RTL. Paragraph/RenderBox/constraints adapters are explicit. No native glyph/widget/ink/focus/frame or full discussion acceptance."
+}

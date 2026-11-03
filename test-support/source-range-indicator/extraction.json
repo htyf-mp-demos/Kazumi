@@ -1,0 +1,15 @@
+{
+  "frameworkReferences": [
+    "flutter-reference/search100-framework-source.json",
+    "flutter-reference/search101-framework-source.json"
+  ],
+  "sources": {
+    ".htyf/vendor-reference/flutter-material101/material/slider_value_indicator_shape.dart": "72bdffab3d17eea9295da04a5afdf57bb35727e2b285d2108e23db8c68951568",
+    ".htyf/vendor-reference/flutter-material100/range_slider.dart": "6155d8bbd87299340241459fb5f95c3fa6b105103f3a9fbee5253439b5beb765"
+  },
+  "copies": {
+    "source.dart": "647e59c2a5e2bd6ecfce1c5ca5f011e41ce483953960e5971b68c19551fb7f36",
+    "centers.dart": "e72983849961cea8ac9e651e69959da48c15dc66b08d2177050e85164ebf3e84"
+  },
+  "scope": "Complete unchanged rectangular indicator painter class; unchanged discrete-thumb center excerpt with explicitly provided track/shape metrics"
+}

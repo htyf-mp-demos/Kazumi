@@ -1,0 +1,6 @@
+{
+  "declaredAt": "2026-10-29T09:41:56.687633+00:00",
+  "cases": 55,
+  "casesSha256": "546c79eed6b0c90f53d0b408bd1055181084a3cb3d43fcd24b77dc113118f147",
+  "scope": "Complete original launcher and ExternalPlayer wrappers. Platform flags,MethodChannel result/rejection,logger/toast and URL/referer getters are explicit adapters. No real OS intent,AVKit,TCP,media,widgets,frames or document-viewer behavior accepted."
+}

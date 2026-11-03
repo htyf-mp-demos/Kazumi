@@ -1,0 +1,20 @@
+{
+  "declaredAt": "2026-10-29T12:44:48.372075+00:00",
+  "casesSha256": "90922ce845346057ef925ba7aa2053f0bfc21aa991dd613079842e0c1b42f2c0",
+  "cases": 82,
+  "urlCases": 52,
+  "modelCases": 17,
+  "wireCases": 13,
+  "scope": "Original complete PluginCatalogApi.getPlugin/RulesRepoClient,full Plugin class/factories,toJson,ApiRuleConfig/AntiCrawlerConfig,original mirror interceptor. ZoneFactory/settings/fixedUA/unusedengine/FlutterappBuildName/connectivity/logger/ECHmarker adapters explicit. Capture-only URL/model cases;wire cases use realDartIO via declared endpoint rewrite. No search/chapter engine behavior or nativeEch accepted.",
+  "adapters": {
+    "lib/request/core/dio_factory.dart": "import 'dart:async';import 'package:dio/dio.dart';class DioFactory {static Dio get rulesRepoDio=>Zone.current[#dio] as Dio;}",
+    "lib/utils/http_headers.dart": "String getRandomUA()=> 'rule170-fixed-UA';",
+    "lib/services/logging/logger.dart": "class KazumiLogger {void w(String s){}}",
+    "lib/services/network/rules_mirror.dart": "import 'dart:async';enum RulesMirror {ghProxy,ghfast,gitcode,direct;static RulesMirror get current=>Zone.current[#mirror] as RulesMirror;}",
+    "lib/services/network/bangumi_acceleration.dart": "enum BangumiAcceleration {direct,ech,mirror;static BangumiAcceleration get current=>direct;}",
+    "lib/request/core/ech_adapter.dart": "import 'package:dio/dio.dart';extension EchRequestOptions on RequestOptions {void requireEch()=>extra['ech']=true;}",
+    "stubs/flutter/lib/services.dart": "const String? appBuildName='rule170-reference';",
+    "lib/services/plugin/api_rule_engine.dart": "export 'rule_engine_models.dart';import 'rule_engine_models.dart';import 'package:kazumi/modules/search/plugin_search_module.dart';class RuleEngine {Future<RuleSearchTrace> search(RuleExecutionConfig config,String keyword,{RuleCancelToken? cancelToken})=>throw StateError('Rule engine not executed by model reference');Future<RuleChapterTrace> queryChapters(RuleExecutionConfig config,String source,{RuleCancelToken? cancelToken})=>throw StateError('Rule engine not executed by model reference');PluginSearchResponse? tryParseHarvestedSearch(RuleExecutionConfig config,String html)=>throw StateError('Rule engine not executed by model reference');}"
+  },
+  "probeSha256": "85cbdf052e49d9f487cd49807da7abf51afbe531ca25e8133feacf431be283df"
+}

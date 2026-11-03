@@ -1,0 +1,4 @@
+    playback.playerSpeed = GStorage.getSetting(SettingsKeys.defaultPlaySpeed);
+    panel.aspectRatioMode = PlayerAspectRatio.fromStorageValue(
+      GStorage.getSetting(SettingsKeys.defaultAspectRatioType),
+    );

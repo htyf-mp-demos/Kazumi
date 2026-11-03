@@ -1,0 +1,40 @@
+  Future<({List<DanmakuEntry> danmakus, int danDanBangumiID})?>
+      _readDanmakuFromFile(String downloadDirectory) async {
+    if (downloadDirectory.isEmpty) return null;
+    final file = File(_danmakuFilePath(downloadDirectory));
+    if (!await file.exists()) return null;
+    try {
+      final content = await file.readAsString();
+      final decoded = jsonDecode(content);
+      if (decoded is List) {
+        // 旧格式：纯弹幕数组
+        final danmakus =
+            decoded.map((json) => DanmakuEntry.fromJson(json)).toList();
+        return (danmakus: danmakus, danDanBangumiID: 0);
+      } else if (decoded is Map<String, dynamic>) {
+        // 新格式：带 danDanBangumiID 的 wrapper
+        final danDanBangumiID = decoded['danDanBangumiID'] as int? ?? 0;
+        final List<dynamic> jsonList = decoded['danmakus'] as List? ?? [];
+        final danmakus =
+            jsonList.map((json) => DanmakuEntry.fromJson(json)).toList();
+        return (danmakus: danmakus, danDanBangumiID: danDanBangumiID);
+      }
+      return null;
+    } catch (e) {
+      KazumiLogger()
+          .w('DownloadController: failed to read danmaku file', error: e);
+      return null;
+    }
+  }
+
+  /// 写入弹幕数据到文件 (新格式，包含 danDanBangumiID)
+  Future<void> _writeDanmakuToFile(String downloadDirectory,
+      List<DanmakuEntry> danmakus, int danDanBangumiID) async {
+    if (downloadDirectory.isEmpty) return;
+    final file = File(_danmakuFilePath(downloadDirectory));
+    final wrapper = {
+      'danDanBangumiID': danDanBangumiID,
+      'danmakus': danmakus.map((d) => d.toJson()).toList(),
+    };
+    await file.writeAsString(jsonEncode(wrapper));
+  }

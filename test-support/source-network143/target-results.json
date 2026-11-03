@@ -1,0 +1,89 @@
+[
+  {
+    "id": "fast",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 26
+  },
+  {
+    "id": "slow-headers",
+    "success": true,
+    "status": 200,
+    "body": "ok",
+    "elapsedMs": 13014
+  },
+  {
+    "id": "continuous-body",
+    "success": false,
+    "name": "AbortError",
+    "type": null,
+    "message": "This operation was aborted",
+    "text": "AbortError: This operation was aborted",
+    "status": null,
+    "body": null,
+    "cancelReasonPreserved": false,
+    "cancelRawCausePreserved": false,
+    "elapsedMs": 15005
+  },
+  {
+    "id": "quiet-body-gap",
+    "success": true,
+    "status": 200,
+    "body": "chunk0|chunk1|",
+    "elapsedMs": 13014
+  },
+  {
+    "id": "first-body-gap",
+    "success": true,
+    "status": 200,
+    "body": "chunk0|",
+    "elapsedMs": 13014
+  },
+  {
+    "id": "cancel-headers",
+    "success": false,
+    "name": "HttpCancellationError",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "cancelReasonPreserved": false,
+    "cancelRawCausePreserved": true,
+    "elapsedMs": 103
+  },
+  {
+    "id": "cancel-body",
+    "success": false,
+    "name": "HttpCancellationError",
+    "type": "cancel",
+    "message": "请求已被取消，请重新请求",
+    "text": "NetworkException.NetworkExceptionType.cancel: 请求已被取消，请重新请求",
+    "status": null,
+    "body": null,
+    "cancelReasonPreserved": false,
+    "cancelRawCausePreserved": true,
+    "elapsedMs": 103
+  },
+  {
+    "id": "bad-response",
+    "success": false,
+    "name": "HttpResponseError",
+    "type": "badResponse",
+    "message": "服务器异常，请稍后重试！",
+    "text": "NetworkException.NetworkExceptionType.badResponse (503): 服务器异常，请稍后重试！",
+    "status": 503,
+    "body": "captcha-body",
+    "cancelReasonPreserved": false,
+    "cancelRawCausePreserved": false,
+    "elapsedMs": 14
+  },
+  {
+    "id": "post-form",
+    "success": true,
+    "status": 200,
+    "body": "POST:q=%E4%B8%AD%E6%96%87+two&empty=",
+    "elapsedMs": 14
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "simple",
+    "url": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8"
+  },
+  {
+    "id": "last-match",
+    "url": "https://player.test/embed?a=https%3A%2F%2Fcdn.test%2Fa.m3u8&b=https%3A%2F%2Fcdn.test%2Fb.mp4"
+  },
+  {
+    "id": "duplicate-key",
+    "url": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8&url=https%3A%2F%2Fcdn.test%2Fb.mp4"
+  },
+  {
+    "id": "protocol-relative",
+    "url": "//player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8"
+  },
+  {
+    "id": "relative",
+    "url": "/embed?url=https%3A%2F%2Fcdn.test%2Fa.m3u8"
+  },
+  {
+    "id": "unmatched-escaped",
+    "url": "https://player.test/embed?q=a%20b"
+  },
+  {
+    "id": "nested-plus",
+    "url": "https://player.test/embed?url=https%3A%2F%2Fcdn.test%2Fa.mp4%3Ftoken%3Da%2Bb"
+  },
+  {
+    "id": "malformed-percent",
+    "url": "https://player.test/%"
+  }
+]

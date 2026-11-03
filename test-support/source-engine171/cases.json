@@ -1,0 +1,1501 @@
+[
+  {
+    "id": "xpath-success",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-success"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-partial",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-partial"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li><li><a>bad</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-empty",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-empty"
+    },
+    "raw": "<p>empty</p>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-bad-status",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-bad-status"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 503
+  },
+  {
+    "id": "xpath-invalid-url",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "relative",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-invalid-url"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-empty-selector",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-empty-selector"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-invalid-selector",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "[",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-invalid-selector"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-captcha-body",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "antiCrawlerConfig": {
+        "enabled": true,
+        "captchaDetectType": 2,
+        "captchaDetectValue": "challenge-token"
+      },
+      "name": "R-xpath-captcha-body"
+    },
+    "raw": "challenge-token",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 200,
+    "responseHeaders": {}
+  },
+  {
+    "id": "xpath-captcha-badbody",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "antiCrawlerConfig": {
+        "enabled": true,
+        "captchaDetectType": 2,
+        "captchaDetectValue": "challenge-token"
+      },
+      "name": "R-xpath-captcha-badbody"
+    },
+    "raw": "challenge-token",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 403,
+    "responseHeaders": {}
+  },
+  {
+    "id": "xpath-captcha-header",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "antiCrawlerConfig": {
+        "enabled": true,
+        "captchaDetectType": 2,
+        "captchaDetectValue": "challenge-token"
+      },
+      "name": "R-xpath-captcha-header"
+    },
+    "raw": "",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 503,
+    "responseHeaders": {
+      "cf-mitigated": "challenge"
+    }
+  },
+  {
+    "id": "xpath-search",
+    "op": "search",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-search"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-quiet-network",
+    "op": "search",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-quiet-network"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 503,
+    "shouldRethrow": false
+  },
+  {
+    "id": "xpath-quiet-empty",
+    "op": "search",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-quiet-empty"
+    },
+    "raw": "",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "shouldRethrow": false
+  },
+  {
+    "id": "xpath-quiet-captcha",
+    "op": "search",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "antiCrawlerConfig": {
+        "enabled": true,
+        "captchaDetectType": 2,
+        "captchaDetectValue": "challenge-token"
+      },
+      "name": "R-xpath-quiet-captcha"
+    },
+    "raw": "challenge-token",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "shouldRethrow": false
+  },
+  {
+    "id": "xpath-cancel-before",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-cancel-before"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cancelBefore": true
+  },
+  {
+    "id": "xpath-cancel-during",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-cancel-during"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cancelMs": 100,
+    "headerDelay": 500
+  },
+  {
+    "id": "xpath-next-line-title",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-next-line-title"
+    },
+    "raw": "<li><a href=\"/s\"></a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-chapter-success",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-success"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-chapter-partial",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-partial"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul><ul><a>missing</a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-chapter-empty",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-empty"
+    },
+    "raw": "<p>empty</p>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-chapter-status",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-status"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 503
+  },
+  {
+    "id": "xpath-chapter-bad-url",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-bad-url"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "relative"
+  },
+  {
+    "id": "xpath-chapter-empty-selector",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-empty-selector"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-chapter-invalid-selector",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "[",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-invalid-selector"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-chapter-public",
+    "op": "chapter",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-public"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "xpath-chapter-cancel-before",
+    "op": "chapter",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-xpath-chapter-cancel-before"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cancelBefore": true
+  },
+  {
+    "id": "harvest-valid",
+    "op": "harvest",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-harvest-valid"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "harvest-empty",
+    "op": "harvest",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-harvest-empty"
+    },
+    "raw": "",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "harvest-captcha",
+    "op": "harvest",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "antiCrawlerConfig": {
+        "enabled": true,
+        "captchaDetectType": 2,
+        "captchaDetectValue": "challenge-token"
+      },
+      "name": "R-harvest-captcha"
+    },
+    "raw": "challenge-token",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "harvest-api",
+    "op": "harvest",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-harvest-api"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "harvest-post",
+    "op": "harvest",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "usePost": true,
+      "name": "R-harvest-post"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "harvest-next-line",
+    "op": "harvest",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-harvest-next-line"
+    },
+    "raw": "",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-success",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-success"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-partial",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-partial"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/s\"},{}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-empty",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-empty"
+    },
+    "raw": "{\"data\":[]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-json",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-json"
+    },
+    "raw": "{",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-status",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "antiCrawlerConfig": {
+        "enabled": true,
+        "captchaDetectType": 2,
+        "captchaDetectValue": "challenge-token"
+      },
+      "name": "R-api-search-status"
+    },
+    "raw": "",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 503,
+    "responseHeaders": {
+      "cf-mitigated": "challenge"
+    }
+  },
+  {
+    "id": "api-search-method",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api",
+          "method": "PUT"
+        }
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-method"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-variable",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/@missing"
+        }
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-variable"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-blank-url",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": ""
+        }
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-blank-url"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-bad-path",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "bad",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-bad-path"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-next-line-title",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-next-line-title"
+    },
+    "raw": "{\"data\":[{\"name\":\"\\u0085\",\"url\":\"/s\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-search-cancel-before",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-cancel-before"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cancelBefore": true
+  },
+  {
+    "id": "api-search-cancel-during",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-search-cancel-during"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cancelMs": 100,
+    "headerDelay": 500
+  },
+  {
+    "id": "api-quiet-network",
+    "op": "search",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-quiet-network"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 503,
+    "shouldRethrow": false
+  },
+  {
+    "id": "api-quiet-empty",
+    "op": "search",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-quiet-empty"
+    },
+    "raw": "{\"data\":[]}",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "shouldRethrow": false
+  },
+  {
+    "id": "api-chapter-success",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-chapter-success"
+    },
+    "raw": "{\"data\":[{\"name\":\"Line\",\"episodes\":[{\"name\":\"1\",\"url\":\"/ep/1\"}]}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-chapter-partial",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-chapter-partial"
+    },
+    "raw": "{\"data\":[{\"name\":\"L\",\"episodes\":[{\"name\":\"1\",\"url\":\"/1\"},{}]}]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-chapter-empty",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-chapter-empty"
+    },
+    "raw": "{\"data\":[]}",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-chapter-json",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-chapter-json"
+    },
+    "raw": "{",
+    "keyword": "海贼 王",
+    "source": "/show"
+  },
+  {
+    "id": "api-chapter-status",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-chapter-status"
+    },
+    "raw": "{\"data\":[{\"name\":\"Line\",\"episodes\":[{\"name\":\"1\",\"url\":\"/ep/1\"}]}]}",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "status": 503
+  },
+  {
+    "id": "api-chapter-cancel",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api?q=@keyword"
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-api-chapter-cancel"
+    },
+    "raw": "{\"data\":[{\"name\":\"Line\",\"episodes\":[{\"name\":\"1\",\"url\":\"/ep/1\"}]}]}",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cancelMs": 100,
+    "headerDelay": 500
+  },
+  {
+    "id": "cookies-xpath",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-cookies-xpath"
+    },
+    "raw": "<li><a href=\"/show\">Alpha</a></li>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/1"
+  },
+  {
+    "id": "cookies-chapter",
+    "op": "traceRoads",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "name": "R-cookies-chapter"
+    },
+    "raw": "<ul><a href=\"/ep/1\"> 第 1 集 </a></ul>",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/1"
+  },
+  {
+    "id": "cookies-api",
+    "op": "traceSearch",
+    "rule": {
+      "api": "9",
+      "baseURL": "https://fixture.test",
+      "searchURL": "https://fixture.test/search?q=@keyword",
+      "searchList": "//li",
+      "searchName": ".//a",
+      "searchResult": ".//a",
+      "chapterRoads": "//ul",
+      "chapterResult": ".//a",
+      "searchMode": "api",
+      "chapterMode": "api",
+      "searchApiConfig": {
+        "request": {
+          "url": "https://fixture.test/api",
+          "headers": {
+            "User-Agent": "Static/1"
+          }
+        },
+        "listPath": "$.data[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.url"
+      },
+      "chapterApiConfig": {
+        "request": {
+          "url": "https://fixture.test/chapter?src=@source"
+        },
+        "roadsPath": "$.data[*]",
+        "roadNamePath": "$.name",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url"
+      },
+      "name": "R-cookies-api"
+    },
+    "raw": "{\"data\":[{\"name\":\"Alpha\",\"url\":\"/show\"}]}",
+    "keyword": "海贼 王",
+    "source": "/show",
+    "cookies": {
+      "clearance": "ok"
+    },
+    "agent": "Verified/1"
+  }
+]

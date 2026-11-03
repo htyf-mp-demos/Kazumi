@@ -1,0 +1,27 @@
+test-support/source-tooltip191/probe.dart:69:28: Error: Can't find ')' to match '('.
+Offset positionDependentBox({
+                           ^
+test-support/source-tooltip191/probe.dart:77:1: Error: Expected '{' before this.
+Matrix4 mat(List<dynamic> v)=>Matrix4.fromList(v.map((v)=>(v as num).toDouble()).toList());
+^^^^^^^
+test-support/source-tooltip191/probe.dart:34:20: Error: Cannot invoke a non-'const' constructor where a const expression is expected.
+Try using a constructor or factory that is 'const'.
+      return const SizedBox.shrink();
+                   ^^^^^^^^
+test-support/source-tooltip191/probe.dart:57:11: Error: No named parameter with the name 'positionDelegate'.
+          positionDelegate: widget.positionDelegate,
+          ^^^^^^^^^^^^^^^^
+test-support/source-tooltip191/probe.dart:6:74: Context: Found this candidate, but the arguments don't match.
+class _TooltipPositionDelegate{final Offset target;final Size targetSize;_TooltipPositionDelegate({required this.target,required this.targetSize});}
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^
+test-support/source-tooltip191/probe.dart:85:1: Error: Expected '{' before this.
+test-support/source-tooltip191/probe.dart:77:1: Error: Expected a function body, but got 'Matrix4'.
+Matrix4 mat(List<dynamic> v)=>Matrix4.fromList(v.map((v)=>(v as num).toDouble()).toList());
+^^^^^^^
+test-support/source-tooltip191/probe.dart:77:1: Error: Expected a function body, but got '{'.
+Matrix4 mat(List<dynamic> v)=>Matrix4.fromList(v.map((v)=>(v as num).toDouble()).toList());
+^
+test-support/source-tooltip191/probe.dart:69:8: Error: A non-null value must be returned since the return type 'Offset' doesn't allow null.
+ - 'Offset' is from 'test-support/source-tooltip191/probe.dart'.
+Offset positionDependentBox({
+       ^

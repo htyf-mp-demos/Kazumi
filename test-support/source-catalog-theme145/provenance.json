@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-10-28T16:48:40.670Z",
+  "sources": {
+    "lib/app_widget.dart": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "lib/bean/settings/theme_provider.dart": "821a0b1a8738fcfbd89296128d3e475017dbc79550eef1578da7dcfa4be7ed1a",
+    "lib/utils/constants.dart": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507",
+    "lib/pages/settings/theme_settings_page.dart": "c8bfd35b7dd1e914162949ea8ab6b5fd64dfacdd812efe45aeb985251d1b8424",
+    "lib/pages/player/player_item.dart": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1"
+  },
+  "copies": {
+    "test-support/source-catalog-theme145/lib-app_widget.dart.txt": "9e25d7f6c4b56d611c4ca0393ac719067b1cecd08970ff03023bc825392b533e",
+    "test-support/source-catalog-theme145/lib-pages-plugin_editor-plugin_catalog_view.dart.txt": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "test-support/source-catalog-theme145/lib-bean-settings-theme_provider.dart.txt": "821a0b1a8738fcfbd89296128d3e475017dbc79550eef1578da7dcfa4be7ed1a",
+    "test-support/source-catalog-theme145/lib-utils-constants.dart.txt": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507",
+    "test-support/source-catalog-theme145/lib-pages-settings-theme_settings_page.dart.txt": "c8bfd35b7dd1e914162949ea8ab6b5fd64dfacdd812efe45aeb985251d1b8424",
+    "test-support/source-catalog-theme145/lib-pages-player-player_item.dart.txt": "c4240c1e0ebb8f6b1dd547944f9119b92313d46680a9af300bb85096fe86dbd1"
+  },
+  "frameworkFiles": {
+    ".htyf/vendor-reference/flutter-button-foreground141/painting-text_style.dart": "a4e7d90cc94bc49e61a4c5c22de6ff219791132f0900030c544e7a2e97a69116",
+    ".htyf/vendor-reference/flutter-theme145/material-theme.dart": "002fa19db921b0d07d03791635e444092324c1972bcdc196d6025e6e22cd5e80",
+    ".htyf/vendor-reference/flutter-theme145/material-text_theme.dart": "2854de4e67eaad9789c501ebc14525e82b9bc6b1c1df65d242188bb65f0a5b7d",
+    ".htyf/vendor-reference/flutter-task130/material-material.dart": "f6c58ae99ccf87bb76cca323eec89288fef6fc4f27ee95e2db837cb1c82874db",
+    ".htyf/vendor-reference/flutter-material103/button_style_button.dart": "528dc03be305b9ea12bcc1bcfde9d02b83a6c12c06b024a966a5e023ecdbf5dc",
+    ".htyf/vendor-reference/flutter-material103/filled_button.dart": "05989883e6ed9a663fdc16c17c3d1eb91ad0753d00c3571bd60b4b1f812b8b49",
+    ".htyf/vendor-reference/flutter-text142/ui-painting.dart": "9858458e34b236815023634099223d845fe13f38bc309f330605fc5ad7a93e9e",
+    ".htyf/vendor-reference/flutter-theme144/ui-lerp.dart": "1e6a9e6177c6f2dc770a8725d2f784e6c5af771e9284577d3161b12cba61c626",
+    ".htyf/vendor-reference/flutter-theme144/material-color_scheme.dart": "d0a41fb181073e4a0c2a38b4a4c1b41e048a3e72d6319cf547e62e294a95accc",
+    "test-support/source-theme144/probe.dart": "436f2662978cc1dd669768406e0f86e0e93f0c5cccdf92ed370085ecb49052bd",
+    "test-support/source-theme144/cases.json": "983092ee175187d06e45fcf628dfc4bf8728ca063313344e17d956a424b3c21a"
+  },
+  "hookFiles": {
+    "node_modules/react-native-reanimated/src/hook/useFrameCallback.ts": "89d0039741a68240349bfb72058a23013868a92f6dcbaa735f7f18ec652bac68",
+    "node_modules/react-native-reanimated/src/frameCallback/FrameCallbackRegistryJS.ts": "f1569a876605ce7cfa90f4648d4e7218d4f080290f58f92307e71a60be8a9a49",
+    "node_modules/react-native-reanimated/src/frameCallback/FrameCallbackRegistryUI.ts": "2bbf672b1dd636706554ba08446e556831cccd9dcaa5f56193f42237187ea464"
+  },
+  "files": {
+    "probe.dart": "5091439d4539228050c39e23cb078ce4570a30ffd80187ee0ccfb824aa051112",
+    "ui.dart": "ddb8850aff04f84b8aa7a04ca65d416188d96c3f923bd34b25376d0f66b07a7d",
+    "cases.json": "62bfdf5ae17b63851ac5903ee58a231bd1012c312eff653fd54dd0bb494c6248",
+    "results.json": "c0533a6fa84ac11364cead96e2a3fd492bbac655962bed223ef0ecb809d955bc",
+    "framework-blocks.json": "c4ed75974b6087e8b96257fd8eb4d8cb7d81205b6bf398e30867db9b256e47f1",
+    "README.md": "83fbd60c0d6f5c69097279da9128478088f422cd04f748b6844281bca81f7595"
+  },
+  "tools": {
+    ".htyf/make-catalog-theme145-reference.py": "8b444ec9420188d9f67fe823d3bd74ab30974e292a4f2efc13b21abf2b1b9585",
+    ".htyf/check-catalog-theme145-worklets.mjs": "29dbc5425dc7134018440ebc5a0c784501f460bb150210952a2ab9502cef707f",
+    "test-support/theme144-native-mock.cjs": "8b3dd9e27ccd16a9e23f0b642834b5a156c2667edd6421a72e7a03d6b945dfc2",
+    "test-support/theme144-frame-registry.cjs": "e2d5cd638b077a2feda064a191e4ee294d764cc727a524130f4379ecd46857d1"
+  },
+  "dartBinary": ".htyf/tools/dart-3.13.7/dart-sdk/bin/dart",
+  "dartBinarySha256": "5f36d10cbdb3206fd6951e3090975d23b2f9659c41c2d17a7c8e183888f3f08d",
+  "cases": 18,
+  "snapshots": 217,
+  "scope": "29new regressions;18actual unchanged-method Dart two-stage traces/217snapshots:root projected ColorScheme+label TextStyle then nested button TextStyle implicit controller. TextStyle.lerp/equality,Color.lerp/equality/withOpacity/withAlpha,ui.lerpDouble and existing implicit/simulation methods execute. Color/TextStyle/ThemeData-projection constructors,ARGB getter expressions,constant500 weight/unused optional fields,identity/controller/ticker/Widget/Tween are explicit adapters. Only font-family choice,raw foreground and controller progress/running compare in production; other label metrics are constant inputs,not new native metric evidence. Actual Reanimated4.7.1 hook runs with registry-only native adapter; component font override/layout/paragraph branch tests use native/Skia fakes. No full ThemeData/TextStyle/all font owners/native JSI/font/glyph/performance/UI acceptance."
+}

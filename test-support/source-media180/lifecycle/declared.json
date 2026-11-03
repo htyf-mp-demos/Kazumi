@@ -1,0 +1,19 @@
+{
+  "declaredAt": "2026-10-29T18:04:46.108737+00:00",
+  "cases": [
+    "dispose-pending",
+    "cancel-pending",
+    "replace-pending",
+    "resolve-after-dispose",
+    "successful-offset"
+  ],
+  "files": {
+    "test-support/source-media180/lifecycle/probe.dart": "518c3c07112865d53e83fe1582ec2edd7ff561e2191a711cfa7a6bc2adadf5c5",
+    "test-support/source-media180/lifecycle/packages.json": "4b23a0decf4378a92bdc67eb663c32b7ffe3bd255b3b162becacdb6a0f0a1929",
+    "test-support/source-media180/lifecycle/kazumi/lib/services/video_source/webview_video_source_service.dart": "f29c9e39369298c73683371279026af55a8dc983dd1bda6c7478a5ba98d55157",
+    "test-support/source-media180/lifecycle/kazumi/lib/services/video_source/video_source_format.dart": "dc618a4814b5fd9ac0a325e458622227f1802c9723b7fab5d40b45409fd82436",
+    "test-support/source-media180/lifecycle/kazumi/lib/services/video_source/video_source_service.dart": "6c603097f8fdd9d104a5430825363ad19256bff969792e6a025b092af5fdf474",
+    "test-support/source-media180/lifecycle/kazumi/lib/webview/video/video_webview_controller.dart": "229bce7ee191c1e1d5abe36e15b0ae9f42227d8f0cdb018bf479d5d48c70d045"
+  },
+  "scope": "Complete unchanged Source service/interface/format executed in actual Dart VM, explicit recording native-controller port. Not full native lifecycle or timeout-clock equivalence."
+}

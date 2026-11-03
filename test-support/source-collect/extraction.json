@@ -1,0 +1,24 @@
+{
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "sources": {
+    "lib/pages/collect/collect_page.dart": "89d2a353e3c3066517f4e05bb94b68ed95c175467dde0431faf9b49ff948a2b1",
+    "lib/pages/collect/collect_library_view.dart": "344a53083186240e3df02b6711db8f52a1d0b7855b41d26dd6aaa0f5f73403cb",
+    "lib/pages/collect/collect_library_card.dart": "dba6615e137603bfa893a6d76218a5df82fe16b044b0e1bddd5369358580db77",
+    "lib/pages/collect/collect_library_controls.dart": "ad1e69bb477272292fa6e6679f5024421c447946dd23b4f5704aaf25f6e73f43",
+    "lib/pages/collect/collect_library_query.dart": "a359c550afa49b3ae738d1f4a8eb08fbee402b799a2b87e2d38fb8cc5995bf68",
+    "lib/pages/collect/collect_sync_dialog.dart": "c5f90ce09012bb64aca06d546672f7f3642271e822f9dee27af7457863b333ec",
+    "lib/pages/collect/collect_controller.dart": "efbdaa451a16b7395ef50cbf112404f913f48f3e1257f2fed363cd3c9c915089",
+    "lib/modules/collect/collect_type.dart": "90fc9c5b6f602d4bb1b6d941d0badbd2aa16a9abeeab14aff8626c17f917b752",
+    "lib/modules/collect/collect_layout.dart": "31bbe43d1859b0abce3e1fde6b759f8a4105cfe2910f1e64016d8443ab4b3030",
+    "lib/modules/collect/collect_sync_plan.dart": "f4d885997804ea7ee64c23f4884709e46a91eb7389e82577759f05de700b6f83",
+    "lib/modules/collect/collect_sync_merger.dart": "7df8eb430e1d5a064b5c4ddd5f33bb7806a4a2b33cc1b4dc9bf5f38304ae3f99",
+    "lib/services/sync/bangumi_sync_service.dart": "5d526e92f5f41ae0f723910b9f505fec70e2bc68fdb82126009104b64c79f058"
+  },
+  "copies": {
+    "source-poster.dart": "1e4e27783fc4707f369a7311d97c2ecdc595bb0ece7c7fff4a06f7830b4872c8",
+    "source-query.dart": "7f9fb1c5e2418497eac8f42d44a30e6f6dcb4c30fb4cf6ac613f41938c61bddf",
+    "source-type.dart": "1f4fa44b3a49d776e6d0e6cafe3dfdbd85d3c5b9caf203c7a1eab9dc7d97eba7",
+    "source-layout.dart": "9402494826525a7bad199a8d35aa9ec6676c475f0896d0beab544c0e1bdc434f"
+  },
+  "scope": "Unchanged complete query/type enum and complete poster metric methods; adapter-only models/scaler; unchanged list/grid and top-level layout expressions"
+}

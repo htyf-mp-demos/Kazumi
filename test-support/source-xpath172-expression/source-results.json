@@ -1,0 +1,585 @@
+[
+  {
+    "id": "expr-00",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-01",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-02",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-03",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-04",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-05",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-06",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-07",
+    "success": true,
+    "nodes": [],
+    "attrs": []
+  },
+  {
+    "id": "expr-08",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-09",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-10",
+    "success": false,
+    "error": "ParserException[1:6]: end of input expected"
+  },
+  {
+    "id": "expr-11",
+    "success": false,
+    "error": "type '_Map<dynamic, dynamic>' is not a subtype of type 'bool'"
+  },
+  {
+    "id": "expr-12",
+    "success": false,
+    "error": "ParserException[1:12]: end of input expected"
+  },
+  {
+    "id": "expr-13",
+    "success": false,
+    "error": "ExpressionEvaluatorException: Access of member `bar` not supported for objects of type `Null`: have you defined a member accessor in the ExpressionEvaluator?"
+  },
+  {
+    "id": "expr-14",
+    "success": false,
+    "error": "type 'Null' is not a subtype of type 'Function'"
+  },
+  {
+    "id": "expr-15",
+    "success": false,
+    "error": "FormatException: 'true' is not a valid xpath query string"
+  },
+  {
+    "id": "expr-16",
+    "success": false,
+    "error": "type 'bool' is not a subtype of type 'int' of 'other'"
+  },
+  {
+    "id": "expr-17",
+    "success": false,
+    "error": "ParserException[1:6]: end of input expected"
+  },
+  {
+    "id": "expr-18",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-19",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-20",
+    "success": false,
+    "error": "type 'String' is not a subtype of type 'bool'"
+  },
+  {
+    "id": "expr-21",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-22",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "id": "expr-23",
+    "success": true,
+    "nodes": [
+      {
+        "type": 1,
+        "name": "li",
+        "text": " Alpha Bold2",
+        "html": "<li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li>",
+        "attributes": {
+          "id": "a",
+          "class": "red hot",
+          "data-x": "Ab"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Beta9007199254740993",
+        "html": "<li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li>",
+        "attributes": {
+          "id": "b",
+          "class": "blue"
+        }
+      },
+      {
+        "type": 1,
+        "name": "li",
+        "text": "Gamma0x10",
+        "html": "<li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li>",
+        "attributes": {
+          "id": "c",
+          "class": "red"
+        }
+      }
+    ],
+    "attrs": []
+  }
+]

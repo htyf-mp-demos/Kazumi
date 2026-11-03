@@ -1,0 +1,545 @@
+[
+  {
+    "id": "local",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "untrimmed",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      {
+        "text": "  hello  ",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "empty",
+    "events": [
+      "pause",
+      "unfocus",
+      "toast:弹幕内容为空",
+      "play"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "space",
+    "events": [
+      "pause",
+      "unfocus",
+      "toast:弹幕内容为空",
+      "play"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "nbsp",
+    "events": [
+      "pause",
+      "unfocus",
+      "toast:弹幕内容为空",
+      "play"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "nel",
+    "events": [
+      "pause",
+      "unfocus",
+      "toast:弹幕内容为空",
+      "play"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "cancel",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "no-data",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      "toast:当前剧集不支持弹幕发送的说"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "long",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      "toast:弹幕内容过长"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "100",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      {
+        "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "emoji-length",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      "toast:弹幕内容过长"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "no-data-before-length",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      "toast:当前剧集不支持弹幕发送的说"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "room-empty",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      "toast:你还没有加入一起看，无法发送聊天室弹幕"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "room",
+    "events": [
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "user：hello",
+        "color": "#ff9800",
+        "selfSend": false,
+        "isColorful": true,
+        "type": "bottom",
+        "extra": 1700
+      },
+      "chat:hello",
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "room-fallback",
+    "events": [
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "我：hello",
+        "color": "#ff9800",
+        "selfSend": false,
+        "isColorful": true,
+        "type": "bottom",
+        "extra": 1700
+      },
+      "chat:hello",
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "room-empty-username",
+    "events": [
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "：hello",
+        "color": "#ff9800",
+        "selfSend": false,
+        "isColorful": true,
+        "type": "bottom",
+        "extra": 1700
+      },
+      "chat:hello",
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "length-before-room",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "play",
+      "keyboard",
+      "toast:弹幕内容过长"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "already-paused",
+    "events": [
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": false,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "pause-off",
+    "events": [
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "no-focus",
+    "events": [
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "session-no-pause",
+    "events": [
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "timer-expired",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": false,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "background",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "covered-route",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet",
+      "keyboard",
+      {
+        "text": "hello",
+        "color": "#ffffff",
+        "selfSend": true,
+        "isColorful": false,
+        "type": "scroll",
+        "extra": null
+      },
+      "clear"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "disposed",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "background-cancel",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "covered-cancel",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "disposed-cancel",
+    "events": [
+      "pause",
+      "unfocus",
+      "sheet"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "paused-blur",
+    "events": [
+      "pause",
+      "unfocus",
+      "play"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "blur-expired",
+    "events": [
+      "pause",
+      "unfocus"
+    ],
+    "playing": false,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "blur-background",
+    "events": [
+      "pause",
+      "unfocus"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "blur-covered",
+    "events": [
+      "pause",
+      "unfocus"
+    ],
+    "playing": false,
+    "ownsPause": true,
+    "hasFocus": false
+  },
+  {
+    "id": "blur-session",
+    "events": [
+      "unfocus"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "blur-no-pause",
+    "events": [
+      "unfocus"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "outside",
+    "events": [
+      "pause",
+      "consume:true",
+      "unfocus",
+      "play",
+      "keyboard"
+    ],
+    "playing": true,
+    "ownsPause": false,
+    "hasFocus": false
+  },
+  {
+    "id": "outside-no-pause",
+    "events": [
+      "consume:false",
+      "unfocus",
+      "keyboard"
+    ],
+    "playing": false,
+    "ownsPause": false,
+    "hasFocus": false
+  }
+]

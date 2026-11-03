@@ -1,0 +1,42 @@
+[
+  {
+    "id": "replaced",
+    "old": {
+      "success": false,
+      "type": "VideoSourceCancelledException"
+    },
+    "nextSettledAfterOldDeadline": false,
+    "next": {
+      "success": true,
+      "url": "https://cdn.test/next.mp4",
+      "offset": 9
+    }
+  },
+  {
+    "id": "resolved",
+    "old": {
+      "success": true,
+      "url": "https://cdn.test/old.mp4",
+      "offset": 7
+    },
+    "nextSettledAfterOldDeadline": false,
+    "next": {
+      "success": true,
+      "url": "https://cdn.test/next.mp4",
+      "offset": 9
+    }
+  },
+  {
+    "id": "cancelled",
+    "old": {
+      "success": false,
+      "type": "VideoSourceCancelledException"
+    },
+    "nextSettledAfterOldDeadline": false,
+    "next": {
+      "success": true,
+      "url": "https://cdn.test/next.mp4",
+      "offset": 9
+    }
+  }
+]

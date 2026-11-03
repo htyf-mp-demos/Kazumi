@@ -1,0 +1,590 @@
+[
+  {
+    "id": "port-0-0-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-0-0-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "port-0-0-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "port-0-0-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words"
+  },
+  {
+    "id": "port-0-0-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-0-0-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-0-1-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-0-1-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "port-0-1-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "port-0-1-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words"
+  },
+  {
+    "id": "port-0-1-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-0-1-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-0-2-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-0-2-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "port-0-2-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "port-0-2-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words"
+  },
+  {
+    "id": "port-0-2-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-0-2-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-1-0-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/plain?q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-1-0-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740992/plain"
+  },
+  {
+    "id": "port-1-0-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/plain"
+  },
+  {
+    "id": "port-1-0-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/plain?q=two+words"
+  },
+  {
+    "id": "port-1-0-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-1-0-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-1-1-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-1-1-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "port-1-1-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "port-1-1-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=two+words"
+  },
+  {
+    "id": "port-1-1-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-1-1-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-1-2-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/b?q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-1-2-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740992/b"
+  },
+  {
+    "id": "port-1-2-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/b"
+  },
+  {
+    "id": "port-1-2-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/b?q=two+words"
+  },
+  {
+    "id": "port-1-2-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-1-2-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-2-0-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain?q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-2-0-episode",
+    "success": true,
+    "value": "http://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "port-2-0-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "port-2-0-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain?q=two+words"
+  },
+  {
+    "id": "port-2-0-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-2-0-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-2-1-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-2-1-episode",
+    "success": true,
+    "value": "http://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "port-2-1-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "port-2-1-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=two+words"
+  },
+  {
+    "id": "port-2-1-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-2-1-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-2-2-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b?q=a%5Bb%5D",
+    "encodedQuery": "q=a%5Bb%5D"
+  },
+  {
+    "id": "port-2-2-episode",
+    "success": true,
+    "value": "http://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "port-2-2-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "port-2-2-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b?q=two+words"
+  },
+  {
+    "id": "port-2-2-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-2-2-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-3-0-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/plain?q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-3-0-episode",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n9223372036854775808"
+  },
+  {
+    "id": "port-3-0-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775808/plain"
+  },
+  {
+    "id": "port-3-0-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n9223372036854775808"
+  },
+  {
+    "id": "port-3-0-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-3-0-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-3-1-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]&q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-3-1-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775808/中文?q=[x]"
+  },
+  {
+    "id": "port-3-1-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-3-1-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-3-1-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-3-1-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-3-2-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b?q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-3-2-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775808/a/../b"
+  },
+  {
+    "id": "port-3-2-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-3-2-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-3-2-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-3-2-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-4-0-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/plain?q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-4-0-episode",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n18446744073709551615"
+  },
+  {
+    "id": "port-4-0-resolve",
+    "success": true,
+    "value": "https://fixture.test:18446744073709551615/plain"
+  },
+  {
+    "id": "port-4-0-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n18446744073709551615"
+  },
+  {
+    "id": "port-4-0-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-4-0-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-4-1-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/中文?q=[x]&q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-4-1-episode",
+    "success": true,
+    "value": "https://fixture.test:18446744073709551615/中文?q=[x]"
+  },
+  {
+    "id": "port-4-1-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-4-1-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-4-1-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-4-1-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-4-2-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/a/../b?q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-4-2-episode",
+    "success": true,
+    "value": "https://fixture.test:18446744073709551615/a/../b"
+  },
+  {
+    "id": "port-4-2-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-4-2-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-4-2-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-4-2-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:18446744073709551615/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-5-0-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/plain?q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-5-0-episode",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n99999999999999999999999999999999999"
+  },
+  {
+    "id": "port-5-0-resolve",
+    "success": true,
+    "value": "https://fixture.test:99999999999999999999999999999999999/plain"
+  },
+  {
+    "id": "port-5-0-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n99999999999999999999999999999999999"
+  },
+  {
+    "id": "port-5-0-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "port-5-0-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "port-5-1-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/中文?q=[x]&q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-5-1-episode",
+    "success": true,
+    "value": "https://fixture.test:99999999999999999999999999999999999/中文?q=[x]"
+  },
+  {
+    "id": "port-5-1-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-5-1-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-5-1-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-5-1-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "port-5-2-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/a/../b?q=a%5Bb%5D\n                     ^\n"
+  },
+  {
+    "id": "port-5-2-episode",
+    "success": true,
+    "value": "https://fixture.test:99999999999999999999999999999999999/a/../b"
+  },
+  {
+    "id": "port-5-2-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-5-2-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-5-2-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/a/../b\n                     ^\n"
+  },
+  {
+    "id": "port-5-2-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:99999999999999999999999999999999999/a/../b\n                     ^\n"
+  }
+]

@@ -1,0 +1,12 @@
+[
+ {"id":"fast","kind":"loopback","expectedSource":{"success":true,"body":"ok","status":200}},
+ {"id":"slow-headers","kind":"loopback","headersMs":13000,"expectedSource":{"success":false,"type":"receiveTimeout"}},
+ {"id":"continuous-body","kind":"loopback","chunksMs":[9000,18000,27000],"expectedSource":{"success":true,"body":"chunk0|chunk1|chunk2|","status":200}},
+ {"id":"quiet-body-gap","kind":"loopback","chunksMs":[0,13000],"expectedSource":{"success":false,"type":"receiveTimeout"}},
+ {"id":"first-body-gap","kind":"loopback","chunksMs":[13000],"expectedSource":{"success":false,"type":"receiveTimeout"}},
+ {"id":"cancel-headers","kind":"loopback","headersMs":13000,"cancelMs":100,"expectedSource":{"success":false,"type":"cancel"}},
+ {"id":"cancel-body","kind":"loopback","chunksMs":[0,13000],"cancelMs":100,"expectedSource":{"success":false,"type":"cancel"}},
+ {"id":"bad-response","kind":"loopback","status":503,"bodyResponse":"captcha-body","expectedSource":{"success":false,"type":"badResponse","status":503,"body":"captcha-body"}},
+ {"id":"post-form","kind":"loopback","method":"POST","body":"q=%E4%B8%AD%E6%96%87+two&empty=","expectedSource":{"success":true,"status":200,"body":"POST:q=%E4%B8%AD%E6%96%87+two&empty="}},
+ {"id":"connection-open-delay","kind":"controlled-open-future","expectedSource":{"success":false,"type":"connectionTimeout"}}
+]

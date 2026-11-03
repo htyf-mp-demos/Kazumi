@@ -1,0 +1,3855 @@
+[
+  {
+    "id": "uri187-0-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-1-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/plain"
+  },
+  {
+    "id": "uri187-2-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-3-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/plain"
+  },
+  {
+    "id": "uri187-4-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-5-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-6-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-7-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-8-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-9-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-10-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-11-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-12-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-13-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/b"
+  },
+  {
+    "id": "uri187-14-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-15-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740991/b"
+  },
+  {
+    "id": "uri187-16-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-17-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-18-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-19-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/plain"
+  },
+  {
+    "id": "uri187-20-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-21-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/plain"
+  },
+  {
+    "id": "uri187-22-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-23-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-24-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-25-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-26-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-27-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-28-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-29-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-30-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-31-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/b"
+  },
+  {
+    "id": "uri187-32-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-33-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740992/b"
+  },
+  {
+    "id": "uri187-34-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-35-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-36-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-37-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-38-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-39-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-40-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-41-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-42-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-43-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-44-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-45-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-46-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-47-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-48-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-49-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-50-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-51-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-52-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-53-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-54-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-55-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-56-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-57-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-58-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-59-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-60-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-61-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-62-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-63-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-64-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-65-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-66-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-67-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-68-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-69-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-70-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-71-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-72-dio",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-73-episode",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain"
+  },
+  {
+    "id": "uri187-74-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-75-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain"
+  },
+  {
+    "id": "uri187-76-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-77-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-78-dio",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-79-episode",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-80-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-81-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-82-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-83-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-84-dio",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-85-episode",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b"
+  },
+  {
+    "id": "uri187-86-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-87-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b"
+  },
+  {
+    "id": "uri187-88-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-89-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-90-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-91-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "uri187-92-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-93-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "uri187-94-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-95-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-96-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-97-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-98-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-99-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-100-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-101-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-102-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-103-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-104-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-105-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-106-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-107-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-108-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/plain?q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-109-episode",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n9223372036854775808"
+  },
+  {
+    "id": "uri187-110-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Positive input exceeds the limit of integer\n9223372036854775808"
+  },
+  {
+    "id": "uri187-111-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-112-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-113-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-114-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]&q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-115-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775808/中文?q=[x]"
+  },
+  {
+    "id": "uri187-116-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-117-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-118-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-119-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-120-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b?q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-121-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775808/a/../b"
+  },
+  {
+    "id": "uri187-122-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-123-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-124-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-125-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-126-dio",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-127-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-128-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-129-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-130-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-131-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-132-dio",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-133-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-134-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-135-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-136-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-137-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-138-dio",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-139-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b"
+  },
+  {
+    "id": "uri187-140-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-141-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b"
+  },
+  {
+    "id": "uri187-142-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-143-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-144-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/plain?q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-145-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775809/plain"
+  },
+  {
+    "id": "uri187-146-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-147-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-148-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-149-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-150-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/中文?q=[x]&q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-151-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775809/中文?q=[x]"
+  },
+  {
+    "id": "uri187-152-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-153-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-154-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-155-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-156-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/a/../b?q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-157-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775809/a/../b"
+  },
+  {
+    "id": "uri187-158-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-159-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-160-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-161-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:-9223372036854775809/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-162-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-163-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-164-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-165-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-166-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-167-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-168-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-169-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-170-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-171-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-172-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-173-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-174-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-175-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-176-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-177-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-178-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-179-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-180-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-181-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "uri187-182-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-183-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/plain"
+  },
+  {
+    "id": "uri187-184-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-185-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-186-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-187-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-188-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-189-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-190-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-191-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-192-dio",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-193-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-194-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-195-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-196-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-197-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-198-dio",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-199-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-200-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-201-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/plain"
+  },
+  {
+    "id": "uri187-202-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-203-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-204-dio",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-205-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-206-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-207-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-208-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-209-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-210-dio",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-211-episode",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b"
+  },
+  {
+    "id": "uri187-212-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-213-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9223372036854775808/b"
+  },
+  {
+    "id": "uri187-214-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-215-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-216-dio",
+    "success": true,
+    "value": "https://fixture.test:-1/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-217-episode",
+    "success": true,
+    "value": "https://fixture.test:-1/plain"
+  },
+  {
+    "id": "uri187-218-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-1/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-219-resolve",
+    "success": true,
+    "value": "https://fixture.test:-1/plain"
+  },
+  {
+    "id": "uri187-220-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-221-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-222-dio",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-223-episode",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-224-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-225-resolve",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-226-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-227-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-228-dio",
+    "success": true,
+    "value": "https://fixture.test:-1/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-229-episode",
+    "success": true,
+    "value": "https://fixture.test:-1/b"
+  },
+  {
+    "id": "uri187-230-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-1/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-231-resolve",
+    "success": true,
+    "value": "https://fixture.test:-1/b"
+  },
+  {
+    "id": "uri187-232-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-233-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-234-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/plain?q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-235-episode",
+    "success": true,
+    "value": "https://fixture.test:0x10000000000000000/plain"
+  },
+  {
+    "id": "uri187-236-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-237-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-238-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-239-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/plain\n                     ^\n"
+  },
+  {
+    "id": "uri187-240-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/中文?q=[x]&q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-241-episode",
+    "success": true,
+    "value": "https://fixture.test:0x10000000000000000/中文?q=[x]"
+  },
+  {
+    "id": "uri187-242-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-243-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-244-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-245-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/中文?q=[x]\n                     ^\n"
+  },
+  {
+    "id": "uri187-246-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/a/../b?q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-247-episode",
+    "success": true,
+    "value": "https://fixture.test:0x10000000000000000/a/../b"
+  },
+  {
+    "id": "uri187-248-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-249-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-250-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-251-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:0x10000000000000000/a/../b\n                     ^\n"
+  },
+  {
+    "id": "uri187-252-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-253-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-254-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-255-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-256-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-257-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-258-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-259-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-260-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-261-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-262-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-263-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-264-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-265-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-266-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-267-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-268-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-269-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-270-dio",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-271-episode",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain"
+  },
+  {
+    "id": "uri187-272-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-273-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/plain"
+  },
+  {
+    "id": "uri187-274-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-275-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-276-dio",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-277-episode",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-278-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-279-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-280-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-281-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-282-dio",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-283-episode",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b"
+  },
+  {
+    "id": "uri187-284-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-285-resolve",
+    "success": true,
+    "value": "https://fixture.test:-9007199254740993/b"
+  },
+  {
+    "id": "uri187-286-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-287-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-288-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-289-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-290-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-291-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-292-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-293-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-294-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-295-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-296-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-297-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-298-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-299-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-300-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-301-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-302-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-303-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-304-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-305-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-306-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-307-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-308-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-309-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-310-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-311-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-312-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-313-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-314-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-315-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-316-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-317-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-318-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-319-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-320-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-321-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-322-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-323-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-324-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-325-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-326-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-327-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/plain"
+  },
+  {
+    "id": "uri187-328-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-329-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-330-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-331-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-332-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-333-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD%E6%96%87?q=%5Bx%5D"
+  },
+  {
+    "id": "uri187-334-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-335-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-336-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-337-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-338-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b?q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-339-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-340-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-341-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-342-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9007199254740993/a/../b/?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-343-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-344-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9007199254740993/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-345-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttp://fixture.test:9007199254740993/root/\n^\n"
+  },
+  {
+    "id": "uri187-346-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9007199254740993/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-347-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9007199254740993/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-348-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9223372036854775807/a/../b/?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-349-episode",
+    "success": true,
+    "value": "http://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-350-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9223372036854775807/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-351-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttp://fixture.test:9223372036854775807/root/\n^\n"
+  },
+  {
+    "id": "uri187-352-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9223372036854775807/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-353-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:9223372036854775807/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-354-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:0x20000000000001/a/../b/?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-355-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-356-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:0x20000000000001/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-357-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttp://fixture.test:0x20000000000001/root/\n^\n"
+  },
+  {
+    "id": "uri187-358-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:0x20000000000001/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-359-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\nhttps://fixture.test:0x20000000000001/a/../b/\n^\n"
+  },
+  {
+    "id": "uri187-360-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9007199254740993/a/../b/ \t?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-361-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-362-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9007199254740993/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-363-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttp://fixture.test:9007199254740993/root/ \t\n^\n"
+  },
+  {
+    "id": "uri187-364-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9007199254740993/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-365-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9007199254740993/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-366-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9223372036854775807/a/../b/ \t?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-367-episode",
+    "success": true,
+    "value": "http://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-368-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9223372036854775807/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-369-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttp://fixture.test:9223372036854775807/root/ \t\n^\n"
+  },
+  {
+    "id": "uri187-370-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9223372036854775807/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-371-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:9223372036854775807/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-372-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:0x20000000000001/a/../b/ \t?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-373-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-374-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:0x20000000000001/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-375-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttp://fixture.test:0x20000000000001/root/ \t\n^\n"
+  },
+  {
+    "id": "uri187-376-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:0x20000000000001/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-377-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n \thttps://fixture.test:0x20000000000001/a/../b/ \t\n^\n"
+  },
+  {
+    "id": "uri187-378-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9007199254740993/a/../b/ ?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-379-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-380-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9007199254740993/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-381-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n http://fixture.test:9007199254740993/root/ \n^\n"
+  },
+  {
+    "id": "uri187-382-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9007199254740993/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-383-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9007199254740993/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-384-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9223372036854775807/a/../b/ ?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-385-episode",
+    "success": true,
+    "value": "http://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-386-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9223372036854775807/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-387-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n http://fixture.test:9223372036854775807/root/ \n^\n"
+  },
+  {
+    "id": "uri187-388-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9223372036854775807/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-389-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:9223372036854775807/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-390-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:0x20000000000001/a/../b/ ?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-391-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-392-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:0x20000000000001/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-393-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n http://fixture.test:0x20000000000001/root/ \n^\n"
+  },
+  {
+    "id": "uri187-394-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:0x20000000000001/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-395-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n https://fixture.test:0x20000000000001/a/../b/ \n^\n"
+  },
+  {
+    "id": "uri187-396-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9007199254740993/a/../b/﻿?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-397-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-398-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9007199254740993/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-399-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿http://fixture.test:9007199254740993/root/﻿\n^\n"
+  },
+  {
+    "id": "uri187-400-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9007199254740993/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-401-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9007199254740993/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-402-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9223372036854775807/a/../b/﻿?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-403-episode",
+    "success": true,
+    "value": "http://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-404-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9223372036854775807/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-405-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿http://fixture.test:9223372036854775807/root/﻿\n^\n"
+  },
+  {
+    "id": "uri187-406-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9223372036854775807/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-407-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:9223372036854775807/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-408-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:0x20000000000001/a/../b/﻿?q=a%5Bb%5D&2=first&nil\n^\n"
+  },
+  {
+    "id": "uri187-409-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-410-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:0x20000000000001/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-411-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿http://fixture.test:0x20000000000001/root/﻿\n^\n"
+  },
+  {
+    "id": "uri187-412-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:0x20000000000001/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-413-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Scheme not starting with alphabetic character (at character 1)\n﻿https://fixture.test:0x20000000000001/a/../b/﻿\n^\n"
+  },
+  {
+    "id": "uri187-414-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-415-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-416-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-417-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-418-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-419-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-420-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-421-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-422-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-423-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-424-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-425-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-426-dio",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-427-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-428-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-429-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-430-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-431-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-432-dio",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-433-episode",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-434-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-435-resolve",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-436-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-437-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-438-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&2=first&nil\n                     ^\n"
+  },
+  {
+    "id": "uri187-439-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-440-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../中?z=%41\n                     ^\n"
+  },
+  {
+    "id": "uri187-441-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../中?z=%41\n                     ^\n"
+  },
+  {
+    "id": "uri187-442-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../中?z=%41\n                     ^\n"
+  },
+  {
+    "id": "uri187-443-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 22)\nhttps://fixture.test:9223372036854775808/a/../中?z=%41\n                     ^\n"
+  },
+  {
+    "id": "uri187-444-dio",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-445-episode",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-446-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-447-resolve",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-448-host",
+    "success": true,
+    "value": "fixture.test."
+  },
+  {
+    "id": "uri187-449-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-450-dio",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-451-episode",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-452-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-453-resolve",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-454-host",
+    "success": true,
+    "value": "fixture.test."
+  },
+  {
+    "id": "uri187-455-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-456-dio",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-457-episode",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-458-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-459-resolve",
+    "success": true,
+    "value": "https://fixture.test.:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-460-host",
+    "success": true,
+    "value": "fixture.test."
+  },
+  {
+    "id": "uri187-461-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-462-dio",
+    "success": true,
+    "value": "https://fixture.test.:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-463-episode",
+    "success": true,
+    "value": "https://fixture.test.:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-464-replaceQuery",
+    "success": true,
+    "value": "https://fixture.test.:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-465-resolve",
+    "success": true,
+    "value": "https://fixture.test.:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-466-host",
+    "success": true,
+    "value": "fixture.test."
+  },
+  {
+    "id": "uri187-467-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-468-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 23)\nhttps://Fixture.TEST.:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&2=first&nil\n                      ^\n"
+  },
+  {
+    "id": "uri187-469-episode",
+    "success": true,
+    "value": "https://Fixture.TEST.:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-470-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 23)\nhttps://Fixture.TEST.:9223372036854775808/a/../中?z=%41\n                      ^\n"
+  },
+  {
+    "id": "uri187-471-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 23)\nhttps://Fixture.TEST.:9223372036854775808/a/../中?z=%41\n                      ^\n"
+  },
+  {
+    "id": "uri187-472-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 23)\nhttps://Fixture.TEST.:9223372036854775808/a/../中?z=%41\n                      ^\n"
+  },
+  {
+    "id": "uri187-473-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 23)\nhttps://Fixture.TEST.:9223372036854775808/a/../中?z=%41\n                      ^\n"
+  },
+  {
+    "id": "uri187-474-dio",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-475-episode",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-476-replaceQuery",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-477-resolve",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-478-host",
+    "success": true,
+    "value": "%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95"
+  },
+  {
+    "id": "uri187-479-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-480-dio",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-481-episode",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-482-replaceQuery",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-483-resolve",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-484-host",
+    "success": true,
+    "value": "%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95"
+  },
+  {
+    "id": "uri187-485-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-486-dio",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-487-episode",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-488-replaceQuery",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-489-resolve",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-490-host",
+    "success": true,
+    "value": "%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95"
+  },
+  {
+    "id": "uri187-491-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-492-dio",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-493-episode",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-494-replaceQuery",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-495-resolve",
+    "success": true,
+    "value": "https://%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-496-host",
+    "success": true,
+    "value": "%E4%B8%AD%E6%96%87.%E6%B5%8B%E8%AF%95"
+  },
+  {
+    "id": "uri187-497-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-498-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://中文.测试:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&2=first&nil\n              ^\n"
+  },
+  {
+    "id": "uri187-499-episode",
+    "success": true,
+    "value": "https://中文.测试:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-500-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://中文.测试:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-501-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://中文.测试:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-502-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://中文.测试:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-503-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://中文.测试:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-504-dio",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-505-episode",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-506-replaceQuery",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-507-resolve",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-508-host",
+    "success": true,
+    "value": "::1"
+  },
+  {
+    "id": "uri187-509-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-510-dio",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-511-episode",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-512-replaceQuery",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-513-resolve",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-514-host",
+    "success": true,
+    "value": "::1"
+  },
+  {
+    "id": "uri187-515-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-516-dio",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-517-episode",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-518-replaceQuery",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-519-resolve",
+    "success": true,
+    "value": "https://[::1]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-520-host",
+    "success": true,
+    "value": "::1"
+  },
+  {
+    "id": "uri187-521-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-522-dio",
+    "success": true,
+    "value": "https://[::1]:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-523-episode",
+    "success": true,
+    "value": "https://[::1]:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-524-replaceQuery",
+    "success": true,
+    "value": "https://[::1]:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-525-resolve",
+    "success": true,
+    "value": "https://[::1]:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-526-host",
+    "success": true,
+    "value": "::1"
+  },
+  {
+    "id": "uri187-527-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-528-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://[::1]:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&2=first&nil\n              ^\n"
+  },
+  {
+    "id": "uri187-529-episode",
+    "success": true,
+    "value": "https://[::1]:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-530-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://[::1]:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-531-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://[::1]:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-532-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://[::1]:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-533-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 15)\nhttps://[::1]:9223372036854775808/a/../中?z=%41\n              ^\n"
+  },
+  {
+    "id": "uri187-534-dio",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-535-episode",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-536-replaceQuery",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-537-resolve",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-538-host",
+    "success": true,
+    "value": "[v1.x]"
+  },
+  {
+    "id": "uri187-539-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-540-dio",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-541-episode",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-542-replaceQuery",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-543-resolve",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-544-host",
+    "success": true,
+    "value": "[v1.x]"
+  },
+  {
+    "id": "uri187-545-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-546-dio",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-547-episode",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-548-replaceQuery",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-549-resolve",
+    "success": true,
+    "value": "https://[v1.x]:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-550-host",
+    "success": true,
+    "value": "[v1.x]"
+  },
+  {
+    "id": "uri187-551-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-552-dio",
+    "success": true,
+    "value": "https://[v1.x]:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-553-episode",
+    "success": true,
+    "value": "https://[v1.x]:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-554-replaceQuery",
+    "success": true,
+    "value": "https://[v1.x]:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-555-resolve",
+    "success": true,
+    "value": "https://[v1.x]:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-556-host",
+    "success": true,
+    "value": "[v1.x]"
+  },
+  {
+    "id": "uri187-557-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-558-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 16)\nhttps://[v1.x]:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&2=first&nil\n               ^\n"
+  },
+  {
+    "id": "uri187-559-episode",
+    "success": true,
+    "value": "https://[v1.x]:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-560-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 16)\nhttps://[v1.x]:9223372036854775808/a/../中?z=%41\n               ^\n"
+  },
+  {
+    "id": "uri187-561-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 16)\nhttps://[v1.x]:9223372036854775808/a/../中?z=%41\n               ^\n"
+  },
+  {
+    "id": "uri187-562-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 16)\nhttps://[v1.x]:9223372036854775808/a/../中?z=%41\n               ^\n"
+  },
+  {
+    "id": "uri187-563-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 16)\nhttps://[v1.x]:9223372036854775808/a/../中?z=%41\n               ^\n"
+  },
+  {
+    "id": "uri187-564-dio",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-565-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-566-replaceQuery",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-567-resolve",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-568-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-569-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-570-dio",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-571-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-572-replaceQuery",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-573-resolve",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-574-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-575-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-576-dio",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-577-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-578-replaceQuery",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-579-resolve",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-580-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-581-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-582-dio",
+    "success": true,
+    "value": "https://name:pass@fixture.test:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-583-episode",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-584-replaceQuery",
+    "success": true,
+    "value": "https://name:pass@fixture.test:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-585-resolve",
+    "success": true,
+    "value": "https://name:pass@fixture.test:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-586-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-587-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-588-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 32)\nhttps://name:pass@fixture.test:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&...\n                               ^\n"
+  },
+  {
+    "id": "uri187-589-episode",
+    "success": true,
+    "value": "https://name:pass@fixture.test:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-590-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 32)\nhttps://name:pass@fixture.test:9223372036854775808/a/../中?z=%41\n                               ^\n"
+  },
+  {
+    "id": "uri187-591-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 32)\nhttps://name:pass@fixture.test:9223372036854775808/a/../中?z=%41\n                               ^\n"
+  },
+  {
+    "id": "uri187-592-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 32)\nhttps://name:pass@fixture.test:9223372036854775808/a/../中?z=%41\n                               ^\n"
+  },
+  {
+    "id": "uri187-593-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 32)\nhttps://name:pass@fixture.test:9223372036854775808/a/../中?z=%41\n                               ^\n"
+  },
+  {
+    "id": "uri187-594-dio",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-595-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-596-replaceQuery",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-597-resolve",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-598-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-599-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-600-dio",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-601-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-602-replaceQuery",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-603-resolve",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-604-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-605-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-606-dio",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-607-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-608-replaceQuery",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-609-resolve",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-610-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-611-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-612-dio",
+    "success": true,
+    "value": "https://a%40b@fixture.test:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-613-episode",
+    "success": true,
+    "value": "https://fixture.test:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-614-replaceQuery",
+    "success": true,
+    "value": "https://a%40b@fixture.test:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-615-resolve",
+    "success": true,
+    "value": "https://a%40b@fixture.test:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-616-host",
+    "success": true,
+    "value": "fixture.test"
+  },
+  {
+    "id": "uri187-617-http",
+    "success": true,
+    "value": true
+  },
+  {
+    "id": "uri187-618-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 28)\nhttps://a%40b@fixture.test:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&2=fi...\n                           ^\n"
+  },
+  {
+    "id": "uri187-619-episode",
+    "success": true,
+    "value": "https://a%40b@fixture.test:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-620-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 28)\nhttps://a%40b@fixture.test:9223372036854775808/a/../中?z=%41\n                           ^\n"
+  },
+  {
+    "id": "uri187-621-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 28)\nhttps://a%40b@fixture.test:9223372036854775808/a/../中?z=%41\n                           ^\n"
+  },
+  {
+    "id": "uri187-622-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 28)\nhttps://a%40b@fixture.test:9223372036854775808/a/../中?z=%41\n                           ^\n"
+  },
+  {
+    "id": "uri187-623-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 28)\nhttps://a%40b@fixture.test:9223372036854775808/a/../中?z=%41\n                           ^\n"
+  },
+  {
+    "id": "uri187-624-dio",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-625-episode",
+    "success": true,
+    "value": "https://:9007199254740993/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-626-replaceQuery",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-627-resolve",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-628-host",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-629-http",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "uri187-630-dio",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-631-episode",
+    "success": true,
+    "value": "https://:+9007199254740993/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-632-replaceQuery",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-633-resolve",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-634-host",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-635-http",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "uri187-636-dio",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-637-episode",
+    "success": true,
+    "value": "https://:0x20000000000001/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-638-replaceQuery",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-639-resolve",
+    "success": true,
+    "value": "https://:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-640-host",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-641-http",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "uri187-642-dio",
+    "success": true,
+    "value": "https://:-1/%E4%B8%AD?z=A&q=a%5Bb%5D&2=first&nil",
+    "encodedQuery": "q=a%5Bb%5D&2=first&nil"
+  },
+  {
+    "id": "uri187-643-episode",
+    "success": true,
+    "value": "https://:-1/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-644-replaceQuery",
+    "success": true,
+    "value": "https://:-1/%E4%B8%AD?z=A&q=two+words&a&2=new"
+  },
+  {
+    "id": "uri187-645-resolve",
+    "success": true,
+    "value": "https://:-1/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-646-host",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-647-http",
+    "success": true,
+    "value": false
+  },
+  {
+    "id": "uri187-648-dio",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 10)\nhttps://:9223372036854775808/a/../中?z=%41&q=a%5Bb%5D&2=first&nil\n         ^\n"
+  },
+  {
+    "id": "uri187-649-episode",
+    "success": true,
+    "value": "https://:9223372036854775808/a/../中?z=%41"
+  },
+  {
+    "id": "uri187-650-replaceQuery",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 10)\nhttps://:9223372036854775808/a/../中?z=%41\n         ^\n"
+  },
+  {
+    "id": "uri187-651-resolve",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 10)\nhttps://:9223372036854775808/a/../中?z=%41\n         ^\n"
+  },
+  {
+    "id": "uri187-652-host",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 10)\nhttps://:9223372036854775808/a/../中?z=%41\n         ^\n"
+  },
+  {
+    "id": "uri187-653-http",
+    "success": false,
+    "type": "FormatException",
+    "error": "FormatException: Invalid port (at character 10)\nhttps://:9223372036854775808/a/../中?z=%41\n         ^\n"
+  },
+  {
+    "id": "uri187-654-resolve",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b//"
+  },
+  {
+    "id": "uri187-655-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-656-resolve",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b/"
+  },
+  {
+    "id": "uri187-657-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-658-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-659-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-660-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-661-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-662-resolve",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/a/?a=1&a=2"
+  },
+  {
+    "id": "uri187-663-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/a?a=1&a=2"
+  },
+  {
+    "id": "uri187-664-resolve",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-665-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-666-resolve",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/a/#"
+  },
+  {
+    "id": "uri187-667-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/a"
+  },
+  {
+    "id": "uri187-668-resolve",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/a/"
+  },
+  {
+    "id": "uri187-669-episode",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-670-resolve",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/a/%C2%85../b%C2%85"
+  },
+  {
+    "id": "uri187-671-episode",
+    "success": true,
+    "value": "http://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-672-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b//"
+  },
+  {
+    "id": "uri187-673-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-674-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b/"
+  },
+  {
+    "id": "uri187-675-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-676-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-677-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-678-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-679-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-680-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/a/?a=1&a=2"
+  },
+  {
+    "id": "uri187-681-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/a?a=1&a=2"
+  },
+  {
+    "id": "uri187-682-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-683-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-684-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/a/#"
+  },
+  {
+    "id": "uri187-685-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/a"
+  },
+  {
+    "id": "uri187-686-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/a/"
+  },
+  {
+    "id": "uri187-687-episode",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-688-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/a/%C2%85../b%C2%85"
+  },
+  {
+    "id": "uri187-689-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-690-resolve",
+    "success": true,
+    "value": "https://fixture.test/b//"
+  },
+  {
+    "id": "uri187-691-episode",
+    "success": true,
+    "value": "https://fixture.test/b"
+  },
+  {
+    "id": "uri187-692-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b/"
+  },
+  {
+    "id": "uri187-693-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-694-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-695-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-696-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-697-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-698-resolve",
+    "success": true,
+    "value": "https://fixture.test/a/?a=1&a=2"
+  },
+  {
+    "id": "uri187-699-episode",
+    "success": true,
+    "value": "https://fixture.test/a?a=1&a=2"
+  },
+  {
+    "id": "uri187-700-resolve",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-701-episode",
+    "success": true,
+    "value": "https://fixture.test/%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-702-resolve",
+    "success": true,
+    "value": "https://fixture.test/a/#"
+  },
+  {
+    "id": "uri187-703-episode",
+    "success": true,
+    "value": "https://fixture.test/a"
+  },
+  {
+    "id": "uri187-704-resolve",
+    "success": true,
+    "value": "https://fixture.test/a/"
+  },
+  {
+    "id": "uri187-705-episode",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-706-resolve",
+    "success": true,
+    "value": "https://fixture.test/a/%C2%85../b%C2%85"
+  },
+  {
+    "id": "uri187-707-episode",
+    "success": true,
+    "value": "https://fixture.test/b"
+  },
+  {
+    "id": "uri187-708-resolve",
+    "success": true,
+    "value": "../b//"
+  },
+  {
+    "id": "uri187-709-episode",
+    "success": true,
+    "value": "../b//"
+  },
+  {
+    "id": "uri187-710-resolve",
+    "success": true,
+    "value": "//fixture.test:9007199254740993/b/"
+  },
+  {
+    "id": "uri187-711-episode",
+    "success": true,
+    "value": "//fixture.test:9007199254740993/b/"
+  },
+  {
+    "id": "uri187-712-resolve",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-713-episode",
+    "success": true,
+    "value": "https://fixture.test:9007199254740993/b"
+  },
+  {
+    "id": "uri187-714-resolve",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-715-episode",
+    "success": true,
+    "value": "https://fixture.test:9223372036854775807/b"
+  },
+  {
+    "id": "uri187-716-resolve",
+    "success": true,
+    "value": "invalid?a=1&a=2"
+  },
+  {
+    "id": "uri187-717-episode",
+    "success": true,
+    "value": "?a=1&a=2"
+  },
+  {
+    "id": "uri187-718-resolve",
+    "success": true,
+    "value": "../%E4%B8%AD?z=A"
+  },
+  {
+    "id": "uri187-719-episode",
+    "success": true,
+    "value": "../中?z=%41"
+  },
+  {
+    "id": "uri187-720-resolve",
+    "success": true,
+    "value": "invalid#"
+  },
+  {
+    "id": "uri187-721-episode",
+    "success": true,
+    "value": "#"
+  },
+  {
+    "id": "uri187-722-resolve",
+    "success": true,
+    "value": "invalid"
+  },
+  {
+    "id": "uri187-723-episode",
+    "success": true,
+    "value": ""
+  },
+  {
+    "id": "uri187-724-resolve",
+    "success": true,
+    "value": "%C2%85../b%C2%85"
+  },
+  {
+    "id": "uri187-725-episode",
+    "success": true,
+    "value": "../b"
+  }
+]

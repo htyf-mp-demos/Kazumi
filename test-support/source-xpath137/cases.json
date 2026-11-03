@@ -1,0 +1,4790 @@
+[
+  {
+    "id": "search-0000",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0001",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0002",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0003",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0004",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0005",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0006",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0007",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0008",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0009",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0010",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0011",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0012",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0013",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0014",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0015",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0016",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0017",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0018",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0019",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0020",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0021",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0022",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0023",
+    "op": "search",
+    "url": "https://example.test/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0024",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0025",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0026",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0027",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0028",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0029",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0030",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0031",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0032",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0033",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0034",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0035",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0036",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0037",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0038",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0039",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0040",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0041",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0042",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0043",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0044",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0045",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0046",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0047",
+    "op": "search",
+    "url": "https://example.test?q=@keyword#frag",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0048",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0049",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0050",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0051",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0052",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0053",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0054",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0055",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0056",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0057",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0058",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0059",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0060",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0061",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0062",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0063",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0064",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0065",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0066",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0067",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0068",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0069",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0070",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0071",
+    "op": "search",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0072",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0073",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0074",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0075",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0076",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0077",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0078",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0079",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0080",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0081",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0082",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0083",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0084",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0085",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0086",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0087",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0088",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0089",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0090",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0091",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0092",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0093",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0094",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0095",
+    "op": "search",
+    "url": "https://u:p@example.test:443/a?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0096",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0097",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0098",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0099",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0100",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0101",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0102",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0103",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0104",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0105",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0106",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0107",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0108",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0109",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0110",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0111",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0112",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0113",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0114",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0115",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0116",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0117",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0118",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0119",
+    "op": "search",
+    "url": "http://example.test:80?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0120",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0121",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0122",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0123",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0124",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0125",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0126",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0127",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0128",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0129",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0130",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0131",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0132",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0133",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0134",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0135",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0136",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0137",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0138",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0139",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0140",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0141",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0142",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0143",
+    "op": "search",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0144",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0145",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0146",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0147",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0148",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0149",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0150",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0151",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0152",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0153",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0154",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0155",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0156",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0157",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0158",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0159",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0160",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0161",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0162",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0163",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0164",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0165",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0166",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0167",
+    "op": "search",
+    "url": "https://[::1]:8443/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0168",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0169",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0170",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0171",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0172",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0173",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0174",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0175",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0176",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0177",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0178",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0179",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0180",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0181",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0182",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0183",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0184",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0185",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0186",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0187",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0188",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0189",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0190",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0191",
+    "op": "search",
+    "url": "https://example.test/a/../b?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0192",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0193",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0194",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0195",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0196",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0197",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0198",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0199",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0200",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0201",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0202",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0203",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0204",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0205",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0206",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0207",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0208",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0209",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0210",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0211",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0212",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0213",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0214",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0215",
+    "op": "search",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0216",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0217",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0218",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0219",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0220",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0221",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0222",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0223",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0224",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0225",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0226",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0227",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0228",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0229",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0230",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0231",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0232",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0233",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0234",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0235",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0236",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0237",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0238",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0239",
+    "op": "search",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0240",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0241",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0242",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0243",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0244",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0245",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0246",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0247",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0248",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0249",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0250",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0251",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0252",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0253",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0254",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0255",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0256",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0257",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0258",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0259",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0260",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0261",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0262",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0263",
+    "op": "search",
+    "url": "https://example.test/?a=%&q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0264",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0265",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0266",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0267",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0268",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0269",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0270",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0271",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0272",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0273",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0274",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0275",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0276",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0277",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0278",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0279",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0280",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0281",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0282",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0283",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0284",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0285",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0286",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0287",
+    "op": "search",
+    "url": "/search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0288",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0289",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0290",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0291",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0292",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0293",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0294",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0295",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0296",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0297",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0298",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0299",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0300",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0301",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0302",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0303",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0304",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0305",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0306",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0307",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0308",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0309",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0310",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0311",
+    "op": "search",
+    "url": "http://[",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0312",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0313",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0314",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "name",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0315",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "name",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0316",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0317",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\u4e24\u4e2a \u7a7a\u683c",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0318",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0319",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "!'()*~",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0320",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0321",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "a+b/c?d&e=f#x",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0322",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0323",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "$&@keyword",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0324",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0325",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\u0085\ufeff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0326",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0327",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\ud83c\udf89\ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0328",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0329",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "e\u0301",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0330",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0331",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\ud800",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0332",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0333",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "\udfff",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0334",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": false,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "search-0335",
+    "op": "search",
+    "url": "https:///search?q=@keyword",
+    "keyword": "a\u0000b",
+    "usePost": true,
+    "baseUrl": "https://base.test/"
+  },
+  {
+    "id": "episode-0336",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": ""
+  },
+  {
+    "id": "chapter-0337",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": ""
+  },
+  {
+    "id": "episode-0338",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": " /a///? "
+  },
+  {
+    "id": "chapter-0339",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": " /a///? "
+  },
+  {
+    "id": "episode-0340",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "chapter-0341",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "episode-0342",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "chapter-0343",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "episode-0344",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "chapter-0345",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "episode-0346",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "../relative"
+  },
+  {
+    "id": "chapter-0347",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "../relative"
+  },
+  {
+    "id": "episode-0348",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "chapter-0349",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "episode-0350",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0351",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "episode-0352",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "chapter-0353",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "episode-0354",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0355",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "episode-0356",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0357",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "episode-0358",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0359",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "episode-0360",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "chapter-0361",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "episode-0362",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "chapter-0363",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "episode-0364",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0365",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "episode-0366",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "chapter-0367",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "episode-0368",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "chapter-0369",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "episode-0370",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "chapter-0371",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "episode-0372",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "chapter-0373",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "episode-0374",
+    "op": "episode",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0375",
+    "op": "chapter",
+    "baseUrl": "https://example.test",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "episode-0376",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": ""
+  },
+  {
+    "id": "chapter-0377",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": ""
+  },
+  {
+    "id": "episode-0378",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": " /a///? "
+  },
+  {
+    "id": "chapter-0379",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": " /a///? "
+  },
+  {
+    "id": "episode-0380",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "chapter-0381",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "episode-0382",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "chapter-0383",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "episode-0384",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "chapter-0385",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "episode-0386",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "../relative"
+  },
+  {
+    "id": "chapter-0387",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "../relative"
+  },
+  {
+    "id": "episode-0388",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "chapter-0389",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "episode-0390",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0391",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "episode-0392",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "chapter-0393",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "episode-0394",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0395",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "episode-0396",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0397",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "episode-0398",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0399",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "episode-0400",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "chapter-0401",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "episode-0402",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "chapter-0403",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "episode-0404",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0405",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "episode-0406",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "chapter-0407",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "episode-0408",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "chapter-0409",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "episode-0410",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "chapter-0411",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "episode-0412",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "chapter-0413",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "episode-0414",
+    "op": "episode",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0415",
+    "op": "chapter",
+    "baseUrl": "https://example.test:443",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "episode-0416",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": ""
+  },
+  {
+    "id": "chapter-0417",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": ""
+  },
+  {
+    "id": "episode-0418",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": " /a///? "
+  },
+  {
+    "id": "chapter-0419",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": " /a///? "
+  },
+  {
+    "id": "episode-0420",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "chapter-0421",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "episode-0422",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "chapter-0423",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "episode-0424",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "chapter-0425",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "episode-0426",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "../relative"
+  },
+  {
+    "id": "chapter-0427",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "../relative"
+  },
+  {
+    "id": "episode-0428",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "chapter-0429",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "episode-0430",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0431",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "episode-0432",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "chapter-0433",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "episode-0434",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0435",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "episode-0436",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0437",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "episode-0438",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0439",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "episode-0440",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "chapter-0441",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "episode-0442",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "chapter-0443",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "episode-0444",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0445",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "episode-0446",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "chapter-0447",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "episode-0448",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "chapter-0449",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "episode-0450",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "chapter-0451",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "episode-0452",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "chapter-0453",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "episode-0454",
+    "op": "episode",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0455",
+    "op": "chapter",
+    "baseUrl": "http://example.test",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "episode-0456",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": ""
+  },
+  {
+    "id": "chapter-0457",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": ""
+  },
+  {
+    "id": "episode-0458",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": " /a///? "
+  },
+  {
+    "id": "chapter-0459",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": " /a///? "
+  },
+  {
+    "id": "episode-0460",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "chapter-0461",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "episode-0462",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "chapter-0463",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "episode-0464",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "chapter-0465",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "episode-0466",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "../relative"
+  },
+  {
+    "id": "chapter-0467",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "../relative"
+  },
+  {
+    "id": "episode-0468",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "chapter-0469",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "episode-0470",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0471",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "episode-0472",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "chapter-0473",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "episode-0474",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0475",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "episode-0476",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0477",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "episode-0478",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0479",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "episode-0480",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "chapter-0481",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "episode-0482",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "chapter-0483",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "episode-0484",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0485",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "episode-0486",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "chapter-0487",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "episode-0488",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "chapter-0489",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "episode-0490",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "chapter-0491",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "episode-0492",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "chapter-0493",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "episode-0494",
+    "op": "episode",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0495",
+    "op": "chapter",
+    "baseUrl": "https://[::1]:80/base",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "episode-0496",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": ""
+  },
+  {
+    "id": "chapter-0497",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": ""
+  },
+  {
+    "id": "episode-0498",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": " /a///? "
+  },
+  {
+    "id": "chapter-0499",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": " /a///? "
+  },
+  {
+    "id": "episode-0500",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "chapter-0501",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "episode-0502",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "chapter-0503",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "episode-0504",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "chapter-0505",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "episode-0506",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "../relative"
+  },
+  {
+    "id": "chapter-0507",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "../relative"
+  },
+  {
+    "id": "episode-0508",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "chapter-0509",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "episode-0510",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0511",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "episode-0512",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "chapter-0513",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "episode-0514",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0515",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "episode-0516",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0517",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "episode-0518",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0519",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "episode-0520",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "chapter-0521",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "episode-0522",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "chapter-0523",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "episode-0524",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0525",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "episode-0526",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "chapter-0527",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "episode-0528",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "chapter-0529",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "episode-0530",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "chapter-0531",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "episode-0532",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "chapter-0533",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "episode-0534",
+    "op": "episode",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0535",
+    "op": "chapter",
+    "baseUrl": "https://\u4f8b\u5b50.test/base",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "episode-0536",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": ""
+  },
+  {
+    "id": "chapter-0537",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": ""
+  },
+  {
+    "id": "episode-0538",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": " /a///? "
+  },
+  {
+    "id": "chapter-0539",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": " /a///? "
+  },
+  {
+    "id": "episode-0540",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "chapter-0541",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "http://example.test/play/1///?"
+  },
+  {
+    "id": "episode-0542",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "chapter-0543",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "episode-0544",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "chapter-0545",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "episode-0546",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "../relative"
+  },
+  {
+    "id": "chapter-0547",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "../relative"
+  },
+  {
+    "id": "episode-0548",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "chapter-0549",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "episode-0550",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "chapter-0551",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://[::1]:80/a"
+  },
+  {
+    "id": "episode-0552",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "chapter-0553",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "episode-0554",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "chapter-0555",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "episode-0556",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "chapter-0557",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test:65536/a"
+  },
+  {
+    "id": "episode-0558",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "chapter-0559",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "episode-0560",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "chapter-0561",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test?"
+  },
+  {
+    "id": "episode-0562",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "chapter-0563",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test#"
+  },
+  {
+    "id": "episode-0564",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "chapter-0565",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "mailto:a@example.test"
+  },
+  {
+    "id": "episode-0566",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "chapter-0567",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "episode-0568",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "chapter-0569",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test\\a\\b"
+  },
+  {
+    "id": "episode-0570",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "chapter-0571",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://%65xample.test/a"
+  },
+  {
+    "id": "episode-0572",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "chapter-0573",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "episode-0574",
+    "op": "episode",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "chapter-0575",
+    "op": "chapter",
+    "baseUrl": "bad",
+    "raw": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "normalize-0576",
+    "op": "normalize",
+    "url": "https://example.test/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0577",
+    "op": "inspect",
+    "url": "https://example.test/search?q=@keyword"
+  },
+  {
+    "id": "normalize-0578",
+    "op": "normalize",
+    "url": "https://example.test?q=@keyword#frag"
+  },
+  {
+    "id": "inspect-0579",
+    "op": "inspect",
+    "url": "https://example.test?q=@keyword#frag"
+  },
+  {
+    "id": "normalize-0580",
+    "op": "normalize",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f"
+  },
+  {
+    "id": "inspect-0581",
+    "op": "inspect",
+    "url": "https://example.test/a/@keyword?q=@keyword&x=1&x=2&empty=&bare#f"
+  },
+  {
+    "id": "normalize-0582",
+    "op": "normalize",
+    "url": "https://u:p@example.test:443/a?q=@keyword"
+  },
+  {
+    "id": "inspect-0583",
+    "op": "inspect",
+    "url": "https://u:p@example.test:443/a?q=@keyword"
+  },
+  {
+    "id": "normalize-0584",
+    "op": "normalize",
+    "url": "http://example.test:80?q=@keyword"
+  },
+  {
+    "id": "inspect-0585",
+    "op": "inspect",
+    "url": "http://example.test:80?q=@keyword"
+  },
+  {
+    "id": "normalize-0586",
+    "op": "normalize",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0587",
+    "op": "inspect",
+    "url": "https://\u4f8b\u5b50.test/search?q=@keyword"
+  },
+  {
+    "id": "normalize-0588",
+    "op": "normalize",
+    "url": "https://[::1]:8443/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0589",
+    "op": "inspect",
+    "url": "https://[::1]:8443/search?q=@keyword"
+  },
+  {
+    "id": "normalize-0590",
+    "op": "normalize",
+    "url": "https://example.test/a/../b?q=@keyword"
+  },
+  {
+    "id": "inspect-0591",
+    "op": "inspect",
+    "url": "https://example.test/a/../b?q=@keyword"
+  },
+  {
+    "id": "normalize-0592",
+    "op": "normalize",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword"
+  },
+  {
+    "id": "inspect-0593",
+    "op": "inspect",
+    "url": "https://example.test/search?2=two&1=one&2=last&q=@keyword"
+  },
+  {
+    "id": "normalize-0594",
+    "op": "normalize",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword"
+  },
+  {
+    "id": "inspect-0595",
+    "op": "inspect",
+    "url": "https://example.test/?a=%E4%BD%A0&q=@keyword"
+  },
+  {
+    "id": "normalize-0596",
+    "op": "normalize",
+    "url": "https://example.test/?a=%&q=@keyword"
+  },
+  {
+    "id": "inspect-0597",
+    "op": "inspect",
+    "url": "https://example.test/?a=%&q=@keyword"
+  },
+  {
+    "id": "normalize-0598",
+    "op": "normalize",
+    "url": "/search?q=@keyword"
+  },
+  {
+    "id": "inspect-0599",
+    "op": "inspect",
+    "url": "/search?q=@keyword"
+  },
+  {
+    "id": "normalize-0600",
+    "op": "normalize",
+    "url": "http://["
+  },
+  {
+    "id": "inspect-0601",
+    "op": "inspect",
+    "url": "http://["
+  },
+  {
+    "id": "normalize-0602",
+    "op": "normalize",
+    "url": "https:///search?q=@keyword"
+  },
+  {
+    "id": "inspect-0603",
+    "op": "inspect",
+    "url": "https:///search?q=@keyword"
+  },
+  {
+    "id": "normalize-0604",
+    "op": "normalize",
+    "url": " /a///? "
+  },
+  {
+    "id": "inspect-0605",
+    "op": "inspect",
+    "url": " /a///? "
+  },
+  {
+    "id": "normalize-0606",
+    "op": "normalize",
+    "url": "http://example.test/play/1///?"
+  },
+  {
+    "id": "inspect-0607",
+    "op": "inspect",
+    "url": "http://example.test/play/1///?"
+  },
+  {
+    "id": "normalize-0608",
+    "op": "normalize",
+    "url": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "inspect-0609",
+    "op": "inspect",
+    "url": "https://example.test:443/a/../b#f"
+  },
+  {
+    "id": "normalize-0610",
+    "op": "normalize",
+    "url": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "inspect-0611",
+    "op": "inspect",
+    "url": "//other.test/a/?x=1#f"
+  },
+  {
+    "id": "normalize-0612",
+    "op": "normalize",
+    "url": "../relative"
+  },
+  {
+    "id": "inspect-0613",
+    "op": "inspect",
+    "url": "../relative"
+  },
+  {
+    "id": "normalize-0614",
+    "op": "normalize",
+    "url": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "inspect-0615",
+    "op": "inspect",
+    "url": "https://\u4f8b\u5b50.test/a?q=\u4f60"
+  },
+  {
+    "id": "normalize-0616",
+    "op": "normalize",
+    "url": "https://[::1]:80/a"
+  },
+  {
+    "id": "inspect-0617",
+    "op": "inspect",
+    "url": "https://[::1]:80/a"
+  },
+  {
+    "id": "normalize-0618",
+    "op": "normalize",
+    "url": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "inspect-0619",
+    "op": "inspect",
+    "url": "https://example.test:999999999999999999999999/a"
+  },
+  {
+    "id": "normalize-0620",
+    "op": "normalize",
+    "url": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "inspect-0621",
+    "op": "inspect",
+    "url": "https://example.test:9007199254740993/a"
+  },
+  {
+    "id": "normalize-0622",
+    "op": "normalize",
+    "url": "https://example.test:65536/a"
+  },
+  {
+    "id": "inspect-0623",
+    "op": "inspect",
+    "url": "https://example.test:65536/a"
+  },
+  {
+    "id": "normalize-0624",
+    "op": "normalize",
+    "url": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "inspect-0625",
+    "op": "inspect",
+    "url": "https://example.test/a?x=one&x=two"
+  },
+  {
+    "id": "normalize-0626",
+    "op": "normalize",
+    "url": "https://example.test?"
+  },
+  {
+    "id": "inspect-0627",
+    "op": "inspect",
+    "url": "https://example.test?"
+  },
+  {
+    "id": "normalize-0628",
+    "op": "normalize",
+    "url": "https://example.test#"
+  },
+  {
+    "id": "inspect-0629",
+    "op": "inspect",
+    "url": "https://example.test#"
+  },
+  {
+    "id": "normalize-0630",
+    "op": "normalize",
+    "url": "mailto:a@example.test"
+  },
+  {
+    "id": "inspect-0631",
+    "op": "inspect",
+    "url": "mailto:a@example.test"
+  },
+  {
+    "id": "normalize-0632",
+    "op": "normalize",
+    "url": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "inspect-0633",
+    "op": "inspect",
+    "url": "https://example.test/a/%2e%2e/b"
+  },
+  {
+    "id": "normalize-0634",
+    "op": "normalize",
+    "url": "https://example.test\\a\\b"
+  },
+  {
+    "id": "inspect-0635",
+    "op": "inspect",
+    "url": "https://example.test\\a\\b"
+  },
+  {
+    "id": "normalize-0636",
+    "op": "normalize",
+    "url": "https://%65xample.test/a"
+  },
+  {
+    "id": "inspect-0637",
+    "op": "inspect",
+    "url": "https://%65xample.test/a"
+  },
+  {
+    "id": "normalize-0638",
+    "op": "normalize",
+    "url": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "inspect-0639",
+    "op": "inspect",
+    "url": "https://example.test/a%2fb?q=[x]#[]"
+  },
+  {
+    "id": "normalize-0640",
+    "op": "normalize",
+    "url": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "inspect-0641",
+    "op": "inspect",
+    "url": "https://example.test/a?bad=%FF"
+  },
+  {
+    "id": "replaceQuery-0642",
+    "op": "replaceQuery",
+    "url": "https://example.test?a=1&a=2&b=3#f",
+    "pairs": []
+  },
+  {
+    "id": "replaceQuery-0643",
+    "op": "replaceQuery",
+    "url": "https://example.test?a=1&a=2&b=3#f",
+    "pairs": [
+      [
+        "x",
+        "one"
+      ],
+      [
+        "x",
+        "two"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0644",
+    "op": "replaceQuery",
+    "url": "https://example.test?a=1&a=2&b=3#f",
+    "pairs": [
+      [
+        "1",
+        "one"
+      ],
+      [
+        "0",
+        "zero"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0645",
+    "op": "replaceQuery",
+    "url": "https://example.test?a=1&a=2&b=3#f",
+    "pairs": [
+      [
+        "a",
+        "!'()*~"
+      ],
+      [
+        "\u7a7a",
+        "\u4f60"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0646",
+    "op": "replaceQuery",
+    "url": "https://example.test?a=1&a=2&b=3#f",
+    "pairs": [
+      [
+        "bare",
+        ""
+      ],
+      [
+        "space",
+        " "
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0647",
+    "op": "replaceQuery",
+    "url": "https://example.test?2=two&1=one",
+    "pairs": []
+  },
+  {
+    "id": "replaceQuery-0648",
+    "op": "replaceQuery",
+    "url": "https://example.test?2=two&1=one",
+    "pairs": [
+      [
+        "x",
+        "one"
+      ],
+      [
+        "x",
+        "two"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0649",
+    "op": "replaceQuery",
+    "url": "https://example.test?2=two&1=one",
+    "pairs": [
+      [
+        "1",
+        "one"
+      ],
+      [
+        "0",
+        "zero"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0650",
+    "op": "replaceQuery",
+    "url": "https://example.test?2=two&1=one",
+    "pairs": [
+      [
+        "a",
+        "!'()*~"
+      ],
+      [
+        "\u7a7a",
+        "\u4f60"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0651",
+    "op": "replaceQuery",
+    "url": "https://example.test?2=two&1=one",
+    "pairs": [
+      [
+        "bare",
+        ""
+      ],
+      [
+        "space",
+        " "
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0652",
+    "op": "replaceQuery",
+    "url": "https://\u4f8b\u5b50.test?x=\u4f60",
+    "pairs": []
+  },
+  {
+    "id": "replaceQuery-0653",
+    "op": "replaceQuery",
+    "url": "https://\u4f8b\u5b50.test?x=\u4f60",
+    "pairs": [
+      [
+        "x",
+        "one"
+      ],
+      [
+        "x",
+        "two"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0654",
+    "op": "replaceQuery",
+    "url": "https://\u4f8b\u5b50.test?x=\u4f60",
+    "pairs": [
+      [
+        "1",
+        "one"
+      ],
+      [
+        "0",
+        "zero"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0655",
+    "op": "replaceQuery",
+    "url": "https://\u4f8b\u5b50.test?x=\u4f60",
+    "pairs": [
+      [
+        "a",
+        "!'()*~"
+      ],
+      [
+        "\u7a7a",
+        "\u4f60"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0656",
+    "op": "replaceQuery",
+    "url": "https://\u4f8b\u5b50.test?x=\u4f60",
+    "pairs": [
+      [
+        "bare",
+        ""
+      ],
+      [
+        "space",
+        " "
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0657",
+    "op": "replaceQuery",
+    "url": "https://example.test?bad=%FF",
+    "pairs": []
+  },
+  {
+    "id": "replaceQuery-0658",
+    "op": "replaceQuery",
+    "url": "https://example.test?bad=%FF",
+    "pairs": [
+      [
+        "x",
+        "one"
+      ],
+      [
+        "x",
+        "two"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0659",
+    "op": "replaceQuery",
+    "url": "https://example.test?bad=%FF",
+    "pairs": [
+      [
+        "1",
+        "one"
+      ],
+      [
+        "0",
+        "zero"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0660",
+    "op": "replaceQuery",
+    "url": "https://example.test?bad=%FF",
+    "pairs": [
+      [
+        "a",
+        "!'()*~"
+      ],
+      [
+        "\u7a7a",
+        "\u4f60"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0661",
+    "op": "replaceQuery",
+    "url": "https://example.test?bad=%FF",
+    "pairs": [
+      [
+        "bare",
+        ""
+      ],
+      [
+        "space",
+        " "
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0662",
+    "op": "replaceQuery",
+    "url": "https://example.test/path?bare&empty=&plus=a+b",
+    "pairs": []
+  },
+  {
+    "id": "replaceQuery-0663",
+    "op": "replaceQuery",
+    "url": "https://example.test/path?bare&empty=&plus=a+b",
+    "pairs": [
+      [
+        "x",
+        "one"
+      ],
+      [
+        "x",
+        "two"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0664",
+    "op": "replaceQuery",
+    "url": "https://example.test/path?bare&empty=&plus=a+b",
+    "pairs": [
+      [
+        "1",
+        "one"
+      ],
+      [
+        "0",
+        "zero"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0665",
+    "op": "replaceQuery",
+    "url": "https://example.test/path?bare&empty=&plus=a+b",
+    "pairs": [
+      [
+        "a",
+        "!'()*~"
+      ],
+      [
+        "\u7a7a",
+        "\u4f60"
+      ]
+    ]
+  },
+  {
+    "id": "replaceQuery-0666",
+    "op": "replaceQuery",
+    "url": "https://example.test/path?bare&empty=&plus=a+b",
+    "pairs": [
+      [
+        "bare",
+        ""
+      ],
+      [
+        "space",
+        " "
+      ]
+    ]
+  }
+]

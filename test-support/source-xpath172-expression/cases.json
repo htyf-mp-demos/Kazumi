@@ -1,0 +1,146 @@
+[
+  {
+    "id": "expr-00",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and !false]"
+  },
+  {
+    "id": "expr-01",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[false or (true ? true : false)]"
+  },
+  {
+    "id": "expr-02",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (false ? false : true)]"
+  },
+  {
+    "id": "expr-03",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true or ('x' == 'y')]"
+  },
+  {
+    "id": "expr-04",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and ('x' == 'x')]"
+  },
+  {
+    "id": "expr-05",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (1 + 2 == 3)]"
+  },
+  {
+    "id": "expr-06",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (2 * 3 == 6)]"
+  },
+  {
+    "id": "expr-07",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (null ?? false)]"
+  },
+  {
+    "id": "expr-08",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (foo ?? true)]"
+  },
+  {
+    "id": "expr-09",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (0x10 == 16)]"
+  },
+  {
+    "id": "expr-10",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and [1]]"
+  },
+  {
+    "id": "expr-11",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and {\"a\": 1}]"
+  },
+  {
+    "id": "expr-12",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and foo[0]]"
+  },
+  {
+    "id": "expr-13",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and foo.bar]"
+  },
+  {
+    "id": "expr-14",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and unknown(1)]"
+  },
+  {
+    "id": "expr-15",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (false || true)]"
+  },
+  {
+    "id": "expr-16",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (1 & 1 == 1)]"
+  },
+  {
+    "id": "expr-17",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (1 << 2 == 4)]"
+  },
+  {
+    "id": "expr-18",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (true ? true : false ? false : true)]"
+  },
+  {
+    "id": "expr-19",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (this ?? true)]"
+  },
+  {
+    "id": "expr-20",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and '']"
+  },
+  {
+    "id": "expr-21",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (2 / 2 == 1)]"
+  },
+  {
+    "id": "expr-22",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (3 ~/ 2 == 1)]"
+  },
+  {
+    "id": "expr-23",
+    "op": "query",
+    "html": "<main id=\"m\"><ul id=\"u\"><li id=\"a\" class=\"red hot\" data-x=\"Ab\"><a href=\"/a\"> Alpha <b>Bold</b></a><n>2</n></li><li id=\"b\" class=\"blue\"><a href=\"/b\">Beta</a><n>9007199254740993</n></li><li id=\"c\" class=\"red\"><a>Gamma</a><n>0x10</n></li></ul><p id=\"p\">Tail</p><!--comment--></main>",
+    "expression": "//li[true and (3 % 2 == 1)]"
+  }
+]

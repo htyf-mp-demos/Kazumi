@@ -1,0 +1,761 @@
+[
+  {
+    "id": "same-host",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": " Verified/1 "
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "scheme-port-path",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "http://example.test/",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test:8443/deep/path",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "ftp://example.test/root",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "domain-children",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://sub.example.test",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://deep.sub.example.test",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://badexample.test",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test.other",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://other.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "domain-parent-sibling",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://a.example.test",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://b.example.test",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://deep.a.example.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "rule-isolation",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": "UA/a"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "other"
+      },
+      {
+        "op": "save",
+        "cookie": "b=2",
+        "url": "https://example.test/verify",
+        "rule": "other",
+        "ua": "UA/b"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "other"
+      }
+    ]
+  },
+  {
+    "id": "overwrite-order",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1;b=2;a=3;c=4",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "save",
+        "cookie": "b=last;d=5",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "domain-order",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=parent",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "save",
+        "cookie": "a=child",
+        "url": "https://sub.example.test",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://sub.example.test",
+        "rule": "rule"
+      },
+      {
+        "op": "save",
+        "cookie": "a=updated",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://sub.example.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "child-saved-first",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=child",
+        "url": "https://sub.example.test",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "save",
+        "cookie": "a=parent",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://sub.example.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "agent-per-rule",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": "First"
+      },
+      {
+        "op": "save",
+        "cookie": "b=2",
+        "url": "https://other.test",
+        "rule": "rule",
+        "ua": "Second"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://other.test",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://unrelated.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "empty-cookie-agent",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": " UA/empty "
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "blank-agent-keeps-prior",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": "UA/first"
+      },
+      {
+        "op": "save",
+        "cookie": "a=2",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": " \t\n "
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "null-agent-keeps-prior",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": "UA/first"
+      },
+      {
+        "op": "save",
+        "cookie": "a=2",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "invalid-url-agent-first",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "http://[",
+        "rule": "rule",
+        "ua": " UA/bad "
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "relative-url",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "/verify",
+        "rule": "rule",
+        "ua": "UA/relative"
+      },
+      {
+        "op": "read",
+        "url": "/search",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "empty-url",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "",
+        "rule": "rule",
+        "ua": "UA/emptyurl"
+      },
+      {
+        "op": "read",
+        "url": "",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "ipv4",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "http://127.0.0.1:123/",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://127.0.0.1:456/",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://127.0.0.2",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "ipv6",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://[::1]:8443/",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "http://[::1]:80/",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://[::2]",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "case-host",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://EXAMPLE.test/",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "leading-dot-host",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://.example.test/",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://sub.example.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "trailing-dot-host",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test./",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "https://sub.example.test./",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "escaped-ascii-host",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://%65xample.test/",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-trim",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": " ; a = x=y== ; b= ; no-equal ; =invalid; c = three ; ",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-source-whitespace",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=b;﻿c﻿=﻿d﻿",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": "UA/source"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-non-ascii",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "中文=值;valid=ok;emoji=🎉;é=2",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-name-controls",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "bad\u0001=1;bad=2;good=ok",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-name-separators",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "bad(name=1;bad,name=2;bad/name=3;bad:name=4;good=5",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-value-controls",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=x\u0001y;b=xy;c=valid",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-value-space-comma-slash",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=x y;b=x,y;c=x/y;d=x\\y;e=ok",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-values-quotes",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=\"abc\";b=\"\";c=\"x=y\";d=x\"y;e=\"x y\";f=last",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-attribute-like-pairs",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1;Path=/;Domain=.example.test;Max-Age=0;Secure;HttpOnly;SameSite=None",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "http://sub.example.test",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "last-invalid-keeps-old",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=valid;b=old",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "save",
+        "cookie": "a=bad value;b=\"new\"",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "cookie-name-case",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "A=1;a=2",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": null
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "no-cookies",
+    "actions": [
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "read",
+        "url": "http://[",
+        "rule": "rule"
+      }
+    ]
+  },
+  {
+    "id": "session-restart",
+    "actions": [
+      {
+        "op": "save",
+        "cookie": "a=1",
+        "url": "https://example.test/verify",
+        "rule": "rule",
+        "ua": "UA/old"
+      },
+      {
+        "op": "read",
+        "url": "https://example.test/search",
+        "rule": "rule"
+      },
+      {
+        "op": "restart"
+      }
+    ]
+  }
+]

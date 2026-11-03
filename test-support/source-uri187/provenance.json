@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-10-29T19:59:48.946323+00:00",
+  "completeOriginalEpisodeFunctionCopied": true,
+  "completePinnedDioGetterCopied": true,
+  "referenceSource": {
+    "../lib/utils/episode_url.dart": "9a69af3f78d6fdb8b9ed273d552c4c1b0f0edc3b03338fe711b4ec68e96f42e4",
+    ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/options.dart": "24184024b1c2d36d966d9dc140ffd4667e85ba33d42939355ab02a4dbf52eddd"
+  },
+  "compiler": "Dart3.13.7 --csp -O1",
+  "compilerSourceSha256": "b9ef4ebf69a97b48d2128ea29ca13a7d71be687e8db33700ee8a861ce02f4a12",
+  "rawCompiledSha256": "bff718cb4d16a33808e0215a05b2007d8e0b343723dd676638e1db57ded6fece",
+  "portedCompiledSha256": "7d84c499503adcf13ee2611a7be083d7381599509b66e372541224a8201e0dc9",
+  "productionRuntimeSha256": "9305b89c224d50f89f58e4f56d6c914fdde85fb237ea042973c0c47bad790fa7",
+  "integerVmPort": "Existing SourceRuleInt reproduces native VM signed-int64 parse; two compiler integer-parse entrypoints use it. BigInt only private ports, public results serialize as strings/booleans/pairs.",
+  "isolation": "All858compiler-created functions have private prototypes;4Function prototype writes/private Object table/dispatch metadata are redirected locally.476nonextensiblehost objects and globals remain unchanged over1186cases.",
+  "runtimeBoundary": "Node VM and original Dart comparisons do not establish exhaustive Hermes, transport, cookie or UI equivalence.",
+  "failedAlternativesRetained": [
+    ".htyf/uri184-prototype",
+    ".htyf/uri187-prototype",
+    ".htyf/uri187-bigint",
+    ".htyf/uri187-final/package-before-function-review.log"
+  ],
+  "referenceCases": 1186
+}

@@ -1,0 +1,16 @@
+{
+  "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
+  "sourceFiles": {
+    "lib/utils/search_parser.dart": "da700432d5c1c6e363b6dfbedf2ebdbce766c3651462796a5ea113d3681604b3",
+    "lib/utils/date_time.dart": "0356f9bf80de2557e8e1fc75998f5df61917f631f8cd93bfed1c529719d5fa7b",
+    "lib/pages/search/search_widgets.dart": "fa507c1a12e420be74977dfff5a16fce69604d4a5d988e3a28e48e362dd62e49",
+    "lib/request/apis/bangumi_api.dart": "5f7eee8480c0969aeb77e40aeff7d2754429d2e6d534720b054877f8fb355fdf"
+  },
+  "adaptation": "Only date_time import rewritten to local copied pure source; complete parser/date source retained. Label helpers extracted without modification. Request parameter builder and generic number helper extracted unchanged into RefApi.",
+  "files": {
+    "source-parser.dart": "659fb0427e99a4f360f3b704e0016b02ced8037e7d8396d59b776ca3802a3442",
+    "source-date-time.dart": "0356f9bf80de2557e8e1fc75998f5df61917f631f8cd93bfed1c529719d5fa7b",
+    "source-labels.dart": "db0222d9674e7c45970d3a6b990e1810928b2166a57bf6e9aae4ebf9d9abee3f",
+    "source-request.dart": "cc88bdf9657376695fcb10ff80d81c7dcfcd645ee94d0ac6c8ad237c99ddc201"
+  }
+}

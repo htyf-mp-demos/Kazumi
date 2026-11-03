@@ -1,0 +1,81 @@
+[
+                  if (compact) ...[
+                    SubmenuButton(
+                        menuChildren: _aspectRatioItems,
+                        child: const Text('视频比例')),
+                    SubmenuButton(
+                        menuChildren: _speedItems, child: const Text('倍速')),
+                    SubmenuButton(
+                        menuChildren: _superResolutionItems,
+                        child: const Text('超分辨率')),
+                    _syncPlayMenuItem,
+                  ],
+                  KazumiMenuItem(
+                    onPressed: widget.showDanmakuSwitch,
+                    label: '弹幕切换',
+                  ),
+                  if (compact) _danmakuSettingsMenuItem,
+                  KazumiMenuItem(
+                    onPressed: widget.showVideoInfo,
+                    label: '视频详情',
+                  ),
+                  KazumiMenuItem(
+                    onPressed: () {
+                      final needRestart = playerController.playback.playing;
+                      playerController.pause();
+                      RemotePlay()
+                          .castVideo(playerController.videoUrl,
+                              videoPageController.currentPlugin.referer)
+                          .whenComplete(() {
+                        if (mounted && needRestart) {
+                          playerController.play();
+                        }
+                      });
+                    },
+                    label: '远程投屏',
+                  ),
+                  KazumiMenuItem(
+                    onPressed: playerController.launchExternalPlayer,
+                    label: '外部播放',
+                  ),
+                  SubmenuButton(
+                    menuChildren: [
+                      KazumiMenuItem(
+                        onPressed: TimedShutdownService().cancel,
+                        label: '不开启',
+                        selected: !TimedShutdownService().isActive,
+                      ),
+                      for (final int minutes in [15, 30, 60])
+                        KazumiMenuItem(
+                          onPressed: () {
+                            TimedShutdownService().start(minutes,
+                                onExpired: widget.pauseForTimedShutdown);
+                            KazumiDialog.showToast(
+                                message:
+                                    '已设置 ${TimedShutdownService().formatMinutesToDisplay(minutes)} 后定时关闭');
+                          },
+                          label: '$minutes 分钟',
+                          selected:
+                              TimedShutdownService().setMinutes == minutes,
+                        ),
+                      KazumiMenuItem(
+                        onPressed: () {
+                          TimedShutdownService.showCustomTimerDialog(
+                            onExpired: widget.pauseForTimedShutdown,
+                          );
+                        },
+                        label: '自定义',
+                      ),
+                    ],
+                    child: ValueListenableBuilder<int>(
+                      valueListenable:
+                          TimedShutdownService().remainingSecondsNotifier,
+                      builder: (context, remainingSeconds, _) => Text(
+                        remainingSeconds > 0
+                            ? "定时关闭 (${TimedShutdownService().formatRemainingTime()})"
+                            : "定时关闭",
+                      ),
+                    ),
+                  ),
+                  if (!compact) _syncPlayMenuItem,
+                ]
