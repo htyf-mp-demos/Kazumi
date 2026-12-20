@@ -38,7 +38,7 @@ import {
 import type { StackNavigationProp } from '@react-navigation/stack';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ScreenHeader } from '@/components/ScreenHeader';
-import { RatingReviewDialog } from '@/components/RatingReviewDialog';
+import { showRatingReviewDialog } from '@/components/RatingReviewDialog';
 import { AppIcon } from '@/components/AppIcon';
 import type { RootStackParamList } from '@/navigation/types';
 import { type DetailTab, type JsonObject } from '@/services/content-api';
@@ -73,6 +73,7 @@ type InfoPageRow = { key: string } & (
 /** 按 Flutter InfoPage 的封面背景、五标签、追番菜单和浮动观看按钮组织详情。 */
 export function InfoScreen() {
   const live = useRef(true);
+  const reviewOpening = useRef(false);
   useEffect(() => {
     live.current = true;
     return () => {
@@ -119,7 +120,6 @@ export function InfoScreen() {
   const settings = useSettingsStore(s => s.settings);
   const rules = usePluginStore(s => s.installedRules);
 
-  const [sheet, setSheet] = useState<'review' | null>(null);
   const hasReview = !!(
     (item.interest?.rate ?? 0) > 0 || item.interest?.comment.trim()
   );
@@ -205,6 +205,7 @@ export function InfoScreen() {
     });
   }
   function openReview() {
+    if (reviewOpening.current) return;
     if (!settings.bangumiAccessToken.trim()) {
       showSourceMessage('请先在同步设置中绑定 Bangumi');
       return;
@@ -213,7 +214,36 @@ export function InfoScreen() {
       showSourceMessage('请先追番');
       return;
     }
-    setSheet('review');
+    reviewOpening.current = true;
+    void showRatingReviewDialog(item, async payload => {
+      if (!collected) throw Error('请先追番');
+      const editing =
+        (item.interest?.rate ?? 0) > 0 || !!item.interest?.comment.trim();
+      await accountRequest(`/v0/users/-/collections/${item.id}`, {
+        method: 'POST',
+        body: JSON.stringify({
+          type: toRemoteType[collected.type],
+          rate: payload.score,
+          comment: payload.comment,
+          tags: payload.tags,
+        }),
+      });
+      review(item.id, {
+        rating: payload.score,
+        comment: payload.comment,
+        tags: payload.tags,
+      });
+      details.applyReview(payload);
+      await Promise.all([
+        details.reload('comments'),
+        details.refreshMetadata(),
+      ]);
+      if (live.current)
+        showSourceMessage(editing ? '吐槽已更新' : '吐槽已发表');
+      return true;
+    }).finally(() => {
+      reviewOpening.current = false;
+    });
   }
   function watch() {
     if (!rules.length) {
@@ -231,7 +261,6 @@ export function InfoScreen() {
   }
   function changeCollect(type: CollectTypeValue) {
     if (useCollectStore.getState().getCollectType(item.id) === type) return;
-    setSheet(null);
     void changeSourceCollect(item, type, {
       chooseDelete,
       toast: showSourceMessage,
@@ -578,39 +607,7 @@ export function InfoScreen() {
         )}
       </Pressable>
 
-      {sheet === 'review' ? (
-        <RatingReviewDialog
-          item={item}
-          onClose={() => setSheet(null)}
-          onSubmit={async payload => {
-            if (!collected) throw Error('请先追番');
-            const editing =
-              (item.interest?.rate ?? 0) > 0 || !!item.interest?.comment.trim();
-            await accountRequest(`/v0/users/-/collections/${item.id}`, {
-              method: 'POST',
-              body: JSON.stringify({
-                type: toRemoteType[collected.type],
-                rate: payload.score,
-                comment: payload.comment,
-                tags: payload.tags,
-              }),
-            });
-            review(item.id, {
-              rating: payload.score,
-              comment: payload.comment,
-              tags: payload.tags,
-            });
-            details.applyReview(payload);
-            await Promise.all([
-              details.reload('comments'),
-              details.refreshMetadata(),
-            ]);
-            if (live.current)
-              showSourceMessage(editing ? '吐槽已更新' : '吐槽已发表');
-            return true;
-          }}
-        />
-      ) : null}
+
     </View>
   );
 }

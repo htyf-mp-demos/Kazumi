@@ -18,7 +18,7 @@ const source = {
 };
 const audit = JSON.parse(fs.readFileSync('.htyf-migration/source-state.json'));
 for (const [dest, file] of Object.entries(source)) {
-  const absolute = path.join(root, '..', file),
+  const absolute = path.join(root, '../../../github/Kazumi', file),
     actual = sha(absolute);
   if (actual !== audit.pendingSource.manifest[file])
     throw Error(`Source baseline mismatch:${file}`);
@@ -96,7 +96,7 @@ write('provenance.json', {
   sourceFiles: Object.fromEntries(
     Object.entries(source).map(([dest, p]) => [
       p,
-      sha(path.join(root, '..', p)),
+      sha(path.join(root, '../../../github/Kazumi', p)),
     ]),
   ),
   copies: Object.fromEntries(

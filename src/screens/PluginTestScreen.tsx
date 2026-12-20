@@ -1,3 +1,5 @@
+import URLParse from 'url-parse';
+import { ruleModeSummary } from '@/utils/rule-editor';
 import { showSourceMessage } from '@/services/source-toast';
 import { KeyboardAvoidingView, Platform, ScrollView, View } from 'react-native';
 import { useRoute, type RouteProp } from '@react-navigation/native';
@@ -115,7 +117,13 @@ export function PluginTestScreen() {
             variant="bodyMedium"
             style={{ marginTop: 8, color: colors.onPrimaryContainer }}
           >
-            一次测试，检查搜索请求、结果解析和播放线路。
+            {rule.scriptSource
+              ? 'JavaScript'
+              : ruleModeSummary(
+                  rule.searchMode,
+                  rule.chapterMode,
+                  URLParse(rule.baseUrl).hostname,
+                )}
           </Text>
         </View>
         <View style={{ height: 20 }} />

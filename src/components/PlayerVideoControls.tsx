@@ -1,3 +1,4 @@
+import { AppText } from '@/components/AppText';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import {
   SourceDanmakuComposer,
@@ -15,6 +16,7 @@ import {
   useSourcePlayerPanelMotion,
 } from './SourcePlayerPanelSlide';
 import { SourcePlayPauseIcon } from './SourcePlayPauseIcon';
+import { FlutterCircularProgress } from './FlutterCircularProgress';
 import { showSourcePlayerSkipDialog } from './SourcePlayerSkipDialog';
 import {
   sourceSkipTargetSeconds,
@@ -22,10 +24,21 @@ import {
   type SourceSkipSeconds,
 } from '@/utils/source-player-panel';
 import { sourceRuleDoubleText } from '@/collector/parse/source-rule-values';
-import { sourcePlayerDuration } from '@/utils/source-player-hud';
-import { collectIcons } from '@/components/CollectButton';
 import {
+  sourceIconButtonInkPosition,
+  sourceStandardIconButtonState,
+} from '@/utils/source-icon-button';
+import { useSourceInkRipple } from './SourceInkRipple';
+import { useSourceTooltip } from './SourceTooltip';
+import { useAnimatedRef } from 'react-native-reanimated';
+import { sourceRuleActionPadding } from '@/utils/source-rule-dialog';
+import { sourcePlayerDuration } from '@/utils/source-player-hud';
+import { collectIcons, collectLabels } from '@/components/CollectButton';
+import {
+  createContext,
   useCallback,
+  useContext,
+  useEffect,
   useLayoutEffect,
   useMemo,
   useRef,
@@ -36,11 +49,13 @@ import {
   AppState,
   Keyboard,
   type GestureResponderEvent,
+  type PointerEvent,
   Image,
   Platform,
   Text,
   PanResponder,
   Pressable,
+  StyleSheet,
   View,
   useWindowDimensions,
 } from 'react-native';
@@ -56,7 +71,7 @@ import Svg, {
 import { AppIcon, type AppIconName } from '@/components/AppIcon';
 import { FlutterLabel } from '@/components/FlutterLabel';
 import { FlutterText } from '@/components/FlutterText';
-import { CapsuleRow } from '@/components/CapsuleRow';
+import { CapsuleRow, type PortraitEdge } from '@/components/CapsuleRow';
 import { playerAssets } from '@/content/player-assets';
 import { useSettingsStore } from '@/stores/settings-store';
 import { colors, useThemeColors } from '@/theme/colors';
@@ -65,7 +80,6 @@ import type {
   PlayerMenuDestination,
   PlayerMenuKind,
   SourceAspectMode,
-  SourceSuperResolutionMode,
 } from '@/utils/source-player-menu';
 import { MaterialMenu } from '@/components/MaterialMenu';
 import { PageOverlay } from '@/components/PageOverlay';
@@ -74,6 +88,7 @@ import type { CollectTypeValue } from '@/types/bangumi';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 const timeLabel = (seconds: number) => sourcePlayerDuration(seconds * 1000);
+const HudTooltipVisibility = createContext(true);
 
 export function PlayerIconButton({
   label,
@@ -81,31 +96,179 @@ export function PlayerIconButton({
   children,
   onPress,
   onLongPress,
+  disabled,
+  showTooltip = true,
 }: {
   label: string;
   icon?: AppIconName;
   children?: ReactNode;
   onPress: () => void;
   onLongPress?: () => void;
+  disabled?: boolean;
+  showTooltip?: boolean;
 }) {
   return (
+    <PlayerHudButton label={label} onPress={onPress} onLongPress={onLongPress}
+      disabled={disabled} tooltipLabel={showTooltip ? label : undefined}>
+      {children ?? (icon ? <AppIcon name={icon} size={24} color="#fff" /> : null)}
+    </PlayerHudButton>
+  );
+}
+
+function PlayerHudButton({
+  label,
+  children,
+  onPress,
+  onLongPress,
+  text = false,
+  disabled = false,
+  tooltipLabel,
+}: {
+  label: string;
+  children: ReactNode;
+  onPress: () => void;
+  onLongPress?: () => void;
+  text?: boolean;
+  disabled?: boolean;
+  tooltipLabel?: string;
+}) {
+  const palette = useThemeColors();
+  const button = useAnimatedRef<View>();
+  const tooltipVisible = useContext(HudTooltipVisibility);
+  const tooltip = useSourceTooltip(tooltipVisible ? tooltipLabel ?? '' : '', button, true);
+  const touchTooltip = Boolean(tooltipVisible && tooltipLabel && !tooltip.mouseMode && !onLongPress);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const { tapSize, materialSize, rgb } = sourceStandardIconButtonState(
+    { selected: text },
+    palette,
+  );
+  const { fontScale } = useWindowDimensions();
+  const [horizontal, vertical] = sourceRuleActionPadding('text', false, fontScale);
+  const bodyHeight = text ? Math.max(materialSize, 20 * fontScale + vertical * 2) : materialSize;
+  const controlHeight = Math.max(tapSize, bodyHeight);
+  const bounds = useRef({
+    x: text ? 0 : (tapSize - materialSize) / 2,
+    y: (controlHeight - bodyHeight) / 2,
+    width: text ? 64 : materialSize,
+    height: bodyHeight,
+  });
+  const ink = useSourceInkRipple();
+  const inkActive = useRef(false);
+  const cancelTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const clearCancel = () => {
+    if (cancelTimer.current !== null) clearTimeout(cancelTimer.current);
+    cancelTimer.current = null;
+  };
+  useEffect(() => clearCancel, []);
+  const cancel = () => {
+    clearCancel();
+    if (!inkActive.current) return;
+    inkActive.current = false;
+    ink.cancel();
+  };
+  const begin = (event: GestureResponderEvent) => {
+    if (disabled) return;
+    cancel();
+    const { locationX, locationY } = event.nativeEvent;
+    const point = sourceIconButtonInkPosition([locationX, locationY], bounds.current);
+    if (!point) return;
+    const { width, height } = bounds.current;
+    ink.begin(point, [width, height], rgb);
+    inkActive.current = true;
+  };
+  const disabledRef = useRef(disabled);
+  disabledRef.current = disabled;
+  const confirm = (action: () => void) => {
+    if (disabledRef.current) return;
+    clearCancel();
+    if (!inkActive.current) {
+      const { width, height } = bounds.current;
+      ink.begin([width / 2, height / 2], [width, height], rgb);
+    }
+    inkActive.current = false;
+    ink.confirm();
+    action();
+  };
+  return (
     <Pressable
+      ref={button}
+      collapsable={false}
       accessibilityRole="button"
       accessibilityLabel={label}
-      onPress={onPress}
-      onLongPress={onLongPress}
-      delayLongPress={500}
-      style={({ pressed }) => ({
-        width: 48,
-        height: 48,
+      accessibilityState={{ disabled }}
+      focusable={!disabled}
+      disabled={disabled && !tooltipLabel}
+      onPress={() => { if (tooltip.allowPress()) confirm(onPress); }}
+      onLongPress={onLongPress
+        ? () => { tooltip.cancel(); confirm(onLongPress); }
+        : touchTooltip ? () => { if (tooltip.longPress()) cancel(); } : undefined}
+      onTouchStart={event => tooltip.pointerDown(event.nativeEvent.identifier)}
+      onTouchEnd={event => tooltip.release(event.nativeEvent.identifier)}
+      onPointerDown={event => tooltip.pointerDown(event.nativeEvent.pointerId, event.nativeEvent.pointerType)}
+      onPointerUp={event => tooltip.release(event.nativeEvent.pointerId)}
+      onPressIn={begin}
+      onPressOut={() => {
+        clearCancel();
+        // Pressability dispatches press-out before a successful onPress.
+        cancelTimer.current = setTimeout(cancel, 0);
+      }}
+      onTouchCancel={() => { tooltip.cancel(); cancel(); }}
+      onPointerCancel={() => { tooltip.cancel(); cancel(); }}
+      unstable_pressDelay={touchTooltip ? 100 : 0}
+      delayLongPress={touchTooltip ? 400 : 500}
+      onHoverIn={() => { setHovered(true); tooltip.enter(); }}
+      onHoverOut={() => { setHovered(false); tooltip.exit(); }}
+      onFocus={() => setFocused(true)}
+      onBlur={() => setFocused(false)}
+      style={{
+        width: text ? undefined : tapSize,
+        height: controlHeight,
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: pressed ? '#ffffff1a' : 'transparent',
-        borderRadius: 24,
-      })}
+      }}
     >
-      {children ??
-        (icon ? <AppIcon name={icon} size={24} color="#fff" /> : null)}
+      {({ pressed }) => {
+        const { overlay } = sourceStandardIconButtonState(
+          { pressed, hovered, focused, selected: text, disabled },
+          palette,
+        );
+        return (
+          <>
+            {tooltip.anchorProbe}
+            <View
+              testID={text ? "player-text-material" : "player-icon-material"}
+              onLayout={event => {
+                const layout = event.nativeEvent.layout;
+                bounds.current = layout;
+                ink.resize([layout.width, layout.height]);
+              }}
+              pointerEvents="none"
+              style={{
+                width: text ? undefined : materialSize,
+                minWidth: text ? 64 : undefined,
+                paddingHorizontal: text ? horizontal : undefined,
+                height: bodyHeight,
+                alignItems: 'center',
+                justifyContent: 'center',
+                backgroundColor: overlay,
+                borderRadius: bodyHeight / 2,
+              }}
+            >
+              <View
+                pointerEvents="none"
+                style={[
+                  StyleSheet.absoluteFill,
+                  { borderRadius: bodyHeight / 2, overflow: 'hidden' },
+                ]}
+              >
+                {ink.layer}
+              </View>
+              {children}
+            </View>
+          </>
+        );
+      }}
     </Pressable>
   );
 }
@@ -138,7 +301,63 @@ type SeekInteractions = {
   onSeekEnd?: (cancelled: boolean, token: number) => void;
 };
 /** Source PlayerProgressBar: 5pt track, 8pt thumb, 18pt drag glow, 5% semantics. */
+function progressTime(duration: number, fraction: number) {
+  return Math.round(Math.trunc(duration * 1000) * fraction) / 1000;
+}
+
+function progressFraction(seconds: number, duration: number) {
+  const totalMs = Math.trunc(duration * 1000);
+  return totalMs > 0 ? Math.max(0, Math.min(1, Math.trunc(seconds * 1000) / totalMs)) : 0;
+}
+
+// Tabular digits share a width until the hour field or font scale changes.
+// Scope native layout callbacks to that format so a retired view cannot move a new preview.
+function ProgressPreview({ label, width, barHeight, anchor }: {
+  label: string;
+  width: number;
+  barHeight: number;
+  anchor: number;
+}) {
+  const [tooltipWidth, setTooltipWidth] = useState(0);
+  return (
+    <View
+      testID="source-player-progress-preview"
+      pointerEvents="none"
+      accessibilityElementsHidden
+      importantForAccessibility="no-hide-descendants"
+      onLayout={event => setTooltipWidth(event.nativeEvent.layout.width)}
+      style={{
+        position: 'absolute',
+        bottom: barHeight + 8,
+        start: 0,
+        maxWidth: width,
+        transform: [{
+          translateX: Math.max(0, Math.min(
+            width - tooltipWidth,
+            anchor - tooltipWidth / 2,
+          )),
+        }],
+        backgroundColor: 'rgba(0,0,0,0.85)',
+        borderRadius: 8,
+        paddingHorizontal: 10,
+        paddingVertical: 6,
+        opacity: tooltipWidth > 0 ? 1 : 0,
+      }}
+    >
+      <AppText
+        numberOfLines={1}
+        style={{ writingDirection: 'ltr', color: '#fff', fontSize: 12, fontVariant: ['tabular-nums'] }}
+      >
+        {label}
+      </AppText>
+    </View>
+  );
+}
+
 function PlayerProgress({
+  visible,
+  canTouch,
+  isCurrent,
   time,
   buffered,
   duration,
@@ -149,6 +368,9 @@ function PlayerProgress({
   onSeekEnd,
   sideLabels = false,
 }: SeekInteractions & {
+  visible: boolean;
+  canTouch: () => boolean;
+  isCurrent: () => boolean;
   sideLabels?: boolean;
   time: number;
   buffered: number;
@@ -159,9 +381,16 @@ function PlayerProgress({
   const [width, setWidth] = useState(0),
     [preview, setPreview] = useState<number | null>(null),
     [labelSize, setLabelSize] = useState({ width: 0, height: 0 });
+  const [hover, setHover] = useState<number | null>(null);
+  const [mouseDown, setMouseDown] = useState(false);
+  const { fontScale } = useWindowDimensions();
+  useLayoutEffect(() => {
+    if (visible) return;
+    setHover(null);
+    setMouseDown(false);
+  }, [visible]);
   const inset = sideLabels ? labelSize.width + 13 : 0,
-    trackLength = width - 2 * inset - 5,
-    seekable = duration > 0 && trackLength > 0;
+    trackLength = width - 2 * inset - 5;
   const drag = useMemo(
     () => ({
       position: null as number | null,
@@ -172,21 +401,32 @@ function PlayerProgress({
     [],
   );
   const latest = useRef({
+    isCurrent,
+    canTouch,
+    visible,
     width,
     inset,
+    time,
     duration,
+    onSeek,
     onSeekStart,
     onSeekUpdate,
     onSeekEnd,
   });
   latest.current = {
+    isCurrent,
+    canTouch,
+    visible,
     width,
     inset,
+    time,
     duration,
+    onSeek,
     onSeekStart,
     onSeekUpdate,
     onSeekEnd,
   };
+  const canInteract = () => latest.current.visible && latest.current.isCurrent();
   useLayoutEffect(() => {
     drag.alive = true;
     return () => {
@@ -200,71 +440,128 @@ function PlayerProgress({
       }
     };
   }, [drag, onDraggingChange]);
-  const fraction = (x: number) =>
-    Math.max(
-      0,
-      Math.min(
-        1,
-        (x - latest.current.inset - 2.5) /
-          Math.max(1, latest.current.width - 2 * latest.current.inset - 5),
-      ),
-    );
+  const fraction = (x: number) => {
+    const { inset: edge, width: measuredWidth } = latest.current;
+    const length = measuredWidth - 2 * edge - 5;
+    return length > 0 ? Math.max(0, Math.min(1, (x - edge - 2.5) / length)) : 0;
+  };
   const pan = useMemo(
-    () =>
-      PanResponder.create({
-        onStartShouldSetPanResponder: () =>
-          latest.current.duration > 0 &&
-          latest.current.width > 2 * latest.current.inset + 5,
+    () => {
+      const canDrag = () => {
+        const { duration, width, inset, isCurrent, canTouch } = latest.current;
+        return (
+          isCurrent() &&
+          (drag.position !== null || canTouch()) &&
+          duration > 0 &&
+          width > 2 * inset + 5
+        );
+      };
+      const endDrag = (cancelled: boolean) => {
+        if (!drag.alive) return;
+        if (drag.position !== null) {
+          const canCommit = !cancelled && canDrag();
+          if (drag.finish) drag.finish(!canCommit, drag.token);
+          else if (canCommit) onSeek(progressTime(latest.current.duration, drag.position));
+        }
+        drag.position = null;
+        setPreview(null);
+        setMouseDown(false);
+        onDraggingChange(false);
+      };
+      const canStartDrag = () => drag.alive && drag.position === null && canDrag();
+      const responder = PanResponder.create({
+        onStartShouldSetPanResponder: canStartDrag,
         onPanResponderGrant: event => {
-          if (!drag.alive) return;
+          if (!canStartDrag()) return;
           onDraggingChange(true);
+          setHover(null);
           drag.position = fraction(event.nativeEvent.locationX);
           drag.token = latest.current.onSeekStart?.() ?? -1;
           drag.finish = latest.current.onSeekEnd;
           latest.current.onSeekUpdate?.(
-            Math.round(drag.position * latest.current.duration * 1000) / 1000,
+            progressTime(latest.current.duration, drag.position),
             drag.token,
           );
           setPreview(drag.position);
         },
         onPanResponderMove: event => {
           if (!drag.alive || drag.position === null) return;
+          if (!canDrag()) {
+            endDrag(true);
+            return;
+          }
           drag.position = fraction(event.nativeEvent.locationX);
           latest.current.onSeekUpdate?.(
-            Math.round(drag.position * latest.current.duration * 1000) / 1000,
+            progressTime(latest.current.duration, drag.position),
             drag.token,
           );
           setPreview(drag.position);
         },
-        onPanResponderRelease: () => {
-          if (!drag.alive) return;
-          if (drag.position !== null) {
-            if (drag.finish)
-              drag.finish(latest.current.duration <= 0, drag.token);
-            else onSeek(drag.position * latest.current.duration);
-          }
-          drag.position = null;
-          setPreview(null);
-          onDraggingChange(false);
+        onPanResponderRelease: () => endDrag(false),
+        onPanResponderTerminate: () => endDrag(true),
+      });
+      return {
+        panHandlers: responder.panHandlers,
+        cancelDrag: () => {
+          endDrag(true);
+          setHover(null);
         },
-        onPanResponderTerminate: () => {
-          if (!drag.alive) return;
-          if (drag.position !== null) drag.finish?.(true, drag.token);
-          drag.position = null;
-          setPreview(null);
-          onDraggingChange(false);
-        },
-      }),
+      };
+    },
     [onSeek, onDraggingChange, drag],
   );
-  const value =
-      preview ?? (duration > 0 ? Math.max(0, Math.min(1, time / duration)) : 0),
+  const seekable = duration > 0 && trackLength > 0;
+  useLayoutEffect(() => {
+    // The track can disappear briefly during rotation, then recover before release.
+    if (!seekable && drag.position !== null) pan.cancelDrag();
+  }, [seekable, drag, pan]);
+  useLayoutEffect(() => {
+    // A hover fraction belongs to the previous pointer coordinate space.
+    setHover(null);
+  }, [width, inset, seekable]);
+  useLayoutEffect(() => {
+    const interrupt = () => {
+      if (drag.position !== null) pan.cancelDrag();
+      else {
+        setHover(null);
+        setMouseDown(false);
+      }
+    };
+    const unsubscribe = sourceDialogRoutes.subscribeToOpen(interrupt);
+    const subscription = AppState.addEventListener('change', state => {
+      if (state !== 'active') interrupt();
+    });
+    return () => {
+      unsubscribe();
+      subscription.remove();
+    };
+  }, [drag, pan]);
+  const value = preview ?? progressFraction(time, duration),
     center = inset + 2.5 + value * trackLength,
     barHeight = Math.max(16, sideLabels ? labelSize.height : 0),
     centerY = barHeight / 2;
+  const hoverAt = ({ nativeEvent }: PointerEvent) => {
+    if (!canInteract() || nativeEvent.pointerType !== 'mouse' || drag.position !== null) return;
+    const x = nativeEvent.offsetX;
+    setHover(duration > 0 && trackLength > 0 && x >= inset && x <= width - inset
+      ? fraction(x)
+      : null);
+  };
+  const tooltipFraction = preview === null ? hover : mouseDown ? preview : null;
+  const tooltipLabel = tooltipFraction === null ? '' : timeLabel(progressTime(duration, tooltipFraction));
   return (
     <View
       {...pan.panHandlers}
+      onPointerEnter={hoverAt}
+      onPointerMove={hoverAt}
+      onPointerLeave={() => setHover(null)}
+      onPointerDown={({ nativeEvent }) => {
+        if (canInteract()) setMouseDown(nativeEvent.pointerType === 'mouse');
+      }}
+      onPointerUp={() => setMouseDown(false)}
+      onPointerCancel={pan.cancelDrag}
+      onTouchCancel={pan.cancelDrag}
+      accessible
       accessibilityRole="adjustable"
       accessibilityLabel="播放进度"
       accessibilityValue={{
@@ -274,7 +571,7 @@ function PlayerProgress({
         text: `${Math.round(value * 100)}%`,
       }}
       accessibilityActions={
-        seekable
+        duration > 0
           ? [
               { name: 'increment', label: '快进' },
               { name: 'decrement', label: '快退' },
@@ -282,19 +579,19 @@ function PlayerProgress({
           : []
       }
       onAccessibilityAction={event => {
-        if (!seekable) return;
-        const fraction = Math.max(
-          0,
-          Math.min(
-            1,
-            value +
-              (event.nativeEvent.actionName === 'increment' ? 0.05 : -0.05),
-          ),
-        );
-        onSeek(Math.round(Math.trunc(duration * 1000) * fraction) / 1000);
+        const { actionName } = event.nativeEvent;
+        const current = latest.current;
+        if (
+          !drag.alive || !canInteract() || !(current.duration > 0) ||
+          (actionName !== 'increment' && actionName !== 'decrement')
+        ) return;
+        const step = actionName === 'increment' ? 0.05 : -0.05;
+        const position = drag.position ?? progressFraction(current.time, current.duration);
+        const target = Math.max(0, Math.min(1, position + step));
+        current.onSeek(progressTime(current.duration, target));
       }}
       onLayout={event => setWidth(event.nativeEvent.layout.width)}
-      style={{ flex: 1, height: barHeight, justifyContent: 'center' }}
+      style={{ flex: 1, height: barHeight, direction: 'ltr', justifyContent: 'center' }}
     >
       <Svg width="100%" height={barHeight} pointerEvents="none">
         {trackLength > 0 ? (
@@ -315,11 +612,7 @@ function PlayerProgress({
               x2={
                 inset +
                 2.5 +
-                Math.max(
-                  0,
-                  Math.min(1, duration > 0 ? buffered / duration : 0),
-                ) *
-                  trackLength
+                progressFraction(buffered, duration) * trackLength
               }
               y2={centerY}
               stroke={colors.primary}
@@ -349,22 +642,32 @@ function PlayerProgress({
           </>
         ) : null}
       </Svg>
+      {visible && tooltipFraction !== null && duration > 0 && trackLength > 0 ? (
+        <ProgressPreview
+          key={`${fontScale}-${tooltipLabel.length}`}
+          label={tooltipLabel}
+          width={width}
+          barHeight={barHeight}
+          anchor={inset + 2.5 + tooltipFraction * trackLength}
+        />
+      ) : null}
       {sideLabels ? (
         <>
-          <Text
+          <AppText
             pointerEvents="none"
             style={{
               position: 'absolute',
-              left: 0,
+              start: 0,
+              writingDirection: 'ltr',
               fontSize: 12,
               color: '#fff',
               fontVariant: ['tabular-nums'],
               includeFontPadding: false,
             }}
           >
-            {timeLabel(preview === null ? time : preview * duration)}
-          </Text>
-          <Text
+            {timeLabel(preview === null ? time : progressTime(duration, preview))}
+          </AppText>
+          <AppText
             testID="source-player-side-time-total"
             pointerEvents="none"
             numberOfLines={1}
@@ -379,7 +682,8 @@ function PlayerProgress({
             }}
             style={{
               position: 'absolute',
-              right: 0,
+              end: 0,
+              writingDirection: 'ltr',
               fontSize: 12,
               color: '#fff',
               fontVariant: ['tabular-nums'],
@@ -387,16 +691,46 @@ function PlayerProgress({
             }}
           >
             {timeLabel(duration)}
-          </Text>
+          </AppText>
         </>
       ) : null}
     </View>
   );
 }
 
+// Flutter gives each MouseRegion a separate hold. A delayed leave from a
+// removed region must not release its replacement after a fullscreen change.
+function usePanelHover(enabled: boolean, fullscreen: boolean) {
+  const region = useMemo(() => ({ enabled, fullscreen }), [enabled, fullscreen]);
+  const live = useRef(region);
+  useLayoutEffect(() => {
+    live.current = region;
+  }, [region]);
+  const [hover, setHover] = useState<{
+    region: typeof region;
+    id: number;
+  } | null>(null);
+  const leave = ({ nativeEvent }: PointerEvent) => {
+    const id = nativeEvent.pointerId;
+    setHover(old => old?.region === region && old.id === id ? null : old);
+  };
+  return {
+    held: enabled && hover?.region === region,
+    events: {
+      onPointerEnter: ({ nativeEvent }: PointerEvent) => {
+        if (enabled && live.current === region && nativeEvent.pointerType === 'mouse')
+          setHover({ region, id: nativeEvent.pointerId });
+      },
+      onPointerLeave: leave,
+      onPointerCancel: leave,
+    },
+  };
+}
+
 /** Mobile PlayerItemPanel geometry and 300ms easeInOut slide transitions. */
 export function PlayerVideoControls({
   visible,
+  hud,
   time,
   duration,
   buffered,
@@ -404,6 +738,7 @@ export function PlayerVideoControls({
   title = '',
   fullscreen,
   danmakuEnabled,
+  danmakuLoading = false,
   collectType = 0,
   onSeek,
   onPlayPause,
@@ -416,10 +751,8 @@ export function PlayerVideoControls({
   onMenuVisibleChange,
   aspectMode = 1,
   rate = 1,
-  superResolutionMode = 1,
   onAspectChange,
   onRateChange,
-  onSuperResolutionChange,
   onMoreAction,
   onTimerExpired,
   isCurrent = () => true,
@@ -433,9 +766,12 @@ export function PlayerVideoControls({
   registerComposerPointer,
   locked = false,
   fillsWindow = Boolean(fullscreen),
+  playerOrigin,
+  portraitEdge,
   isPip = false,
   onPictureInPicture,
   skipSeconds,
+  onSkipForward,
   onSkipSecondsChange,
   onCapture,
   onToggleLock,
@@ -448,14 +784,18 @@ export function PlayerVideoControls({
   ) => () => void;
   locked?: boolean;
   fillsWindow?: boolean;
+  portraitEdge?: { current: PortraitEdge | null };
+  playerOrigin?: { x: number; y: number };
   isPip?: boolean;
   onPictureInPicture?: () => void;
   skipSeconds?: SourceSkipSeconds;
+  onSkipForward?: () => void;
   onSkipSecondsChange?: (value: SourceSkipSeconds) => void;
   onCapture?: () => void;
   onToggleLock?: () => void;
   onToggleSidePanel?: () => void;
   visible: boolean;
+  hud?: React.ReactNode;
   time: number;
   duration: number;
   buffered: number;
@@ -463,6 +803,7 @@ export function PlayerVideoControls({
   title?: string;
   fullscreen?: boolean;
   danmakuEnabled?: boolean;
+  danmakuLoading?: boolean;
   collectType?: CollectTypeValue;
   onSeek: (seconds: number) => void;
   onPlayPause: () => void;
@@ -475,10 +816,8 @@ export function PlayerVideoControls({
   onMenuVisibleChange?: (open: boolean) => void;
   aspectMode?: SourceAspectMode;
   rate?: number;
-  superResolutionMode?: SourceSuperResolutionMode;
   onAspectChange?: (mode: SourceAspectMode) => void;
   onRateChange?: (rate: number) => void;
-  onSuperResolutionChange?: (mode: SourceSuperResolutionMode) => void;
   onMoreAction?: (action: PlayerMenuDestination) => void;
   onTimerExpired?: () => void;
   isCurrent?: () => boolean;
@@ -489,6 +828,7 @@ export function PlayerVideoControls({
   const settings = useSettingsStore(state => state.settings);
   const { width, height, fontScale } = useWindowDimensions();
   const safe = useSafeAreaInsets();
+  const { x: playerX, y: playerY } = playerOrigin ?? {};
   const [draft, setDraft] = useState(''),
     [editorFocused, setEditorFocused] = useState(false),
     composerField = useRef<SourceComposerFieldHandle>(null),
@@ -497,6 +837,8 @@ export function PlayerVideoControls({
 
   const collectButton = useRef<View>(null),
     [collectMenu, setCollectMenu] = useState<MenuAnchor | null>(null);
+  const currentCollectMenu = useRef(collectMenu);
+  currentCollectMenu.current = collectMenu;
   const [dragging, setDragging] = useState(false);
   const [releasedHolds, setReleasedHolds] = useState({ dragging: false, focused: false });
   const changeDragging = useCallback((value: boolean) => {
@@ -524,18 +866,36 @@ export function PlayerVideoControls({
     kind: PlayerMenuKind;
     anchor: MenuAnchor;
   } | null>(null);
+  const currentPlayerMenu = useRef(playerMenu);
+  currentPlayerMenu.current = playerMenu;
   const menuRefs = useRef(new Map<PlayerMenuKind, View>()),
     measurement = useRef(0),
     mounted = useRef(true),
-    owner = useRef(isCurrent);
+    owner = useRef(isCurrent),
+    controlsVisible = useRef(visible);
   owner.current = isCurrent;
-  const held =
+  controlsVisible.current = visible;
+  const isCollectMenuCurrent = () =>
+    mounted.current && owner.current() && currentCollectMenu.current === collectMenu;
+  const isPlayerMenuCurrent = () =>
+    mounted.current && owner.current() && currentPlayerMenu.current === playerMenu;
+  // The native video surface can report its landscape width for one more
+  // layout pass after the page has restored the inline portrait slot.
+  const widthLimit = playerOrigin ? Math.min(width, height) : width;
+  const compact = Math.min(viewportWidth ?? width, widthLimit) < 600 * fontScale;
+  const hasRightControls = (!compact && fillsWindow) || Boolean(locked);
+  const topHover = usePanelHover(visible && !locked, Boolean(fullscreen));
+  const bottomHover = usePanelHover(visible && !locked, Boolean(fullscreen));
+  const rightHover = usePanelHover(visible && hasRightControls, Boolean(fullscreen));
+  const held = topHover.held || bottomHover.held || rightHover.held || (
     !locked &&
     (collectMenu !== null ||
       (dragging && !releasedHolds.dragging) ||
       playerMenu !== null ||
-      (editorFocused && !releasedHolds.focused));
+      (editorFocused && !releasedHolds.focused)));
   const currentSkip = skipSeconds ?? settings.buttonSkipTime;
+  const skipControl = useRef({ time, currentSkip, onSeek, onSkipForward, onSkipSecondsChange });
+  skipControl.current = { time, currentSkip, onSeek, onSkipForward, onSkipSecondsChange };
   const composer = useMemo(
     () =>
       new SourceDanmakuComposer({
@@ -609,8 +969,22 @@ export function PlayerVideoControls({
   visibilityListener.current = onMenuVisibleChange;
   useLayoutEffect(() => {
     mounted.current = true;
+    const retireMenus = () => {
+      // Native anchors may resolve after a dialog or a background/foreground cycle.
+      measurement.current++;
+      currentCollectMenu.current = null;
+      currentPlayerMenu.current = null;
+      setCollectMenu(null);
+      setPlayerMenu(null);
+    };
+    const unsubscribe = sourceDialogRoutes.subscribeToOpen(retireMenus);
+    const subscription = AppState.addEventListener('change', state => {
+      if (state !== 'active') retireMenus();
+    });
     return () => {
       mounted.current = false;
+      subscription.remove();
+      unsubscribe();
       visibilityListener.current?.(false);
     };
   }, []);
@@ -618,23 +992,37 @@ export function PlayerVideoControls({
     measurement.current++;
     setCollectMenu(null);
     setPlayerMenu(null);
-  }, [width, height, fontScale, viewportWidth, fullscreen, locked]);
-  const compact = (viewportWidth ?? width) < 600 * fontScale;
+  }, [
+    width, height, fontScale, viewportWidth, fullscreen, fillsWindow, locked, visible,
+    playerX, playerY, safe.top, safe.right, safe.bottom, safe.left,
+  ]);
+  const disabled = disableAnimations ?? settings.playerDisableAnimations;
+  const { progress, revision: controlsRevision } = useSourcePlayerPanelMotion(
+    visible,
+    disabled,
+  );
+  // Flutter's SlideTransition moves the hit target with the painted control.
+  const canPressControls = () =>
+    mounted.current && owner.current() &&
+    (controlsVisible.current || (!disabled && progress.value > 0));
   const closePlayerMenu = () => {
     measurement.current++;
     setPlayerMenu(null);
   };
   const togglePlayerMenu = (kind: PlayerMenuKind) => {
+    if (!canPressControls()) return;
     const request = ++measurement.current;
     if (playerMenu?.kind === kind) {
       setPlayerMenu(null);
       return;
     }
     setCollectMenu(null);
+    const dialogs = sourceDialogRoutes.getSnapshot();
     menuRefs.current.get(kind)?.measureInWindow((x, y, buttonWidth, height) => {
       if (
         mounted.current &&
         request === measurement.current &&
+        dialogs === sourceDialogRoutes.getSnapshot() &&
         owner.current() &&
         buttonWidth > 0 &&
         height > 0
@@ -646,11 +1034,6 @@ export function PlayerVideoControls({
     if (node) menuRefs.current.set(kind, node);
     else menuRefs.current.delete(kind);
   };
-  const disabled = disableAnimations ?? settings.playerDisableAnimations;
-  const { progress, revision: controlsRevision } = useSourcePlayerPanelMotion(
-    visible,
-    disabled,
-  );
   const editorMounted =
     !compact && !locked && Boolean(danmakuEnabled) && (!disabled || visible);
   useLayoutEffect(() => {
@@ -675,24 +1058,35 @@ export function PlayerVideoControls({
       {label}
     </FlutterLabel>
   );
+  const compactDanmakuLoading = compact && danmakuLoading;
   const danmakuToggle = (
     <PlayerIconButton
-      label={danmakuEnabled ? '关闭弹幕' : '打开弹幕'}
+      label={compactDanmakuLoading ? '弹幕加载中...' : danmakuEnabled ? '关闭弹幕' : '打开弹幕'}
+      disabled={compactDanmakuLoading}
       onPress={() => onToggleDanmaku?.()}
     >
-      <SvgXml
-        xml={
-          danmakuEnabled
-            ? playerAssets.danmakuOn.replace(/00AEEC/g, colors.primary.slice(1))
-            : playerAssets.danmakuOff
-        }
-        width={24}
-        height={24}
-      />
+      {compactDanmakuLoading ? (
+        <FlutterCircularProgress />
+      ) : (
+        <SvgXml
+          xml={
+            danmakuEnabled
+              ? playerAssets.danmakuOn.replace(/00AEEC/g, colors.primary.slice(1))
+              : playerAssets.danmakuOff
+          }
+          width={24}
+          height={24}
+        />
+      )}
     </PlayerIconButton>
   );
   const pause = (
-    <PlayerIconButton label={paused ? '播放' : '暂停'} onPress={onPlayPause}>
+    <PlayerIconButton
+      label={paused ? '播放' : '暂停'}
+      onPress={() => {
+        if (canPressControls()) onPlayPause();
+      }}
+    >
       <SourcePlayPauseIcon playing={!paused} />
     </PlayerIconButton>
   );
@@ -704,15 +1098,20 @@ export function PlayerVideoControls({
     <PlayerIconButton
       label={fullscreen ? '退出全屏' : '全屏'}
       icon={fullscreen ? 'fullscreenExit' : 'fullscreen'}
-      onPress={() => onFullscreen?.()}
+      onPress={() => {
+        if (canPressControls()) onFullscreen?.();
+      }}
     />
   );
+  const speedLabel = rate === 1 ? '倍速' : `${sourceRuleDoubleText(rate)}x`;
+  const showControls = !locked && (!disabled || visible);
   return (
+    <HudTooltipVisibility.Provider value={visible && !playerMenu && !collectMenu}>
     <View
       pointerEvents="box-none"
       style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0 }}
     >
-      {!locked && (!disabled || visible) ? (
+      {showControls ? (
         <>
           <SourcePlayerPanelSlide
             progress={progress}
@@ -743,12 +1142,19 @@ export function PlayerVideoControls({
           >
             <Scrim bottom />
           </SourcePlayerPanelSlide>
+        </>
+      ) : null}
+      {hud}
+      {showControls ? (
+        <>
           <SourcePlayerPanelSlide
+            testID="source-player-top-controls"
+            {...topHover.events}
             progress={progress}
             direction={-1}
             accessibilityElementsHidden={!visible}
             importantForAccessibility={visible ? 'auto' : 'no-hide-descendants'}
-            pointerEvents={visible ? 'box-none' : 'none'}
+            pointerEvents="box-none"
             style={{
               position: 'absolute',
               top: 0,
@@ -760,6 +1166,8 @@ export function PlayerVideoControls({
           >
             <CapsuleRow
               fullscreen={fillsWindow}
+              portraitEdge={portraitEdge}
+              playerOrigin={playerOrigin}
               layoutRevision={controlsRevision}
               style={{ flexDirection: 'row', alignItems: 'center' }}
             >
@@ -770,7 +1178,7 @@ export function PlayerVideoControls({
               />
               <View style={{ flex: 1 }}>
                 {!compact ? (
-                  <FlutterText numberOfLines={1} variant="titleMedium" style={{ color: '#fff' }}>
+                  <FlutterText showWhileMeasuring numberOfLines={1} variant="titleMedium" style={{ color: '#fff' }}>
                     {title}
                   </FlutterText>
                 ) : null}
@@ -778,14 +1186,16 @@ export function PlayerVideoControls({
               <PlayerIconButton
                 label={`快进${currentSkip}秒，长按修改时间`}
                 onPress={() => {
-                  if (mounted.current && owner.current())
-                    onSeek(sourceSkipTargetSeconds(time, currentSkip));
+                  if (!mounted.current || !owner.current()) return;
+                  const latest = skipControl.current;
+                  if (latest.onSkipForward) return latest.onSkipForward();
+                  latest.onSeek(sourceSkipTargetSeconds(latest.time, latest.currentSkip));
                 }}
                 onLongPress={() => {
                   if (mounted.current && owner.current())
                     showSourcePlayerSkipDialog(
-                      currentSkip,
-                      value => onSkipSecondsChange?.(value),
+                      skipControl.current.currentSkip,
+                      value => skipControl.current.onSkipSecondsChange?.(value),
                       () => mounted.current && owner.current(),
                     );
                 }}
@@ -806,23 +1216,24 @@ export function PlayerVideoControls({
                 />
               ) : null}
               {compact ? danmakuToggle : null}
-              <View ref={collectButton} collapsable={false}>
+              <View ref={collectButton} collapsable={false} testID="source-player-collect-anchor">
                 <PlayerIconButton
-                  label={
-                    ['未追', '在看', '想看', '搁置', '看过', '抛弃'][
-                      collectType
-                    ]
-                  }
+                  label={collectLabels[collectType]}
                   icon={collectIcons[collectType]}
                   onPress={() => {
+                    if (!canPressControls()) return;
                     closePlayerMenu();
                     const request = measurement.current;
+                    const dialogs = sourceDialogRoutes.getSnapshot();
                     collectButton.current?.measureInWindow(
                       (x, y, buttonWidth, buttonHeight) => {
                         if (
                           mounted.current &&
                           request === measurement.current &&
-                          owner.current()
+                          dialogs === sourceDialogRoutes.getSnapshot() &&
+                          owner.current() &&
+                          buttonWidth > 0 &&
+                          buttonHeight > 0
                         )
                           setCollectMenu({
                             x,
@@ -849,10 +1260,12 @@ export function PlayerVideoControls({
             </CapsuleRow>
           </SourcePlayerPanelSlide>
           <SourcePlayerPanelSlide
+            testID="source-player-bottom-controls"
+            {...bottomHover.events}
             progress={progress}
             accessibilityElementsHidden={!visible}
             importantForAccessibility={visible ? 'auto' : 'no-hide-descendants'}
-            pointerEvents={visible ? 'auto' : 'none'}
+            pointerEvents="auto"
             style={{
               position: 'absolute',
               bottom: 0,
@@ -867,6 +1280,9 @@ export function PlayerVideoControls({
               <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                 {pause}
                 <PlayerProgress
+                  visible={visible}
+                  canTouch={canPressControls}
+                  isCurrent={isCurrent}
                   key={compact ? 'compact-progress' : 'wide-progress'}
                   time={time}
                   buffered={buffered}
@@ -889,6 +1305,9 @@ export function PlayerVideoControls({
                 ) : null}
                 <View style={{ paddingHorizontal: 10 }}>
                   <PlayerProgress
+                    visible={visible}
+                    canTouch={canPressControls}
+                    isCurrent={isCurrent}
                     sideLabels={timePlacement === 'beside'}
                     key={compact ? 'compact-progress' : 'wide-progress'}
                     time={time}
@@ -912,7 +1331,9 @@ export function PlayerVideoControls({
                   <PlayerIconButton
                     label="下一集"
                     icon="skipNext"
-                    onPress={() => onNext?.()}
+                    onPress={() => {
+                      if (canPressControls()) onNext?.();
+                    }}
                   />
                   {danmakuToggle}
                   {danmakuEnabled ? (
@@ -953,45 +1374,27 @@ export function PlayerVideoControls({
                   ) : (
                     <View style={{ flex: 1 }} />
                   )}
-                  {(['super', 'speed', 'aspect'] as const).map(
-                    (kind, index) => (
-                      <View
-                        key={kind}
-                        ref={anchorRef(kind)}
-                        collapsable={false}
-                      >
-                        {kind === 'aspect' ? (
-                          <PlayerIconButton
-                            label="视频比例"
-                            icon="aspectRatio"
-                            onPress={() => togglePlayerMenu(kind)}
-                          />
-                        ) : (
-                          <Pressable
-                            accessibilityRole="button"
-                            accessibilityLabel={
-                              ['超分辨率', '倍速', '视频比例'][index]
-                            }
-                            onPress={() => togglePlayerMenu(kind)}
-                            style={{
-                              minHeight: 48,
-                              paddingHorizontal: 12,
-                              justifyContent: 'center',
-                            }}
-                          >
-                            <FlutterLabel
-                              variant="labelLarge"
-                              style={{ color: '#fff' }}
-                            >
-                              {kind === 'speed' && rate !== 1
-                                ? `${sourceRuleDoubleText(rate)}x`
-                                : ['超分辨率', '倍速', '视频比例'][index]}
-                            </FlutterLabel>
-                          </Pressable>
-                        )}
-                      </View>
-                    ),
-                  )}
+                  <PlayerHudButton text label="超分辨率" onPress={() => {
+                    if (canPressControls()) onMoreAction?.('super');
+                  }}>
+                    <FlutterLabel variant="labelLarge" style={{ color: '#fff' }}>
+                      超分辨率
+                    </FlutterLabel>
+                  </PlayerHudButton>
+                  <View ref={anchorRef('speed')} collapsable={false}>
+                    <PlayerHudButton text label={speedLabel} onPress={() => togglePlayerMenu('speed')}>
+                      <FlutterLabel variant="labelLarge" style={{ color: '#fff' }}>
+                        {speedLabel}
+                      </FlutterLabel>
+                    </PlayerHudButton>
+                  </View>
+                  <View ref={anchorRef('aspect')} collapsable={false}>
+                    <PlayerIconButton
+                      label="视频比例"
+                      icon="aspectRatio"
+                      onPress={() => togglePlayerMenu('aspect')}
+                    />
+                  </View>
                   {onToggleSidePanel ? (
                     <PlayerIconButton
                       label="选集面板"
@@ -1012,14 +1415,15 @@ export function PlayerVideoControls({
           </SourcePlayerPanelSlide>
         </>
       ) : null}
-      {((!compact && fillsWindow) || locked) && (!disabled || visible) ? (
+      {hasRightControls && (!disabled || visible) ? (
         <SourcePlayerPanelSlide
           progress={progress}
           axis="x"
           testID="source-player-right-controls"
+          {...rightHover.events}
           accessibilityElementsHidden={!visible}
           importantForAccessibility={visible ? 'auto' : 'no-hide-descendants'}
-          pointerEvents={visible ? 'auto' : 'none'}
+          pointerEvents="box-none"
           style={{
             position: 'absolute',
             right: 0,
@@ -1035,7 +1439,7 @@ export function PlayerVideoControls({
               label="截图"
               icon="photoCameraOutlined"
               onPress={() => {
-                if (mounted.current && owner.current()) onCapture?.();
+                if (canPressControls()) onCapture?.();
               }}
             />
           ) : null}
@@ -1043,7 +1447,7 @@ export function PlayerVideoControls({
             label={locked ? '解锁面板' : '锁定面板'}
             icon={locked ? 'lockOutline' : 'lockOpen'}
             onPress={() => {
-              if (mounted.current && owner.current()) onToggleLock?.();
+              if (canPressControls()) onToggleLock?.();
             }}
           />
         </SourcePlayerPanelSlide>
@@ -1056,15 +1460,15 @@ export function PlayerVideoControls({
             compact={compact}
             aspect={aspectMode}
             rate={rate}
-            superResolution={superResolutionMode}
-            onClose={closePlayerMenu}
-            isCurrent={() => mounted.current && owner.current()}
+            onClose={() => {
+              if (isPlayerMenuCurrent()) closePlayerMenu();
+            }}
+            isCurrent={isPlayerMenuCurrent}
             isTimerOwnerCurrent={isTimerOwnerCurrent}
             onTimerExpired={() => onTimerExpired?.()}
             actions={{
               aspect: mode => onAspectChange?.(mode),
               rate: value => onRateChange?.(value),
-              superResolution: mode => onSuperResolutionChange?.(mode),
               destination: action => {
                 if (onMoreAction) onMoreAction(action);
                 else onTools?.();
@@ -1079,13 +1483,14 @@ export function PlayerVideoControls({
             screenPadding={0}
             width={144}
             anchor={collectMenu}
-            onClose={() => setCollectMenu(null)}
-            items={['未追', '在看', '想看', '搁置', '看过', '抛弃'].map(
+            isCurrent={isCollectMenuCurrent}
+            onClose={() => setCollectMenu(current => current === collectMenu ? null : current)}
+            items={collectLabels.map(
               (label, value) => ({
                 label,
                 selected: value === collectType,
                 onPress: () => {
-                  if (mounted.current && owner.current())
+                  if (value !== collectType && isCollectMenuCurrent())
                     onCollect?.(value as CollectTypeValue);
                 },
               }),
@@ -1094,5 +1499,6 @@ export function PlayerVideoControls({
         </PageOverlay>
       ) : null}
     </View>
+    </HudTooltipVisibility.Provider>
   );
 }

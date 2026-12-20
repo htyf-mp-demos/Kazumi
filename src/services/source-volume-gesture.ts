@@ -33,6 +33,7 @@ export class SourceVolumeGesture {
     // abandoned gesture must not suppress later hardware-volume events.
     if (this.timer !== null) clearTimeout(this.timer);
     this.timer = null;
+    this.pending = null;
     this.seeking = false;
   }
   update(delta: number, viewportHeight: number) {
@@ -70,6 +71,5 @@ export class SourceVolumeGesture {
     this.disposed = true;
     this.seeking = false;
     this.cancelPendingSync();
-    this.pending = null;
   }
 }

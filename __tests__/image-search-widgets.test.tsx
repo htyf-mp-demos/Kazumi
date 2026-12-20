@@ -1,6 +1,7 @@
 import React from 'react';
 import Renderer from 'react-test-renderer';
 import {
+  Animated,
   Dimensions,
   Image,
   Text as MockText,
@@ -14,12 +15,15 @@ import {
 } from '@/components/ImageSearchWidgets';
 import { parseTraceResponseText } from '@/services/trace-search';
 import { useSettingsStore } from '@/stores/settings-store';
+import { SourceStateAction } from '@/components/SourceStateAction';
+import { colors } from '@/theme/colors';
 jest.mock('@/components/FlutterText', () => ({ FlutterText: MockText }));
 jest.mock('@/components/FlutterLabel', () => ({ FlutterLabel: MockText }));
 jest.mock('@/components/FlutterLoadingIndicator', () => ({
   FlutterLoadingIndicator: (p: any) => <MockView testID="loading" {...p} />,
 }));
-jest.mock('@/hooks/useReducedMotion', () => ({ useReducedMotion: () => true }));
+let mockReduced = true;
+jest.mock('@/hooks/useReducedMotion', () => ({ useReducedMotion: () => mockReduced }));
 jest.mock('react-native-reanimated', () =>
   require('../test-support/image-field-native-mock.cjs'),
 );
@@ -38,6 +42,7 @@ function dimensions(fontScale = 1, height = 874) {
 }
 beforeEach(() => {
   dimensions();
+  mockReduced = true;
   jest.clearAllMocks();
 });
 afterEach(async () => {
@@ -66,6 +71,72 @@ async function render(
 function text() {
   return tree!.root.findAllByType(MockText).map(n => n.props.children);
 }
+test('the shared M3 action paints hover, keyboard focus and pressed overlays', async () => {
+  const action = (disabled = false) => (
+    <SourceStateAction label="重新识别" onPress={onRetry} disabled={disabled} />
+  );
+  await Renderer.act(async () => {
+    tree = Renderer.create(action());
+  });
+  const button = () =>
+    tree!.root.find(
+      node =>
+        node.props.accessibilityLabel === '重新识别' &&
+        typeof node.props.style === 'function',
+    ).props;
+  const overlay = (pressed = false) =>
+    button().style({ pressed }).backgroundColor;
+  expect(overlay()).toBe('transparent');
+  await Renderer.act(async () => button().onHoverIn());
+  expect(overlay()).toBe(colors.onPrimary + '14');
+  await Renderer.act(async () => button().onFocus());
+  expect(overlay()).toBe(colors.onPrimary + '1a');
+  await Renderer.act(async () => button().onBlur());
+  expect(overlay(true)).toBe(colors.onPrimary + '1a');
+  const shape = jest.spyOn(Animated.Value.prototype, 'setValue');
+  try {
+    await Renderer.act(async () => button().onPressIn());
+    expect(shape).toHaveBeenLastCalledWith(1);
+    await Renderer.act(async () => { button().onPointerCancel(); });
+    expect(shape).toHaveBeenLastCalledWith(0);
+    await Renderer.act(async () => {
+      button().onFocus();
+      button().onPressIn();
+    });
+    await Renderer.act(async () => button().onBlur());
+    expect(shape).toHaveBeenLastCalledWith(0);
+    await Renderer.act(async () => { button().onPressIn(); });
+    await Renderer.act(async () => tree!.update(action(true)));
+    expect(shape).toHaveBeenLastCalledWith(0);
+    await Renderer.act(async () => button().onPressIn());
+    expect(shape).toHaveBeenLastCalledWith(0);
+  } finally {
+    shape.mockRestore();
+  }
+  expect(overlay(true)).toBe('transparent');
+  await Renderer.act(async () => tree!.update(action()));
+  expect(overlay()).toBe('transparent');
+  await Renderer.act(async () => button().onFocus());
+  expect(overlay()).toBe(colors.onPrimary + '1a');
+});
+test('enabling reduced motion finishes the current M3 button shape immediately', async () => {
+  const action = () => <SourceStateAction label="重试" onPress={onRetry} />;
+  mockReduced = false;
+  await Renderer.act(async () => { tree = Renderer.create(action()); });
+  const button = tree!.root.find(node =>
+    node.props.accessibilityLabel === '重试' && typeof node.props.style === 'function',
+  );
+  const shape = jest.spyOn(Animated.Value.prototype, 'setValue');
+  try {
+    await Renderer.act(async () => { button.props.onPressIn(); });
+    shape.mockClear();
+    mockReduced = true;
+    await Renderer.act(async () => { tree!.update(action()); });
+    expect(shape).toHaveBeenLastCalledWith(1);
+  } finally {
+    shape.mockRestore();
+  }
+});
 async function press(label: string) {
   await Renderer.act(async () =>
     tree!.root
@@ -278,7 +349,7 @@ test('installed Material icon-button padding and gap scale independently; primar
     minHeight: 56,
     paddingLeft: 24,
     paddingRight: 24,
-    paddingVertical: 16,
+    paddingVertical: 12,
   });
   expect(geometry().gap).toBeCloseTo(8 - 4 * (16 / 14 - 1));
 });

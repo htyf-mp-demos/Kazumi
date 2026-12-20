@@ -1,12 +1,20 @@
 import {
   useContext,
   useEffect,
+  useId,
   useLayoutEffect,
   useRef,
   useState,
   type ReactNode,
 } from 'react';
-import { Animated, Easing, I18nManager, View } from 'react-native';
+import {
+  Animated,
+  Easing,
+  I18nManager,
+  StyleSheet,
+  View,
+  type ViewProps,
+} from 'react-native';
 import Svg, { ClipPath, Defs, Path, Rect } from 'react-native-svg';
 import { FlutterText } from './FlutterText';
 import { AppIcon, type AppIconName } from './AppIcon';
@@ -50,12 +58,14 @@ function useValue(
   disabled: boolean,
   easing = out,
 ) {
-  const v = useRef(new Animated.Value(target)).current,
-    previous = useRef(target);
   const reduced = useReducedMotion();
+  const v = useRef(new Animated.Value(target)).current;
+  const previous = useRef({ target, reduced });
   useLayoutEffect(() => {
-    if (previous.current === target) return;
-    previous.current = target;
+    const targetChanged = previous.current.target !== target;
+    const reducingMotion = reduced && !previous.current.reduced;
+    previous.current = { target, reduced };
+    if (!disabled && !targetChanged && !reducingMotion) return;
     v.stopAnimation();
     if (disabled) v.setValue(target);
     else
@@ -79,6 +89,7 @@ function HudSurface({
   accentRole,
   children,
   testID,
+  semantics,
 }: {
   visible: boolean;
   width: number;
@@ -89,6 +100,10 @@ function HudSurface({
   accentRole?: keyof ThemePalette;
   children: ReactNode;
   testID: string;
+  semantics?: Pick<
+    ViewProps,
+    'accessibilityRole' | 'accessibilityLabel' | 'accessibilityValue'
+  >;
 }) {
   const p = useThemeColors(),
     disabled = disableAnimations,
@@ -126,6 +141,8 @@ function HudSurface({
     <Animated.View
       testID={testID}
       pointerEvents="none"
+      accessible={visible && semantics !== undefined}
+      {...semantics}
       accessibilityElementsHidden={!visible}
       importantForAccessibility={visible ? 'auto' : 'no-hide-descendants'}
       onLayout={e => setHeight(e.nativeEvent.layout.height)}
@@ -144,41 +161,39 @@ function HudSurface({
         ],
       }}
     >
-      <View style={{ borderRadius: radius, overflow: 'hidden' }}>
-        <View
-          style={{
-            backgroundColor: surfaceColor,
-            borderRadius: radius,
-            borderWidth: 1,
-            borderColor,
-            boxShadow: speed
-              ? [
-                  {
-                    color: 'rgba(0,0,0,0.18)',
-                    offsetX: 0,
-                    offsetY: 5,
-                    blurRadius: 12,
-                  },
-                ]
-              : [
-                  {
-                    color: glow,
-                    offsetX: 0,
-                    offsetY: 0,
-                    blurRadius: 32,
-                    spreadDistance: 1,
-                  },
-                  {
-                    color: 'rgba(0,0,0,0.28)',
-                    offsetX: 0,
-                    offsetY: 12,
-                    blurRadius: 24,
-                  },
-                ],
-          }}
-        >
-          {children}
-        </View>
+      <View
+        style={{
+          backgroundColor: surfaceColor,
+          borderRadius: radius,
+          borderWidth: 1,
+          borderColor,
+          boxShadow: speed
+            ? [
+                {
+                  color: 'rgba(0,0,0,0.18)',
+                  offsetX: 0,
+                  offsetY: 5,
+                  blurRadius: 12,
+                },
+              ]
+            : [
+                {
+                  color: glow,
+                  offsetX: 0,
+                  offsetY: 0,
+                  blurRadius: 32,
+                  spreadDistance: 1,
+                },
+                {
+                  color: 'rgba(0,0,0,0.28)',
+                  offsetX: 0,
+                  offsetY: 12,
+                  blurRadius: 24,
+                },
+              ],
+        }}
+      >
+        {children}
       </View>
     </Animated.View>
   );
@@ -332,13 +347,22 @@ function useHudColor(
     animation = useRef(new Animated.Value(1)).current,
     [frame, setFrame] = useState(target);
   const signature = target.join(','),
-    previous = useRef(signature),
+    previous = useRef({ signature, reduced }),
     listener = useRef<string | null>(null);
   useLayoutEffect(() => {
-    if (previous.current === signature) return;
-    previous.current = signature;
+    const colorChanged = previous.current.signature !== signature;
+    const shorten = reduced && !previous.current.reduced &&
+      current.current.join(',') !== signature;
+    previous.current = { signature, reduced };
+    if (!disabled && !colorChanged && !shorten) return;
     animation.stopAnimation();
     if (listener.current !== null) animation.removeListener(listener.current);
+    listener.current = null;
+    if (disabled) {
+      current.current = target;
+      setFrame(target);
+      return;
+    }
     const begin = current.current,
       end = target;
     const id = animation.addListener(({ value }) => {
@@ -347,18 +371,13 @@ function useHudColor(
       setFrame(color);
     });
     listener.current = id;
-    if (disabled) {
-      current.current = end;
-      setFrame(end);
-    } else {
-      animation.setValue(0);
-      Animated.timing(animation, {
-        toValue: 1,
-        duration: duration * (reduced ? 0.05 : 1),
-        easing: out,
-        useNativeDriver: false,
-      }).start();
-    }
+    animation.setValue(0);
+    Animated.timing(animation, {
+      toValue: 1,
+      duration: duration * (reduced ? 0.05 : 1),
+      easing: out,
+      useNativeDriver: false,
+    }).start();
 
     // The canonical channel signature is stable across recreated arrays.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -394,6 +413,7 @@ export function SourcePlayerSpeedHud({
     display = useDisplay(visible, speed).model;
   const disabled = disableAnimations,
     tile = useHudColor(p.inverseSurface, 1, 160, disabled, 'inverseSurface');
+  const speedText = `${display.toFixed(1)}x`;
   return (
     <HudSurface
       disableAnimations={disabled}
@@ -401,6 +421,7 @@ export function SourcePlayerSpeedHud({
       visible={visible}
       width={94}
       radius={18}
+      semantics={{ accessibilityRole: 'text', accessibilityLabel: speedText }}
       speed
     >
       <View
@@ -427,8 +448,8 @@ export function SourcePlayerSpeedHud({
         <FlutterText
           variant="labelMedium"
           numberOfLines={1}
-          style={{ flex: 1, color: p.text, fontWeight: '700' }}
-        >{`${display.toFixed(1)}x`}</FlutterText>
+          style={{ flex: 1, color: p.text, fontWeight: '700', includeFontPadding: false }}
+        >{speedText}</FlutterText>
       </View>
     </HudSurface>
   );
@@ -478,61 +499,75 @@ export function SourcePlayerSeekHud({
       radius={30}
       accent={p.secondaryContainer}
       accentRole="secondaryContainer"
+      semantics={{
+        accessibilityRole: 'text',
+        accessibilityLabel: `${model.primary}，${model.secondary}`,
+      }}
     >
       <View
-        pointerEvents="none"
-        style={{
-          position: 'absolute',
-          left: 0,
-          top: 0,
-          bottom: 0,
-          width: `${progress * 100}%`,
-          backgroundColor: p.secondaryContainer,
-        }}
-      />
-      <View
-        style={{
-          paddingVertical: 8,
-          paddingHorizontal: 10,
-          flexDirection: 'row',
-          alignItems: 'center',
-        }}
+        testID="source-seek-hud-content"
+        style={{ borderRadius: 29, overflow: 'hidden' }}
       >
         <View
-          style={{
-            width: 36,
-            height: 36,
-            borderRadius: 20,
-            backgroundColor: tile,
-            alignItems: 'center',
-            justifyContent: 'center',
-          }}
+          pointerEvents="none"
+          style={[
+            StyleSheet.absoluteFill,
+            // The original uses physical Alignment.centerLeft, even in RTL.
+            { direction: 'ltr', alignItems: 'flex-start' },
+          ]}
         >
-          <IconTransition
-            icon={model.icon as AppIconName}
-            color={p.onSecondary}
-            size={22}
-            duration={200}
-            disabled={disabled}
+          <View
+            style={{
+              flex: 1,
+              width: `${progress * 100}%`,
+              backgroundColor: p.secondaryContainer,
+            }}
           />
         </View>
-        <View style={{ width: 10 }} />
-        <View style={{ flex: 1 }}>
-          <FlutterText
-            variant="labelLarge"
-            numberOfLines={1}
-            style={{ color: p.text, fontWeight: '600' }}
+        <View
+          style={{
+            paddingVertical: 8,
+            paddingHorizontal: 10,
+            flexDirection: 'row',
+            alignItems: 'center',
+          }}
+        >
+          <View
+            style={{
+              width: 36,
+              height: 36,
+              borderRadius: 20,
+              backgroundColor: tile,
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
           >
-            {model.primary}
-          </FlutterText>
-          <View style={{ height: 1 }} />
-          <FlutterText
-            variant="bodySmall"
-            numberOfLines={1}
-            style={{ color: p.textSecondary }}
-          >
-            {model.secondary}
-          </FlutterText>
+            <IconTransition
+              icon={model.icon as AppIconName}
+              color={p.onSecondary}
+              size={22}
+              duration={200}
+              disabled={disabled}
+            />
+          </View>
+          <View style={{ width: 10 }} />
+          <View style={{ flex: 1 }}>
+            <FlutterText
+              variant="labelLarge"
+              numberOfLines={1}
+              style={{ color: p.text, fontWeight: '600', includeFontPadding: false }}
+            >
+              {model.primary}
+            </FlutterText>
+            <View style={{ height: 1 }} />
+            <FlutterText
+              variant="bodySmall"
+              numberOfLines={1}
+              style={{ color: p.textSecondary, includeFontPadding: false }}
+            >
+              {model.secondary}
+            </FlutterText>
+          </View>
         </View>
       </View>
     </HudSurface>
@@ -573,6 +608,16 @@ export function SourcePlayerAdjustmentHud({
       radius={30}
       accent={brightness ? p.tertiaryContainer : p.primarySoft}
       accentRole={brightness ? 'tertiaryContainer' : 'primarySoft'}
+      semantics={{
+        accessibilityRole: 'progressbar',
+        accessibilityLabel: brightness ? '亮度' : '音量',
+        accessibilityValue: {
+          min: 0,
+          max: 100,
+          now: model.percent,
+          text: `${model.percent}%`,
+        },
+      }}
     >
       <View
         style={{
@@ -615,74 +660,77 @@ function HudSlider({
   active: string;
   inactive: string;
 }) {
-  const [width, setWidth] = useState(0),
-    g = sourceHudTrack(width, 40, progress, I18nManager.isRTL),
-    id = useRef(`hud-track-${++trackId}`).current;
+  const [width, setWidth] = useState(0);
+  const id = useId().replace(/:/g, '');
+  // The track needs room for the 4 pt thumb before its geometry is valid.
+  const g = width >= 4 ? sourceHudTrack(width, 40, progress, I18nManager.isRTL) : null;
   return (
     <View
+      testID="source-adjustment-track"
       onLayout={e => setWidth(e.nativeEvent.layout.width)}
       style={{ flex: 1, height: 40 }}
     >
-      <Svg width="100%" height={40}>
-        <Defs>
-          <ClipPath id={id + 'left'}>
-            <Rect
-              x={g.left}
-              y={g.top}
-              width={Math.max(0, g.leftEnd - g.left)}
-              height={32}
+      {g ? (
+        <Svg width="100%" height={40}>
+          <Defs>
+            <ClipPath id={id + 'left'}>
+              <Rect
+                x={g.left}
+                y={g.top}
+                width={Math.max(0, g.leftEnd - g.left)}
+                height={32}
+              />
+            </ClipPath>
+            <ClipPath id={id + 'right'}>
+              <Rect
+                x={g.rightStart}
+                y={g.top}
+                width={Math.max(0, g.right - g.rightStart)}
+                height={32}
+              />
+            </ClipPath>
+          </Defs>
+          {g.leftEnd > g.left ? (
+            <Path
+              d={segment(
+                g.left,
+                g.top,
+                Math.max(14, g.leftEnd - g.left),
+                32,
+                12,
+                2,
+              )}
+              clipPath={`url(#${id}left)`}
+              fill={g.rtl ? inactive : active}
             />
-          </ClipPath>
-          <ClipPath id={id + 'right'}>
-            <Rect
-              x={g.rightStart}
-              y={g.top}
-              width={Math.max(0, g.right - g.rightStart)}
-              height={32}
+          ) : null}
+          {g.right > g.rightStart ? (
+            <Path
+              d={segment(
+                g.right - Math.max(14, g.right - g.rightStart),
+                g.top,
+                Math.max(14, g.right - g.rightStart),
+                32,
+                2,
+                12,
+              )}
+              clipPath={`url(#${id}right)`}
+              fill={g.rtl ? active : inactive}
             />
-          </ClipPath>
-        </Defs>
-        {g.leftEnd > g.left ? (
-          <Path
-            d={segment(
-              g.left,
-              g.top,
-              Math.max(14, g.leftEnd - g.left),
-              32,
-              12,
-              2,
-            )}
-            clipPath={`url(#${id}left)`}
-            fill={g.rtl ? inactive : active}
+          ) : null}
+          <Rect
+            x={g.thumb - 2}
+            y={0}
+            width={4}
+            height={40}
+            rx={2}
+            fill={active}
           />
-        ) : null}
-        {g.right > g.rightStart ? (
-          <Path
-            d={segment(
-              g.right - Math.max(14, g.right - g.rightStart),
-              g.top,
-              Math.max(14, g.right - g.rightStart),
-              32,
-              2,
-              12,
-            )}
-            clipPath={`url(#${id}right)`}
-            fill={g.rtl ? active : inactive}
-          />
-        ) : null}
-        <Rect
-          x={g.thumb - 2}
-          y={0}
-          width={4}
-          height={40}
-          rx={2}
-          fill={active}
-        />
-      </Svg>
+        </Svg>
+      ) : null}
     </View>
   );
 }
-let trackId = 0;
 function segment(
   x: number,
   y: number,

@@ -1,3 +1,4 @@
+import { SOURCE_SPLIT_ROW_GAP, SOURCE_SPLIT_ROW_OUTER } from '@/utils/source-split-row';
 import { FlutterLinearProgress } from '@/components/FlutterLinearProgress';
 import { useEffect, useRef, useState } from 'react';
 import { View } from 'react-native';
@@ -113,7 +114,7 @@ export function CollectSyncDialog({
             ? '部分同步完成'
             : '同步未完成';
   const description = !canSync
-    ? '选择同步服务'
+    ? null
     : running
       ? `第 ${steps.findIndex(s => s.status === 'running') + 1} / ${steps.length} 步 · 请保持应用开启`
       : !finished
@@ -175,10 +176,10 @@ export function CollectSyncDialog({
     }
   };
   const radius = (index: number, length: number) => ({
-    borderTopLeftRadius: index === 0 ? 20 : 4,
-    borderTopRightRadius: index === 0 ? 20 : 4,
-    borderBottomLeftRadius: index === length - 1 ? 20 : 4,
-    borderBottomRightRadius: index === length - 1 ? 20 : 4,
+    borderTopLeftRadius: index === 0 ? SOURCE_SPLIT_ROW_OUTER : 4,
+    borderTopRightRadius: index === 0 ? SOURCE_SPLIT_ROW_OUTER : 4,
+    borderBottomLeftRadius: index === length - 1 ? SOURCE_SPLIT_ROW_OUTER : 4,
+    borderBottomRightRadius: index === length - 1 ? SOURCE_SPLIT_ROW_OUTER : 4,
   });
   const actions: RuleDialogAction[] = [];
   if (!running) {
@@ -201,6 +202,7 @@ export function CollectSyncDialog({
     <SourceRuleDialog
       title={title}
       variant="collectSync"
+      contentPaddingTop={description === null ? 20 : 12}
       onClose={() => close()}
       maskDismiss={!running}
       iconContent={
@@ -225,7 +227,7 @@ export function CollectSyncDialog({
         </Text>
       ) : null}
       {!canSync ? (
-        <View style={{ gap: 4 }}>
+        <View style={{ gap: SOURCE_SPLIT_ROW_GAP }}>
           {(['WebdavSync', 'BangumiSync'] as const).map((destination, i) => (
             <CollectSyncSetupRow
               key={destination}
@@ -236,7 +238,7 @@ export function CollectSyncDialog({
           ))}
         </View>
       ) : (
-        <View style={{ gap: 4 }}>
+        <View style={{ gap: SOURCE_SPLIT_ROW_GAP }}>
           {steps.map((step, i) => {
             const active = step.status === 'running',
               failed = step.status === 'failed',

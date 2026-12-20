@@ -201,3 +201,13 @@ export function buildEditorRule(
     chapterApiConfig,
   };
 }
+
+export function ruleModeSummary(
+  searchMode?: string,
+  chapterMode?: string,
+  host?: string,
+) {
+  const label = (mode?: string) => (mode === 'api' ? 'API' : 'XPath');
+  const modes = `搜索 ${label(searchMode)} · 选集 ${label(chapterMode)}`;
+  return host ? `${host} · ${modes}` : modes;
+}

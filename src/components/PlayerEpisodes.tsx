@@ -1,218 +1,71 @@
-import { FlutterLabel } from '@/components/FlutterLabel';
-import { useEffect, useRef, useState } from 'react';
+import { episodeUrlKey } from '@/utils/episode-url-key';
 import {
-  Animated,
-  Pressable,
-  ScrollView,
-  View,
-  useWindowDimensions,
-} from 'react-native';
+  episodeRanges,
+  episodeGrid,
+  typicalEpisodeUnits,
+} from '@/utils/episode-ranges';
+import { EpisodeRangeStrip } from './EpisodeRangeStrip';
+import { EpisodeTile } from './EpisodeTile';
+import { SourceIconButton } from './SourceIconButton';
+import { SourceConnectedButtons } from './SourceConnectedButtons';
+import { useEffect, useRef, useState } from 'react';
+import { ScrollView, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { SourceState } from '@/components/SourceState';
 import { FlutterText } from '@/components/FlutterText';
-import { AppIcon } from '@/components/AppIcon';
-import { MaterialMenu } from '@/components/MaterialMenu';
-import { PageOverlay } from '@/components/PageOverlay';
-import type { MenuAnchor } from '@/components/RuleCard';
+import { EpisodeRoadPicker, EpisodeRoadSelector } from './EpisodeRoadPicker';
+import { useSourceDialogTasks } from '@/hooks/useSourceDialogTasks';
 import type { Road } from '@/collector/models/road';
-import { useSettingsStore } from '@/stores/settings-store';
 import type { DownloadTask } from '@/services/download-manager';
-import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { colors, useThemeColors } from '@/theme/colors';
 
 export function PlayerContentTabs({
   selected,
   onChange,
+  width,
+  onClose,
 }: {
   selected: number;
   onChange: (index: number) => void;
+  width: number;
+  onClose?: () => void;
 }) {
-  useThemeColors();
-  const { fontScale } = useWindowDimensions();
+  const palette = useThemeColors();
+  const gutter = width > 760 ? (width - 728) / 2 : 16;
   return (
     <View
       accessibilityRole="tablist"
       style={{
+        backgroundColor: palette.background,
+        paddingTop: 12,
+        paddingBottom: 8,
+        paddingStart: gutter,
+        paddingEnd: onClose ? 12 : gutter,
         flexDirection: 'row',
-        height: Math.max(48, 14 * fontScale * 1.5 + 16) + 4,
-        backgroundColor: colors.background,
+        alignItems: 'center',
+        gap: 8,
       }}
     >
-      {['选集', '评论'].map((label, index) => (
-        <Pressable
-          key={label}
-          accessibilityRole="tab"
-          accessibilityState={{ selected: selected === index }}
-          onPress={() => onChange(index)}
-          style={({ pressed }) => ({
-            flex: 1,
-            alignItems: 'center',
-            justifyContent: 'center',
-            paddingBottom: 4,
-            backgroundColor: pressed ? colors.primary + '14' : 'transparent',
-          })}
-        >
-          <View
-            style={{
-              alignItems: 'center',
-              height: '100%',
-              justifyContent: 'center',
-            }}
-          >
-            <FlutterLabel
-              variant="titleSmall"
-              style={{
-                color:
-                  selected === index ? colors.primary : colors.textSecondary,
-                fontWeight: selected === index ? '700' : '500',
-              }}
-            >
-              {label}
-            </FlutterLabel>
-            {selected === index ? (
-              <View
-                style={{
-                  position: 'absolute',
-                  bottom: 0,
-                  height: 4,
-                  left: 0,
-                  right: 0,
-                  backgroundColor: colors.primary,
-                  borderTopLeftRadius: 4,
-                  borderTopRightRadius: 4,
-                }}
-              />
-            ) : null}
-          </View>
-        </Pressable>
-      ))}
+      <View style={{ flex: 1 }}>
+        <SourceConnectedButtons nativePaint
+          segments={[
+            { value: 0, label: '选集' },
+            { value: 1, label: '评论' },
+          ]}
+          selected={selected}
+          onSelected={onChange}
+        />
+      </View>
+      {onClose ? (
+        <SourceIconButton
+          tonal
+          icon="close"
+          iconSize={20}
+          label="关闭面板"
+          onPress={onClose}
+        />
+      ) : null}
     </View>
-  );
-}
-
-function EpisodeRow({
-  name,
-  selected,
-  playing,
-  download,
-  offline,
-  first,
-  last,
-  onPress,
-  onLayout,
-  disableAnimations,
-}: {
-  disableAnimations?: boolean;
-  name: string;
-  selected: boolean;
-  playing: boolean;
-  download?: DownloadTask;
-  offline?: boolean;
-  first: boolean;
-  last: boolean;
-  onPress: () => void;
-  onLayout: (y: number) => void;
-}) {
-  const reduced = useReducedMotion(),
-    preference = useSettingsStore(
-      state => state.settings.playerDisableAnimations,
-    ),
-    disable = disableAnimations ?? preference;
-  const press = useRef(new Animated.Value(0)).current;
-  const animate = (pressed: boolean) => {
-    press.stopAnimation();
-    if (reduced || disable) press.setValue(pressed ? 1 : 0);
-    else
-      Animated.spring(press, {
-        toValue: pressed ? 1 : 0,
-        mass: 1,
-        stiffness: 500,
-        damping: 2 * 0.8 * Math.sqrt(500),
-        useNativeDriver: false,
-      }).start();
-  };
-  const color = selected ? colors.onPrimary : colors.text;
-  const cacheLabel = offline
-    ? '已缓存'
-    : download
-      ? (
-          {
-            complete: '已缓存',
-            downloading: '正在缓存',
-            failed: '缓存失败',
-            paused: '缓存已暂停',
-            queued: '等待缓存',
-            resolving: '正在解析',
-          } as const
-        )[download.state]
-      : '';
-  const supporting = [
-    selected ? (playing ? '正在播放' : '当前选集') : '',
-    !offline && cacheLabel
-      ? download?.state === 'downloading'
-        ? `缓存 ${Math.round(Math.max(0, Math.min(download.progress, 1)) * 100)}%`
-        : cacheLabel
-      : '',
-  ]
-    .filter(Boolean)
-    .join(' · ');
-  const corners = (value: number) =>
-    press.interpolate({
-      inputRange: [0, 1],
-      outputRange: [value, 12],
-      extrapolate: 'clamp',
-    });
-  return (
-    <Animated.View
-      onLayout={event => onLayout(event.nativeEvent.layout.y)}
-      style={{
-        borderTopLeftRadius: corners(selected || first ? 20 : 4),
-        borderTopRightRadius: corners(selected || first ? 20 : 4),
-        borderBottomLeftRadius: corners(selected || last ? 20 : 4),
-        borderBottomRightRadius: corners(selected || last ? 20 : 4),
-        overflow: 'hidden',
-        marginBottom: last ? 0 : 2,
-        backgroundColor: selected ? colors.primary : colors.surface,
-      }}
-    >
-      <Pressable
-        accessibilityRole="button"
-        accessibilityState={{ selected }}
-        accessibilityLabel={`${name}，${selected ? (playing ? '正在播放' : '当前选集') : '播放'}${cacheLabel ? `，${cacheLabel}` : ''}`}
-        onPress={onPress}
-        onPressIn={() => animate(true)}
-        onPressOut={() => animate(false)}
-        style={({ pressed }) => ({
-          minHeight: 56,
-          paddingHorizontal: 20,
-          paddingVertical: 16,
-          gap: 4,
-          backgroundColor: pressed ? color + '1a' : 'transparent',
-        })}
-      >
-        <FlutterText
-          variant="bodyLarge"
-          numberOfLines={2}
-          style={{ color, fontWeight: selected ? '700' : '500' }}
-        >
-          {name}
-        </FlutterText>
-        {supporting ? (
-          <FlutterText
-            variant="bodySmall"
-            style={{
-              color: selected
-                ? color
-                : download?.state === 'failed'
-                  ? colors.danger
-                  : colors.textSecondary,
-            }}
-          >
-            {supporting}
-          </FlutterText>
-        ) : null}
-      </Pressable>
-    </Animated.View>
   );
 }
 
@@ -222,7 +75,6 @@ export function PlayerEpisodes({
   roads,
   selectedRoad,
   selectedEpisode,
-  playing,
   offline,
   onSelect,
   onDownload,
@@ -244,31 +96,131 @@ export function PlayerEpisodes({
   disableAnimations?: boolean;
 }) {
   useThemeColors();
-  const [visibleRoad, setVisibleRoad] = useState(selectedRoad),
-    [menu, setMenu] = useState<MenuAnchor | null>(null);
-  const selector = useRef<View>(null),
-    scroll = useRef<ScrollView>(null),
+  const selectedCount = roads[selectedRoad]?.data.length ?? 0;
+  const canLocate = selectedEpisode >= 0 && selectedEpisode < selectedCount;
+  const playingRange = canLocate
+    ? episodeRanges(selectedCount).indexOf(selectedEpisode)
+    : 0;
+  const clampedRoad = Math.max(0, Math.min(selectedRoad, roads.length - 1));
+  const [visibleRoad, setVisibleRoad] = useState(clampedRoad),
+    [range, setRange] = useState(playingRange);
+  const dialogs = useSourceDialogTasks({
+    roads,
+    visibleRoad,
+    selectedRoad,
+    playingRange,
+  });
+  const scroll = useRef<ScrollView>(null),
     headerHeight = useRef(0),
-    rowPositions = useRef(new Map<string, number>()),
+    viewport = useRef({ offset: 0, height: 0 }),
+    rowPositions = useRef(new Map<string, { y: number; height: number }>()),
     pendingReveal = useRef<string | null>(null);
   const { fontScale, width } = useWindowDimensions(),
     safe = useSafeAreaInsets();
   const road = roads[visibleRoad],
     count = road?.data.length ?? 0;
-  const toolbarHeight = Math.max(56, 20 * fontScale + 8);
-  const scrollToEpisode = (y: number) =>
+  const [panelWidth, setPanelWidth] = useState<number>();
+  const [userGrid, setUserGrid] = useState<boolean>();
+  const available = panelWidth ?? width;
+  const gutter = available > 760 ? (available - 728) / 2 : 16;
+  const contentWidth = Math.max(0, available - 2 * gutter);
+  const units = typicalEpisodeUnits(count, road?.identifier ?? []);
+  const grid =
+    (userGrid ?? units <= 10.5)
+      ? episodeGrid(contentWidth, fontScale, units)
+      : undefined;
+  const ranges = episodeRanges(count);
+  const selectedRange = ranges.clamp(range);
+  const { start, end } = ranges.bounds(selectedRange);
+  const previous = useRef({ selectedRoad, selectedEpisode });
+  useEffect(() => {
+    const old = previous.current;
+    previous.current = { selectedRoad, selectedEpisode };
+    if (
+      visibleRoad >= roads.length ||
+      (visibleRoad === old.selectedRoad &&
+        (old.selectedRoad !== selectedRoad ||
+          old.selectedEpisode !== selectedEpisode))
+    ) {
+      setVisibleRoad(clampedRoad);
+      setRange(playingRange);
+    } else if (range !== selectedRange) {
+      setRange(selectedRange);
+    }
+  }, [
+    visibleRoad,
+    roads.length,
+    clampedRoad,
+    selectedRoad,
+    selectedEpisode,
+    playingRange,
+    range,
+    selectedRange,
+  ]);
+  const toolbarHeight = Math.max(56, 20 * fontScale + 36);
+  const stripHeight = Math.max(36, 16 * fontScale + 20);
+  const [overlaps, setOverlaps] = useState(false);
+  const updateOverlap = () => {
+    const next = viewport.current.offset > headerHeight.current;
+    if (next !== overlaps) setOverlaps(next);
+  };
+  const pinnedHeight = toolbarHeight + (ranges.length ? stripHeight + 10 : 0);
+  const scrollToEpisode = ({ y, height }: { y: number; height: number }) => {
+    const top = headerHeight.current + y - viewport.current.offset;
+    if (top >= 0 && top + pinnedHeight + height <= viewport.current.height)
+      return;
     scroll.current?.scrollTo({
-      y: Math.max(0, headerHeight.current + y),
+      y: Math.max(0, headerHeight.current + y - 8),
       animated: false,
     });
+  };
   const reveal = () => {
+    if (!canLocate) return;
     const key = `${selectedRoad}:${selectedEpisode}`;
-    if (visibleRoad === selectedRoad && rowPositions.current.has(key)) {
+    if (
+      visibleRoad === selectedRoad &&
+      selectedRange === playingRange &&
+      rowPositions.current.has(key)
+    ) {
       scrollToEpisode(rowPositions.current.get(key)!);
     } else {
       pendingReveal.current = key;
       setVisibleRoad(selectedRoad);
+      setRange(playingRange);
     }
+  };
+  const showRoads = () => {
+    if (dialogs.isRunning || roads.length <= 1) return;
+    void dialogs.run(async task => {
+      const index = await task.show<number>({
+        animationStyle: {
+          forwardMs: 250,
+          reverseMs: 200,
+          zeroWhenReduced: true,
+          nativeExit: false,
+        },
+        builder: handle => (
+          <EpisodeRoadPicker
+            roads={roads}
+            visibleRoad={visibleRoad}
+            onSelect={value => handle.dismiss(value)}
+            onClose={() => handle.dismiss()}
+          />
+        ),
+      });
+      task.withContext(current => {
+        if (
+          current.visibleRoad === index ||
+          current.roads[index] !== roads[index]
+        )
+          return;
+        rowPositions.current.clear();
+        setVisibleRoad(index);
+        setRange(index === current.selectedRoad ? current.playingRange : 0);
+        pendingReveal.current = null;
+        scroll.current?.scrollTo({ y: 0, animated: false });
+      });
+    });
   };
   const latestReveal = useRef(reveal);
   latestReveal.current = reveal;
@@ -282,141 +234,146 @@ export function PlayerEpisodes({
       <ScrollView
         contentContainerStyle={{ flexGrow: 1 }}
         ref={scroll}
+        testID="episode-panel-scroll"
         stickyHeaderIndices={[1]}
+        onLayout={e => {
+          viewport.current.height = e.nativeEvent.layout.height;
+          setPanelWidth(e.nativeEvent.layout.width);
+        }}
+        onScroll={e => {
+          viewport.current.offset = e.nativeEvent.contentOffset.y;
+          updateOverlap();
+        }}
+        scrollEventThrottle={16}
         style={{ backgroundColor: colors.background }}
       >
         <View
           onLayout={event => {
             headerHeight.current = event.nativeEvent.layout.height;
+            updateOverlap();
           }}
           style={{
-            paddingHorizontal: 16,
-            paddingTop: 20,
+            paddingHorizontal: gutter,
+            paddingTop: 10,
             paddingBottom: 4,
-            gap: 16,
+            gap: 12,
           }}
         >
-          <FlutterText
+          <FlutterText showWhileMeasuring
             accessibilityRole="header"
             variant="titleLarge"
             numberOfLines={2}
             style={{ color: colors.text, fontWeight: '700' }}
           >
-            {title || '剧集列表'}
+            {title.trim() || '剧集列表'}
           </FlutterText>
-          <Pressable
-            ref={selector}
-            collapsable={false}
-            accessibilityRole={roads.length > 1 ? 'button' : 'text'}
-            accessibilityLabel={roads.length > 1 ? '切换播放线路' : undefined}
-            onPress={
-              roads.length > 1
-                ? () =>
-                    selector.current?.measureInWindow((x, y, w, height) =>
-                      setMenu({ x, y, width: w, height }),
-                    )
-                : undefined
-            }
-            style={{
-              paddingHorizontal: 16,
-              paddingVertical: 12,
-              borderRadius: menu ? 16 : 20,
-              backgroundColor: menu
-                ? colors.secondaryContainer
-                : colors.surface,
-              flexDirection: 'row',
-              alignItems: 'center',
-              gap: 8,
-            }}
-          >
-            <View style={{ flex: 1, gap: 2 }}>
-              <FlutterText variant="labelMedium" style={{ color: colors.text }}>
-                {offline ? '离线观看' : '播放线路'}
-              </FlutterText>
-              <FlutterText
-                variant="titleSmall"
-                numberOfLines={1}
-                style={{ color: colors.text, fontWeight: '700' }}
-              >
-                {road?.name || `播放线路 ${visibleRoad + 1}`}
-              </FlutterText>
-            </View>
-            {roads.length > 1 ? (
-              <AppIcon
-                name={menu ? 'keyboardUp' : 'chevronDown'}
-                size={24}
-                color={colors.text}
-              />
-            ) : null}
-          </Pressable>
+          {roads.length > 1 ? (
+            <EpisodeRoadSelector
+              roads={roads}
+              visibleRoad={visibleRoad}
+              onPress={showRoads}
+            />
+          ) : null}
         </View>
         <View
-          style={{ height: toolbarHeight, backgroundColor: colors.background }}
+          style={{
+            height: pinnedHeight,
+            backgroundColor: colors.background,
+          }}
         >
+          {overlaps ? (
+            <View
+              testID="episode-toolbar-divider"
+              pointerEvents="none"
+              style={{
+                position: 'absolute',
+                bottom: 0,
+                left: 0,
+                right: 0,
+                height: 1,
+                backgroundColor: colors.divider,
+                opacity: 0.45,
+              }}
+            />
+          ) : null}
           <View
             style={{
               flex: 1,
-              paddingLeft: 16,
-              paddingRight: 8,
+              paddingHorizontal: gutter,
               paddingVertical: 4,
               flexDirection: 'row',
               alignItems: 'center',
             }}
           >
-            <FlutterText
+            <FlutterText showWhileMeasuring
               variant="labelLarge"
               numberOfLines={1}
-              style={{ color: colors.textSecondary, flex: 1 }}
-            >
-              {14 * fontScale > 21 || width < 320
-                ? `${count} 集`
-                : `${offline ? '已缓存' : '全部剧集'} · ${count} 集`}
-            </FlutterText>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="定位当前集"
-              onPress={reveal}
               style={{
-                width: 48,
-                height: 48,
-                alignItems: 'center',
-                justifyContent: 'center',
+                color: colors.textSecondary,
+                flex: 1,
+                fontWeight: '600',
+                fontVariant: ['tabular-nums'],
               }}
             >
-              <AppIcon name="myLocation" size={20} />
-            </Pressable>
-            {!offline ? (
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="缓存剧集"
-                disabled={!count}
-                onPress={() => onDownload(visibleRoad)}
-                style={{
-                  width: 48,
-                  height: 48,
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                }}
-              >
-                <View
-                  style={{
-                    width: 40,
-                    height: 40,
-                    borderRadius: 20,
-                    backgroundColor: colors.secondaryContainer,
-                    alignItems: 'center',
-                    justifyContent: 'center',
+              {fontScale > 1.3 || contentWidth < 324
+                ? `${count} 集`
+                : offline
+                  ? `已缓存 · ${count} 集`
+                  : `共 ${count} 集`}
+            </FlutterText>
+            <View style={{ flexDirection: 'row', gap: 6 }}>
+              <SourceIconButton
+                tonal
+                iconSize={20}
+                label="定位当前集"
+                icon="myLocation"
+                disabled={!canLocate}
+                onPress={reveal}
+              />
+              {count > 0 ? (
+                <SourceIconButton
+                  tonal
+                  iconSize={20}
+                  label={grid ? '切换为列表视图' : '切换为网格视图'}
+                  icon={grid ? 'viewListRounded' : 'gridViewRounded'}
+                  onPress={() => {
+                    rowPositions.current.clear();
+                    setUserGrid(!grid);
                   }}
-                >
-                  <AppIcon
-                    name="download"
-                    size={20}
-                    color={colors.onSecondaryContainer}
-                  />
-                </View>
-              </Pressable>
-            ) : null}
+                />
+              ) : null}
+              {!offline && count > 0 ? (
+                <SourceIconButton
+                  tonal
+                  iconSize={20}
+                  label="缓存剧集"
+                  icon="download"
+                  onPress={() => onDownload(visibleRoad)}
+                />
+              ) : null}
+            </View>
           </View>
+          {ranges.length ? (
+            <EpisodeRangeStrip
+              gutter={gutter}
+              count={count}
+              height={stripHeight}
+              selected={selectedRange}
+              active={
+                canLocate && visibleRoad === selectedRoad
+                  ? playingRange
+                  : undefined
+              }
+              reduced={disableAnimations}
+              onSelect={index => {
+                if (index === selectedRange) return;
+                pendingReveal.current = null;
+                rowPositions.current.clear();
+                setRange(index);
+                scroll.current?.scrollTo({ y: 0, animated: false });
+              }}
+            />
+          ) : null}
         </View>
         {!count ? (
           <View style={{ flex: 1, justifyContent: 'center' }}>
@@ -424,52 +381,44 @@ export function PlayerEpisodes({
           </View>
         ) : null}
         <View
-          style={{ paddingHorizontal: 16, paddingBottom: 16 + safe.bottom }}
+          style={{
+            paddingHorizontal: gutter,
+            paddingBottom: 16 + safe.bottom,
+            ...(grid
+              ? ({ flexDirection: 'row', flexWrap: 'wrap', gap: 8 } as const)
+              : {}),
+          }}
         >
-          {road?.data.map((href, index) => (
-            <EpisodeRow
-              disableAnimations={disableAnimations}
-              key={`${visibleRoad}:${href}:${index}`}
-              name={road.identifier[index]?.trim() || `第${index + 1}集`}
-              selected={
-                visibleRoad === selectedRoad && index === selectedEpisode
-              }
-              playing={playing}
-              offline={offline}
-              download={downloads[road.data[index]]}
-              first={index === 0}
-              last={index === count - 1}
-              onPress={() => onSelect(index, visibleRoad)}
-              onLayout={y => {
-                const key = `${visibleRoad}:${index}`;
-                rowPositions.current.set(key, y);
-                if (pendingReveal.current === key) {
-                  pendingReveal.current = null;
-                  scrollToEpisode(y);
+          {road?.data.slice(start, end).map((href, offset) => {
+            const index = start + offset;
+            return (
+              <EpisodeTile
+                grid={grid}
+                disableAnimations={disableAnimations}
+                key={`${visibleRoad}:${href}:${index}`}
+                name={road.identifier[index]?.trim() || `第${index + 1}集`}
+                selected={
+                  visibleRoad === selectedRoad && index === selectedEpisode
                 }
-              }}
-            />
-          ))}
+                ordinal={index + 1}
+                offline={offline}
+                download={downloads[episodeUrlKey(href)]}
+                index={offset}
+                last={index === end - 1}
+                onPress={() => onSelect(index, visibleRoad)}
+                onLayout={layout => {
+                  const key = `${visibleRoad}:${index}`;
+                  rowPositions.current.set(key, layout);
+                  if (pendingReveal.current === key) {
+                    pendingReveal.current = null;
+                    scrollToEpisode(layout);
+                  }
+                }}
+              />
+            );
+          })}
         </View>
       </ScrollView>
-      {menu ? (
-        <PageOverlay>
-          <MaterialMenu
-            anchor={menu}
-            width={menu.width}
-            onClose={() => setMenu(null)}
-            items={roads.map((option, index) => ({
-              label: option.name || `播放线路 ${index + 1}`,
-              selected: index === visibleRoad,
-              onPress: () => {
-                setVisibleRoad(index);
-                pendingReveal.current = null;
-                scroll.current?.scrollTo({ y: 0, animated: false });
-              },
-            }))}
-          />
-        </PageOverlay>
-      ) : null}
     </>
   );
 }

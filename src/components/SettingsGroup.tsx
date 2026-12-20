@@ -4,20 +4,22 @@ import {
   Children,
   cloneElement,
   isValidElement,
-  useEffect,
-  useRef,
+  useState,
   type ReactNode,
 } from 'react';
 import {
-  Animated,
-  Easing,
   Pressable,
   StyleSheet,
   View,
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
-import { useReducedMotion } from '@/hooks/useReducedMotion';
+import Animated from 'react-native-reanimated';
+import { useSourceSplitRow } from '@/hooks/useSourceSplitRow';
+import {
+  SOURCE_SPLIT_ROW_GAP,
+  SOURCE_SPLIT_ROW_OUTER,
+} from '@/utils/source-split-row';
 import { AppIcon, type AppIconName } from '@/components/AppIcon';
 import { colors } from '@/theme/colors';
 type SettingsItemProps = {
@@ -38,7 +40,7 @@ type SettingsItemProps = {
   /** Optional Source ListTile minimum, logical points before text expansion. */
   minimumHeight?: number;
 };
-/** Flutter ContentSection.group / SplitListRow：外侧24、内侧4点圆角，间隔4点。 */
+/** Flutter ContentSection.group / SplitListRow：外侧16、内侧4点圆角，间隔2点。 */
 export function SettingsGroup({
   title,
   children,
@@ -64,15 +66,17 @@ export function SettingsGroup({
           {title}
         </Text>
       ) : null}
-      <View style={{ gap: 4 }}>
+      <View style={{ gap: SOURCE_SPLIT_ROW_GAP }}>
         {items.map((child, i) =>
           isValidElement<SettingsItemProps>(child)
             ? cloneElement(child, {
                 edgeStyle: {
-                  borderTopLeftRadius: i === 0 ? 24 : 4,
-                  borderTopRightRadius: i === 0 ? 24 : 4,
-                  borderBottomLeftRadius: i === items.length - 1 ? 24 : 4,
-                  borderBottomRightRadius: i === items.length - 1 ? 24 : 4,
+                  borderTopLeftRadius: i === 0 ? SOURCE_SPLIT_ROW_OUTER : 4,
+                  borderTopRightRadius: i === 0 ? SOURCE_SPLIT_ROW_OUTER : 4,
+                  borderBottomLeftRadius:
+                    i === items.length - 1 ? SOURCE_SPLIT_ROW_OUTER : 4,
+                  borderBottomRightRadius:
+                    i === items.length - 1 ? SOURCE_SPLIT_ROW_OUTER : 4,
                 },
               })
             : child,
@@ -100,38 +104,21 @@ export function SettingsItem({
   minimumHeight,
 }: SettingsItemProps) {
   useThemeColors();
-  const reduced = useReducedMotion();
-  const progress = useRef(new Animated.Value(0)).current;
-  const animation = useRef<Animated.CompositeAnimation | null>(null);
-  useEffect(() => () => animation.current?.stop(), []);
+  const [pressed, setPressed] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
   const corners = StyleSheet.flatten(edgeStyle) ?? {};
-  const corner = (value: number) =>
-    progress.interpolate({ inputRange: [0, 1], outputRange: [value, 24] });
-  const press = (active: boolean) => {
-    animation.current?.stop();
-    animation.current = Animated.timing(progress, {
-      toValue: active ? 1 : 0,
-      duration: reduced ? 0 : 250,
-      easing: Easing.bezier(0.645, 0.045, 0.355, 1),
-      useNativeDriver: false,
-    });
-    animation.current.start();
-  };
+  const { surface } = useSourceSplitRow({
+    topRadius: Number(corners.borderTopLeftRadius ?? 4),
+    bottomRadius: Number(corners.borderBottomLeftRadius ?? 4),
+    selected: Boolean(selected),
+    enabled: Boolean(onPress && !disabled),
+    pressed,
+    hovered,
+    focused,
+  });
   return (
-    <Animated.View
-      style={{
-        overflow: 'hidden',
-        borderTopLeftRadius: corner(Number(corners.borderTopLeftRadius ?? 4)),
-        borderTopRightRadius: corner(Number(corners.borderTopRightRadius ?? 4)),
-        borderBottomLeftRadius: corner(
-          Number(corners.borderBottomLeftRadius ?? 4),
-        ),
-        borderBottomRightRadius: corner(
-          Number(corners.borderBottomRightRadius ?? 4),
-        ),
-        backgroundColor: selected ? colors.secondaryContainer : colors.surface,
-      }}
-    >
+    <Animated.View style={[{ overflow: 'hidden' }, surface]}>
       <Pressable
         accessibilityRole={
           radio
@@ -147,8 +134,12 @@ export function SettingsItem({
         android_ripple={{ color: colors.primarySoft }}
         onPress={onPress}
         disabled={disabled}
-        onPressIn={onPress ? () => press(true) : undefined}
-        onPressOut={onPress ? () => press(false) : undefined}
+        onPressIn={() => setPressed(true)}
+        onPressOut={() => setPressed(false)}
+        onHoverIn={() => setHovered(true)}
+        onHoverOut={() => setHovered(false)}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
         style={({ pressed }) => [
           {
             minHeight: minimumHeight ?? (detail ? 56 : description ? 72 : 56),

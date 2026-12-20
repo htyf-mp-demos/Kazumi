@@ -6,7 +6,7 @@
   "completeDioUriGetterSha256": "fd13557780ba651fdaca647ce59968cee8797498b6e0809a6ab6205e274c3dce",
   "dioOptionsFile": ".htyf/tools/pub-cache/hosted/pub.dev/dio-5.11.0/lib/src/options.dart",
   "dioOptionsFileSha256": "24184024b1c2d36d966d9dc140ffd4667e85ba33d42939355ab02a4dbf52eddd",
-  "sourceEpisodeFile": "../lib/utils/episode_url.dart",
+  "sourceEpisodeFile": "../../../github/Kazumi/lib/utils/episode_url.dart",
   "sourceEpisodeFileSha256": "9a69af3f78d6fdb8b9ed273d552c4c1b0f0edc3b03338fe711b4ec68e96f42e4",
   "scope": "Actual Dart VM with original Dio RequestOptions.uri and Transformer, plus complete unchanged original normalizeEpisodeUrl and Dart URI primitives. No network or native engine execution."
 }

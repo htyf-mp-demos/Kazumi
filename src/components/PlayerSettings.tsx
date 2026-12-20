@@ -199,6 +199,7 @@ export function PlayerSettings() {
         {unavailable('调试模式', '记录播放器内部日志', 'bug')}
         <SettingsDropdown
           title="日志等级"
+          fallbackLabel="???"
           description="播放器内部日志等级"
           icon="receipt"
           value={2}

@@ -169,14 +169,14 @@ it('refresh failures and loading belong to the requesting page while cached cata
       )[0]
       .props.onPress();
   });
-  const disabled = (v: Renderer.ReactTestRenderer) =>
+  const refreshState = (v: Renderer.ReactTestRenderer, label: string) =>
     v.root.findAll(
       n =>
-        n.props.accessibilityLabel === '刷新规则列表' &&
+        n.props.accessibilityLabel === label &&
         n.props.accessibilityState,
-    )[0].props.accessibilityState.disabled;
-  expect(disabled(first)).toBe(true);
-  expect(disabled(second)).toBe(false);
+    )[0].props.accessibilityState;
+  expect(refreshState(first, '正在加载规则列表')).toMatchObject({ disabled: true, busy: true });
+  expect(refreshState(second, '刷新规则列表').disabled).toBe(false);
   await Renderer.act(async () => {
     reject(Error('offline'));
   });

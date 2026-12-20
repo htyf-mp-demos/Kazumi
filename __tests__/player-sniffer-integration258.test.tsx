@@ -42,6 +42,7 @@ jest.mock('@react-navigation/native', () => ({
   useRoute: () => ({ params: mockParams }), useIsFocused: () => true,
 }));
 jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaFrameContext: require('react').createContext(null),
   SafeAreaInsetsContext: require('react').createContext({ top: 62, bottom: 34, left: 0, right: 0 }),
   useSafeAreaInsets: () => ({ top: 62, bottom: 34, left: 0, right: 0 }),
 }));

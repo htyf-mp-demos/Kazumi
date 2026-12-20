@@ -15,13 +15,13 @@
     "scenario": 34
   },
   "sourceFiles": {
-    "../lib/plugins/plugins_controller.dart": "9ef3ca40fa1cfcf4fbbc55c459acac79889442434163fcdd46674b8c7492865e",
-    "../lib/plugins/plugins.dart": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
-    "../lib/modules/plugin/plugin_http_module.dart": "1e6c34b01ad459de1dc7367f543b28520033ec32861889f3fe0ec002d899be30",
-    "../lib/utils/version.dart": "abd238b7622b4f11ec0bdd3a32b3ba002a6be0483fa2d5d78ec855334f7d5ccd",
-    "../lib/utils/async_serial_queue.dart": "b52e003aaab2f396b144681df2ab6aeb498d2b4b60b23776424de415bcf6b70c",
-    "../lib/utils/async_single_flight.dart": "8c69ff3219df6470f4cc7f9d504911b6c011b603d96adbaad76fe708a1b28e72",
-    "../lib/pages/plugin_editor/plugin_update_actions.dart": "d5de68dd95a557bd1d7c19ff6f9661d8d5535ddefaf85b466cf3c040d6f1bbe4"
+    "../../../github/Kazumi/lib/plugins/plugins_controller.dart": "9ef3ca40fa1cfcf4fbbc55c459acac79889442434163fcdd46674b8c7492865e",
+    "../../../github/Kazumi/lib/plugins/plugins.dart": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
+    "../../../github/Kazumi/lib/modules/plugin/plugin_http_module.dart": "1e6c34b01ad459de1dc7367f543b28520033ec32861889f3fe0ec002d899be30",
+    "../../../github/Kazumi/lib/utils/version.dart": "abd238b7622b4f11ec0bdd3a32b3ba002a6be0483fa2d5d78ec855334f7d5ccd",
+    "../../../github/Kazumi/lib/utils/async_serial_queue.dart": "b52e003aaab2f396b144681df2ab6aeb498d2b4b60b23776424de415bcf6b70c",
+    "../../../github/Kazumi/lib/utils/async_single_flight.dart": "8c69ff3219df6470f4cc7f9d504911b6c011b603d96adbaad76fe708a1b28e72",
+    "../../../github/Kazumi/lib/pages/plugin_editor/plugin_update_actions.dart": "d5de68dd95a557bd1d7c19ff6f9661d8d5535ddefaf85b466cf3c040d6f1bbe4"
   },
   "copies": {
     "adapters.dart": "6763237d074665d3ae3a62d92e887d938fd63822224196823f89a0c7103121a0",

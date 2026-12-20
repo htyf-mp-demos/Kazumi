@@ -24,7 +24,7 @@ function VerificationFrame({
 }: {
   name: string;
   title: string;
-  description: string;
+  description?: string;
   actions?: RuleDialogAction[];
   onClose: () => void;
   complete?: boolean;
@@ -36,17 +36,20 @@ function VerificationFrame({
       variant="verify"
       pluginName={name}
       title={title}
+      contentPaddingTop={description === undefined ? 20 : 12}
       actions={actions}
       onClose={complete ? () => {} : onClose}
       maskDismiss={!complete}
     >
-      <FlutterText
-        variant="bodyMedium"
-        style={{ color: palette.textSecondary }}
-      >
-        {description}
-      </FlutterText>
-      <View style={{ marginTop: 24 }}>{children}</View>
+      {description === undefined ? null : (
+        <FlutterText
+          variant="bodyMedium"
+          style={{ color: palette.textSecondary, marginBottom: 24 }}
+        >
+          {description}
+        </FlutterText>
+      )}
+      {children}
       {!actions.length ? <View style={{ height: 24 }} /> : null}
     </SourceRuleDialog>
   );
@@ -125,7 +128,6 @@ export function SourceCaptchaDialog({
     <VerificationFrame
       name={name}
       title="输入验证码"
-      description="输入下图中的字符，继续检索此来源。"
       onClose={onClose}
       actions={[
         {

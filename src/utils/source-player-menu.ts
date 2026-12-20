@@ -2,24 +2,23 @@ import type { MaterialMenuItem } from '@/components/MaterialMenu';
 export type SourceAspectMode = 1 | 2 | 3 | 4;
 export type SourceSuperResolutionMode = 1 | 2 | 3;
 export type PlayerMenuDestination =
+  | 'super'
   | 'sync'
   | 'source'
   | 'settings'
   | 'info'
   | 'cast'
   | 'external';
-export type PlayerMenuKind = 'more' | 'aspect' | 'speed' | 'super';
+export type PlayerMenuKind = 'more' | 'aspect' | 'speed';
 export type SourcePlayerMenuState = {
   compact: boolean;
   aspect: SourceAspectMode;
   rate: number;
-  superResolution: SourceSuperResolutionMode;
   timer: { active: boolean; minutes: number; remaining: number };
 };
 export type SourcePlayerMenuActions = {
   aspect: (mode: SourceAspectMode) => void;
   rate: (rate: number) => void;
-  superResolution: (mode: SourceSuperResolutionMode) => void;
   destination: (destination: PlayerMenuDestination) => void;
   timer: (minutes: number) => void;
   customTimer: () => void;
@@ -32,11 +31,6 @@ const aspects = [
 ] as const;
 const speeds = [
   0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3,
-] as const;
-const resolutions = [
-  { value: 1, label: '关闭' },
-  { value: 2, label: '效率档' },
-  { value: 3, label: '质量档' },
 ] as const;
 export function sourceAspectFromSetting(value: string): SourceAspectMode {
   return value === 'cover'
@@ -70,15 +64,9 @@ export function sourcePlayerMenuItems(
       label: `${Number.isInteger(v) ? v.toFixed(1) : v}x`,
       selected: state.rate === v,
       onPress: () => actions.rate(v),
-    })),
-    superResolution = resolutions.map(v => ({
-      label: v.label,
-      selected: state.superResolution === v.value,
-      onPress: () => actions.superResolution(v.value),
     }));
   if (kind === 'aspect') return aspect;
   if (kind === 'speed') return speed;
-  if (kind === 'super') return superResolution;
   const destination = (label: string, value: PlayerMenuDestination) => ({
     label,
     onPress: () => actions.destination(value),
@@ -92,7 +80,7 @@ export function sourcePlayerMenuItems(
       ? [
           { label: '视频比例', children: aspect },
           { label: '倍速', children: speed },
-          { label: '超分辨率', children: superResolution },
+          destination('超分辨率', 'super'),
           destination('一起看', 'sync'),
         ]
       : []),
@@ -102,6 +90,7 @@ export function sourcePlayerMenuItems(
     destination('远程投屏', 'cast'),
     destination('外部播放', 'external'),
     {
+      id: 'shutdown-timer',
       label: formatted ? `定时关闭 (${formatted})` : '定时关闭',
       children: [
         {

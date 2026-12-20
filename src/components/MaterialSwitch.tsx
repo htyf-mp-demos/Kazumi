@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useRef } from 'react';
-import { PanResponder, Pressable } from 'react-native';
+import { useCallback, useEffect, useLayoutEffect, useReducer, useRef } from 'react';
+import { I18nManager, Pressable } from 'react-native';
+import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, {
   cancelAnimation,
   Easing,
@@ -11,6 +12,8 @@ import Animated, {
 import { colors, useThemeColors } from '@/theme/colors';
 import { cubic } from '@/theme/source-motion';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+
+const reactionEasing = Easing.bezier(0.4, 0, 0.2, 1);
 
 /** Flutter 3.47 M3 Switch: 52×32 track, 60×48 target and 300ms thumb morph. */
 export function MaterialSwitch({
@@ -34,66 +37,85 @@ export function MaterialSwitch({
   const dragging = useSharedValue(false);
   const current = useRef({ value, onChange, disabled, reduced });
   current.current = { value, onChange, disabled, reduced };
-  const start = useRef(0);
+  const drag = useRef({ active: false, previousDx: 0, position: 0 });
+  const mounted = useRef(false);
+  const [settleRevision, settleDrag] = useReducer(revision => revision + 1, 0);
+  useLayoutEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+      drag.current.active = false;
+      dragging.value = false;
+      cancelAnimation(progress);
+      cancelAnimation(reaction);
+    };
+  }, [dragging, progress, reaction]);
   useEffect(() => {
-    if (dragging.value) return;
+    if (drag.current.active) return;
     forward.value = value;
     progress.value = withTiming(value ? 1 : 0, {
       duration: reduced ? 0 : 300 * Math.abs((value ? 1 : 0) - progress.value),
       easing: Easing.linear,
     });
-  }, [value, reduced, progress, forward, dragging]);
-  const pressed = (active: boolean) => {
+  }, [value, reduced, progress, forward, settleRevision]);
+  const pressed = useCallback((active: boolean) => {
+    if (!mounted.current) return;
     reaction.value = withTiming(active ? 1 : 0, {
-      duration: reduced ? 0 : 200,
-      easing: t => cubic(t, 0.4, 0, 0.2, 1),
+      duration: current.current.reduced ? 0 : 200,
+      easing: reactionEasing,
     });
+  }, [reaction]);
+  const finishDrag = useCallback((canceled: boolean) => {
+    if (!drag.current.active) return;
+    drag.current.active = false;
+    dragging.value = false;
+    pressed(false);
+    const next = drag.current.position >= 0.5;
+    const state = current.current;
+    if (!canceled && !state.disabled && next !== state.value) state.onChange(next);
+    // Finish against the controlled value supplied by the next render.
+    settleDrag();
+  }, [dragging, pressed]);
+  useLayoutEffect(() => {
+    if (!disabled) return;
+    if (drag.current.active) finishDrag(true);
+    else pressed(false);
+  }, [disabled, finishDrag, pressed]);
+  const pan = usePanGesture({
+    enabled: !disabled,
+    runOnJS: true,
+    activeOffsetX: [-18, 18],
+    failOffsetY: [-18, 18],
+    cancelsJSResponder: true,
+    onActivate: event => {
+      if (!mounted.current || current.current.disabled) return;
+      cancelAnimation(progress);
+      drag.current = {
+        active: true,
+        previousDx: event.translationX,
+        position: progress.value,
+      };
+      dragging.value = true;
+      pressed(true);
+    },
+    onUpdate: event => {
+      if (!drag.current.active || current.current.disabled) return;
+      const sample = drag.current;
+      const delta = event.translationX - sample.previousDx;
+      sample.previousDx = event.translationX;
+      const direction = I18nManager.isRTL ? -1 : 1;
+      sample.position = Math.max(
+        0,
+        Math.min(1, sample.position + (direction * delta) / 20),
+      );
+      progress.value = sample.position;
+    },
+    onDeactivate: event => finishDrag(event.canceled),
+    onFinalize: () => finishDrag(true),
+  });
+  const releasePress = () => {
+    if (!drag.current.active) pressed(false);
   };
-  const pan = useMemo(
-    () =>
-      PanResponder.create({
-        onMoveShouldSetPanResponder: (_, gesture) =>
-          !current.current.disabled &&
-          Math.abs(gesture.dx) > 3 &&
-          Math.abs(gesture.dx) > Math.abs(gesture.dy),
-        onPanResponderGrant: () => {
-          cancelAnimation(progress);
-          start.current = progress.value;
-          dragging.value = true;
-          reaction.value = 1;
-        },
-        onPanResponderMove: (_, gesture) => {
-          progress.value = Math.max(
-            0,
-            Math.min(1, start.current + gesture.dx / 20),
-          );
-        },
-        onPanResponderRelease: (_, gesture) => {
-          const next =
-            Math.abs(gesture.vx) > 0.5 ? gesture.vx > 0 : progress.value >= 0.5;
-          dragging.value = false;
-          forward.value = next;
-          reaction.value = withTiming(0, {
-            duration: current.current.reduced ? 0 : 200,
-          });
-          progress.value = withTiming(next ? 1 : 0, {
-            duration: current.current.reduced
-              ? 0
-              : 300 * Math.abs((next ? 1 : 0) - progress.value),
-            easing: Easing.linear,
-          });
-          if (next !== current.current.value) current.current.onChange(next);
-        },
-        onPanResponderTerminate: () => {
-          dragging.value = false;
-          reaction.value = 0;
-          progress.value = withTiming(current.current.value ? 1 : 0, {
-            duration: 200,
-          });
-        },
-      }),
-    [dragging, forward, progress, reaction],
-  );
   const inactiveTrack = disabled
     ? colors.surfaceHighest + '1f'
     : colors.surfaceHighest;
@@ -167,39 +189,48 @@ export function MaterialSwitch({
       width,
       height,
       borderRadius: height / 2,
-      left: 4 + 16 + position * 20 - width / 2,
+      start: 4 + 16 + position * 20 - width / 2,
       top: 24 - height / 2,
       backgroundColor: interpolateColor(color, [0, 1], [offColor, onColor]),
     };
   });
   return (
-    <Pressable
-      {...pan.panHandlers}
-      accessible={accessible}
-      accessibilityRole="switch"
-      accessibilityLabel={label}
-      accessibilityState={{ checked: value, disabled }}
-      disabled={disabled}
-      onPress={() => onChange(!value)}
-      onPressIn={() => pressed(true)}
-      onPressOut={() => pressed(false)}
-      style={{ width: 60, height: 48 }}
-    >
-      <Animated.View
-        style={[
-          {
-            position: 'absolute',
-            left: 4,
-            top: 8,
-            width: 52,
-            height: 32,
-            borderWidth: 2,
-            borderRadius: 16,
-          },
-          trackStyle,
-        ]}
-      />
-      <Animated.View style={[{ position: 'absolute' }, thumbStyle]} />
-    </Pressable>
+    <GestureDetector gesture={pan}>
+      <Pressable
+        accessible={accessible}
+        accessibilityRole="switch"
+        accessibilityLabel={label}
+        accessibilityState={{ checked: value, disabled }}
+        disabled={disabled}
+        onPress={() => {
+          const state = current.current;
+          if (mounted.current && !state.disabled && !drag.current.active)
+            state.onChange(!state.value);
+        }}
+        onPressIn={() => {
+          if (!current.current.disabled) pressed(true);
+        }}
+        onPressOut={releasePress}
+        onTouchCancel={releasePress}
+        onPointerCancel={releasePress}
+        style={{ width: 60, height: 48 }}
+      >
+        <Animated.View
+          style={[
+            {
+              position: 'absolute',
+              left: 4,
+              top: 8,
+              width: 52,
+              height: 32,
+              borderWidth: 2,
+              borderRadius: 16,
+            },
+            trackStyle,
+          ]}
+        />
+        <Animated.View style={[{ position: 'absolute' }, thumbStyle]} />
+      </Pressable>
+    </GestureDetector>
   );
 }

@@ -6,6 +6,59 @@ import { usePlayerAdjustments } from '@/services/player-adjustments';
 
 afterEach(() => jest.restoreAllMocks());
 
+it('discards an older brightness sample when native reads resolve out of order', async () => {
+  const resolve: ((value: number) => void)[] = [];
+  jest.spyOn(Brightness, 'getBrightnessAsync')
+    .mockResolvedValueOnce(0.4)
+    .mockImplementation(() => new Promise(done => { resolve.push(done); }));
+  let adjustments!: ReturnType<typeof usePlayerAdjustments>;
+  function Probe() {
+    adjustments = usePlayerAdjustments(jest.fn());
+    return null;
+  }
+  let tree!: Renderer.ReactTestRenderer;
+  try {
+    await Renderer.act(async () => { tree = Renderer.create(<Probe />); });
+    const older = adjustments.readBrightness();
+    const newer = adjustments.readBrightness();
+    await Promise.resolve();
+    resolve[1](0.8);
+    expect(await newer).toBe(0.8);
+    resolve[0](0.4);
+    expect(await older).toBeUndefined();
+  } finally {
+    await Renderer.act(async () => tree?.unmount());
+  }
+});
+
+it('drops a periodic native brightness sample overtaken by a gesture', async () => {
+  let completeRead!: (value: number) => void;
+  const getBrightness = jest.spyOn(Brightness, 'getBrightnessAsync')
+    .mockResolvedValueOnce(0.4)
+    .mockImplementationOnce(() => new Promise(resolve => { completeRead = resolve; }))
+    .mockResolvedValue(0.8);
+  jest.spyOn(Brightness, 'setBrightnessAsync').mockResolvedValue(undefined);
+  let adjustments!: ReturnType<typeof usePlayerAdjustments>;
+  function Probe() {
+    adjustments = usePlayerAdjustments(jest.fn());
+    return null;
+  }
+  let tree!: Renderer.ReactTestRenderer;
+  try {
+    await Renderer.act(async () => { tree = Renderer.create(<Probe />); });
+    let reading!: ReturnType<typeof adjustments.readBrightness>;
+    await Renderer.act(async () => { reading = adjustments.readBrightness(); });
+    expect(getBrightness).toHaveBeenCalledTimes(2);
+    await Renderer.act(async () => adjustments.changeBrightness(0.8));
+    completeRead(0.4);
+    expect(await reading).toBeUndefined();
+    expect(adjustments.brightness).toBe(0.8);
+    expect(await adjustments.readBrightness()).toBe(0.8);
+  } finally {
+    await Renderer.act(async () => tree?.unmount());
+  }
+});
+
 it('restores brightness after an in-flight native write, without leaking subscriptions', async () => {
   let adjustments!: ReturnType<typeof usePlayerAdjustments>;
   let release!: () => void;
@@ -117,4 +170,39 @@ it('ignores hardware events during a volume gesture and resumes listening after 
   await Renderer.act(async () => {adjustments.volumeGesture.begin(); adjustments.volumeGesture.cancelPendingSync(); listener(0.4);});
   expect(adjustments.volumePercent).toBe(40);
   await Renderer.act(async () => tree.unmount());
+});
+
+it('ignores volume reads and events from a disposed subscription after effects replay', async () => {
+  let resolveOld!: (value: number) => void;
+  const listeners: Parameters<typeof volume.addNativeVolumeListener>[0][] = [];
+  jest.spyOn(volume, 'getNativeVolume')
+    .mockImplementationOnce(() => new Promise(done => { resolveOld = done; }))
+    .mockResolvedValue(0.3);
+  jest.spyOn(volume, 'addNativeVolumeListener').mockImplementation(callback => {
+    listeners.push(callback);
+    return () => {};
+  });
+  let adjustments!: ReturnType<typeof usePlayerAdjustments>;
+  const external = jest.fn();
+  function Probe() {
+    adjustments = usePlayerAdjustments(jest.fn(), external);
+    return null;
+  }
+  let tree!: Renderer.ReactTestRenderer;
+  try {
+    await Renderer.act(async () => {
+      tree = Renderer.create(<React.StrictMode><Probe /></React.StrictMode>);
+    });
+    expect(listeners).toHaveLength(2);
+    await Renderer.act(async () => { resolveOld(0.9); });
+    expect(adjustments.volume).toBe(0.3);
+    await Renderer.act(async () => { listeners[0](0.8); });
+    expect(adjustments.volume).toBe(0.3);
+    expect(external).not.toHaveBeenCalled();
+    await Renderer.act(async () => { listeners[1](0.6); });
+    expect(adjustments.volume).toBe(0.6);
+    expect(external).toHaveBeenCalledTimes(1);
+  } finally {
+    await Renderer.act(async () => tree?.unmount());
+  }
 });

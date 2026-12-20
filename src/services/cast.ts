@@ -9,7 +9,7 @@ const escapeXml = (value: string) =>
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&apos;');
 /** 无 UDP 发现能力时的相近方案：用户提供设备描述 URL，通过标准 UPnP HTTP 控制投屏。 */
-export async function castToDevice(descriptionUrl: string, videoUrl: string) {
+export async function castToDevice(descriptionUrl: string, videoUrl: string, title = '') {
   const device = URLParse(descriptionUrl);
   if (!/^https?:$/.test(device.protocol) || !device.hostname) {
     throw new Error('请输入 HTTP(S) 设备描述地址');
@@ -70,10 +70,14 @@ export async function castToDevice(descriptionUrl: string, videoUrl: string) {
         throw new Error(`设备播放控制失败 HTTP ${r.status}`);
       }
     }
+    // The receiver reads the media title from DIDL-Lite embedded in SOAP.
+    const metadata = title
+      ? `<DIDL-Lite xmlns="urn:schemas-upnp-org:metadata-1-0/DIDL-Lite/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:upnp="urn:schemas-upnp-org:metadata-1-0/upnp/"><item id="0" parentID="-1" restricted="1"><dc:title>${escapeXml(title)}</dc:title><upnp:class>object.item.videoItem</upnp:class><res protocolInfo="http-get:*:*:*">${escapeXml(videoUrl)}</res></item></DIDL-Lite>`
+      : '';
     await action('SetAVTransportURI', {
       InstanceID: '0',
       CurrentURI: videoUrl,
-      CurrentURIMetaData: '',
+      CurrentURIMetaData: metadata,
     });
     await action('Play', { InstanceID: '0', Speed: '1' });
     return (

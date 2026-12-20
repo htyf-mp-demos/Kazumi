@@ -2,7 +2,7 @@ import Renderer from 'react-test-renderer';
 import { View as MockView, Text as MockText } from 'react-native';
 import { SourceRouteBottomSheet } from '@/components/SourceRouteBottomSheet';
 import { SourceDialogRouteContext } from '@/components/SourceDialogRouteContext';
-import { withTiming, cancelAnimation } from 'react-native-reanimated';
+import { withTiming, cancelAnimation, runOnJS } from 'react-native-reanimated';
 import { storage } from '@/services/storage';
 let mockPan: any;
 const mockInk = {
@@ -17,6 +17,7 @@ jest.mock('react-native-reanimated', () => ({
   withSpring: jest.fn(() => 1),
   ReduceMotion: { Never: 'never' },
   runOnUI: (f: Function) => f,
+  runOnJS: jest.fn((f: Function) => f),
   Easing: { linear: (t: number) => t, bezier: () => (t: number) => t },
 }));
 jest.mock('@/hooks/useReducedMotion', () => ({
@@ -78,7 +79,7 @@ const progress = { value: 1 };
 const finish = jest.fn();
 let reversing = false,
   active = true;
-async function sheet() {
+async function sheet(enableDrag = true) {
   await Renderer.act(async () => {
     const content = (
       <SourceDialogRouteContext.Provider
@@ -90,7 +91,7 @@ async function sheet() {
           completeForward: finish,
         }}
       >
-        <SourceRouteBottomSheet expanded onClose={close}>
+        <SourceRouteBottomSheet expanded enableDrag={enableDrag} onClose={close}>
           <MockText>内容</MockText>
         </SourceRouteBottomSheet>
       </SourceDialogRouteContext.Provider>
@@ -206,10 +207,34 @@ test('a disposed gesture cannot restore or close its former route', async () => 
   expect(close).not.toHaveBeenCalled();
 });
 
+test('a drag dismissal queued before a cover cannot close the sheet after uncover', async () => {
+  await sheet();
+  await Renderer.act(async () => start(100));
+  let deliver: (() => void) | undefined;
+  jest.mocked(runOnJS).mockImplementationOnce(callback => (...args) => {
+    deliver = () => callback(...args);
+  });
+  await Renderer.act(async () => end(900));
+  expect(deliver).toBeDefined();
+  active = false;
+  await sheet();
+  active = true;
+  await sheet();
+  await Renderer.act(async () => deliver?.());
+  expect(close).not.toHaveBeenCalled();
+  expect(progress.value).toBe(1);
+  await Renderer.act(async () => {
+    start(100);
+    end(900);
+  });
+  expect(close).toHaveBeenCalledTimes(1);
+});
+
 test('only vertical primary displacement activates a sheet drag', async () => {
   await sheet();
   expect(mockPan.minDistance).toBeUndefined();
   expect(mockPan.activeOffsetY).toEqual([-18, 18]);
+  expect(mockPan.failOffsetX).toEqual([-18, 18]);
 });
 
 test('cover retains the active drag pose and uncover resumes its remaining forward clock', async () => {
@@ -225,4 +250,78 @@ test('cover retains the active drag pose and uncover resumes its remaining forwa
     50,
   );
   expect(progress.value).toBe(1);
+});
+
+test('a covered or reopened sheet ignores queued accessibility and backdrop dismissals', async () => {
+  await sheet();
+  const barrier = tree.root.findAllByProps({ accessibilityLabel: '纱罩' })
+    .find(node => typeof node.props.onPress === 'function')!;
+  const handle = tree.root.findAllByProps({ accessibilityLabel: '关闭' })
+    .find(node => typeof node.props.onAccessibilityAction === 'function')!;
+  const press = barrier.props.onPress;
+  const dismiss = handle.props.onAccessibilityAction;
+  active = false;
+  await sheet();
+
+  await Renderer.act(async () => {
+    press();
+    dismiss({ nativeEvent: { actionName: 'dismiss' } });
+  });
+  expect(close).not.toHaveBeenCalled();
+
+  active = true;
+  await sheet();
+  await Renderer.act(async () => {
+    press();
+    dismiss({ nativeEvent: { actionName: 'dismiss' } });
+  });
+  expect(close).not.toHaveBeenCalled();
+  const reopenedHandle = tree.root.findAllByProps({ accessibilityLabel: '关闭' })
+    .find(node => typeof node.props.onAccessibilityAction === 'function')!;
+  await Renderer.act(async () =>
+    reopenedHandle.props.onAccessibilityAction({ nativeEvent: { actionName: 'dismiss' } }),
+  );
+  expect(close).toHaveBeenCalledTimes(1);
+});
+
+test('accessibility escape works without a drag handle and respects route ownership', async () => {
+  await sheet(false);
+  const modal = () => tree.root.findAllByProps({ accessibilityViewIsModal: true })[0];
+  const escape = modal().props.onAccessibilityEscape;
+  await Renderer.act(async () => { escape(); });
+  expect(close).toHaveBeenCalledTimes(1);
+
+  reversing = true;
+  await sheet(false);
+  await Renderer.act(async () => { escape(); });
+  expect(close).toHaveBeenCalledTimes(1);
+});
+
+test('a drag before the surface has a height cannot interrupt or dismiss an entering sheet', async () => {
+  await sheet();
+  const surface = tree.root.findAllByProps({ testID: 'source-route-sheet-surface' })[0];
+  await Renderer.act(async () => {
+    surface.props.onLayout({ nativeEvent: { layout: { height: 0 } } });
+    progress.value = 0.4;
+    mockPan.onActivate({});
+    mockPan.onDeactivate({ canceled: false, velocityY: 900 });
+  });
+  expect(progress.value).toBe(0.4);
+  expect(close).not.toHaveBeenCalled();
+});
+
+test.each([0, 500])('a drag interrupted by a collapsed surface restores the sheet when released at height %s', async releaseHeight => {
+  await sheet();
+  start(300);
+  expect(progress.value).toBeCloseTo(0.4);
+  const surface = tree.root.findAllByProps({ testID: 'source-route-sheet-surface' })[0];
+  await Renderer.act(async () => {
+    surface.props.onLayout({ nativeEvent: { layout: { height: 0 } } });
+    if (releaseHeight > 0) {
+      surface.props.onLayout({ nativeEvent: { layout: { height: releaseHeight } } });
+    }
+    mockPan.onDeactivate({ canceled: false, velocityY: 900 });
+  });
+  expect(progress.value).toBe(1);
+  expect(close).not.toHaveBeenCalled();
 });

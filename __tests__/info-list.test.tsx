@@ -38,6 +38,7 @@ jest.mock('@react-navigation/native', () => ({
   useNavigation: () => ({ navigate: jest.fn(), goBack: jest.fn() }),
   useRoute: () => ({ params: { bangumi: mockItem } }),
   NavigationContext: require('react').createContext(undefined),
+  NavigationRouteContext: require('react').createContext(undefined),
 }));
 jest.mock('react-native-safe-area-context', () => ({
   useSafeAreaInsets: () => ({ top: 62, bottom: 34, left: 0, right: 0 }),
@@ -179,3 +180,12 @@ it('uses the Source warning and status-only remote ordering from the detail coll
   expect(useCollectStore.getState().getCollectType(1)).toBe(1);
   await Renderer.act(async () => tree.unmount());
 });
+
+jest.mock('react-native-reanimated', () =>
+  require('../test-support/image-field-native-mock.cjs'),
+);
+
+jest.mock('react-native-gesture-handler', () => ({
+  GestureDetector: ({ children }: { children: React.ReactNode }) => children,
+  usePanGesture: (config: unknown) => config,
+}));

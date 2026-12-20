@@ -61,6 +61,7 @@ jest.mock('@react-navigation/native', () => ({
   useIsFocused: () => true,
 }));
 jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaFrameContext: require('react').createContext(null),
   SafeAreaInsetsContext: require('react').createContext({
     top: 62,
     bottom: 34,
@@ -391,6 +392,7 @@ test('automatic danmaku starts after native init without blocking playback and c
   );
   expect(automatic).toHaveBeenCalledTimes(1);
   expect(tree.root.findByType(VideoPlayer).props.resolving).toBe(false);
+  expect(tree.root.findByType(VideoPlayer).props.danmakuLoading).toBe(true);
   await Renderer.act(async () =>
     tree.root.findByType(VideoPlayer).props.onToggleDanmaku(),
   );
@@ -400,6 +402,7 @@ test('automatic danmaku starts after native init without blocking playback and c
     options.onApplied(true);
   });
   await Renderer.act(async () => release(automaticEntries));
+  expect(tree.root.findByType(VideoPlayer).props.danmakuLoading).toBe(false);
   expect(tree.root.findByType(VideoPlayer).props.danmaku).toEqual(
     manualEntries,
   );
@@ -514,11 +517,13 @@ test.each(['manual first', 'automatic first'])(
     };
     if (order === 'manual first') {
       await Renderer.act(finishManual);
+      expect(tree.root.findByType(VideoPlayer).props.danmakuLoading).toBe(true);
       await Renderer.act(async () => autoDone(automatic));
     } else {
       await Renderer.act(async () => autoDone(automatic));
       await Renderer.act(finishManual);
     }
+    expect(tree.root.findByType(VideoPlayer).props.danmakuLoading).toBe(false);
     expect(tree.root.findByType(VideoPlayer).props.danmaku).toEqual(
       order === 'manual first'
         ? [...manual, ...automatic]

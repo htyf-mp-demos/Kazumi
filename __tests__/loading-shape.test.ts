@@ -1,14 +1,32 @@
-import { loadingShapePath, LOADING_CYCLE_MS } from '@/components/loading-shape';
-import samples from '../.htyf-migration/evidence/flutter-reference/loading-samples.json';
-it('matches intermediate cubic coordinates independently exported by Flutter Morph', () => {
-  expect(LOADING_CYCLE_MS).toBe(4550);
-  for (let index = 0; index < 7; index++) {
-    const actual = loadingShapePath((index + 0.375) / 7)
-      .match(/-?\d+(?:\.\d+)?(?:e[+-]?\d+)?/gi)!
-      .map(Number);
-    expect(actual.length).toBe(samples[index].length);
-    samples[index].forEach((value, i) =>
-      expect(actual[i]).toBeCloseTo(value, 9),
-    );
-  }
+import {
+  LOADING_CLOCK_MS,
+  loadingShapeMotion,
+  loadingShapePath,
+} from '@/components/loading-shape';
+import frames from '../test-support/source-loading-expressive/frames.json';
+
+it.each(frames)('matches original Dart morph and spin at $ms ms', frame => {
+  const motion = loadingShapeMotion(frame.ms);
+  expect(motion.progress).toBeCloseTo(frame.progress, 12);
+  expect(motion.degrees).toBeCloseTo(frame.degrees, 10);
+  const points = loadingShapePath(frame.ms)
+    .match(/-?\d+(?:\.\d+)?(?:e[+-]?\d+)?/gi)!
+    .map(Number);
+  expect(points).toHaveLength(frame.count);
+  const sample = [...points.slice(0, 14), ...points.slice(-14)];
+  sample.forEach((coordinate, index) =>
+    expect(coordinate).toBeCloseTo(frame.sample[index], 8),
+  );
+});
+
+it('rolls the clock over when both shape and spin repeat', () => {
+  // Compare well inside the first interval to avoid double rounding at the boundary.
+  const ms = 73;
+  expect(loadingShapeMotion(LOADING_CLOCK_MS + ms).degrees % 360).toBeCloseTo(
+    loadingShapeMotion(ms).degrees % 360,
+    7,
+  );
+  expect(loadingShapeMotion(LOADING_CLOCK_MS + ms).index).toBe(
+    loadingShapeMotion(ms).index,
+  );
 });

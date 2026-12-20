@@ -1,4 +1,9 @@
-import { useEffect, type ReactNode } from 'react';
+import {
+  SOURCE_SPLIT_ROW_GAP,
+  SOURCE_SPLIT_ROW_OUTER,
+} from '@/utils/source-split-row';
+import { useSourceSplitRow } from '@/hooks/useSourceSplitRow';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Pressable, View } from 'react-native';
 import Animated, {
   Easing,
@@ -16,7 +21,7 @@ import { SourceState } from '@/components/SourceState';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import type { SourceSearchGroup } from '@/services/source-search';
 import type { SearchItem } from '@/collector/models/search-item';
-import { colors, useThemeColors } from '@/theme/colors';
+import { useThemeColors } from '@/theme/colors';
 
 export type SourceDisplay = 'collapsed' | 'preview' | 'expanded';
 export type SourceGroupState = Omit<SourceSearchGroup, 'status'> & {
@@ -53,7 +58,7 @@ export function SourceSearchGroupView({
   onHeaderLayout: (y: number) => void;
   onCollapseFooter: () => void;
 }) {
-  useThemeColors();
+  const colors = useThemeColors();
   const reduced = useReducedMotion(),
     collapsed = display === 'collapsed';
   const results =
@@ -123,117 +128,36 @@ export function SourceSearchGroupView({
         </Pressable>
         {menu}
       </View>
-      {!collapsed ? (
-        <>
-          {group.keyword !== defaultKeyword ? (
-            <FlutterText
-              variant="bodySmall"
-              style={{
-                paddingHorizontal: 12,
-                paddingBottom: 8,
-                color: colors.textSecondary,
-              }}
-            >
-              检索词：{group.keyword}
-            </FlutterText>
-          ) : null}
-          <Animated.View
-            layout={
-              reduced ? undefined : LinearTransition.duration(250).easing(curve)
-            }
-            style={{ overflow: 'hidden' }}
-          >
-            {hasResults ? (
-              <>
-                {(display === 'expanded' ? results : results.slice(0, 1)).map(
-                  (result, index) => (
-                    <SplitRow
-                      key={result.src}
-                      top={index === 0 ? 24 : 4}
-                      bottom={results.length === 1 ? 24 : 4}
-                      label={`播放 ${result.name}，来源 ${group.pluginName}`}
-                      onPress={() => onPlay(result)}
-                      styleGap={index ? 4 : 0}
-                    >
-                      <View
-                        style={{
-                          minHeight: 64,
-                          paddingHorizontal: 16,
-                          paddingVertical: 14,
-                          flexDirection: 'row',
-                          alignItems: 'center',
-                        }}
-                      >
-                        <FlutterText
-                          variant="bodyLarge"
-                          style={{ flex: 1, color: colors.text }}
-                        >
-                          {result.name}
-                        </FlutterText>
-                        <View style={{ marginLeft: 16 }}>
-                          <AppIcon
-                            name="play"
-                            size={24}
-                            color={colors.primary}
-                          />
-                        </View>
-                      </View>
-                    </SplitRow>
-                  ),
-                )}
-                {results.length > 1 ? (
-                  <SplitRow
-                    top={4}
-                    bottom={24}
-                    styleGap={4}
-                    label={
-                      display === 'expanded'
-                        ? '收起全部条目'
-                        : `展开全部 ${results.length} 个结果`
-                    }
-                    onPress={() =>
-                      display === 'expanded'
-                        ? onCollapseFooter()
-                        : onDisplay('expanded')
-                    }
-                  >
-                    <View
-                      style={{
-                        minHeight: 48,
-                        paddingHorizontal: 16,
-                        paddingVertical: 12,
-                        flexDirection: 'row',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: 8,
-                      }}
-                    >
-                      <FlutterText
-                        variant="labelLarge"
-                        style={{
-                          flexShrink: 1,
-                          textAlign: 'center',
-                          color: colors.primary,
-                        }}
-                      >
-                        {display === 'expanded'
-                          ? '收起全部条目'
-                          : `展开全部 ${results.length} 个结果`}
-                      </FlutterText>
-                      <AppIcon
-                        name={
-                          display === 'expanded' ? 'unfoldLess' : 'expandMore'
-                        }
-                        size={20}
-                        color={colors.primary}
-                      />
-                    </View>
-                  </SplitRow>
-                ) : null}
-              </>
-            ) : (
-              <SplitRow top={24} bottom={24}>
-                {group.status === 'pending' ? (
+      {!collapsed && group.keyword !== defaultKeyword ? (
+        <FlutterText
+          variant="bodySmall"
+          style={{
+            paddingHorizontal: 12,
+            paddingBottom: 8,
+            color: colors.textSecondary,
+          }}
+        >
+          检索词：{group.keyword}
+        </FlutterText>
+      ) : null}
+      <Animated.View
+        layout={
+          reduced ? undefined : LinearTransition.duration(250).easing(curve)
+        }
+        style={{ overflow: 'hidden' }}
+      >
+        {collapsed ? null : hasResults ? (
+          <>
+            {(display === 'expanded' ? results : results.slice(0, 1)).map(
+              (result, index) => (
+                <SplitRow
+                  key={result.src}
+                  top={index === 0 ? SOURCE_SPLIT_ROW_OUTER : 4}
+                  bottom={results.length === 1 ? SOURCE_SPLIT_ROW_OUTER : 4}
+                  label={`播放 ${result.name}，来源 ${group.pluginName}`}
+                  onPress={() => onPlay(result)}
+                  styleGap={index ? SOURCE_SPLIT_ROW_GAP : 0}
+                >
                   <View
                     style={{
                       minHeight: 64,
@@ -241,52 +165,132 @@ export function SourceSearchGroupView({
                       paddingVertical: 14,
                       flexDirection: 'row',
                       alignItems: 'center',
-                      gap: 12,
                     }}
                   >
-                    <FlutterLoadingIndicator
-                      size={20}
-                      accessibilityLabel="正在检索"
-                    />
-                    <FlutterText variant="bodyMedium" style={{ flex: 1 }}>
-                      正在检索…
+                    <FlutterText
+                      variant="bodyLarge"
+                      style={{ flex: 1, color: colors.text }}
+                    >
+                      {result.name}
                     </FlutterText>
+                    <View style={{ marginLeft: 16 }}>
+                      <AppIcon
+                        name="play"
+                        size={24}
+                        color={colors.primary}
+                      />
+                    </View>
                   </View>
-                ) : group.status === 'captcha' || group.status === 'error' ? (
-                  <SourceIssue
-                    verification={group.status === 'captcha'}
-                    onRetry={onRetry}
-                    onVerify={onVerify}
-                    onBrowser={onBrowser}
-                  />
-                ) : (
-                  <SourceState
-                    title="没有找到匹配结果"
-                    icon="searchOff"
-                    compact
-                    actions={
-                      <>
-                        <MaterialButton
-                          kind="tonal"
-                          label="修改检索词"
-                          minimumHeight={40}
-                          onPress={onSearch}
-                        />
-                        <MaterialButton
-                          kind="text"
-                          label="使用别名"
-                          minimumHeight={40}
-                          onPress={onAlias}
-                        />
-                      </>
-                    }
-                  />
-                )}
-              </SplitRow>
+                </SplitRow>
+              ),
             )}
-          </Animated.View>
-        </>
-      ) : null}
+            {results.length > 1 ? (
+              <SplitRow
+                top={4}
+                bottom={SOURCE_SPLIT_ROW_OUTER}
+                styleGap={SOURCE_SPLIT_ROW_GAP}
+                label={
+                  display === 'expanded'
+                    ? '收起全部条目'
+                    : `展开全部 ${results.length} 个结果`
+                }
+                onPress={() =>
+                  display === 'expanded'
+                    ? onCollapseFooter()
+                    : onDisplay('expanded')
+                }
+              >
+                <View
+                  style={{
+                    minHeight: 48,
+                    paddingHorizontal: 16,
+                    paddingVertical: 12,
+                    flexDirection: 'row',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: 8,
+                  }}
+                >
+                  <FlutterText
+                    variant="labelLarge"
+                    style={{
+                      flexShrink: 1,
+                      textAlign: 'center',
+                      color: colors.primary,
+                    }}
+                  >
+                    {display === 'expanded'
+                      ? '收起全部条目'
+                      : `展开全部 ${results.length} 个结果`}
+                  </FlutterText>
+                  <AppIcon
+                    name={
+                      display === 'expanded' ? 'unfoldLess' : 'expandMore'
+                    }
+                    size={20}
+                    color={colors.primary}
+                  />
+                </View>
+              </SplitRow>
+            ) : null}
+          </>
+        ) : (
+          <SplitRow
+            top={SOURCE_SPLIT_ROW_OUTER}
+            bottom={SOURCE_SPLIT_ROW_OUTER}
+          >
+            {group.status === 'pending' ? (
+              <View
+                style={{
+                  minHeight: 64,
+                  paddingHorizontal: 16,
+                  paddingVertical: 14,
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: 12,
+                }}
+              >
+                <FlutterLoadingIndicator
+                  size={20}
+                  accessibilityLabel="正在检索"
+                />
+                <FlutterText variant="bodyMedium" style={{ flex: 1 }}>
+                  正在检索…
+                </FlutterText>
+              </View>
+            ) : group.status === 'captcha' || group.status === 'error' ? (
+              <SourceIssue
+                verification={group.status === 'captcha'}
+                onRetry={onRetry}
+                onVerify={onVerify}
+                onBrowser={onBrowser}
+              />
+            ) : (
+              <SourceState
+                title="没有找到匹配结果"
+                icon="searchOff"
+                compact
+                actions={
+                  <>
+                    <MaterialButton
+                      kind="tonal"
+                      label="修改检索词"
+                      minimumHeight={40}
+                      onPress={onSearch}
+                    />
+                    <MaterialButton
+                      kind="text"
+                      label="使用别名"
+                      minimumHeight={40}
+                      onPress={onAlias}
+                    />
+                  </>
+                }
+              />
+            )}
+          </SplitRow>
+        )}
+      </Animated.View>
     </Animated.View>
   );
 }
@@ -305,42 +309,33 @@ function SplitRow({
   children: ReactNode;
   styleGap?: number;
 }) {
-  const reduced = useReducedMotion(),
-    press = useSharedValue(0);
-  const animated = useAnimatedStyle(() => ({
-    borderTopLeftRadius: top + (24 - top) * press.value,
-    borderTopRightRadius: top + (24 - top) * press.value,
-    borderBottomLeftRadius: bottom + (24 - bottom) * press.value,
-    borderBottomRightRadius: bottom + (24 - bottom) * press.value,
-  }));
+  const colors = useThemeColors();
+  const [pressed, setPressed] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const { surface } = useSourceSplitRow({
+    topRadius: top,
+    bottomRadius: bottom,
+    pressed,
+    hovered,
+    focused,
+    enabled: Boolean(onPress),
+  });
   return (
     <Animated.View
-      style={[
-        {
-          backgroundColor: colors.surface,
-          overflow: 'hidden',
-          marginTop: styleGap,
-        },
-        animated,
-      ]}
+      style={[{ overflow: 'hidden', marginTop: styleGap }, surface]}
     >
       <Pressable
         accessible={!!onPress}
         accessibilityRole={onPress ? 'button' : undefined}
         accessibilityLabel={label}
         onPress={onPress}
-        onPressIn={() => {
-          press.value = withTiming(1, {
-            duration: reduced ? 0 : 250,
-            easing: curve,
-          });
-        }}
-        onPressOut={() => {
-          press.value = withTiming(0, {
-            duration: reduced ? 0 : 250,
-            easing: curve,
-          });
-        }}
+        onPressIn={() => setPressed(true)}
+        onPressOut={() => setPressed(false)}
+        onHoverIn={() => setHovered(true)}
+        onHoverOut={() => setHovered(false)}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
         style={({ pressed }) => ({
           backgroundColor:
             pressed && onPress ? colors.text + '14' : 'transparent',
@@ -362,6 +357,7 @@ function SourceIssue({
   onVerify: () => void;
   onBrowser: () => void;
 }) {
+  const colors = useThemeColors();
   return (
     <View style={{ paddingHorizontal: 16, paddingTop: 14, paddingBottom: 8 }}>
       <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 10 }}>

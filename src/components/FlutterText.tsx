@@ -48,6 +48,10 @@ export const FlutterText = forwardRef<
   TextProps & {
     variant?: MaterialTextRole;
     intrinsic?: boolean;
+    measuredAdvance?: number;
+    /** Paint together with the host surface for short-lived, text-only controls. */
+    nativePaint?: boolean;
+    showWhileMeasuring?: boolean;
     bone?: boolean;
     /** Flat glyph color only; retains original layout and excludes skeletons. */
     animatedColor?: SharedValue<SourceRgba>;
@@ -55,7 +59,17 @@ export const FlutterText = forwardRef<
     sourceSystemFont?: boolean;
   }
 >(function FlutterText(
-  { variant, intrinsic, bone, animatedColor, sourceSystemFont, ...input },
+  {
+    variant,
+    intrinsic,
+    measuredAdvance,
+    nativePaint,
+    showWhileMeasuring,
+    bone,
+    animatedColor,
+    sourceSystemFont,
+    ...input
+  },
   ref,
 ) {
   const props = {
@@ -71,6 +85,7 @@ export const FlutterText = forwardRef<
   const simple =
     typeof props.children === 'string' || typeof props.children === 'number';
   if (
+    nativePaint ||
     system ||
     !font ||
     !simple ||
@@ -101,6 +116,8 @@ export const FlutterText = forwardRef<
       text={String(props.children)}
       fontScale={fontScale}
       intrinsic={intrinsic}
+      measuredAdvance={measuredAdvance}
+      showWhileMeasuring={showWhileMeasuring}
       bone={bone}
       animatedColor={animatedColor}
     />
@@ -113,11 +130,22 @@ const ParagraphText = forwardRef<
     text: string;
     fontScale: number;
     intrinsic?: boolean;
+    measuredAdvance?: number;
+    showWhileMeasuring?: boolean;
     bone?: boolean;
     animatedColor?: SharedValue<SourceRgba>;
   }
 >(function ParagraphText(
-  { text, fontScale, intrinsic, bone, animatedColor, ...props },
+  {
+    text,
+    fontScale,
+    intrinsic,
+    measuredAdvance,
+    showWhileMeasuring,
+    bone,
+    animatedColor,
+    ...props
+  },
   ref,
 ) {
   const [size, setSize] = useState({ width: 0, height: 0 });
@@ -147,6 +175,16 @@ const ParagraphText = forwardRef<
   const maxLines = props.numberOfLines;
   const tabular = visual.fontVariant?.includes('tabular-nums') ?? false;
   const fitted = props.adjustsFontSizeToFit && maxLines === 1;
+  // FlutterLabel already shaped this run. Use its advance on the first
+  // commit, without waiting for a native layout event after rotation.
+  const knownWidth =
+    measuredAdvance !== undefined &&
+    Number.isFinite(measuredAdvance) &&
+    measuredAdvance > 0;
+  // Rounding up a constrained run can hide its final ellipsis.
+  const layoutWidth = knownWidth
+    ? intrinsic ? Math.ceil(measuredAdvance) : measuredAdvance
+    : size.width;
   const layout = useMemo<{
     paragraph: SkParagraph;
     paintStyle: SkParagraphStyle;
@@ -155,7 +193,7 @@ const ParagraphText = forwardRef<
     width: number;
     height: number;
   } | null>(() => {
-    if (size.width <= 0) return null;
+    if (layoutWidth <= 0) return null;
     const { Skia, TextAlign } =
       require('@shopify/react-native-skia') as typeof import('@shopify/react-native-skia');
     const paragraphStyle = (ratio: number): SkParagraphStyle => ({
@@ -188,19 +226,19 @@ const ParagraphText = forwardRef<
       const result = builder.addText(text).build();
       // The host's native ParagraphBuilder is GC managed and may omit dispose.
       builder.dispose?.();
-      result.layout(size.width);
+      result.layout(layoutWidth);
       return result;
     };
     let result = build(1),
       ratio = 1;
     const fullWidth = result.getMaxIntrinsicWidth();
-    if (fitted && fullWidth > size.width) {
-      ratio = size.width / fullWidth;
+    if (fitted && fullWidth > layoutWidth) {
+      ratio = layoutWidth / fullWidth;
       result = build(ratio);
     }
     // Intrinsic labels use the actual shaped advance, while constrained
     // paragraphs keep the parent width and retain source wrapping.
-    let width = size.width;
+    let width = layoutWidth;
     let intrinsicWidth = result.getMaxIntrinsicWidth();
     if (intrinsic) {
       // Some host SkParagraph builds omit terminal letter spacing from
@@ -210,7 +248,7 @@ const ParagraphText = forwardRef<
       // This host rounds paragraph widths to whole logical points. Reserve a
       // complete point for intrinsic labels so the final paint cannot wrap.
       const shapedWidth = Math.ceil(intrinsicWidth);
-      width = Math.max(size.width, shapedWidth);
+      width = Math.max(layoutWidth, shapedWidth);
       result.layout(width);
     }
     // getMaxWidth() truncates the supplied width in this host build. Passing
@@ -226,7 +264,7 @@ const ParagraphText = forwardRef<
     };
   }, [
     text,
-    size.width,
+    layoutWidth,
     fontSize,
     lineHeight,
     weight,
@@ -239,6 +277,9 @@ const ParagraphText = forwardRef<
     intrinsic,
   ]);
   const paragraph = layout?.paragraph;
+  const canPaint =
+    !!paragraph && (size.height > 0 || (knownWidth && layout!.height > 0));
+  const preview = showWhileMeasuring && !canPaint && !bone && !animatedColor;
   // Canvas commits on the render thread. Let its retained JSI references and GC
   // release paragraphs, as in Skia's Paragraph examples; do not invalidate a
   // paragraph while an earlier canvas commit can still draw it.
@@ -291,12 +332,12 @@ const ParagraphText = forwardRef<
             : undefined,
           {
             fontFamily: 'MI_Sans_Regular',
-            color: 'transparent',
+            color: preview ? color : 'transparent',
             textShadowColor: 'transparent',
           },
         ]}
       />
-      {paragraph && size.height > 0 ? (
+      {canPaint && paragraph ? (
         <Canvas
           pointerEvents="none"
           accessible={false}

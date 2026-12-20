@@ -4,9 +4,9 @@
 #include <iostream>
 #include <iomanip>
 #ifdef RN_FLOAT_ANDROID
-#include "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/android/react/renderer/graphics/Float.h"
+#include "~/code/htyf-miniapps/apps/Kazumi/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/android/react/renderer/graphics/Float.h"
 #else
-#include "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/ios/react/renderer/graphics/Float.h"
+#include "~/code/htyf-miniapps/apps/Kazumi/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/ios/react/renderer/graphics/Float.h"
 #endif
 namespace facebook::react {
 // Explicit minimum type ports. Arithmetic below delegates to complete native methods.

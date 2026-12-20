@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { View } from 'react-native';
+import { I18nManager, View } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import Animated, {
   Easing,
+  ReduceMotion,
   useAnimatedStyle,
   useAnimatedRef,
   useSharedValue,
@@ -24,6 +25,11 @@ import {
   type RangeMotionCommand,
   type RangeThumb,
 } from '@/utils/source-range-interaction';
+
+function rangePositionEasing(t: number) {
+  'worklet';
+  return cubic(t, 0.42, 0, 0.58, 1);
+}
 
 /** The source leaves RangeSlider.year2023 unset: its installed framework uses
  * the4pt track/10pt circular thumbs,24pt overlays and75ms discrete positions.
@@ -50,8 +56,9 @@ export function SourceRangeSlider({
   onChange: (start: number, end: number) => void;
 }) {
   useThemeColors();
+  const rtl = I18nManager.isRTL;
   const reduced = useReducedMotion(),
-    [width, setWidth] = useState(200),
+    [width, setWidth] = useState(0),
     [lastThumb, setLastThumb] = useState<RangeThumb | null>(null);
   const a = Math.max(0, Math.min(1, (start - min) / (max - min))),
     b = Math.max(a, Math.min(1, (end - min) / (max - min)));
@@ -84,6 +91,7 @@ export function SourceRangeSlider({
       value.value = withTiming(command.to, {
         duration: command.duration,
         easing: Easing.linear,
+        reduceMotion: ReduceMotion.Never,
       });
     };
     interaction.current = new SourceRangeInteraction({
@@ -116,11 +124,13 @@ export function SourceRangeSlider({
   useEffect(() => {
     positionA.value = withTiming(a, {
       duration: reduced ? 3.75 : 75,
-      easing: t => cubic(t, 0.42, 0, 0.58, 1),
+      easing: rangePositionEasing,
+      reduceMotion: ReduceMotion.Never,
     });
     positionB.value = withTiming(b, {
       duration: reduced ? 3.75 : 75,
-      easing: t => cubic(t, 0.42, 0, 0.58, 1),
+      easing: rangePositionEasing,
+      reduceMotion: ReduceMotion.Never,
     });
   }, [a, b, reduced, positionA, positionB]);
   useEffect(() => {
@@ -135,49 +145,47 @@ export function SourceRangeSlider({
     // Models read current props through the ref and must survive rerenders.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  const gesture = useMemo(
-    () =>
-      Gesture.Race(
-        Gesture.Pan()
-          .activeOffsetX([-18, 18])
-          .failOffsetY([-18, 18])
-          .runOnJS(true)
-          .onStart(e => router.current?.panStart(e.x))
-          .onUpdate(e => router.current?.panUpdate(e.x))
-          .onFinalize(() => router.current?.panEnd()),
-        Gesture.Tap()
-          .maxDistance(18)
-          // Flutter TapGestureRecognizer has no500ms long-hold rejection.
-          .maxDuration(2_147_483_647)
-          .shouldCancelWhenOutside(false)
-          .runOnJS(true)
-          .onBegin(e => router.current?.down(e.x))
-          .onEnd((_e, success) => router.current?.tapEnd(success))
-          .onFinalize((_e, success) => {
-            if (!success) router.current?.tapEnd(false);
-          }),
-      ),
-    [],
-  );
-  const leftThumb = useAnimatedStyle(() => ({
+  const gesture = useMemo(() => {
+    const logicalX = (x: number) => rtl ? current.current.width - x : x;
+    return Gesture.Race(
+      Gesture.Pan()
+        .activeOffsetX([-18, 18])
+        .failOffsetY([-18, 18])
+        .runOnJS(true)
+        .onStart(e => router.current?.panStart(logicalX(e.x)))
+        .onUpdate(e => router.current?.panUpdate(logicalX(e.x)))
+        .onFinalize(() => router.current?.panEnd()),
+      Gesture.Tap()
+        .maxDistance(18)
+        // Flutter TapGestureRecognizer has no500ms long-hold rejection.
+        .maxDuration(2_147_483_647)
+        .shouldCancelWhenOutside(false)
+        .runOnJS(true)
+        .onBegin(e => router.current?.down(logicalX(e.x)))
+        .onEnd((_e, success) => router.current?.tapEnd(success))
+        .onFinalize((_e, success) => {
+          if (!success) router.current?.tapEnd(false);
+        }),
+    );
+  }, [rtl]);
+  const startThumb = useAnimatedStyle(() => ({
     transform: [
-      { translateX: sourceRangeThumbCenter(positionA.value, width) - 10 },
+      { translateX: sourceRangeThumbCenter(positionA.value, width, rtl) - 10 },
     ],
   }));
-  const rightThumb = useAnimatedStyle(() => ({
+  const endThumb = useAnimatedStyle(() => ({
     transform: [
-      { translateX: sourceRangeThumbCenter(positionB.value, width) - 10 },
+      { translateX: sourceRangeThumbCenter(positionB.value, width, rtl) - 10 },
     ],
   }));
-  const selectedTrack = useAnimatedStyle(() => ({
-    left: sourceRangeThumbCenter(positionA.value, width) - 2,
-    width:
-      4 +
-      Math.abs(
-        sourceRangeThumbCenter(positionB.value, width) -
-          sourceRangeThumbCenter(positionA.value, width),
-      ),
-  }));
+  const selectedTrack = useAnimatedStyle(() => {
+    const start = sourceRangeThumbCenter(positionA.value, width, rtl);
+    const end = sourceRangeThumbCenter(positionB.value, width, rtl);
+    return {
+      start: Math.min(start, end) - 2,
+      width: 4 + Math.abs(end - start),
+    };
+  });
   const overlayStyle = useAnimatedStyle(() => ({
     transform: [
       {
@@ -185,6 +193,7 @@ export function SourceRangeSlider({
           sourceRangeThumbCenter(
             lastThumb === 0 ? positionA.value : positionB.value,
             width,
+            rtl,
           ) - 24,
       },
       { scale: cubic(overlay.value, 0.4, 0, 0.2, 1) },
@@ -199,8 +208,13 @@ export function SourceRangeSlider({
       <View
         ref={source}
         collapsable={false}
-        onLayout={e => setWidth(e.nativeEvent.layout.width)}
-        style={{ height: 48, justifyContent: 'center' }}
+        onLayout={e => {
+          const nextWidth = e.nativeEvent.layout.width;
+          current.current.width = nextWidth;
+          router.current?.layoutChanged();
+          setWidth(nextWidth);
+        }}
+        style={{ height: 48, justifyContent: 'center', direction: 'ltr' }}
       >
         <View
           style={{
@@ -230,7 +244,7 @@ export function SourceRangeSlider({
             style={[
               {
                 position: 'absolute',
-                left: 0,
+                start: 0,
                 top: 0,
                 width: 48,
                 height: 48,
@@ -247,6 +261,7 @@ export function SourceRangeSlider({
                 key={i}
                 fraction={i / divisions}
                 width={width}
+                rtl={rtl}
                 a={positionA}
                 b={positionB}
                 primary={colors.primary}
@@ -281,6 +296,7 @@ export function SourceRangeSlider({
                   : e.nativeEvent.actionName === 'decrement'
                     ? -1
                     : 0;
+              if (sign === 0) return;
               const value = (index === 0 ? a : b) + sign / divisions,
                 values = sourceRangeValues(
                   a,
@@ -289,6 +305,7 @@ export function SourceRangeSlider({
                   index as 0 | 1,
                   divisions,
                 );
+              if (values[0] === a && values[1] === b) return;
               onChange(
                 min + values[0] * (max - min),
                 min + values[1] * (max - min),
@@ -298,6 +315,7 @@ export function SourceRangeSlider({
               {
                 position: 'absolute',
                 top: 14,
+                start: 0,
                 width: 20,
                 height: 20,
                 borderRadius: 10,
@@ -309,7 +327,7 @@ export function SourceRangeSlider({
                 elevation: 1,
               },
               lastThumb === index ? pressedStyle : undefined,
-              index === 0 ? leftThumb : rightThumb,
+              index === 0 ? startThumb : endThumb,
             ]}
           />
         ))}
@@ -317,6 +335,7 @@ export function SourceRangeSlider({
           source={source}
           a={positionA}
           b={positionB}
+          rtl={rtl}
           progress={indicator}
           last={lastThumb}
           labels={[format(start), format(end)]}
@@ -331,6 +350,7 @@ export function SourceRangeSlider({
 function RangeTick({
   fraction,
   width,
+  rtl,
   a,
   b,
   primary,
@@ -338,6 +358,7 @@ function RangeTick({
 }: {
   fraction: number;
   width: number;
+  rtl: boolean;
   a: SharedValue<number>;
   b: SharedValue<number>;
   primary: string;
@@ -357,7 +378,7 @@ function RangeTick({
       style={[
         {
           position: 'absolute',
-          left: x - 1,
+          start: (rtl ? width - x : x) - 1,
           width: 2,
           height: 2,
           top: 23,

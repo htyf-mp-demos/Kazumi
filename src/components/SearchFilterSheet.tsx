@@ -25,7 +25,9 @@ import {
 } from '@/components/SourcePickerSheet';
 import { FlutterText as Text } from '@/components/FlutterText';
 import { FlutterLabel } from '@/components/FlutterLabel';
+import { sourceRuleActionPadding } from '@/utils/source-rule-dialog';
 import { AppIcon } from '@/components/AppIcon';
+import { MaterialChip } from '@/components/MaterialChip';
 import { MaterialSwitch } from '@/components/MaterialSwitch';
 import { SearchIconButton, SearchTextButton } from '@/components/SearchWidgets';
 import { SourceDropdown } from '@/components/SourceDropdown';
@@ -104,18 +106,35 @@ export function SearchFilterSheet({
     keyboard > 0 &&
     sourceSheetSize(dimensions.width, dimensions.height, 0.9).height -
       keyboard -
-      36 <
+      48 <
       280;
+  const [applyPadding] = sourceRuleActionPadding(
+    'filled',
+    false,
+    dimensions.fontScale,
+  );
   useEffect(() => {
-    const show = Keyboard.addListener('keyboardDidShow', e =>
-        setKeyboard(e.endCoordinates.height),
+    const updateKeyboard = (frame?: ReturnType<typeof Keyboard.metrics>) =>
+      setKeyboard(
+        frame && frame.height > 0 && frame.width >= dimensions.width
+          ? Math.max(0, dimensions.height - frame.screenY)
+          : 0,
+      );
+    updateKeyboard(Keyboard.metrics?.());
+    const subscriptions = [
+      Keyboard.addListener('keyboardWillChangeFrame', e =>
+        updateKeyboard(e.endCoordinates),
       ),
-      hide = Keyboard.addListener('keyboardDidHide', () => setKeyboard(0));
+      Keyboard.addListener('keyboardDidShow', e =>
+        updateKeyboard(e.endCoordinates),
+      ),
+      Keyboard.addListener('keyboardWillHide', () => updateKeyboard()),
+      Keyboard.addListener('keyboardDidHide', () => updateKeyboard()),
+    ];
     return () => {
-      show.remove();
-      hide.remove();
+      subscriptions.forEach(subscription => subscription.remove());
     };
-  }, []);
+  }, [dimensions.height, dimensions.width]);
   const finish = () => {
     if (dismissed.current) return;
     dismissed.current = true;
@@ -249,7 +268,7 @@ export function SearchFilterSheet({
               }}
             >
               {[...new Set([...defaultTags, ...draft.tags])].map(value => (
-                <FilterChip
+                <MaterialChip
                   key={value}
                   label={value}
                   selected={draft.tags.includes(value)}
@@ -359,7 +378,7 @@ export function SearchFilterSheet({
               }}
             >
               {[1, 2, 3, 4, 5, 6, 7].map(day => (
-                <FilterChip
+                <MaterialChip
                   key={day}
                   label={`周${'一二三四五六日'[day - 1]}`}
                   selected={draft.weekdays.includes(day)}
@@ -497,10 +516,10 @@ export function SearchFilterSheet({
               }}
               style={{
                 flex: 1,
+                minWidth: 48,
                 minHeight: 56,
-                paddingHorizontal: 24,
-                paddingVertical: 16,
-                borderRadius: 28,
+                paddingHorizontal: applyPadding,
+                borderRadius: 999,
                 alignItems: 'center',
                 justifyContent: 'center',
                 backgroundColor: colors.primary,
@@ -514,7 +533,7 @@ export function SearchFilterSheet({
                       style={{
                         position: 'absolute',
                         inset: 0,
-                        borderRadius: 28,
+                        borderRadius: 999,
                         backgroundColor: colors.onPrimary + '1a',
                       }}
                     />
@@ -574,75 +593,6 @@ function FilterSwitch({
         {label}
       </Text>
       <MaterialSwitch value={value} onChange={onChange} accessible={false} />
-    </Pressable>
-  );
-}
-function FilterChip({
-  label,
-  selected,
-  onPress,
-  showCheck = true,
-}: {
-  label: string;
-  selected: boolean;
-  onPress: () => void;
-  showCheck?: boolean;
-}) {
-  const { fontScale } = useWindowDimensions(),
-    labelPadding = 8 - 4 * Math.max(0, Math.min(1, fontScale - 1));
-  return (
-    <Pressable
-      accessibilityRole="checkbox"
-      accessibilityLabel={label}
-      accessibilityState={{ checked: selected }}
-      onPress={onPress}
-      style={{ minHeight: 48, justifyContent: 'center' }}
-    >
-      {({ pressed }) => (
-        <View
-          style={{
-            paddingHorizontal: 7,
-            paddingVertical: 7,
-            borderRadius: 8,
-            borderWidth: 1,
-            borderColor: selected ? 'transparent' : colors.border,
-            flexDirection: 'row',
-            alignItems: 'center',
-            backgroundColor: selected
-              ? colors.secondaryContainer
-              : 'transparent',
-          }}
-        >
-          {pressed ? (
-            <View
-              pointerEvents="none"
-              style={{
-                position: 'absolute',
-                inset: 0,
-                borderRadius: 8,
-                backgroundColor:
-                  (selected ? colors.onSecondaryContainer : colors.text) + '1a',
-              }}
-            />
-          ) : null}
-          {selected && showCheck ? (
-            <AppIcon
-              name="check"
-              size={Math.max(16, 20.02 * fontScale)}
-              color={colors.onSecondaryContainer}
-            />
-          ) : null}
-          <FlutterLabel
-            variant="labelLarge"
-            style={{
-              marginHorizontal: labelPadding,
-              color: selected ? colors.onSecondaryContainer : colors.text,
-            }}
-          >
-            {label}
-          </FlutterLabel>
-        </View>
-      )}
     </Pressable>
   );
 }

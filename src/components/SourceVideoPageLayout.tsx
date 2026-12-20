@@ -1,6 +1,7 @@
 import {
   forwardRef,
   useCallback,
+  useContext,
   useEffect,
   useImperativeHandle,
   useLayoutEffect,
@@ -28,8 +29,10 @@ import Motion, {
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import {
   SafeAreaInsetsContext,
+  SafeAreaFrameContext,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import { useMenuCapsule } from '@/hooks/useMenuCapsule';
 import { useThemeColors } from '@/theme/colors';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { cubic } from '@/theme/source-motion';
@@ -148,6 +151,15 @@ const SidePanel = forwardRef<
     };
   }, [alive, epoch, progress, requests]);
   const panelWidth = sourceVideoSidePanelWidth(width);
+  const capsule = useMenuCapsule(rendered && currentMode ? requests : null, {
+    width, height,
+  });
+  // PlayerContentTabs begins 12 points below the panel edge. Leave an
+  // additional 8 points below the capsule without narrowing the pager.
+  const overlapsPanel = capsule && (I18nManager.isRTL
+    ? capsule.left < panelWidth && capsule.right > safe.right
+    : capsule.right > width - panelWidth && capsule.left < width - safe.right);
+  const tabInset = overlapsPanel ? Math.max(0, capsule.bottom + 8 - 12) : 0;
   const scrim = useAnimatedStyle(() => ({
     opacity: cubic(progress.value, 0.42, 0, 1, 1),
   }));
@@ -200,6 +212,7 @@ const SidePanel = forwardRef<
             borderTopRightRadius: I18nManager.isRTL ? 28 : 0,
             borderBottomRightRadius: I18nManager.isRTL ? 28 : 0,
             overflow: 'hidden',
+            paddingTop: tabInset,
             paddingRight: safe.right,
             paddingBottom: safe.bottom,
           },
@@ -224,8 +237,11 @@ export const SourceVideoPageLayout = forwardRef<
     renderPlayer: (layout: {
       fillsWindow: boolean;
       hasSidePanel: boolean;
+      playerWidth: number;
+      playerOrigin?: { x: number; y: number };
     }) => ReactNode;
-    tabs: ReactNode;
+    retainPortraitTabs?: boolean;
+    tabs: ReactNode | ((width: number, close?: () => void) => ReactNode);
     onOpened?: () => void;
     onClosed?: () => void;
   }
@@ -235,6 +251,7 @@ export const SourceVideoPageLayout = forwardRef<
     isPip = false,
     disableAnimations,
     renderPlayer,
+    retainPortraitTabs = false,
     tabs,
     onOpened,
     onClosed,
@@ -242,7 +259,8 @@ export const SourceVideoPageLayout = forwardRef<
   ref,
 ) {
   const window = useWindowDimensions(),
-    safe = useSafeAreaInsets(),
+    insets = useSafeAreaInsets(),
+    insetFrame = useContext(SafeAreaFrameContext),
     palette = useThemeColors();
   const signature = `${window.width}:${window.height}`;
   const [measured, setMeasured] = useState<{
@@ -257,6 +275,25 @@ export const SourceVideoPageLayout = forwardRef<
     fullscreen,
     isPip,
   );
+  // Keep the measured FlatList window intact during a round trip through
+  // fullscreen. Once the side panel opens it owns the reading position.
+  const [viewport, setViewport] = useState<{ width: number; height: number } | null>(null);
+  const portraitVisible = !layout.fillsWindow;
+  // Dimensions can switch to portrait before the safe-area provider. Do not
+  // resize the pager using the previous landscape notch insets.
+  const [portraitSafe, setPortraitSafe] = useState<typeof insets | null>(null);
+  const staleInsets = portraitVisible && !!insetFrame && insetFrame.width > insetFrame.height;
+  const safe = staleInsets && portraitSafe ? portraitSafe : insets;
+  useLayoutEffect(() => {
+    if (portraitVisible && !staleInsets) setPortraitSafe(old =>
+      old && old.top === insets.top && old.bottom === insets.bottom &&
+      old.left === insets.left && old.right === insets.right ? old : insets);
+  }, [portraitVisible, staleInsets, insets]);
+  const measuring = useRef(portraitVisible);
+  useLayoutEffect(() => {
+    measuring.current = portraitVisible;
+  }, [portraitVisible]);
+  const retained = !portraitVisible && retainPortraitTabs && !isPip ? viewport : null;
   const side = useRef<SideHandle>(null);
   useImperativeHandle(ref, () => ({
     toggleSidePanel: () => side.current?.toggle(),
@@ -293,13 +330,34 @@ export const SourceVideoPageLayout = forwardRef<
           <SafeAreaInsetsContext.Provider
             value={layout.fillsWindow ? safe : zeroInsets}
           >
-            {renderPlayer(layout)}
+            {renderPlayer({
+              ...layout,
+              // Use this frame immediately, before the native video reports its new size.
+              playerWidth: layout.fillsWindow
+                ? frame.width
+                : Math.max(1, frame.width - safe.left - safe.right),
+              playerOrigin: layout.fillsWindow ? undefined : { x: safe.left, y: safe.top },
+            })}
           </SafeAreaInsetsContext.Provider>
         </View>
-        {!layout.fillsWindow ? (
-          <View style={{ flex: 1 }}>
+        {portraitVisible || retained ? (
+          <View
+            testID="portrait-video-tabs"
+            pointerEvents={retained ? 'none' : 'auto'}
+            accessibilityElementsHidden={!!retained}
+            importantForAccessibility={retained ? 'no-hide-descendants' : 'auto'}
+            onLayout={portraitVisible ? event => {
+              const { width, height } = event.nativeEvent.layout;
+              if (!measuring.current || width <= 0 || height <= 0) return;
+              setViewport(old => old?.width === width && old.height === height
+                ? old : { width, height });
+            } : undefined}
+            style={retained ? { position: 'absolute', opacity: 0, ...retained } : { flex: 1 }}
+          >
             <SafeAreaInsetsContext.Provider value={zeroInsets}>
-              {tabs}
+              {typeof tabs === 'function'
+                ? tabs(retained?.width ?? Math.max(1, frame.width - safe.left - safe.right))
+                : tabs}
             </SafeAreaInsetsContext.Provider>
           </View>
         ) : null}
@@ -310,10 +368,15 @@ export const SourceVideoPageLayout = forwardRef<
             disabled={disableAnimations}
             width={frame.width}
             height={frame.height}
-            onOpened={onOpened}
+            onOpened={() => {
+              setViewport(null);
+              onOpened?.();
+            }}
             onClosed={onClosed ?? Keyboard.dismiss}
           >
-            {tabs}
+            {typeof tabs === 'function'
+              ? tabs(Math.max(1, sourceVideoSidePanelWidth(frame.width) - safe.right), () => side.current?.close())
+              : tabs}
           </SidePanel>
         ) : null}
       </View>

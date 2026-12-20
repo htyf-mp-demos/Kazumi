@@ -93,6 +93,7 @@ export function ThemeSettings() {
         <SettingsGroup title="外观">
           <SettingsDropdown<AppSettings['themeMode']>
             title="深色模式"
+            fallbackLabel="跟随系统"
             icon="darkMode"
             value={settings.themeMode}
             options={[

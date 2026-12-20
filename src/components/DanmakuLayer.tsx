@@ -22,6 +22,7 @@ import {
 import { DanmakuRuntime, type LiveDanmaku } from '@/utils/danmaku-runtime';
 import { sourceDanmakuSecond } from '@/utils/source-danmaku';
 import { danmakuPlaybackMicroseconds } from '@/utils/source-danmaku-timeline';
+import { SourceDanmakuPosition, sourceDanmakuBetween } from '@/utils/source-danmaku-position';
 import { SourceDanmakuScheduler } from '@/utils/source-danmaku-scheduler';
 import {
   FLUTTER_FONT_FAMILY,
@@ -29,7 +30,7 @@ import {
   measureFlutterTextWidth,
 } from '@/services/flutter-font';
 
-/** Source one-second emitter and canvas wall clock, with native animated scrolling. */
+/** Position-driven playback emission and an independent canvas movement clock. */
 export function DanmakuLayer({
   entries,
   time,
@@ -106,6 +107,7 @@ export function DanmakuLayer({
   useLayoutEffect(() => {
     ownedCanvas.updateSpeed(rate);
   }, [ownedCanvas, rate]);
+  const sorted = useMemo(() => [...entries].sort((a, b) => a.time - b.time), [entries]);
   const indexed = useMemo(() => {
     const map = new Map<string, DanmakuEntry[]>();
     for (const entry of entries) {
@@ -141,6 +143,7 @@ export function DanmakuLayer({
   };
   const latest = useRef({
     indexed,
+    sorted,
     time,
     paused,
     buffering,
@@ -156,6 +159,7 @@ export function DanmakuLayer({
   });
   latest.current = {
     indexed,
+    sorted,
     time,
     paused,
     buffering,
@@ -285,7 +289,41 @@ export function DanmakuLayer({
       // notifier; the next resume/options/clear repaint exposes that mutation.
       if (!value.paused) publish();
     });
-    const owner = new SourceDanmakuScheduler(
+    const emit = (entry: DanmakuEntry) => {
+      advance();
+      const value = latest.current;
+      // The canvas owns type visibility; source selection happened at scheduling.
+      if (
+        filterDanmaku([entry], {
+          ...value.s,
+          danmakuDeduplication: false,
+          danmakuBiliBiliSource: true,
+          danmakuGamerSource: true,
+          danmakuDanDanSource: true,
+        }).length === 0
+      ) {
+        publish();
+        return;
+      }
+      engine.add(entry, value.options, text => {
+        const size = value.s.danmakuFontSize,
+          weight = Math.min(900, (value.s.danmakuFontWeight + 1) * 100);
+        const measured = value.useSystemFont
+          ? undefined
+          : measureFlutterTextWidth(text, size, weight);
+        return (
+          (measured ??
+            Array.from(text).reduce(
+              (total, char) =>
+                total + (/[\u0000-\u007f]/.test(char) ? 0.58 : 1),
+              0,
+            ) * size) +
+          (value.s.danmakuBorder ? value.s.danmakuBorderSize : 0)
+        );
+      });
+      publish();
+    };
+    const owner = externalPeriodic ? null : new SourceDanmakuScheduler(
       () => {
         const value = latest.current,
           playback = value.ownedCanvas.readPlayback();
@@ -310,45 +348,32 @@ export function DanmakuLayer({
           blocked: shieldOnly,
         };
       },
-      entry => {
-        advance();
-        const value = latest.current;
-        // The canvas owns type visibility; source selection happened at scheduling.
-        if (
-          filterDanmaku([entry], {
-            ...value.s,
-            danmakuDeduplication: false,
-            danmakuBiliBiliSource: true,
-            danmakuGamerSource: true,
-            danmakuDanDanSource: true,
-          }).length === 0
-        ) {
-          publish();
-          return;
-        }
-        engine.add(entry, value.options, text => {
-          const size = value.s.danmakuFontSize,
-            weight = Math.min(900, (value.s.danmakuFontWeight + 1) * 100);
-          const measured = value.useSystemFont
-            ? undefined
-            : measureFlutterTextWidth(text, size, weight);
-          return (
-            (measured ??
-              Array.from(text).reduce(
-                (total, char) =>
-                  total + (/[\u0000-\u007f]/.test(char) ? 0.58 : 1),
-                0,
-              ) * size) +
-            (value.s.danmakuBorder ? value.s.danmakuBorderSize : 0)
-          );
-        });
-        publish();
-      },
-      !externalPeriodic,
+      emit,
     );
     scheduler.current = owner;
-    const detachPeriodic = ownedCanvas.attachPeriodic(() => owner.emitAtTick());
-    if (!latest.current.timerRunning) owner.pausePeriodic();
+    if (!latest.current.timerRunning) owner?.pausePeriodic();
+    const timeline = new SourceDanmakuPosition(
+      (ownedCanvas.readPlayback()?.positionMs ?? latest.current.time * 1000) / 1000,
+    );
+    const detachPosition = externalPeriodic ? ownedCanvas.attachPosition((position, rate, playing, reset) => {
+      if (reset) {
+        timeline.reset(position);
+        return;
+      }
+      const range = timeline.advance(position, rate);
+      if (!range) return;
+      if (range.jumped) {
+        engine.clear();
+        publish();
+        return;
+      }
+      const value = latest.current;
+      if (!playing || !value.enabled || !(value.isCurrent?.() ?? true)) return;
+      for (const entry of sourceDanmakuBetween(value.sorted, range.from, range.to, value.s.danmakuTimeOffset)) {
+        if (isDanmakuSourceEnabled(entry, value.s) && !shieldOnly(entry))
+          emit(value.s.danmakuColor ? entry : { ...entry, color: '#ffffff' });
+      }
+    }) : undefined;
     const sync = () => {
       advance();
       publish();
@@ -360,9 +385,9 @@ export function DanmakuLayer({
       if (!latest.current.paused) publish();
     }, 100);
     return () => {
-      owner.dispose();
+      owner?.dispose();
       detachAdmission();
-      detachPeriodic();
+      detachPosition?.();
       if (syncMovement.current === sync) syncMovement.current = null;
       clearInterval(movement);
       if (scheduler.current === owner) scheduler.current = null;

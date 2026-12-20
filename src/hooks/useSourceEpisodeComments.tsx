@@ -1,3 +1,4 @@
+import type { DiscussionPosition } from './useDiscussionPosition';
 import { useEffect, useRef, useState } from 'react';
 import { SourceEpisodeCommentsPicker } from '@/components/SourceEpisodeCommentsPicker';
 import { useSourceDialogTasks } from '@/hooks/useSourceDialogTasks';
@@ -9,7 +10,6 @@ import {
 } from '@/services/source-episode-comments';
 import type { JsonObject } from '@/services/content-api';
 import { sourceListSort } from '@/utils/source-list-sort';
-import { showSourceMessage } from '@/services/source-toast';
 
 /** Discussion requests have a separate owner from video resolution. Replacing
  * playback selection cancels its choice/loading task and invalidates late reads;
@@ -28,6 +28,7 @@ export function useSourceEpisodeComments({
 }) {
   const dialogs = useSourceDialogTasks<void>(undefined);
   const [state, setState] = useState({
+    position: {} as DiscussionPosition,
     selected: episode,
     commentsEpisode: episode,
     comments: [] as JsonObject[],
@@ -66,6 +67,7 @@ export function useSourceEpisodeComments({
       if (info.id) remembered.current.set(selected, { ...info });
       update(old => ({
         ...old,
+        position: {},
         commentsEpisode: selected,
         comments,
         info,
@@ -105,6 +107,7 @@ export function useSourceEpisodeComments({
       visited.current && (!cached || latest.current.comments.length === 0);
     update(value => ({
       ...value,
+      position: {},
       selected: episode,
       error: false,
       loading,
@@ -121,21 +124,24 @@ export function useSourceEpisodeComments({
     if (dialogs.isRunning) return;
     await dialogs.run(
       async task => {
-        const episodes = await task.loading({
-          message: '分集列表加载中',
-          action: () => sourceCommentEpisodes(subject),
-        });
-        if (!episodes.length) {
-          showSourceMessage('未找到分集列表');
-          return;
-        }
-        episodes.forEach((info, index) =>
-          remembered.current.set(index + 1, { ...info }),
-        );
         const selected = await task.show<number>({
+          animationStyle: {
+            forwardMs: 250,
+            reverseMs: 200,
+            zeroWhenReduced: true,
+            nativeExit: false,
+          },
           builder: handle => (
             <SourceEpisodeCommentsPicker
-              episodes={episodes}
+              loadEpisodes={async () => {
+                const list = await sourceCommentEpisodes(subject);
+                if (alive.current && previous.current.subject === subject) {
+                  list.forEach((info, index) =>
+                    remembered.current.set(index + 1, { ...info }),
+                  );
+                }
+                return list;
+              }}
               selected={latest.current.selected}
               onSelect={value => handle.dismiss(value)}
               onClose={() => handle.dismiss()}
@@ -143,7 +149,7 @@ export function useSourceEpisodeComments({
           ),
         });
         if (selected === latest.current.selected) return;
-        update(old => ({ ...old, selected }));
+        update(old => ({ ...old, selected, position: {} }));
         void refresh(selected);
       },
       { errorMessage: '分集列表加载失败，请稍后重试' },
@@ -158,11 +164,14 @@ export function useSourceEpisodeComments({
           ? Number(a.createdAt ?? 0) - Number(b.createdAt ?? 0)
           : Number(b.createdAt ?? 0) - Number(a.createdAt ?? 0),
       );
-      return { ...old, comments, ascending };
+      return { ...old, comments, ascending, position: {} };
     });
+  const [expanded, setExpanded] = useState(new Set<JsonObject>());
   const matches = state.commentsEpisode === state.selected;
   return {
     ...state,
+    expanded,
+    setExpanded,
     comments: matches ? state.comments : [],
     episodeInfo:
       matches && state.info?.id

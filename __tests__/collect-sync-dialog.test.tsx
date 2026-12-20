@@ -78,8 +78,9 @@ test('no-services dialog routes directly to each Source service setup', async ()
   expect(dialog().props).toMatchObject({
     title: '开启收藏同步',
     variant: 'collectSync',
+    contentPaddingTop: 20,
   });
-  expect(text()).toContain('选择同步服务');
+  expect(text()).not.toContain('选择同步服务');
   await Renderer.act(async () => press('WebDAV，设置服务器，开启收藏同步'));
   expect(close).toHaveBeenLastCalledWith('WebdavSync');
   await Renderer.act(async () => press('Bangumi，连接账号，开启状态同步'));

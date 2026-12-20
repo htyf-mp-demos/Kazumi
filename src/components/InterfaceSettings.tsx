@@ -11,6 +11,7 @@ export function InterfaceSettings() {
       <SettingsGroup title="启动">
         <SettingsDropdown<AppSettings['defaultStartupPage']>
           title="启动界面设置"
+          fallbackLabel="推荐"
           description="设置应用开启时的默认页面"
           icon="homeRounded"
           value={settings.defaultStartupPage}

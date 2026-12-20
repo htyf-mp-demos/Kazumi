@@ -3,6 +3,7 @@ import {
   StackView,
   TransitionPresets,
   type StackCardStyleInterpolator,
+  type StackNavigationOptions,
 } from '@react-navigation/stack';
 import {
   SOURCE_DIALOG_ROUTE,
@@ -33,6 +34,59 @@ export const sourcePageCardStyle: StackCardStyleInterpolator = props =>
   dialogProgress.has(props.current.progress)
     ? sourceDialogCardStyle(props)
     : TransitionPresets.DefaultTransition.cardStyleInterpolator(props);
+
+/** The player keeps its page transition. The covered source sheet stays still
+ * while the stack applies the player's interpolator to that preceding card. */
+export const sourcePickerPlayerCardStyle: StackCardStyleInterpolator = props =>
+  props.next ? sourceDialogCardStyle(props) : sourcePageCardStyle(props);
+
+// Keep the actual backdrop off the native iOS push animation graph while
+// the transparent sheet is present, including when its player is popped.
+const stationaryBackdrop: StackCardStyleInterpolator = () => ({
+  cardStyle: { transform: [{ translateX: 0 }] },
+});
+
+export function pickerBackdropDescriptors<T extends Record<string, { options: StackNavigationOptions }>>(
+  routes: readonly { key: string; name: string }[],
+  descriptors: T,
+): T {
+  let result = descriptors;
+  routes.forEach((route, index) => {
+    const previous = routes[index - 1];
+    if (route.name !== 'SourcePicker' || previous?.name !== 'Info') return;
+    const descriptor = descriptors[previous.key];
+    if (!descriptor) return;
+    result = {
+      ...result,
+      [previous.key]: {
+        ...descriptor,
+        options: {
+          ...descriptor.options,
+          freezeOnBlur: false,
+          cardStyleInterpolator: stationaryBackdrop,
+        },
+      },
+    };
+  });
+  return result;
+}
+
+export const adaptiveSheetOptions: StackNavigationOptions = {
+  presentation: 'transparentModal',
+  cardStyle: { backgroundColor: 'transparent' },
+  detachPreviousScreen: false,
+  animation: 'none',
+  cardStyleInterpolator: sourceDialogCardStyle,
+};
+
+export function playerPageOptions(fromPicker = false): StackNavigationOptions {
+  return {
+    gestureEnabled: false,
+    // Both the transparent picker and the details below it must survive rotation.
+    detachPreviousScreen: !fromPicker,
+    cardStyleInterpolator: fromPicker ? sourcePickerPlayerCardStyle : sourcePageCardStyle,
+  };
+}
 
 /** Preserve a removed Source modal's original layer, including when another
  * page is pushed before its exit finishes. Other stack routes keep library order. */
@@ -234,6 +288,9 @@ export class SourceStackView extends StackView {
         value: {
           rootKey: this.props.state.key,
           routes: this.state.routes,
+          transparent: new Set(this.state.routes.filter(route =>
+            this.state.descriptors[route.key]?.options?.presentation === 'transparentModal',
+          ).map(route => route.key)),
           opening: this.state.openingRouteKeys,
           closing: this.state.closingRouteKeys,
         },

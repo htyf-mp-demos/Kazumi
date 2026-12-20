@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import { FlutterText as Text } from '@/components/FlutterText';
 import type { AppIconName } from '@/components/AppIcon';
 import { StateIconBadge } from '@/components/StateIconBadge';
-import { colors, useThemeColors } from '@/theme/colors';
+import { useThemeColors } from '@/theme/colors';
 /** Canonical shrink-wrapped GeneralEmptyState / GeneralErrorWidget. */
 export function SourceState({
   title,
@@ -12,6 +12,7 @@ export function SourceState({
   message,
   actions,
   compact = false,
+  palette,
 }: {
   title: string;
   icon: AppIconName;
@@ -19,8 +20,10 @@ export function SourceState({
   message?: string;
   actions?: ReactNode;
   compact?: boolean;
+  palette?: ReturnType<typeof useThemeColors>;
 }) {
-  useThemeColors();
+  const theme = useThemeColors();
+  const colors = palette ?? theme;
   return (
     <View
       style={{

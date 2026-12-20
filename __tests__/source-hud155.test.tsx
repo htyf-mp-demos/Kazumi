@@ -1,6 +1,9 @@
 type SourceCase = { id: string | number; [key: string]: any };
 import React from 'react';
 import Renderer from 'react-test-renderer';
+import { AccessibilityInfo, Animated, View } from 'react-native';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
+import Svg, { Rect } from 'react-native-svg';
 import { AppIcon } from '@/components/AppIcon';
 import { FlutterText } from '@/components/FlutterText';
 import {
@@ -51,6 +54,22 @@ test.each(cases.hud)(
       });
       const e = expected[index],
         texts = tree.root.findAllByType(FlutterText).map(v => v.props.children);
+      if (c.kind === 'speed' || c.kind === 'seek') {
+        const surface = tree.root
+          .findAllByProps({ testID: `source-${c.kind}-hud` })
+          .find(item => typeof item.type === 'string')!;
+        expect(surface.props.accessible).toBe(props.visible);
+        expect(surface.props.accessibilityElementsHidden).toBe(!props.visible);
+        expect(surface.props.accessibilityLabel).toBe(
+          c.kind === 'speed' ? e.text : texts.join('，'),
+        );
+      }
+      if (c.kind === 'speed' || c.kind === 'seek') {
+        for (const label of tree.root.findAllByType(FlutterText)) {
+          expect(label.props.numberOfLines).toBe(1);
+          expect(label.props.style.includeFontPadding).toBe(false);
+        }
+      }
       if (c.kind === 'speed') expect(texts).toContain(e.text);
       else if (c.kind === 'seek') {
         const m = sourceSeekHud(
@@ -112,7 +131,7 @@ test.each(cases.geometry.map((c: any, i: number) => ({ ...c, id: i })))(
   },
 );
 
-test('the rounded Source clip encloses the decorated surface including both shadows', async () => {
+test('the rounded surface retains both shadows without a clipping ancestor inside the HUD', async () => {
   await Renderer.act(async () => {
     tree = Renderer.create(
       <SourcePlayerAdjustmentHud visible type="volume" value={50} />,
@@ -121,12 +140,10 @@ test('the rounded Source clip encloses the decorated surface including both shad
   const decorated = tree.root.findAll(
     n => typeof n.type === 'string' && n.props.style?.boxShadow,
   )[0];
-  let clip = decorated.parent;
-  while (clip?.props.style?.boxShadow) clip = clip.parent;
-  expect(clip?.props.style).toMatchObject({
-    borderRadius: 30,
-    overflow: 'hidden',
-  });
+  expect(decorated.props.style).toMatchObject({ borderRadius: 30 });
+  for (let parent = decorated.parent; parent; parent = parent.parent) {
+    expect(parent.props.style?.overflow).not.toBe('hidden');
+  }
   expect(decorated.props.style.boxShadow).toHaveLength(2);
 });
 test('outgoing AnimatedSwitcher glyph retains its old foreground color across an icon/type change', async () => {
@@ -155,5 +172,230 @@ test('outgoing AnimatedSwitcher glyph retains its old foreground color across an
     expect(glyphs).toContainEqual({ name: 'volumeUp', color: '#0000ff' });
   } finally {
     spy.mockRestore();
+  }
+});
+
+test('disabling animations during HUD exit settles opacity and shadow for an unchanged target', async () => {
+  const timing = jest.spyOn(Animated, 'timing').mockReturnValue({
+    start: jest.fn(),
+    stop: jest.fn(),
+    reset: jest.fn(),
+  });
+  const setValue = jest.spyOn(Animated.Value.prototype, 'setValue');
+  try {
+    const node = (visible: boolean, disableAnimations = false) => (
+      <SourcePlayerAdjustmentHud
+        visible={visible}
+        type="volume"
+        value={50}
+        disableAnimations={disableAnimations}
+      />
+    );
+    await Renderer.act(async () => {
+      tree = Renderer.create(node(true));
+    });
+    const glow = () =>
+      tree.root.find(
+        item => typeof item.type === 'string' && item.props.style?.boxShadow,
+      ).props.style.boxShadow[0].color;
+    await Renderer.act(async () => tree.update(node(false)));
+    expect(glow()).toMatch(/,0\.24\)$/);
+    setValue.mockClear();
+    await Renderer.act(async () => tree.update(node(false, true)));
+    expect(glow()).toMatch(/,0\)$/);
+    expect(setValue).toHaveBeenCalledWith(0);
+    expect(setValue).toHaveBeenCalledWith(0.92);
+  } finally {
+    timing.mockRestore();
+    setValue.mockRestore();
+  }
+});
+
+test('seek fill clips inside the rounded content while its outer shadows remain free', async () => {
+  await Renderer.act(async () => {
+    tree = Renderer.create(
+      <SourcePlayerSeekHud visible current={8000} player={6000} duration={10000} direction={1} cancelPending={false} />,
+    );
+  });
+  const content = tree.root.findAllByProps({ testID: 'source-seek-hud-content' })[0];
+  expect(content.props.style).toEqual({ borderRadius: 29, overflow: 'hidden' });
+  const fill = content.findAll(node => node.props.style?.width === '80%')[0];
+  expect(fill.parent?.props.pointerEvents).toBe('none');
+  expect(fill.parent?.props.style).toEqual(expect.arrayContaining([
+    { direction: 'ltr', alignItems: 'flex-start' },
+  ]));
+  const surface = tree.root.findAll(node => typeof node.type === 'string' && node.props.style?.boxShadow)[0];
+  expect(surface.props.style.overflow).toBeUndefined();
+  expect(surface.props.style.boxShadow).toHaveLength(2);
+});
+
+test('seek progress uses the original millisecond duration guard', () => {
+  expect(sourceSeekHud(0.2, 0.1, 0.6, 1, false).progress).toBe(0);
+});
+
+test('adjustment HUD exposes a read-only percentage and hides it when dismissed', async () => {
+  await Renderer.act(async () => {
+    tree = Renderer.create(
+      <SourcePlayerAdjustmentHud visible type="brightness" value={0.27} />,
+    );
+  });
+  const meter = () =>
+    tree.root.findAllByProps({ accessibilityRole: 'progressbar' })[0].props;
+  expect(meter()).toMatchObject({
+    accessibilityLabel: '亮度',
+    accessibilityValue: { min: 0, max: 100, now: 27, text: '27%' },
+  });
+  expect(meter().onAccessibilityAction).toBeUndefined();
+  await Renderer.act(async () =>
+    tree.update(<SourcePlayerAdjustmentHud visible type="volume" value={180} />),
+  );
+  expect(meter()).toMatchObject({
+    accessibilityLabel: '音量',
+    accessibilityValue: { min: 0, max: 100, now: 100, text: '100%' },
+  });
+  await Renderer.act(async () =>
+    tree.update(
+      <SourcePlayerAdjustmentHud visible={false} type="brightness" value={0} />,
+    ),
+  );
+  const hud = tree.root
+    .findAllByProps({ testID: 'source-adjustment-hud' })
+    .find(node => typeof node.type === 'string')!;
+  expect(hud.props.accessibilityElementsHidden).toBe(true);
+  expect(hud.props.importantForAccessibility).toBe('no-hide-descendants');
+});
+
+test('adjustment track waits for valid bounds and paints the source thumb after layout', async () => {
+  await Renderer.act(async () => {
+    tree = Renderer.create(
+      <SourcePlayerAdjustmentHud visible type="volume" value={50} />,
+    );
+  });
+  const track = () =>
+    tree.root.findAllByProps({ testID: 'source-adjustment-track' })
+      .find(node => typeof node.props.onLayout === 'function')!;
+  expect(track().findAllByType(Svg)).toHaveLength(0);
+  await Renderer.act(async () =>
+    track().props.onLayout({ nativeEvent: { layout: { width: 3 } } }),
+  );
+  expect(track().findAllByType(Svg)).toHaveLength(0);
+  await Renderer.act(async () =>
+    track().props.onLayout({ nativeEvent: { layout: { width: 140 } } }),
+  );
+  const thumb = track().findAllByType(Rect).find(node => node.props.rx === 2);
+  expect(thumb?.props).toMatchObject({ x: 68, width: 4, height: 40 });
+});
+
+test('a delayed initial reduced-motion read cannot undo a newer native setting', async () => {
+  let resolve!: (enabled: boolean) => void;
+  const initial = jest.spyOn(AccessibilityInfo, 'isReduceMotionEnabled')
+    .mockReturnValue(new Promise<boolean>(done => { resolve = done; }));
+  let update!: (enabled: boolean) => void;
+  const accessibility: {
+    addEventListener(
+      event: 'reduceMotionChanged',
+      listener: (enabled: boolean) => void,
+    ): { remove(): void };
+  } = AccessibilityInfo;
+  const subscription = jest.spyOn(accessibility, 'addEventListener')
+    .mockImplementation((_event, listener) => {
+      update = listener;
+      return { remove: jest.fn() };
+    });
+  function Probe() {
+    return <View testID={useReducedMotion() ? 'reduced' : 'normal'} />;
+  }
+  try {
+    await Renderer.act(async () => { tree = Renderer.create(<Probe />); });
+    await Renderer.act(async () => update(true));
+    await Renderer.act(async () => resolve(false));
+    expect(tree.root.findAllByProps({ testID: 'reduced' }).length).toBeGreaterThan(0);
+  } finally {
+    initial.mockRestore();
+    subscription.mockRestore();
+  }
+});
+
+test('new motion consumers use the live setting without another native read', async () => {
+  const initial = jest.spyOn(AccessibilityInfo, 'isReduceMotionEnabled')
+    .mockResolvedValue(false);
+  const listeners: ((value: boolean) => void)[] = [];
+  const accessibility: {
+    addEventListener(
+      event: 'reduceMotionChanged',
+      listener: (enabled: boolean) => void,
+    ): { remove(): void };
+  } = AccessibilityInfo;
+  const subscription = jest.spyOn(accessibility, 'addEventListener')
+    .mockImplementation((_event, listener) => {
+      listeners.push(listener);
+      return { remove: jest.fn() };
+    });
+  function Probe({ name }: { name: string }) {
+    return <View testID={`${name}-${useReducedMotion() ? 'reduced' : 'normal'}`} />;
+  }
+  const render = (second: boolean) => (
+    <>
+      <Probe name="hud" />
+      {second ? <Probe name="sheet" /> : null}
+    </>
+  );
+  try {
+    await Renderer.act(async () => { tree = Renderer.create(render(false)); });
+    await Renderer.act(async () => listeners[0](true));
+    await Renderer.act(async () => tree.update(render(true)));
+    expect(tree.root.findAllByProps({ testID: 'hud-reduced' }).length).toBeGreaterThan(0);
+    expect(tree.root.findAllByProps({ testID: 'sheet-reduced' }).length).toBeGreaterThan(0);
+    expect(initial).toHaveBeenCalledTimes(1);
+    expect(subscription).toHaveBeenCalledTimes(1);
+  } finally {
+    initial.mockRestore();
+    subscription.mockRestore();
+  }
+});
+
+test('enabling reduced motion shortens an in-flight HUD exit with the same target', async () => {
+  const listeners: ((value: boolean) => void)[] = [];
+  const initial = jest.spyOn(AccessibilityInfo, 'isReduceMotionEnabled')
+    .mockResolvedValue(false);
+  const accessibility: {
+    addEventListener(
+      event: 'reduceMotionChanged',
+      listener: (enabled: boolean) => void,
+    ): { remove(): void };
+  } = AccessibilityInfo;
+  const subscription = jest.spyOn(accessibility, 'addEventListener')
+    .mockImplementation((_event, listener) => {
+      listeners.push(listener);
+      return { remove: jest.fn() };
+    });
+  const timing = jest.spyOn(Animated, 'timing').mockReturnValue({
+    start: jest.fn(),
+    stop: jest.fn(),
+    reset: jest.fn(),
+  });
+  try {
+    const hud = (visible: boolean) => (
+      <SourcePlayerAdjustmentHud visible={visible} type="volume" value={50} />
+    );
+    await Renderer.act(async () => { tree = Renderer.create(hud(true)); });
+    await Renderer.act(async () => { tree.update(hud(false)); });
+    expect(timing).toHaveBeenCalledWith(expect.anything(), expect.objectContaining({
+      toValue: 0, duration: 200,
+    }));
+    timing.mockClear();
+    await Renderer.act(async () => {
+      listeners.forEach(listener => listener(true));
+    });
+    expect(timing).toHaveBeenCalledWith(expect.anything(), expect.objectContaining({
+      toValue: 0, duration: 10,
+    }));
+    expect(timing).toHaveBeenCalledWith(expect.anything(), expect.objectContaining({
+      toValue: 1, duration: 10,
+    }));
+  } finally {
+    timing.mockRestore();
+    subscription.mockRestore();
+    initial.mockRestore();
   }
 });

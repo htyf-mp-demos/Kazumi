@@ -1,6 +1,6 @@
 import React from 'react';
 import Renderer from 'react-test-renderer';
-import { Text as MockText } from 'react-native';
+import { I18nManager, StyleSheet, Text as MockText } from 'react-native';
 import { SourceRangeSlider } from '@/components/SourceRangeSlider';
 const mockGestures: Record<string, any> = {};
 const mockTiming = jest.fn((value: number, _config?: unknown) => value);
@@ -55,6 +55,7 @@ jest.mock('react-native-reanimated', () => {
     __esModule: true,
     default: { View: RN.View },
     Easing: { linear: (t: number) => t },
+    ReduceMotion: { Never: 'never' },
     useSharedValue: (value: any) => R.useRef({ value }).current,
     useAnimatedRef: () => R.useRef(null),
     useAnimatedStyle: (fn: any) => fn(),
@@ -79,7 +80,7 @@ afterEach(async () => {
   jest.runOnlyPendingTimers();
   jest.useRealTimers();
 });
-async function mount(start = 7, end = 10) {
+async function mount(start = 7, end = 10, clearTiming = true) {
   jest.useFakeTimers();
   jest.setSystemTime(0);
   await Renderer.act(async () => {
@@ -101,8 +102,29 @@ async function mount(start = 7, end = 10) {
       .findAll(n => typeof n.props.onLayout === 'function')[0]
       .props.onLayout({ nativeEvent: { layout: { width: 300 } } }),
   );
-  mockTiming.mockClear();
+  if (clearTiming) mockTiming.mockClear();
 }
+test('RTL mirrors thumb positions and converts taps back to logical values', async () => {
+  const originalDirection = I18nManager.isRTL;
+  I18nManager.isRTL = true;
+  try {
+    await mount();
+    const thumbX = (label: string) => {
+      const thumb = tree!.root.findAllByProps({ accessibilityLabel: label })[0];
+      return StyleSheet.flatten(thumb.props.style).transform[0].translateX;
+    };
+    expect(thumbX('评分下限')).toBeCloseTo(90.4);
+    expect(thumbX('评分上限')).toBeCloseTo(16);
+    await Renderer.act(async () => {
+      mockGestures.tap.onBeginValue({ x: 200 });
+      mockGestures.tap.onEndValue({ x: 200 }, true);
+    });
+    expect(change).toHaveBeenCalledWith(3, 10);
+  } finally {
+    I18nManager.isRTL = originalDirection;
+  }
+});
+
 test('quick winning taps use the original down point; losing pan finalize cannot finish the tap', async () => {
   await mount();
   await Renderer.act(async () => {
@@ -193,6 +215,26 @@ test('a rejected pending tap and unmount cancel their deadlines; Source tick den
   await Renderer.act(async () => jest.advanceTimersByTime(1000));
   expect(change).not.toHaveBeenCalled();
 });
+test('accessibility adjustment at a range boundary leaves the controlled value alone', async () => {
+  await mount(0, 10);
+  const lower = tree!.root.findAll(
+    node => node.props.accessibilityLabel === '评分下限' && node.props.onAccessibilityAction,
+  )[0];
+  await Renderer.act(async () =>
+    lower.props.onAccessibilityAction({ nativeEvent: { actionName: 'decrement' } }),
+  );
+  expect(change).not.toHaveBeenCalled();
+});
+
+test('reduced motion keeps the source position timing on both thumbs', async () => {
+  mockReduced = true;
+  await mount(7, 10, false);
+  expect(mockTiming.mock.calls.slice(0, 2).map(call => call[1])).toEqual([
+    expect.objectContaining({ duration: 3.75, reduceMotion: 'never' }),
+    expect.objectContaining({ duration: 3.75, reduceMotion: 'never' }),
+  ]);
+});
+
 test('reduce motion uses5% controller duration while preserving the500ms label deadline', async () => {
   mockReduced = true;
   await mount();
@@ -215,4 +257,24 @@ test('reduce motion uses5% controller duration while preserving the500ms label d
   expect(mockTiming.mock.calls[3][1]).toEqual(
     expect.objectContaining({ duration: 5 }),
   );
+});
+
+test('a tap pending through a collapsed range track cannot change the restored layout', async () => {
+  await mount();
+  const layout = (width: number) => tree!.root
+    .findAll(node => typeof node.props.onLayout === 'function')[0]
+    .props.onLayout({ nativeEvent: { layout: { width } } });
+  await Renderer.act(async () => mockGestures.tap.onBeginValue({ x: 150 }));
+  await Renderer.act(async () => { layout(48); });
+  await Renderer.act(async () => { layout(300); });
+  await Renderer.act(async () => {
+    jest.advanceTimersByTime(100);
+    mockGestures.tap.onEndValue({}, true);
+  });
+  expect(change).not.toHaveBeenCalled();
+  await Renderer.act(async () => {
+    mockGestures.tap.onBeginValue({ x: 150 });
+    mockGestures.tap.onEndValue({}, true);
+  });
+  expect(change).toHaveBeenCalledTimes(1);
 });

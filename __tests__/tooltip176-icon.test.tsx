@@ -2,6 +2,7 @@ import React from 'react';
 import Renderer from 'react-test-renderer';
 import { View as MockView, AccessibilityInfo, Keyboard } from 'react-native';
 import { SourceIconButton } from '@/components/SourceIconButton';
+import { SourceConnectedButtons } from '@/components/SourceConnectedButtons';
 import { SourceTooltipLayer } from '@/components/SourceTooltip';
 import { sourceTooltipRegistry } from '@/services/source-tooltip';
 import { cubic } from '@/theme/source-motion';
@@ -122,10 +123,22 @@ const paintedTooltip = () =>
     {},
     ...bubble().props.style.map((s: any) => (s.sample ? s.sample() : s)),
   );
-async function mountLayer(press = jest.fn(), strict = false) {
+async function mountLayer(
+  press = jest.fn(),
+  strict = false,
+  connected = false,
+) {
   const content = (
     <SourceTooltipLayer>
-      <SourceIconButton label="搜索" icon="search" onPress={press} />
+      {connected ? (
+        <SourceConnectedButtons
+          selected={0}
+          segments={[{ value: 1, tooltip: '搜索', icon: 'search' }]}
+          onSelected={press}
+        />
+      ) : (
+        <SourceIconButton label="搜索" icon="search" onPress={press} />
+      )}
     </SourceTooltipLayer>
   );
   await Renderer.act(async () => {
@@ -513,4 +526,46 @@ test('tooltip entries belong to their own route layer and disappear when that la
   await Renderer.act(async () => tree.update(render(false)));
   expect(sourceTooltipRegistry.opened).toHaveLength(0);
   expect(bubble()).toBeUndefined();
+});
+
+test('connected button tracks real touch release after leaving the press rectangle', async () => {
+  const select = await mountLayer(jest.fn(), false, true);
+  touchDown();
+  Renderer.act(() => {
+    control().props.onPressIn();
+    control().props.onLongPress();
+  });
+  tick(0);
+  tick(151);
+  Renderer.act(() => control().props.onPressOut());
+  Renderer.act(() => jest.advanceTimersByTime(5000));
+  expect(bubble()).toBeDefined();
+  Renderer.act(() => {
+    control().props.onTouchEnd({ nativeEvent: { identifier: '1' } });
+    control().props.onPress();
+  });
+  expect(select).not.toHaveBeenCalled();
+  Renderer.act(() => jest.advanceTimersByTime(1499));
+  expect(bubble()).toBeDefined();
+  Renderer.act(() => jest.advanceTimersByTime(1));
+  tick(200);
+  tick(276);
+  expect(bubble()).toBeUndefined();
+});
+
+test('connected mouse hold leaves selection available and a new touch restores help', async () => {
+  const select = await mountLayer(jest.fn(), false, true);
+  Renderer.act(() => control().props.onHoverIn());
+  expect(control().props.onLongPress).toBeUndefined();
+  Renderer.act(() => {
+    control().props.onPointerDown({
+      nativeEvent: { pointerType: 'mouse', pointerId: 4 },
+    });
+    control().props.onPointerUp({ nativeEvent: { pointerId: 4 } });
+    control().props.onPress();
+    control().props.onHoverOut();
+  });
+  expect(select).toHaveBeenCalledWith(1);
+  touchDown();
+  expect(typeof control().props.onLongPress).toBe('function');
 });

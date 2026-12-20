@@ -123,13 +123,7 @@ export function WebdavSyncScreen() {
           title="启用 WebDAV"
           value={s.webDavEnable}
           disabled={!configured || guard.busy}
-          description={
-            configured
-              ? s.webDavEnable
-                ? '已开启，选择下方要同步的内容'
-                : '开启后选择要同步的内容'
-              : '请先配置服务器'
-          }
+          description={configured ? undefined : '请先配置服务器'}
           onChange={value => {
             if (configured)
               void run(async () => {

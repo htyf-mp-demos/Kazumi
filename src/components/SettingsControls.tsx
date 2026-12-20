@@ -1,13 +1,14 @@
 import { FlutterLabel } from '@/components/FlutterLabel';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
-  PanResponder,
+  I18nManager,
   Pressable,
   StyleSheet,
   View,
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
+import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Svg, { Circle, ClipPath, Defs, G, Path, Rect } from 'react-native-svg';
 import Animated, {
   Easing,
@@ -20,11 +21,13 @@ import { FlutterText } from '@/components/FlutterText';
 import { SettingsItem } from '@/components/SettingsGroup';
 import { AppIcon, type AppIconName } from '@/components/AppIcon';
 import { MaterialSwitch } from '@/components/MaterialSwitch';
+import { useSheetPageActive, useSheetPageSwipeLock } from '@/components/SourceSheetPager';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { colors, useThemeColors } from '@/theme/colors';
 
 const AnimatedPath = Animated.createAnimatedComponent(Path);
 const AnimatedRect = Animated.createAnimatedComponent(Rect);
+const sliderTrackInset = 8;
 
 /** Source 2024 discrete Slider; SettingsSliderTile hides the value indicator. */
 export function MaterialSlider({
@@ -47,12 +50,29 @@ export function MaterialSlider({
     id = useId().replace(/:/g, '');
   const [width, setWidth] = useState(0),
     [pressed, setPressed] = useState(false);
+  const rtl = I18nManager.isRTL;
+  const active = useSheetPageActive();
   const p = Math.max(0, Math.min(1, (value - min) / (max - min)));
   const progress = useSharedValue(p),
     press = useSharedValue(0);
-  const current = useRef({ min, max, divisions, onChange, value, width });
-  current.current = { min, max, divisions, onChange, value, width };
-  const start = useRef(0);
+  const current = useRef({ min, max, divisions, onChange, value, width, rtl, active });
+  current.current = { min, max, divisions, onChange, value, width, rtl, active };
+  const dragging = useRef(false);
+  const lockSwipe = useSheetPageSwipeLock();
+  const unlockSwipe = useRef<(() => void) | null>(null);
+  const releaseSwipe = useCallback(() => {
+    unlockSwipe.current?.();
+    unlockSwipe.current = null;
+  }, []);
+  const mounted = useRef(false);
+  useLayoutEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+      dragging.current = false;
+      releaseSwipe();
+    };
+  }, [releaseSwipe]);
   useEffect(() => {
     progress.value = withTiming(p, {
       duration: reduced ? 0 : 75,
@@ -62,10 +82,12 @@ export function MaterialSlider({
   useEffect(() => {
     press.value = withTiming(pressed ? 1 : 0, { duration: reduced ? 0 : 100 });
   }, [press, pressed, reduced]);
-  const setAt = (x: number) => {
+  const setAt = useCallback((x: number) => {
     const c = current.current;
-    if (c.width <= 0) return;
-    const fraction = Math.max(0, Math.min(1, x / c.width));
+    const trackLength = c.width - 2 * sliderTrackInset;
+    if (!mounted.current || !c.active || trackLength <= 0) return;
+    const position = Math.max(0, Math.min(1, (x - sliderTrackInset) / trackLength));
+    const fraction = c.rtl ? 1 - position : position;
     const next =
       c.min +
       (c.max - c.min) *
@@ -73,25 +95,43 @@ export function MaterialSlider({
           ? Math.round(fraction * c.divisions) / c.divisions
           : fraction);
     if (next !== c.value) c.onChange(next);
+  }, []);
+  const release = useCallback(() => {
+    dragging.current = false;
+    releaseSwipe();
+    if (mounted.current) setPressed(false);
+  }, [releaseSwipe]);
+  useLayoutEffect(() => {
+    if (!active) release();
+  }, [active, release]);
+  const claimSwipe = () => {
+    if (mounted.current && current.current.active && !unlockSwipe.current && lockSwipe)
+      unlockSwipe.current = lockSwipe();
   };
-  const pan = useMemo(
-    () =>
-      PanResponder.create({
-        onMoveShouldSetPanResponder: (_, gesture) =>
-          Math.abs(gesture.dx) > 3 &&
-          Math.abs(gesture.dx) > Math.abs(gesture.dy),
-        onPanResponderGrant: () => setPressed(true),
-        onPanResponderMove: (_, gesture) => setAt(start.current + gesture.dx),
-        onPanResponderRelease: (_, gesture) => {
-          setAt(start.current + gesture.dx);
-          setPressed(false);
-        },
-        onPanResponderTerminate: () => setPressed(false),
-      }),
-    [],
-  );
+  const pan = usePanGesture({
+    enabled: active,
+    runOnJS: true,
+    activeOffsetX: [-4, 4],
+    failOffsetY: [-8, 8],
+    cancelsJSResponder: true,
+    onActivate: event => {
+      if (!mounted.current || !current.current.active) return;
+      dragging.current = true;
+      claimSwipe();
+      setPressed(true);
+      setAt(event.x);
+    },
+    onUpdate: event => {
+      if (dragging.current) setAt(event.x);
+    },
+    onDeactivate: event => {
+      if (dragging.current && !event.canceled) setAt(event.x);
+      release();
+    },
+    onFinalize: release,
+  });
   const left = useAnimatedProps(() => {
-    const x = 8 + progress.value * Math.max(0, width - 16),
+    const x = sliderTrackInset + progress.value * Math.max(0, width - 2 * sliderTrackInset),
       gap = 6 - press.value;
     const edge = Math.max(0, x - gap);
     return {
@@ -102,7 +142,7 @@ export function MaterialSlider({
     };
   });
   const right = useAnimatedProps(() => {
-    const x = 8 + progress.value * Math.max(0, width - 16),
+    const x = sliderTrackInset + progress.value * Math.max(0, width - 2 * sliderTrackInset),
       edge = x + 6 - press.value;
     return {
       d:
@@ -112,90 +152,98 @@ export function MaterialSlider({
     };
   });
   const handle = useAnimatedProps(() => ({
-    x: 8 + progress.value * Math.max(0, width - 16) - 2 + press.value,
+    x: sliderTrackInset + progress.value * Math.max(0, width - 2 * sliderTrackInset) - 2 + press.value,
     width: 4 - press.value * 2,
   }));
   return (
-    <Pressable
-      {...pan.panHandlers}
-      accessibilityRole="adjustable"
-      accessibilityLabel={label}
-      accessibilityValue={{
-        min: 0,
-        max: divisions ?? 100,
-        now: Math.round(p * (divisions ?? 100)),
-      }}
-      accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
-      onAccessibilityAction={event =>
-        onChange(
-          Math.max(
-            min,
-            Math.min(
-              max,
-              value +
-                ((event.nativeEvent.actionName === 'increment' ? 1 : -1) *
-                  (max - min)) /
-                  (divisions ?? 100),
-            ),
-          ),
-        )
-      }
-      onLayout={event => setWidth(event.nativeEvent.layout.width)}
-      onTouchStart={event => {
-        start.current = event.nativeEvent.locationX;
-      }}
-      onPress={event => setAt(event.nativeEvent.locationX)}
-      onPressIn={() => setPressed(true)}
-      onPressOut={() => setPressed(false)}
-      style={{ height: 44, width: '100%' }}
-    >
-      {width > 0 ? (
-        <Svg width={width} height={44} pointerEvents="none">
-          <Defs>
-            <ClipPath id={id}>
-              <Rect x={0} y={14} width={width} height={16} rx={8} />
-            </ClipPath>
-          </Defs>
-          <G clipPath={`url(#${id})`}>
-            <AnimatedPath animatedProps={left} fill={colors.primary} />
-            <AnimatedPath
-              animatedProps={right}
-              fill={colors.secondaryContainer}
-            />
-          </G>
-          {divisions && (width - 16) / divisions >= 12
-            ? Array.from({ length: divisions + 1 }, (_, index) => (
-                <Circle
-                  key={index}
-                  cx={8 + (index / divisions) * (width - 16)}
-                  cy={22}
-                  r={2}
-                  fill={
-                    index / divisions <= p
-                      ? colors.onPrimary
-                      : colors.onSecondaryContainer
-                  }
-                />
-              ))
-            : null}
-          {pressed ? (
-            <Circle
-              cx={8 + p * (width - 16)}
-              cy={22}
-              r={20}
-              fill={colors.primary + '1a'}
-            />
-          ) : null}
-          <AnimatedRect
-            animatedProps={handle}
-            y={0}
+    <GestureDetector gesture={pan}>
+      <Pressable
+        accessibilityRole="adjustable"
+        accessibilityLabel={label}
+        accessibilityValue={{
+          min: 0,
+          max: divisions ?? 100,
+          now: Math.round(p * (divisions ?? 100)),
+        }}
+        accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
+        onAccessibilityAction={event => {
+          const { actionName } = event.nativeEvent;
+          const c = current.current;
+          if (!mounted.current || !c.active || (actionName !== 'increment' && actionName !== 'decrement')) return;
+          const step = (c.max - c.min) / (c.divisions ?? 100);
+          const next = c.value + (actionName === 'increment' ? step : -step);
+          c.onChange(Math.max(c.min, Math.min(c.max, next)));
+        }}
+        onLayout={event => setWidth(event.nativeEvent.layout.width)}
+        onTouchStart={claimSwipe}
+        onTouchEnd={() => {
+          if (!dragging.current) releaseSwipe();
+        }}
+        onPress={event => setAt(event.nativeEvent.locationX)}
+        onPressIn={() => {
+          if (mounted.current && current.current.active) setPressed(true);
+        }}
+        onPressOut={() => {
+          if (!dragging.current) setPressed(false);
+        }}
+        onTouchCancel={() => {
+          if (!dragging.current) release();
+        }}
+        style={{ height: 44, width: '100%' }}
+      >
+        {width > 0 ? (
+          <Svg
+            width={width}
             height={44}
-            rx={2}
-            fill={colors.primary}
-          />
-        </Svg>
-      ) : null}
-    </Pressable>
+            pointerEvents="none"
+            style={rtl ? { transform: [{ scaleX: -1 }] } : undefined}
+          >
+            <Defs>
+              <ClipPath id={id}>
+                <Rect x={0} y={14} width={width} height={16} rx={8} />
+              </ClipPath>
+            </Defs>
+            <G clipPath={`url(#${id})`}>
+              <AnimatedPath animatedProps={left} fill={colors.primary} />
+              <AnimatedPath
+                animatedProps={right}
+                fill={colors.secondaryContainer}
+              />
+            </G>
+            {divisions && (width - 16) / divisions >= 12
+              ? Array.from({ length: divisions + 1 }, (_, index) => (
+                  <Circle
+                    key={index}
+                    cx={8 + (index / divisions) * (width - 16)}
+                    cy={22}
+                    r={2}
+                    fill={
+                      index / divisions <= p
+                        ? colors.onPrimary
+                        : colors.onSecondaryContainer
+                    }
+                  />
+                ))
+              : null}
+            {pressed ? (
+              <Circle
+                cx={8 + p * (width - 16)}
+                cy={22}
+                r={20}
+                fill={colors.primary + '1a'}
+              />
+            ) : null}
+            <AnimatedRect
+              animatedProps={handle}
+              y={0}
+              height={44}
+              rx={2}
+              fill={colors.primary}
+            />
+          </Svg>
+        ) : null}
+      </Pressable>
+    </GestureDetector>
   );
 }
 

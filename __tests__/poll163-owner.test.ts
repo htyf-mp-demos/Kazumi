@@ -41,6 +41,14 @@ function fixture(
 }
 beforeEach(() => jest.useFakeTimers());
 afterEach(() => jest.useRealTimers());
+test('a superseded native brightness sample is never applied to the HUD', async () => {
+  const { ports, timer } = fixture({ readBrightness: async () => undefined });
+  timer.restart();
+  await jest.advanceTimersByTimeAsync(1000);
+  expect(ports.applyBrightness).not.toHaveBeenCalled();
+  expect(ports.updateHistory).toHaveBeenCalledTimes(1);
+  timer.dispose();
+});
 test('pause preserves the already-issued brightness Future, and restart begins a full one-second deadline', async () => {
   let resolve!: (value: number) => void;
   const { ports, timer } = fixture({

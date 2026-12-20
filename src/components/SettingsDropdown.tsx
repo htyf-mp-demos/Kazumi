@@ -1,17 +1,15 @@
-import { useContext, useEffect, useRef, useState } from 'react';
+import { useActionMenuAnchor } from '@/hooks/useActionMenuAnchor';
 import {
   View,
   useWindowDimensions,
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
-import { NavigationContext } from '@react-navigation/native';
 import { SettingsItem } from '@/components/SettingsGroup';
 import { FlutterText } from '@/components/FlutterText';
 import { AppIcon, type AppIconName } from '@/components/AppIcon';
 import { MaterialMenu } from '@/components/MaterialMenu';
 import { PageOverlay } from '@/components/PageOverlay';
-import type { MenuAnchor } from '@/components/RuleCard';
 import { measureFlutterTextWidth } from '@/services/flutter-font';
 import { colors, useThemeColors } from '@/theme/colors';
 import { useSettingsPane } from '@/navigation/SettingsPaneContext';
@@ -26,6 +24,7 @@ export function SettingsDropdown<T extends string | number>({
   options,
   onChange,
   disabled,
+  fallbackLabel = '',
   edgeStyle,
 }: {
   title: string;
@@ -35,39 +34,45 @@ export function SettingsDropdown<T extends string | number>({
   options: { value: T; label: string }[];
   onChange: (value: T) => void;
   disabled?: boolean;
+  fallbackLabel?: string;
   edgeStyle?: StyleProp<ViewStyle>;
 }) {
   useThemeColors();
   const pane = useSettingsPane(),
     insets = useSafeAreaInsets();
-  const label = useRef<View>(null),
-    [anchor, setAnchor] = useState<MenuAnchor | null>(null);
-  const navigation = useContext(NavigationContext),
-    dimensions = useWindowDimensions();
-  useEffect(() => setAnchor(null), [dimensions.width, dimensions.height]);
-  useEffect(
-    () => navigation?.addListener('blur', () => setAnchor(null)),
-    [navigation],
-  );
-  const toggle = () => {
-    if (anchor) setAnchor(null);
-    else
-      label.current?.measureInWindow((x, y, width, height) =>
-        setAnchor({ x, y, width, height }),
-      );
-  };
+  const dimensions = useWindowDimensions();
+  const enabled = !disabled && options.length > 0;
+  // Callers recreate option arrays on each render. Invalidate pending native
+  // measurements only when the actual contents or geometry change.
+  const layoutKey = JSON.stringify([
+    enabled,
+    value,
+    fallbackLabel,
+    options.map(option => [option.value, option.label]),
+    dimensions.fontScale,
+    insets.top,
+    insets.right,
+    insets.bottom,
+    insets.left,
+    pane?.bounds,
+    pane?.embedded,
+  ]);
+  const { ref: label, anchor, toggle, close } = useActionMenuAnchor(layoutKey);
   const width = Math.max(
     144,
     ...options.map(
       option =>
-        (measureFlutterTextWidth(
-          option.label,
-          14 * dimensions.fontScale,
-          500,
-        ) ?? option.label.length * 14 * dimensions.fontScale) + 32,
+        Math.ceil(
+          measureFlutterTextWidth(
+            option.label,
+            14 * dimensions.fontScale,
+            500,
+            0.1 * dimensions.fontScale,
+          ) ?? option.label.length * 14 * dimensions.fontScale,
+        ) + 33,
     ),
   );
-  const foreground = disabled ? colors.text + '61' : colors.textSecondary;
+  const foreground = !enabled ? colors.text + '61' : colors.textSecondary;
   return (
     <>
       <SettingsItem
@@ -75,9 +80,9 @@ export function SettingsDropdown<T extends string | number>({
         description={description}
         icon={icon}
         detail
-        disabled={disabled}
+        disabled={!enabled}
         edgeStyle={edgeStyle}
-        onPress={toggle}
+        onPress={enabled ? toggle : undefined}
         valueGap={12}
         value={
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
@@ -87,14 +92,15 @@ export function SettingsDropdown<T extends string | number>({
                 intrinsic
                 style={{ color: foreground }}
               >
-                {options.find(option => option.value === value)?.label ?? ''}
+                {options.find(option => option.value === value)?.label ??
+                  fallbackLabel}
               </FlutterText>
             </View>
             <AppIcon name="arrowDropDown" size={24} color={foreground} />
           </View>
         }
       />
-      {anchor ? (
+      {enabled && anchor ? (
         <PageOverlay>
           <MaterialMenu
             screenPadding={0}
@@ -110,9 +116,10 @@ export function SettingsDropdown<T extends string | number>({
             }
             anchor={anchor}
             width={width}
-            onClose={() => setAnchor(null)}
+            onClose={close}
             items={options.map(option => ({
               label: option.label,
+              requestFocusOnHover: false,
               selected: value === option.value,
               onPress: () => onChange(option.value),
             }))}

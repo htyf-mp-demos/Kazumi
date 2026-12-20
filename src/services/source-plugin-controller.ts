@@ -70,8 +70,9 @@ export type SourcePluginPorts = {
   persistRules: (rules: PluginRule[]) => void | Promise<void>;
   readCatalog: () => CatalogState;
   publishCatalog: (items: KazumiPluginListItem[], at: number) => void;
-  loadCatalog: () => Promise<KazumiPluginListItem[]>;
-  loadRule: (name: string) => Promise<PluginRule>;
+  readRepository?: () => string;
+  loadCatalog: (repository?: string) => Promise<KazumiPluginListItem[]>;
+  loadRule: (name: string, repository?: string) => Promise<PluginRule>;
   reportError: (message: string, error: unknown) => void;
   now?: () => number;
 };
@@ -82,17 +83,26 @@ type Attempt = { result: PluginUpdateResult; plugin?: PluginRule };
  * Platform file storage is a port; controller logic does not own UI lifetimes.
  */
 export class SourcePluginController {
+  private catalogRevision = 0;
   private catalogRequest?: Promise<void>;
   private tail: Promise<void> = Promise.resolve();
   private reorderRevision = 0;
   constructor(private readonly ports: SourcePluginPorts) {}
 
+  /** Detaches the active request when the configured catalog is replaced. */
+  invalidateCatalog() {
+    this.catalogRevision++;
+    this.catalogRequest = undefined;
+  }
   refreshCatalog(): Promise<void> {
     if (this.catalogRequest) return this.catalogRequest;
+    const repository = this.ports.readRepository?.();
+    const revision = this.catalogRevision;
     const request = (async () => {
       try {
-        const rows = await this.ports.loadCatalog();
-        this.ports.publishCatalog(rows, (this.ports.now ?? Date.now)());
+        const rows = await this.ports.loadCatalog(repository);
+        if (revision === this.catalogRevision && repository === this.ports.readRepository?.())
+          this.ports.publishCatalog(rows, (this.ports.now ?? Date.now)());
       } catch (error) {
         this.ports.reportError('Plugin: failed to refresh rule catalog', error);
         throw error;
@@ -257,7 +267,7 @@ export class SourcePluginController {
       }
     });
   }
-  private async prepare(name: string): Promise<Attempt> {
+  private async prepare(name: string, repository?: string): Promise<Attempt> {
     const installed = this.ports.readRules().find(rule => ruleNameKey(rule.name) === ruleNameKey(name));
     if (installed?.scriptSource) {
       this.ports.reportError('Plugin: catalog rule conflicts with installed script', Error(`规则重名：${name}`));
@@ -265,7 +275,9 @@ export class SourcePluginController {
     }
     let remote: PluginRule;
     try {
-      remote = await this.ports.loadRule(name);
+      remote = repository === undefined
+        ? await this.ports.loadRule(name)
+        : await this.ports.loadRule(name, repository);
     } catch (error) {
       this.ports.reportError(`Plugin: failed to download rule ${name}`, error);
       return { result: 'failed' };
@@ -320,10 +332,10 @@ export class SourcePluginController {
     return { result: 'updated', plugin: remote };
   }
   tryUpdate(name: string): Promise<PluginUpdateResult> {
+    const repository = this.ports.readRepository?.();
+    const catalogName = this.catalogByName().get(ruleNameKey(name))?.name ?? name;
     return this.run(async () => {
-      const catalogName =
-        this.catalogByName().get(ruleNameKey(name))?.name ?? name;
-      const attempt = await this.prepare(catalogName);
+      const attempt = await this.prepare(catalogName, repository);
       if (attempt.result === 'updated')
         await this.mutateNow(rules => {
           this.replace(rules, attempt.plugin!);
@@ -337,6 +349,7 @@ export class SourcePluginController {
       if (ensureCatalog) await this.ensureCatalog();
       else if (this.ports.readCatalog().updatedAt === null)
         throw Error('Plugin catalog has not been loaded');
+      const repository = this.ports.readRepository?.();
       const names = this.updatableNames(),
         attempts = new Array<Attempt>(names.length);
       let nextIndex = 0;
@@ -344,7 +357,7 @@ export class SourcePluginController {
         Array.from({ length: Math.min(names.length, 4) }, async () => {
           while (nextIndex < names.length) {
             const index = nextIndex++;
-            attempts[index] = await this.prepare(names[index]);
+            attempts[index] = await this.prepare(names[index], repository);
           }
         }),
       );

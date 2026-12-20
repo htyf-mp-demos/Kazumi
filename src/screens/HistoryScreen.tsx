@@ -364,11 +364,9 @@ export function HistoryScreen() {
                   accessibilityLiveRegion="polite"
                   style={{ marginTop: 20, color: colors.textSecondary }}
                 >
-                  {editing
-                    ? `共 ${count} 条记录 · 点按删除按钮移除`
-                    : filtered
-                      ? `找到 ${count} 条记录 · 最近观看优先`
-                      : `共 ${count} 条记录 · 最近观看优先`}
+                  {filtered && !editing
+                    ? `找到 ${count} 条记录`
+                    : `共 ${count} 条记录`}
                 </FlutterText>
               </View>
             ) : null

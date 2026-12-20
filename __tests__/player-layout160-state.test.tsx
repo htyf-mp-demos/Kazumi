@@ -26,6 +26,7 @@ jest.mock('react-native-safe-area-context', () => {
   });
   return {
     SafeAreaInsetsContext,
+    SafeAreaFrameContext: React.createContext(null),
     useSafeAreaInsets: () => React.useContext(SafeAreaInsetsContext),
   };
 });
@@ -173,4 +174,100 @@ test('player keeps the same instance and receives the correct safe insets across
     tree.root.findByProps({ testID: 'player-insets' }).props,
   ).toMatchObject({ top: 0, bottom: 0, left: 0, right: 0 });
   expect(mounts).toHaveBeenCalledTimes(1);
+});
+
+test.each([
+  { left: 738, right: 823, padding: 36 },
+  { left: 12, right: 97, padding: 0 },
+])('side tabs clear the host capsule only on their edge ($left)', async ({ left, right, padding }) => {
+  const sdk = require('@htyf-mp/js-sdk').default;
+  const rect = {
+    left, right, top: 10, bottom: 40, width: 85, height: 30,
+    windowWidth: 844, windowHeight: 390,
+  };
+  jest.spyOn(sdk, 'getMenuButtonBoundingClientRect').mockReturnValue(rect);
+  jest.spyOn(sdk, 'getMenuButtonBoundingClientRectAsync').mockResolvedValue(rect);
+  await render();
+  await Renderer.act(async () => ref.current!.toggleSidePanel());
+  const body = tree.root.findAllByProps({ testID: 'source-video-side-content' })[0];
+  expect(body.props.style[0].paddingTop).toBe(padding);
+});
+
+test('keeps the portrait discussion viewport until a side panel takes over', async () => {
+  const windowSize = jest.mocked(require('react-native').useWindowDimensions);
+  const portrait = { width: 390, height: 844, scale: 1, fontScale: 1 };
+  const landscape = { ...portrait, width: 844, height: 390 };
+  const mounts = jest.fn();
+  function Discussion() {
+    React.useEffect(() => { mounts(); }, []);
+    return <View />;
+  }
+  const tabs = () => <Discussion />;
+  const page = { tabs, retainPortraitTabs: true };
+  windowSize.mockReturnValue(portrait);
+  await render(page);
+  const viewport = () => tree.root.findByProps({ testID: 'portrait-video-tabs' });
+  await Renderer.act(async () => viewport().props.onLayout({
+    nativeEvent: { layout: { width: 327, height: 564 } },
+  }));
+  windowSize.mockReturnValue(landscape);
+  await render({ ...page, fullscreen: true });
+  expect(viewport().props).toMatchObject({
+    pointerEvents: 'none', accessibilityElementsHidden: true,
+    style: { position: 'absolute', opacity: 0, width: 327, height: 564 },
+  });
+  windowSize.mockReturnValue(portrait);
+  await render(page);
+  expect(mounts).toHaveBeenCalledTimes(1);
+  expect(viewport().props.pointerEvents).toBe('auto');
+  windowSize.mockReturnValue(landscape);
+  await render({ ...page, fullscreen: true });
+  await Renderer.act(async () => ref.current!.toggleSidePanel());
+  expect(tree.root.findAllByProps({ testID: 'portrait-video-tabs' })).toHaveLength(0);
+  expect(tree.root.findAllByType(Discussion)).toHaveLength(1);
+  expect(mounts).toHaveBeenCalledTimes(2);
+});
+
+test('does not shrink portrait pages while the provider still reports the landscape notch', async () => {
+  const { SafeAreaFrameContext, SafeAreaInsetsContext } = require('react-native-safe-area-context');
+  const portrait = { width: 402, height: 874, scale: 1, fontScale: 1 };
+  const wide = { ...portrait, width: 874, height: 402 };
+  const show = async (windowWide: boolean, providerWide: boolean, edge = 0) => {
+    jest.mocked(require('react-native').useWindowDimensions).mockReturnValue(windowWide ? wide : portrait);
+    await Renderer.act(async () => {
+      const node = (
+        <SafeAreaFrameContext.Provider value={providerWide ? wide : portrait}>
+          <SafeAreaInsetsContext.Provider value={providerWide
+            ? { top: 0, bottom: 21, left: 59, right: 59 }
+            : { top: 62, bottom: 34, left: edge, right: edge }}>
+            <SourceVideoPageLayout {...props} tabs={width => <View testID="tab-width" style={{ width }} />} />
+          </SafeAreaInsetsContext.Provider>
+        </SafeAreaFrameContext.Provider>
+      );
+      if (tree) tree.update(node);
+      else tree = Renderer.create(node);
+    });
+  };
+  const width = () => tree.root.findByProps({ testID: 'tab-width' }).props.style.width;
+  await show(false, false);
+  expect(width()).toBe(402);
+  await show(true, true);
+  await show(false, true);
+  expect(width()).toBe(402);
+  await show(false, false, 4);
+  expect(width()).toBe(394);
+});
+
+test('HUD receives the new slot width before the video surface measures after rotation', async () => {
+  const width = () => tree.root.findAllByProps({ testID: 'layout-player' })[0].props.playerWidth;
+  const dimensions = jest.spyOn(require('react-native'), 'useWindowDimensions');
+  dimensions.mockReturnValue({ width: 390, height: 844, scale: 1, fontScale: 1 });
+  await render();
+  expect(width()).toBe(390 - 59 - 4);
+  dimensions.mockReturnValue({ width: 844, height: 390, scale: 1, fontScale: 1 });
+  await render({ fullscreen: true });
+  expect(width()).toBe(844);
+  dimensions.mockReturnValue({ width: 390, height: 844, scale: 1, fontScale: 1 });
+  await render();
+  expect(width()).toBe(390 - 59 - 4);
 });

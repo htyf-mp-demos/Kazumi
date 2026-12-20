@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { SourceConnectedButtons } from './SourceConnectedButtons';
+import { useRef, useState, type ReactNode } from 'react';
 import {
   Animated,
   Platform,
@@ -8,12 +9,11 @@ import {
   View,
 } from 'react-native';
 import { FlutterText } from '@/components/FlutterText';
-import { FlutterLabel } from '@/components/FlutterLabel';
 import { AppIcon, type AppIconName } from '@/components/AppIcon';
 import { MaterialSwitch } from '@/components/MaterialSwitch';
 import { colors, useThemeColors } from '@/theme/colors';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import { cubic, easeInOutCubicEmphasized } from '@/theme/source-motion';
+import { easeInOutCubicEmphasized } from '@/theme/source-motion';
 import { useSettingsStore } from '@/stores/settings-store';
 
 export function FormField({
@@ -126,79 +126,6 @@ export type EditorOption<T extends string | number> = {
   value: T;
   label: string;
 };
-function Choice({
-  label,
-  selected,
-  onPress,
-  first,
-  last,
-  wrap,
-}: {
-  label: string;
-  selected: boolean;
-  onPress: () => void;
-  first: boolean;
-  last: boolean;
-  wrap: boolean;
-}) {
-  const reduced = useReducedMotion(),
-    progress = useRef(new Animated.Value(selected ? 1 : 0)).current;
-  useEffect(() => {
-    Animated.timing(progress, {
-      toValue: selected ? 1 : 0,
-      duration: reduced ? 0 : 200,
-      easing: t => cubic(t, 0.4, 0, 0.2, 1),
-      useNativeDriver: false,
-    }).start();
-  }, [selected, reduced, progress]);
-  const radius = progress.interpolate({
-    inputRange: [0, 1],
-    outputRange: [8, 24],
-  });
-  return (
-    <Animated.View
-      style={{
-        flex: wrap ? undefined : 1,
-        backgroundColor: progress.interpolate({
-          inputRange: [0, 1],
-          outputRange: [colors.surfaceHighest, colors.secondaryContainer],
-        }),
-        borderTopLeftRadius: first || wrap ? 24 : radius,
-        borderBottomLeftRadius: first || wrap ? 24 : radius,
-        borderTopRightRadius: last || wrap ? 24 : radius,
-        borderBottomRightRadius: last || wrap ? 24 : radius,
-        overflow: 'hidden',
-      }}
-    >
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={label}
-        accessibilityState={{ selected }}
-        onPress={onPress}
-        style={({ pressed }) => ({
-          minWidth: 64,
-          minHeight: 48,
-          padding: 12,
-          alignItems: 'center',
-          justifyContent: 'center',
-          backgroundColor: pressed ? colors.text + '14' : 'transparent',
-        })}
-      >
-        <FlutterLabel
-          variant="labelLarge"
-          style={{
-            color: selected
-              ? colors.onSecondaryContainer
-              : colors.textSecondary,
-            textAlign: 'center',
-          }}
-        >
-          {label}
-        </FlutterLabel>
-      </Pressable>
-    </Animated.View>
-  );
-}
 export function EditorChoiceGroup<T extends string | number>({
   value,
   options,
@@ -208,30 +135,33 @@ export function EditorChoiceGroup<T extends string | number>({
   options: EditorOption<T>[];
   onChange: (value: T) => void;
 }) {
-  useThemeColors();
+  const palette = useThemeColors();
   const { fontScale } = useWindowDimensions();
   const [width, setWidth] = useState(Infinity);
   const wrap = width < options.length * 76 * fontScale;
   return (
-    <View
-      onLayout={event => setWidth(event.nativeEvent.layout.width)}
-      style={{
-        flexDirection: 'row',
-        flexWrap: wrap ? 'wrap' : 'nowrap',
-        gap: 4,
-      }}
-    >
-      {options.map((option, index) => (
-        <Choice
-          key={option.value}
-          label={option.label}
-          selected={option.value === value}
-          onPress={() => onChange(option.value)}
-          first={index === 0}
-          last={index === options.length - 1}
-          wrap={wrap}
+    <View onLayout={event => setWidth(event.nativeEvent.layout.width)}>
+      {wrap ? (
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 4 }}>
+          {options.map(option => (
+            <SourceConnectedButtons
+              key={option.value}
+              segments={[option]}
+              selected={value}
+              color={palette.surfaceHighest}
+              onSelected={onChange}
+              expanded={false}
+            />
+          ))}
+        </View>
+      ) : (
+        <SourceConnectedButtons
+          segments={options}
+          selected={value}
+          color={palette.surfaceHighest}
+          onSelected={onChange}
         />
-      ))}
+      )}
     </View>
   );
 }
@@ -273,7 +203,7 @@ export function FormSection({
   children,
 }: {
   title: string;
-  description: string;
+  description?: string;
   icon: AppIconName;
   children: ReactNode;
 }) {
@@ -296,12 +226,14 @@ export function FormSection({
           {title}
         </FlutterText>
       </View>
-      <FlutterText
-        variant="bodyMedium"
-        style={{ marginTop: 6, color: colors.textSecondary }}
-      >
-        {description}
-      </FlutterText>
+      {description ? (
+        <FlutterText
+          variant="bodyMedium"
+          style={{ marginTop: 6, color: colors.textSecondary }}
+        >
+          {description}
+        </FlutterText>
+      ) : null}
       <View style={{ marginTop: 24 }}>{children}</View>
     </View>
   );

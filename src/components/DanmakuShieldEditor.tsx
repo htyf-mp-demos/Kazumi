@@ -122,7 +122,7 @@ export function DanmakuShieldEditor({
             variant="bodySmall"
             style={{ marginTop: 8, color: colors.textSecondary }}
           >
-            包含关键词的弹幕会被隐藏。用 / / 包裹正则表达式。
+            用 / / 包裹正则表达式
           </FlutterText>
         </View>
       </View>

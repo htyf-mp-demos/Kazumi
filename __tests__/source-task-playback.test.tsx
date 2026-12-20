@@ -5,6 +5,7 @@ import { HistoryPlaybackRecord } from '@/components/HistoryPlaybackRecord';
 import { HistoryRecordTile } from '@/components/HistoryRecordTile';
 import { SourceDialogRouteHost } from '@/components/SourceDialogRouteHost';
 import { SourcePickerScreen } from '@/screens/SourcePickerScreen';
+import { SourcePickerSheet } from '@/components/SourcePickerSheet';
 import { SourceSearchGroupView } from '@/components/SourceSearchGroupView';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import { showSourceMessage } from '@/services/source-toast';
@@ -14,9 +15,10 @@ import { usePluginStore } from '@/stores/plugin-store';
 const mockNavigation = {
   push: jest.fn(),
   goBack: jest.fn(),
-  isFocused: () => true,
+  isFocused: jest.fn(() => true),
+  dispatch: jest.fn(),
   setParams: jest.fn(),
-  getState: () => ({ routes: [], index: 0 }),
+  getState: jest.fn(() => ({ key: 'root', routes: [] as { key: string }[], index: 0 })),
   addListener: () => () => {},
 };
 const mockBangumi = parseBangumiItem({ id: 42, nameCn: '条目' });
@@ -25,7 +27,8 @@ const mockGetEngine = () => mockEngine;
 jest.mock('@react-navigation/native', () => ({
   useNavigation: () => mockNavigation,
   useIsFocused: () => true,
-  useRoute: () => ({ params: { bangumi: mockBangumi } }),
+  useRoute: () => ({ key: 'picker', params: { bangumi: mockBangumi } }),
+  StackActions: { pop: (count: number) => ({ type: 'POP', payload: { count } }) },
 }));
 jest.mock('@/collector', () => ({
   useCollector: () => ({ getRuleEngine: mockGetEngine }),
@@ -216,6 +219,19 @@ it('converts failed online history road lookup to the Source unavailable message
   expect(sourceDialogRoutes.current).toBeUndefined();
   expect(mockNavigation.push).not.toHaveBeenCalled();
 });
+it('a covered source picker removes only its own route when its native sheet finishes closing', async () => {
+  await Renderer.act(async () => { view = Renderer.create(<Scene picker />); });
+  mockNavigation.isFocused.mockReturnValueOnce(false);
+  mockNavigation.getState.mockReturnValueOnce({
+    key: 'root', index: 2, routes: [{ key: 'details' }, { key: 'picker' }, { key: 'player' }],
+  });
+  await Renderer.act(async () => view!.root.findByType(SourcePickerSheet).props.onClose());
+  expect(mockNavigation.goBack).not.toHaveBeenCalled();
+  expect(mockNavigation.dispatch).toHaveBeenCalledWith({
+    type: 'POP', payload: { count: 1 }, source: 'picker', target: 'root',
+  });
+});
+
 it('source-picker request owns a root loading dialog, Back aborts it, and a late rejection is consumed', async () => {
   const request = deferred<typeof roads>();
   mockEngine.fetchRoads.mockReturnValue(request.promise);
@@ -246,7 +262,11 @@ it('source-picker dismisses loading before pushing a ready playlist and cancels 
   expect(sourceDialogRoutes.current).toBeUndefined();
   expect(mockNavigation.push).toHaveBeenCalledWith(
     'Player',
-    expect.objectContaining({ roads, sourceUrl: source.src }),
+    expect.objectContaining({
+      roads,
+      sourceUrl: source.src,
+      openedFromSourcePicker: true,
+    }),
   );
   mockNavigation.push.mockClear();
   const second = deferred<typeof roads>();
@@ -257,4 +277,85 @@ it('source-picker dismisses loading before pushing a ready playlist and cancels 
   expect(signal.aborted).toBe(true);
   await Renderer.act(async () => second.resolve(roads));
   expect(mockNavigation.push).not.toHaveBeenCalled();
+});
+
+it('ignores queued playback and retry actions while the source picker is covered', async () => {
+  mockEngine.fetchRoads.mockResolvedValue(roads);
+  await Renderer.act(async () => { view = Renderer.create(<Scene picker />); });
+  mockNavigation.isFocused.mockReturnValueOnce(false);
+  await Renderer.act(async () => groups()[0].props.onPlay(source));
+  expect(mockEngine.fetchRoads).not.toHaveBeenCalled();
+  expect(sourceDialogRoutes.current).toBeUndefined();
+  mockEngine.search.mockClear();
+  mockNavigation.isFocused.mockReturnValueOnce(false);
+  await Renderer.act(async () => groups()[0].props.onRetry());
+  expect(mockEngine.search).not.toHaveBeenCalled();
+  await Renderer.act(async () => groups()[0].props.onRetry());
+  expect(mockEngine.search).toHaveBeenCalledTimes(1);
+  await Renderer.act(async () => groups()[0].props.onPlay(source));
+  expect(mockEngine.fetchRoads).toHaveBeenCalledTimes(1);
+  expect(mockNavigation.push).toHaveBeenCalledWith('Player', expect.anything());
+});
+
+it('ignores an old result selection after a source query replaces its results', async () => {
+  mockEngine.fetchRoads.mockResolvedValue(roads);
+  const replacement = { ...source, src: '/replacement' };
+  await Renderer.act(async () => { view = Renderer.create(<Scene picker />); });
+  const previous = groups()[0].props.onPlay;
+  mockEngine.search.mockResolvedValueOnce({ data: [replacement] });
+  await Renderer.act(async () => groups()[0].props.onRetry());
+  await Renderer.act(async () => previous(source));
+  expect(mockEngine.fetchRoads).not.toHaveBeenCalled();
+  await Renderer.act(async () => groups()[0].props.onPlay(replacement));
+  expect(mockEngine.fetchRoads).toHaveBeenCalledWith(rule, replacement.src, expect.anything());
+});
+
+it('does not open the player when a pending playlist belongs to replaced results', async () => {
+  const playlist = deferred<typeof roads>();
+  mockEngine.fetchRoads.mockReturnValueOnce(playlist.promise).mockResolvedValue(roads);
+  const replacement = { ...source, src: '/replacement' };
+  await Renderer.act(async () => { view = Renderer.create(<Scene picker />); });
+  await Renderer.act(async () => groups()[0].props.onPlay(source));
+  expect(mockEngine.fetchRoads).toHaveBeenCalledTimes(1);
+  mockEngine.search.mockResolvedValueOnce({ data: [replacement] });
+  await Renderer.act(async () => groups()[0].props.onRetry());
+  await Renderer.act(async () => playlist.resolve(roads));
+  expect(mockNavigation.push).not.toHaveBeenCalled();
+  expect(sourceDialogRoutes.current).toBeUndefined();
+  await Renderer.act(async () => groups()[0].props.onPlay(replacement));
+  expect(mockNavigation.push).toHaveBeenCalledWith(
+    'Player', expect.objectContaining({ sourceUrl: replacement.src }),
+  );
+});
+
+it('ignores a queued footer collapse while the source picker is covered', async () => {
+  await Renderer.act(async () => { view = Renderer.create(<Scene picker />); });
+  await Renderer.act(async () => groups()[0].props.onDisplay('expanded'));
+  const collapse = groups()[0].props.onCollapseFooter;
+  mockNavigation.isFocused.mockReturnValueOnce(false);
+  await Renderer.act(async () => collapse());
+  expect(groups()[0].props.display).toBe('expanded');
+  await Renderer.act(async () => groups()[0].props.onCollapseFooter());
+  expect(groups()[0].props.display).toBe('collapsed');
+});
+
+it('keeps rule names as literal keys and ignores a removed source for automatic expansion', async () => {
+  const removed = { ...rule, name: 'constructor' };
+  const remaining = { ...rule, name: '__proto__' };
+  const first = deferred<{ data: typeof source[] }>();
+  const second = deferred<{ data: typeof source[] }>();
+  usePluginStore.setState({ installedRules: [removed, remaining] });
+  mockEngine.search.mockReturnValueOnce(first.promise).mockReturnValueOnce(second.promise);
+  await Renderer.act(async () => {
+    view = Renderer.create(<Scene picker />);
+  });
+  expect(groups().map(group => group.props.display)).toEqual(['collapsed', 'collapsed']);
+  await Renderer.act(async () => {
+    usePluginStore.setState({ installedRules: [remaining] });
+  });
+  await Renderer.act(async () => first.resolve({ data: [source] }));
+  await Renderer.act(async () => second.resolve({ data: [source] }));
+  expect(groups()).toHaveLength(1);
+  expect(groups()[0].props.group.pluginName).toBe('__proto__');
+  expect(groups()[0].props.display).toBe('preview');
 });

@@ -1,261 +1,212 @@
 import {
   createContext,
+  useCallback,
   useContext,
   useEffect,
+  useLayoutEffect,
+  useMemo,
   useRef,
   useState,
   type EffectCallback,
   type ReactNode,
 } from 'react';
-import { Animated, Easing, Pressable, ScrollView, View } from 'react-native';
-import { FlutterLabel } from '@/components/FlutterLabel';
+import { ScrollView, View } from 'react-native';
+import { SourceConnectedButtons } from './SourceConnectedButtons';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import { colors, useThemeColors } from '@/theme/colors';
 
 const ActivePage = createContext(true);
+const PageSwipeLock = createContext<(() => () => void) | null>(null);
+
+export function useSheetPageSwipeLock() {
+  return useContext(PageSwipeLock);
+}
+export function useSheetPageActive() {
+  return useContext(ActivePage);
+}
 /** Gorhom public focusHook: only the visible page owns the vertical scroll ref. */
 export function useSheetPageFocus(effect: EffectCallback) {
-  const active = useContext(ActivePage);
+  const active = useSheetPageActive();
   useEffect(() => (active ? effect() : undefined), [active, effect]);
 }
 export function SourceSheetPager({
   labels,
+  initialIndex = 0,
+  disableAnimations = false,
+  onPageChanged,
+  onSwipeStart,
+  renderHeader,
   width,
   active,
   children,
 }: {
   labels: readonly string[];
+  initialIndex?: number;
+  disableAnimations?: boolean;
+  onPageChanged?: (index: number) => void;
+  onSwipeStart?: () => void;
+  renderHeader?: (tab:number, select:(index:number)=>void)=>ReactNode;
   width: number;
   active: boolean;
   children: (index: number) => ReactNode;
 }) {
-  useThemeColors();
+  // A newly mounted native scroll view may paint offset zero before it
+  // accepts scroll commands. Put restored comments there and mirror both
+  // the viewport and its pages so swiping still follows the tab order.
+  const reversed = useRef(initialIndex === 1 && labels.length === 2).current;
+  const pageCoordinate = useCallback(
+    (value: number) => reversed ? 1 - value : value,
+    [reversed],
+  );
+  const mirror = reversed ? { transform: [{ scaleX: -1 }] } : undefined;
   const pager = useRef<ScrollView>(null),
-    position = useRef(new Animated.Value(0)).current,
     programmatic = useRef(false),
-    current = useRef(0),
-    generation = useRef(0),
-    animationDone = useRef(false),
+    userScrolling = useRef(false),
+    awaitingMomentum = useRef(false),
+    current = useRef(initialIndex),
     targetOffset = useRef(0),
     nativeOffset = useRef(0);
-  const [selected, setSelected] = useState(0),
-    reduced = useReducedMotion();
-  useEffect(() => {
-    const id = position.addListener(({ value }) => {
-      if (programmatic.current)
-        pager.current?.scrollTo({ x: value * width, animated: false });
-    });
+  const [selected, setSelected] = useState(initialIndex),
+    [tab, setTab] = useState(initialIndex),
+    reduced = useReducedMotion() || disableAnimations;
+  const [swipeLock, setSwipeLock] = useState<object | null>(null);
+  const lockSwipe = useCallback(() => {
+    const owner = {};
+    setSwipeLock(owner);
+    return () => setSwipeLock(current => current === owner ? null : current);
+  }, []);
+  function showPosition(value: number) {
+    setTab(Math.max(0, Math.min(labels.length - 1, Math.round(value))));
+  }
+  const layout = useMemo(() => ({ width, active }), [width, active]);
+  const currentLayout = useRef<typeof layout | null>(null);
+  const ownsLayout = () => currentLayout.current === layout;
+  useLayoutEffect(() => {
+    currentLayout.current = layout;
+    userScrolling.current = false;
+    awaitingMomentum.current = false;
+    const index = current.current;
+    targetOffset.current = pageCoordinate(index) * width;
+    programmatic.current =
+      Math.abs(nativeOffset.current - targetOffset.current) >= 0.5;
+    setTab(index);
+    pager.current?.scrollTo({ x: targetOffset.current, animated: false });
     return () => {
-      position.removeListener(id);
-      position.stopAnimation();
+      currentLayout.current = null;
     };
-  }, [position, width]);
-  useEffect(
-    () =>
-      pager.current?.scrollTo({ x: current.current * width, animated: false }),
-    [width],
-  );
+  }, [layout, width, labels.length, pageCoordinate]);
   function select(index: number) {
-    const request = ++generation.current;
-    position.stopAnimation();
+    if (!active || !ownsLayout()) return;
+    userScrolling.current = false;
+    awaitingMomentum.current = false;
     programmatic.current = true;
-    animationDone.current = false;
-    targetOffset.current = index * width;
+    targetOffset.current = pageCoordinate(index) * width;
     current.current = index;
     setSelected(index);
-    Animated.timing(position, {
-      toValue: index,
-      duration: reduced ? 0 : 300,
-      easing: Easing.bezier(0.25, 0.1, 0.25, 1),
-      useNativeDriver: false,
-    }).start(() => {
-      if (generation.current === request) {
-        animationDone.current = true;
-        if (Math.abs(nativeOffset.current - targetOffset.current) < 0.5)
-          programmatic.current = false;
-      }
-    });
+    onPageChanged?.(index);
+    // Native paging continues even when playback delays JS frame callbacks.
+    setTab(index);
+    pager.current?.scrollTo({ x: targetOffset.current, animated: !reduced });
+  }
+  function settle(offset: number, settledOnly = false) {
+    if (
+      !active || !ownsLayout() || !userScrolling.current ||
+      programmatic.current || width <= 0
+    ) return;
+    const index = Math.max(0, Math.min(labels.length - 1, Math.round(pageCoordinate(offset / width))));
+    if (settledOnly && Math.abs(pageCoordinate(index) * width - offset) >= 0.5) return;
+    userScrolling.current = false;
+    awaitingMomentum.current = false;
+    nativeOffset.current = offset;
+    targetOffset.current = pageCoordinate(index) * width;
+    current.current = index;
+    showPosition(index);
+    setSelected(index);
+    onPageChanged?.(index);
   }
   return (
     <View style={{ flex: 1 }}>
-      <View style={{ paddingHorizontal: 24, paddingBottom: 16 }}>
-        <View style={{ height: 40, flexDirection: 'row', gap: 2 }}>
-          {labels.map((label, index) => (
-            <ConnectedSegment
-              key={label}
-              label={label}
-              index={index}
-              count={labels.length}
-              position={position}
-              selected={selected === index}
-              onPress={() => select(index)}
-            />
-          ))}
-        </View>
-      </View>
-      <Animated.ScrollView
+      {renderHeader ? renderHeader(tab, select) : <View style={{ paddingHorizontal: 24, paddingBottom: 16 }}>
+        <SourceConnectedButtons
+          segments={labels.map((label, value) => ({ value, label }))}
+          selected={tab}
+          onSelected={active ? select : undefined}
+        />
+      </View>}
+      <ScrollView
         ref={pager}
         horizontal
         pagingEnabled
+        scrollEnabled={active && !swipeLock}
         directionalLockEnabled
         showsHorizontalScrollIndicator={false}
-        style={{ flex: 1 }}
+        style={[{ flex: 1, width }, mirror]}
         contentContainerStyle={{ height: '100%' }}
         scrollEventThrottle={16}
+        onContentSizeChange={contentWidth => {
+          // A command sent before the native layout can be clamped to the old span.
+          if (
+            ownsLayout() &&
+            !userScrolling.current &&
+            Math.abs(contentWidth - labels.length * width) < 1 &&
+            Math.abs(nativeOffset.current - targetOffset.current) >= 0.5
+          ) {
+            pager.current?.scrollTo({ x: targetOffset.current, animated: false });
+          }
+        }}
         onScrollBeginDrag={() => {
-          generation.current++;
-          position.stopAnimation();
+          if (!active || !ownsLayout()) return;
           programmatic.current = false;
+          userScrolling.current = true;
+          onSwipeStart?.();
+          awaitingMomentum.current = false;
         }}
         onScroll={event => {
+          if (!ownsLayout()) return;
           nativeOffset.current = event.nativeEvent.contentOffset.x;
           if (
             programmatic.current &&
-            animationDone.current &&
             Math.abs(nativeOffset.current - targetOffset.current) < 0.5
           )
             programmatic.current = false;
-          if (!programmatic.current)
-            position.setValue(
-              event.nativeEvent.contentOffset.x / Math.max(1, width),
+          if (active && userScrolling.current && !programmatic.current)
+            showPosition(
+              pageCoordinate(event.nativeEvent.contentOffset.x / Math.max(1, width)),
             );
         }}
+        onScrollEndDrag={({ nativeEvent }) => {
+          if (!active || !ownsLayout() || !userScrolling.current) return;
+          awaitingMomentum.current = true;
+          const offset = nativeEvent.contentOffset.x;
+          const target = nativeEvent.targetContentOffset?.x;
+          if (target !== undefined && Math.abs(target - offset) >= 0.5) return;
+          if (target === undefined && Math.abs(nativeEvent.velocity?.x ?? 0) > 0.01)
+            return;
+          settle(offset, true);
+        }}
         onMomentumScrollEnd={event => {
-          const index = Math.max(
-            0,
-            Math.min(
-              labels.length - 1,
-              Math.round(
-                event.nativeEvent.contentOffset.x / Math.max(1, width),
-              ),
-            ),
-          );
-          current.current = index;
-          setSelected(index);
+          if (awaitingMomentum.current) settle(event.nativeEvent.contentOffset.x);
         }}
       >
-        {labels.map((label, index) => (
-          <View
-            key={label}
-            accessibilityElementsHidden={!active || selected !== index}
-            importantForAccessibility={
-              active && selected === index ? 'auto' : 'no-hide-descendants'
-            }
-            style={{ width, height: '100%' }}
-          >
-            <ActivePage.Provider value={active && selected === index}>
-              {children(index)}
-            </ActivePage.Provider>
-          </View>
-        ))}
-      </Animated.ScrollView>
-    </View>
-  );
-}
-function ConnectedSegment({
-  label,
-  index,
-  count,
-  position,
-  selected,
-  onPress,
-}: {
-  label: string;
-  index: number;
-  count: number;
-  position: Animated.Value;
-  selected: boolean;
-  onPress: () => void;
-}) {
-  const press = useRef(new Animated.Value(0)).current,
-    reduced = useReducedMotion();
-  const [selection, setSelection] = useState(selected ? 1 : 0);
-  const progress = position.interpolate({
-    inputRange: [index - 1, index, index + 1],
-    outputRange: [0, 1, 0],
-    extrapolate: 'clamp',
-  });
-  useEffect(() => {
-    const id = position.addListener(({ value }) =>
-      setSelection(Math.max(0, 1 - Math.abs(value - index))),
-    );
-    return () => position.removeListener(id);
-  }, [position, index]);
-  useEffect(() => () => press.stopAnimation(), [press]);
-  const normal = Animated.add(8, Animated.multiply(12, progress)),
-    inner = Animated.add(
-      normal,
-      Animated.multiply(
-        Animated.multiply(Animated.subtract(4, normal), press),
-        Animated.subtract(1, progress),
-      ),
-    );
-  function highlight(value: number) {
-    Animated.timing(press, {
-      toValue: value,
-      duration: reduced ? 0 : 180,
-      easing: Easing.bezier(0.215, 0.61, 0.355, 1),
-      useNativeDriver: false,
-    }).start();
-  }
-  return (
-    <Animated.View
-      style={{
-        flex: 1,
-        overflow: 'hidden',
-        borderTopLeftRadius: index === 0 ? 20 : inner,
-        borderBottomLeftRadius: index === 0 ? 20 : inner,
-        borderTopRightRadius: index === count - 1 ? 20 : inner,
-        borderBottomRightRadius: index === count - 1 ? 20 : inner,
-        backgroundColor: progress.interpolate({
-          inputRange: [0, 1],
-          outputRange: [colors.surfaceContainer, colors.secondaryContainer],
-        }),
-      }}
-    >
-      <Pressable
-        accessibilityRole="button"
-        accessibilityState={{ selected: selection > 0.5 }}
-        accessibilityLabel={label}
-        onPress={onPress}
-        onPressIn={() => highlight(1)}
-        onPressOut={() => highlight(0)}
-        style={({ pressed }) => ({
-          flex: 1,
-          alignItems: 'center',
-          justifyContent: 'center',
-          backgroundColor: pressed ? colors.text + '14' : 'transparent',
+        {(reversed ? [...labels].reverse() : labels).map((label, slot) => {
+          const index = pageCoordinate(slot);
+          return (
+            <View
+              key={label}
+              accessibilityElementsHidden={!active || selected !== index}
+              importantForAccessibility={
+                active && selected === index ? 'auto' : 'no-hide-descendants'
+              }
+              style={[{ width, height: '100%' }, mirror]}
+            >
+              <ActivePage.Provider value={active && selected === index}>
+                <PageSwipeLock.Provider value={lockSwipe}>
+                  {children(index)}
+                </PageSwipeLock.Provider>
+              </ActivePage.Provider>
+            </View>
+          );
         })}
-      >
-        <FlutterLabel
-          variant="labelLarge"
-          numberOfLines={1}
-          style={{
-            color: lerpColor(
-              colors.textSecondary,
-              colors.onSecondaryContainer,
-              selection,
-            ),
-          }}
-        >
-          {label}
-        </FlutterLabel>
-      </Pressable>
-    </Animated.View>
-  );
-}
-function lerpColor(from: string, to: string, amount: number) {
-  return (
-    '#' +
-    [1, 3, 5]
-      .map(offset =>
-        Math.round(
-          parseInt(from.slice(offset, offset + 2), 16) * (1 - amount) +
-            parseInt(to.slice(offset, offset + 2), 16) * amount,
-        )
-          .toString(16)
-          .padStart(2, '0'),
-      )
-      .join('')
+      </ScrollView>
+    </View>
   );
 }

@@ -81,7 +81,7 @@ fs.writeFileSync(
 );
 const sortSource = path.resolve(
   path.dirname(dart),
-  '../lib/internal/sort.dart',
+  '../../../github/Kazumi/lib/internal/sort.dart',
 );
 fs.writeFileSync(
   path.join(fixture, 'provenance.json'),

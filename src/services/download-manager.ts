@@ -1,3 +1,4 @@
+import { episodeUrlKey } from '@/utils/episode-url-key';
 /** TODO(htyf-native): HLS 进程终止后的后续分片调度与可授权公共目录待宿主实现；当前原生后台文件传输与 HLS 分片恢复，见 docs/htyf-migration-gaps.md。 */
 import {
   backgroundFile,
@@ -219,51 +220,27 @@ export async function updateCachedDanmakus(
     'utf8',
   );
 }
-function startDownloadDanmaku(
-  task: Pick<DownloadTask, 'id' | 'bangumi' | 'episodeIndex'>,
-) {
-  if (useSettingsStore.getState().settings.downloadDanmaku) {
-    // Source Future() starts after enqueue and does not block media work.
-    setTimeout(() => {
-      void cacheDownloadDanmaku({
-        fetch: async () => {
-          let bangumiId: DanmakuInteger = 0;
-          const entries = await matchDanmaku(
-            task.bangumi.id,
-            task.episodeIndex + 1,
-            id => {
-              bangumiId = id;
-            },
-          );
-          return { bangumiId, entries };
-        },
-        read: () => {
-          const live = useDownloadStore
-            .getState()
-            .tasks.find(t => t.id === task.id);
-          if (!live) return undefined;
-          return {
-            state: live.state,
-            directory:
-              live.downloadDirectory ||
-              (live.localPath || live.localUri
-                ? (downloadedEpisodeDirectory(
-                    live.bangumi.id,
-                    live.pluginName,
-                    live.episodeIndex,
-                  ) ?? '')
-                : ''),
-          };
-        },
-        write: (directory, entries, id) =>
-          FS.writeFile(
-            `${directory}/danmaku.json`,
-            encodeDanmakuCache(entries, id),
-            'utf8',
-          ),
-      });
-    }, 0);
-  }
+function startDownloadDanmaku(task: DownloadTask, directory: string) {
+  if (!useSettingsStore.getState().settings.downloadDanmaku) return;
+  // Flutter schedules this after the completed record has its final directory.
+  void cacheDownloadDanmaku({
+    fetch: async () => {
+      let bangumiId: DanmakuInteger = 0;
+      const entries = await matchDanmaku(
+        task.bangumi.id,
+        task.episodeIndex + 1,
+        id => { bangumiId = id; },
+      );
+      return { bangumiId, entries };
+    },
+    directory,
+    write: async (path, entries, id) => {
+      const live = useDownloadStore.getState().tasks.find(t => t.id === task.id);
+      if (live?.state !== 'complete' || live.downloadDirectory !== path ||
+          live.createdAt !== task.createdAt) return;
+      await FS.writeFile(`${path}/danmaku.json`, encodeDanmakuCache(entries, id), 'utf8');
+    },
+  });
 }
 /** 创建或复用单集任务，不覆盖已完成任务。请求头与在线播放使用同一套来源信息。 */
 export function enqueueDownload(
@@ -277,11 +254,12 @@ export function enqueueDownload(
     adBlocker: useSettingsStore.getState().settings.forceAdBlocker || input.adBlocker,
   };
   if (input.episodePageUrl) {
+    const pageKey = episodeUrlKey(input.episodePageUrl);
     const duplicate = useDownloadStore.getState().tasks.find(
       task =>
         task.bangumi.id === input.bangumi.id &&
         task.pluginName === input.pluginName &&
-        (task.episodePageUrl ?? task.url) === input.episodePageUrl,
+        episodeUrlKey(task.episodePageUrl || task.url) === pageKey,
     );
     if (duplicate) {
       // Older script tasks did not persist their line flags. Re-adding the
@@ -335,10 +313,6 @@ export function enqueueDownload(
   const queued = useDownloadStore.getState().tasks.find(t => t.id === id);
   if (queued) queueTask(queued);
   pump();
-  if (input.url) {
-    const task = useDownloadStore.getState().tasks.find(t => t.id === id);
-    if (task) startDownloadDanmaku(task);
-  }
   return id;
 }
 /** Source skips an episode page URL already present in the same record. */
@@ -500,9 +474,6 @@ async function resolveEpisode(task: DownloadTask) {
     const source = await resolver(task, control.abort.signal);
     if (control.cancelled) throw Error('已暂停');
     if (!source.url) throw Error('未找到视频地址');
-    const isReresolving =
-      task.needsResolvedHeaders === true ||
-      task.recoveringResolvedMedia === true;
     const transient = source.transientHeaders;
     const hasTransient = Boolean(transient && Object.keys(transient).length);
     if (hasTransient)
@@ -526,7 +497,6 @@ async function resolveEpisode(task: DownloadTask) {
       adBlocker: task.adBlocker,
       state: 'queued',
     });
-    if (!isReresolving) startDownloadDanmaku(task);
   } catch (error) {
     if (!control.cancelled) {
       patch(task.id, { state: 'failed', error: String(error), speed: 0 });
@@ -866,6 +836,7 @@ async function execute(task: DownloadTask) {
       localUri: localFileUri(local),
     });
     resolvedHeaders.delete(task.id);
+    startDownloadDanmaku(task, dir);
     log(`下载完成：${task.bangumi.id} 第${task.episodeIndex + 1}集`);
   } catch (e) {
     if (!control.cancelled) {

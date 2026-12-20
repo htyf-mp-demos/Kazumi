@@ -1,11 +1,9 @@
+import { sourceSheetRouteBounds } from '@/utils/source-sheet-motion';
 import { useState } from 'react';
 import { Pressable, useWindowDimensions, View } from 'react-native';
 import { BottomSheetScrollView } from '@gorhom/bottom-sheet';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import {
-  SourceAdaptiveSheet,
-  sourceSheetSize,
-} from '@/components/SourcePickerSheet';
+import { SourceAdaptiveSheet } from '@/components/SourcePickerSheet';
 import { FlutterText as Text } from '@/components/FlutterText';
 import { FlutterLabel } from '@/components/FlutterLabel';
 import { MaterialChip } from '@/components/MaterialUi';
@@ -150,11 +148,7 @@ export function TimelineOptionsSheet({
   useThemeColors();
   const dimensions = useWindowDimensions(),
     safe = useSafeAreaInsets();
-  const { height } = sourceSheetSize(dimensions.width, dimensions.height, 0.8);
-  const maxHeight =
-    dimensions.width > dimensions.height && dimensions.height < 600
-      ? dimensions.height
-      : height;
+  const { maxHeight } = sourceSheetRouteBounds(dimensions, safe, 0.8, 1);
   const [contentHeight, setContentHeight] = useState(384);
   const settings = useSettingsStore(s => s.settings),
     set = useSettingsStore(s => s.set);

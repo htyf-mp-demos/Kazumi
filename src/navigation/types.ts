@@ -58,6 +58,7 @@ export type RootStackParamList = {
     pluginName: string;
     sourceTitle?: string;
     sourceUrl?: string;
+    openedFromSourcePicker?: true;
     offlineEpisodeIndices?: number[];
     offlineEpisodePageUrls?: string[];
     offlineEpisodeRoads?: number[];

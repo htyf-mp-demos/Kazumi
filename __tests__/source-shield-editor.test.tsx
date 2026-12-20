@@ -6,6 +6,9 @@ import { DanmakuShieldEditor } from '@/components/DanmakuShieldEditor';
 import { removeSourceToast, useSourceToast } from '@/services/source-toast';
 import { useSettingsStore } from '@/stores/settings-store';
 import { storage } from '@/services/storage';
+jest.mock('react-native-reanimated', () =>
+  require('../test-support/image-field-native-mock.cjs'),
+);
 jest.mock('react-native-safe-area-context', () => ({
   useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
 }));

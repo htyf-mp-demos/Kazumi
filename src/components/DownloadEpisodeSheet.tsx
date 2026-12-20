@@ -1,4 +1,6 @@
-import { useEffect, useRef, useState } from 'react';
+import { episodeUrlKey } from '@/utils/episode-url-key';
+import { sourceSheetRouteBounds } from '@/utils/source-sheet-motion';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   Animated,
   Easing,
@@ -8,16 +10,17 @@ import {
 } from 'react-native';
 import { BottomSheetFlatList } from '@gorhom/bottom-sheet';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import {
-  SourceAdaptiveSheet,
-  sourceSheetSize,
-} from '@/components/SourcePickerSheet';
+import { SourceAdaptiveSheet } from '@/components/SourcePickerSheet';
 import { MaterialButton } from '@/components/MaterialUi';
 import { FlutterText } from '@/components/FlutterText';
 import { AppIcon } from '@/components/AppIcon';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import { useDownloadStore } from '@/services/download-manager';
+import {
+  useDownloadStore,
+  type DownloadTask,
+} from '@/services/download-manager';
 import type { Road } from '@/collector/models/road';
+import { useEpisodeSelectorInk } from './useEpisodeSelectorInk';
 import { colors, useThemeColors } from '@/theme/colors';
 
 function DownloadTile({
@@ -33,6 +36,9 @@ function DownloadTile({
   width: number;
   onPress: () => void;
 }) {
+  const ink = useEpisodeSelectorInk(
+    selected ? colors.onSecondaryContainer : colors.text,
+  );
   const reduced = useReducedMotion(),
     factor = useRef(new Animated.Value(selected ? 1 : 0)).current;
   useEffect(() => {
@@ -66,15 +72,23 @@ function DownloadTile({
         accessibilityLabel={`${label}${downloaded ? '，已下载' : ''}`}
         accessibilityState={{ selected, disabled: downloaded }}
         disabled={downloaded}
-        onPress={onPress}
-        style={({ pressed }) => ({
+        {...(downloaded ? {} : ink.handlers)}
+        onPress={
+          downloaded
+            ? undefined
+            : () => {
+                ink.confirm();
+                onPress();
+              }
+        }
+        style={{
           flex: 1,
           alignItems: 'center',
           justifyContent: 'center',
           paddingHorizontal: 8,
-          backgroundColor: pressed ? colors.text + '14' : 'transparent',
-        })}
+        }}
       >
+        {ink.layer}
         <FlutterText
           variant="bodyMedium"
           numberOfLines={2}
@@ -98,8 +112,8 @@ function DownloadTile({
           <Animated.View
             style={{
               position: 'absolute',
-              top: 4,
-              right: 4,
+              top: 8,
+              right: 8,
               transform: [{ scale: factor }],
             }}
           >
@@ -114,6 +128,37 @@ function DownloadTile({
     </Animated.View>
   );
 }
+const emptyRoad: string[] = [];
+function eligibleEpisodes(
+  tasks: readonly DownloadTask[],
+  data: string[],
+  bangumiId: number,
+  pluginName: string,
+  roadIndex: number,
+) {
+  const downloaded = new Set(
+      tasks
+        .filter(
+          task =>
+            task.bangumi.id === bangumiId &&
+            task.pluginName === pluginName &&
+            ['complete', 'downloading', 'queued'].includes(task.state),
+        )
+        .flatMap(task => {
+          const url =
+            task.episodePageUrl ||
+            ((task.roadIndex ?? 0) === roadIndex
+              ? data[task.episodeIndex]
+              : undefined);
+          return url ? [episodeUrlKey(url)] : [];
+        }),
+    ),
+    selectable = data.flatMap((url, index) =>
+      downloaded.has(episodeUrlKey(url)) ? [] : [index],
+    );
+  return selectable;
+}
+
 /** Source DownloadEpisodeSheet's nested 60% initial size inside the 75% adaptive surface. */
 export function DownloadEpisodeSheet({
   visible,
@@ -141,8 +186,8 @@ export function DownloadEpisodeSheet({
     safe = useSafeAreaInsets(),
     tasks = useDownloadStore(state => state.tasks),
     [selected, setSelected] = useState(new Set<number>()),
-    outer = sourceSheetSize(width, height),
-    inner = Math.max(1, outer.height - 36 - safe.bottom),
+    outer = sourceSheetRouteBounds({ width, height }, safe, 0.75),
+    inner = Math.max(1, outer.maxHeight - 36 - safe.bottom),
     min = Math.max(0.3, Math.min(1, (240 * Math.max(1, fontScale)) / inner)),
     initial = Math.max(0.6, min) * inner + 36 + safe.bottom,
     snaps = [
@@ -154,31 +199,57 @@ export function DownloadEpisodeSheet({
     ].sort((a, b) => a - b),
     columns = Math.max(1, Math.ceil((outer.width - 48) / 168)),
     cellWidth = (outer.width - 48 - (columns - 1) * 8) / columns,
-    data = road?.data ?? [],
-    downloaded = new Set(
-      tasks
-        .filter(
-          task =>
-            task.bangumi.id === bangumiId &&
-            task.pluginName === pluginName &&
-            ['complete', 'downloading', 'queued'].includes(task.state),
-        )
-        .map(
-          task =>
-            task.episodePageUrl ??
-            ((task.roadIndex ?? 0) === roadIndex
-              ? data[task.episodeIndex]
-              : task.url),
-        ),
+    data = road?.data ?? emptyRoad,
+    selectable = useMemo(
+      () => eligibleEpisodes(tasks, data, bangumiId, pluginName, roadIndex),
+      [tasks, data, bangumiId, pluginName, roadIndex],
     ),
-    selectable = data.flatMap((url, index) =>
-      downloaded.has(url) ? [] : [index],
-    ),
+    available = useMemo(() => new Set(selectable), [selectable]),
+    chosen = selectable.filter(index => selected.has(index)),
     count = data.length - selectable.length,
-    all = selectable.length > 0 && selected.size === selectable.length;
-  useEffect(() => {
-    if (visible) setSelected(new Set());
-  }, [visible, roadIndex]);
+    all = selectable.length > 0 && chosen.length === selectable.length;
+  const owner = useMemo(
+    () => ({ visible, roadIndex, bangumiId, pluginName }),
+    [visible, roadIndex, bangumiId, pluginName],
+  );
+  const session = useRef<typeof owner | null>(null);
+  useLayoutEffect(() => {
+    session.current = owner.visible ? owner : null;
+    setSelected(new Set());
+    return () => {
+      session.current = null;
+    };
+  }, [owner]);
+  useLayoutEffect(() => {
+    if (!visible) return;
+    setSelected(old => {
+      const kept = [...old].filter(index => available.has(index));
+      return kept.length === old.size ? old : new Set(kept);
+    });
+  }, [available, visible]);
+  const currentSelection = useRef(selected);
+  useLayoutEffect(() => {
+    currentSelection.current = selected;
+  }, [selected]);
+  function close() {
+    if (session.current !== owner) return;
+    session.current = null;
+    onClose();
+  }
+  function submit() {
+    if (session.current !== owner) return;
+    // The store can change after render but before a native press is delivered.
+    const indices = eligibleEpisodes(
+      useDownloadStore.getState().tasks,
+      data,
+      bangumiId,
+      pluginName,
+      roadIndex,
+    ).filter(index => currentSelection.current.has(index));
+    if (!indices.length) return;
+    close();
+    onStart(indices);
+  }
   return (
     <SourceAdaptiveSheet
       visible={visible}
@@ -188,7 +259,8 @@ export function DownloadEpisodeSheet({
           ? `${data.length} 集 · 已下载 ${count} 集`
           : `共 ${data.length} 集`
       }
-      onClose={onClose}
+      onClosing={close}
+      onClose={close}
       snapHeights={snaps}
       initialSnap={snaps.indexOf(initial)}
     >
@@ -214,20 +286,21 @@ export function DownloadEpisodeSheet({
         contentContainerStyle={{ paddingHorizontal: 24, paddingBottom: 16 }}
         columnWrapperStyle={columns > 1 ? { gap: 8 } : undefined}
         ItemSeparatorComponent={() => <View style={{ height: 8 }} />}
-        renderItem={({ item: url, index }: { item: string; index: number }) => (
+        renderItem={({ index }: { item: string; index: number }) => (
           <DownloadTile
             label={road?.identifier[index] ?? `第${index + 1}集`}
-            selected={selected.has(index)}
-            downloaded={downloaded.has(url)}
+            selected={available.has(index) && selected.has(index)}
+            downloaded={!available.has(index)}
             width={cellWidth}
-            onPress={() =>
+            onPress={() => {
+              if (session.current !== owner || !available.has(index)) return;
               setSelected(old => {
                 const next = new Set(old);
                 if (next.has(index)) next.delete(index);
                 else next.add(index);
                 return next;
-              })
-            }
+              });
+            }}
           />
         )}
       />
@@ -246,20 +319,19 @@ export function DownloadEpisodeSheet({
             minimumHeight={48}
             label={all ? '取消全选' : '全选'}
             disabled={!selectable.length}
-            onPress={() => setSelected(new Set(all ? [] : selectable))}
+            onPress={() => {
+              if (session.current === owner)
+                setSelected(new Set(all ? [] : selectable));
+            }}
           />
         </View>
         <View style={{ flex: 1 }}>
           <MaterialButton
             icon="download"
             minimumHeight={48}
-            label={selected.size ? `下载 ${selected.size} 集` : '选择集数'}
-            disabled={!selected.size}
-            onPress={() => {
-              const indices = [...selected].sort((a, b) => a - b);
-              onClose();
-              onStart(indices);
-            }}
+            label={chosen.length ? `下载 ${chosen.length} 集` : '选择集数'}
+            disabled={!chosen.length}
+            onPress={submit}
           />
         </View>
       </View>

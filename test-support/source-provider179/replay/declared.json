@@ -1,8 +1,0 @@
-{
-  "declaredAt": "2026-10-29T16:55:07.698909+00:00",
-  "cases": 4,
-  "casesSha256": "b5b6fab249ef6f2d84ae979c88a36f0d5a941726e70afaf60881d325ec26beef",
-  "probeSha256": "14ef0f1606ddfe4d9a59f66b98e53c4e4930ee97e0b28493eeae8112d6a90969",
-  "scope": "Four captured successful public search/chapter payloads from same-route live probe;actual unchanged original engine/default executor/Dio and target Fetch/RN-XHR-JS through NodeHTTPbridge. Content-decoded bytes/status/selectedheaders replay only;TLS/proxy/native/phase-clock/CAPTCHA/media/fullcrawler equivalence unaccepted. Historical173counterexamples remain unchanged.",
-  "nativeAccepted": false
-}

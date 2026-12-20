@@ -10,9 +10,9 @@ fs.mkdirSync(dir, { recursive: true });
 fs.mkdirSync(work, { recursive: true });
 const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const originals = [
-  '../lib/modules/history/history_sync.dart',
-  '../lib/modules/history/history_module.dart',
-  '../lib/modules/bangumi/bangumi_tag.dart',
+  '../../../github/Kazumi/lib/modules/history/history_sync.dart',
+  '../../../github/Kazumi/lib/modules/history/history_module.dart',
+  '../../../github/Kazumi/lib/modules/bangumi/bangumi_tag.dart',
 ];
 const parts = [];
 for (const original of originals) {

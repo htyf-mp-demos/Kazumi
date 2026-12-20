@@ -1,3 +1,4 @@
+import { SourceRouteBottomSheet } from '@/components/SourceRouteBottomSheet';
 import Renderer from 'react-test-renderer';
 import { View as MockView, Text as MockText, StyleSheet } from 'react-native';
 import {
@@ -14,6 +15,7 @@ const mockInk = {
   confirm: jest.fn(),
   cancel: jest.fn(),
   resize: jest.fn(),
+  updateColor: jest.fn(),
   layer: null,
 };
 jest.mock('react-native-reanimated', () => ({
@@ -27,6 +29,7 @@ jest.mock('@/hooks/useReducedMotion', () => ({
   useReducedMotion: () => false,
 }));
 jest.mock('react-native-gesture-handler', () => ({
+  Pressable: require('react-native').Pressable,
   GestureDetector: (p: any) => p.children,
   usePanGesture: (config: any) => config,
   ScrollView: require('react-native').ScrollView,
@@ -63,8 +66,9 @@ jest.mock('@/components/PageOverlay', () => ({
 jest.mock('@/components/SourceInkRipple', () => ({
   useSourceInkRipple: () => mockInk,
 }));
+const mockSafe = { top: 62, bottom: 34, left: 0, right: 0 };
 jest.mock('react-native-safe-area-context', () => ({
-  useSafeAreaInsets: () => ({ top: 62, bottom: 34, left: 0, right: 0 }),
+  useSafeAreaInsets: () => mockSafe,
 }));
 let tree: Renderer.ReactTestRenderer;
 const close = jest.fn(),
@@ -91,6 +95,7 @@ async function mount(presentation: 'portrait' | 'landscape' = 'portrait') {
 }
 afterEach(async () => {
   await Renderer.act(async () => tree?.unmount());
+  Object.assign(mockSafe, { top: 62, bottom: 34, left: 0, right: 0 });
   jest.restoreAllMocks();
   jest.clearAllMocks();
   storage.remove('danmakuSearchHistory_42');
@@ -130,7 +135,28 @@ test('portrait is a bottom-anchored native layout capped at88%,without a deferre
   const layout = StyleSheet.flatten(surface.props.style);
   expect(layout.maxHeight).toBeGreaterThan(0);
   expect(layout.height).toEqual(layout.maxHeight);
+  const handle = surface.findAll(node => node.props.accessibilityActions?.[0]?.name === 'dismiss')[0];
+  expect(StyleSheet.flatten(handle.props.style)).toMatchObject({
+    height: 48,
+    paddingVertical: 22,
+  });
+
 });
+test('landscape anchors the sheet in the asymmetric safe area and keeps its bottom edge', async () => {
+  jest.spyOn(require('react-native'), 'useWindowDimensions').mockReturnValue({
+    width: 840, height: 400, scale: 3, fontScale: 1,
+  });
+  Object.assign(mockSafe, { top: 0, bottom: 21, left: 59, right: 0 });
+  await Renderer.act(async () => {
+    tree = Renderer.create(<SourceRouteBottomSheet expanded onClose={close} />);
+  });
+  const anchor = tree.root.findAllByProps({ testID: 'source-route-sheet-anchor' })[0];
+  const style = StyleSheet.flatten(anchor.props.style);
+  expect(style.width).toBeCloseTo(604.8);
+  expect(style.left).toBeCloseTo(147.1);
+  expect(style).toMatchObject({ bottom: 0, maxHeight: 360 });
+});
+
 test('the first successful anime render uses intrinsic layout before any content-size callback', async () => {
   jest
     .spyOn(api, 'searchDanmakuSources')
@@ -193,4 +219,18 @@ test('closing an entering portrait route at40percent reverses for80ms and retain
     sourceDialogRoutes.getSnapshot().find(e => e.id === first.id),
   ).toBeUndefined();
   await pending;
+});
+
+it('starts the surface spring alongside the barrier without a JS animation frame', async () => {
+  const frame = jest.spyOn(globalThis, 'requestAnimationFrame').mockImplementation(() => 1);
+  const spring = jest.mocked(require('react-native-reanimated').withSpring);
+  spring.mockClear();
+  try {
+    await Renderer.act(async () => {
+      tree = Renderer.create(<SourceRouteBottomSheet expanded onClose={close}><MockView /></SourceRouteBottomSheet>);
+    });
+    expect(spring).toHaveBeenCalledWith(1, expect.objectContaining({ mass: 1, stiffness: 380 }));
+  } finally {
+    frame.mockRestore();
+  }
 });

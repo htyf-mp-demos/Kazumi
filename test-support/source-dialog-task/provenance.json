@@ -2,18 +2,18 @@
   "checkedAt": "2026-10-28T08:27:01.594Z",
   "cases": 13,
   "sourceFiles": {
-    "../lib/bean/dialog/dialog_task.dart": "1f967d267d77d8c672b3e25fdc6d293a7e4366d9f7934691b7a68b4327b97fe2",
-    "../lib/bean/dialog/dialog.dart": "5600e8b226fb4bd24dbad9dcd3e0b76788d1019210b4edf88c687da094a0b26c"
+    "../../../github/Kazumi/lib/bean/dialog/dialog_task.dart": "1f967d267d77d8c672b3e25fdc6d293a7e4366d9f7934691b7a68b4327b97fe2",
+    "../../../github/Kazumi/lib/bean/dialog/dialog.dart": "5600e8b226fb4bd24dbad9dcd3e0b76788d1019210b4edf88c687da094a0b26c"
   },
   "extractions": [
     {
-      "source": "../lib/bean/dialog/dialog_task.dart",
+      "source": "../../../github/Kazumi/lib/bean/dialog/dialog_task.dart",
       "offset": 855,
       "length": 4900,
       "file": "source-classes.dart.txt"
     },
     {
-      "source": "../lib/bean/dialog/dialog.dart",
+      "source": "../../../github/Kazumi/lib/bean/dialog/dialog.dart",
       "offset": 263,
       "length": 492,
       "file": "source-handle.dart.txt"

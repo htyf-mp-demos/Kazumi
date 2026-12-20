@@ -48,31 +48,38 @@ export const SourceDanmakuComposerField = forwardRef<
       height: number;
     } | null>(null),
     request = useRef({ id: 0, alive: true }).current;
+  const latestText = useRef(value);
+  useLayoutEffect(() => {
+    latestText.current = value;
+  }, [value]);
   const measure = useCallback(() => {
     const id = ++request.id;
+    bounds.current = null;
     group.current?.measureInWindow((x, y, width, height) => {
-      if (request.alive && request.id === id && width > 0 && height > 0)
+      if (request.alive && request.id === id &&
+          [x, y, width, height].every(Number.isFinite) && width > 0 && height > 0)
         bounds.current = { x, y, width, height };
     });
   }, [request]);
-  useLayoutEffect(() => {
-    measure();
-  }, [layoutRevision, measure]);
   useLayoutEffect(() => {
     request.alive = true;
     return () => {
       request.alive = false;
       request.id++;
+      bounds.current = null;
     };
   }, [request]);
+  useLayoutEffect(() => {
+    measure();
+  }, [layoutRevision, measure]);
   useImperativeHandle(
     ref,
     () => ({
       blur: () => field.current?.blur(),
       contains: event => {
         const b = bounds.current;
-        if (!b) return true;
         const { pageX: x, pageY: y } = event.nativeEvent;
+        if (!b || !Number.isFinite(x) || !Number.isFinite(y)) return true;
         return (
           x >= b.x && x <= b.x + b.width && y >= b.y && y <= b.y + b.height
         );
@@ -99,9 +106,12 @@ export const SourceDanmakuComposerField = forwardRef<
           accessibilityLabel="发个友善的弹幕见证当下"
           placeholder="发个友善的弹幕见证当下"
           placeholderTextColor="rgba(255,255,255,0.6)"
+          autoCapitalize="none"
           value={value}
           onChangeText={value => {
-            if (request.alive) onChange(value);
+            if (!request.alive) return;
+            latestText.current = value;
+            onChange(value);
           }}
           onFocus={() => {
             if (!request.alive) return;
@@ -133,7 +143,7 @@ export const SourceDanmakuComposerField = forwardRef<
           accessibilityRole="button"
           accessibilityLabel="发送"
           onPress={() => {
-            if (request.alive) onSubmit(value);
+            if (request.alive) onSubmit(latestText.current);
           }}
           style={({ pressed }) => ({
             height: 33,

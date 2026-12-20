@@ -1,15 +1,12 @@
 import { showSourceMessage } from '@/services/source-toast';
-import { useContext, useEffect, useRef, useState } from 'react';
-import { Linking, Pressable, View, useWindowDimensions } from 'react-native';
-import { NavigationContext } from '@react-navigation/native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useActionMenuAnchor } from '@/hooks/useActionMenuAnchor';
+import { useEffect, useRef, useState } from 'react';
+import { Linking, Pressable, useWindowDimensions } from 'react-native';
 import jssdk from '@htyf-mp/js-sdk';
 import { AppIcon } from '@/components/AppIcon';
 import { MaterialMenu } from '@/components/MaterialMenu';
 
 import { PageOverlay } from '@/components/PageOverlay';
-import { materialMenuPosition } from '@/components/material-menu-layout';
-import type { MenuAnchor } from '@/components/RuleCard';
 import { measureFlutterTextWidth } from '@/services/flutter-font';
 import {
   coverFileName,
@@ -23,25 +20,17 @@ import { colors, useThemeColors } from '@/theme/colors';
 /** Source InfoActionsMenu, including actual image/clipboard/browser outcomes. */
 export function InfoActionsMenu({ item }: { item: BangumiItem }) {
   useThemeColors();
-  const ref = useRef<View>(null),
-    alive = useRef(true),
+  const { ref, anchor, toggle, close } = useActionMenuAnchor();
+  const alive = useRef(true),
     saving = useRef(false);
-  const [anchor, setAnchor] = useState<MenuAnchor | null>(null),
-    [busy, setBusy] = useState(false);
-  const navigation = useContext(NavigationContext),
-    dimensions = useWindowDimensions(),
-    safe = useSafeAreaInsets();
+  const [busy, setBusy] = useState(false);
+  const dimensions = useWindowDimensions();
   useEffect(() => {
     alive.current = true;
     return () => {
       alive.current = false;
     };
   }, []);
-  useEffect(() => setAnchor(null), [dimensions.width, dimensions.height]);
-  useEffect(
-    () => navigation?.addListener('blur', () => setAnchor(null)),
-    [navigation],
-  );
   const title = item.nameCn.trim() ? item.nameCn : item.name;
   const notify = (message: string) => {
     if (alive.current) showSourceMessage(message);
@@ -105,37 +94,6 @@ export function InfoActionsMenu({ item }: { item: BangumiItem }) {
         ) ?? label.length * 14 * dimensions.fontScale) + 32,
     ),
   );
-  const bounds = {
-    left: safe.left,
-    top: safe.top,
-    right: dimensions.width - safe.right,
-    bottom: dimensions.height - safe.bottom,
-  };
-  if (anchor) {
-    const capsule = jssdk.getMenuButtonBoundingClientRect(),
-      height = 16 + 3 * Math.max(48, 20 * dimensions.fontScale);
-    const position = materialMenuPosition(anchor, menuWidth, height, bounds);
-    if (
-      capsule &&
-      [
-        capsule.left,
-        capsule.top,
-        capsule.right,
-        capsule.bottom,
-        capsule.width,
-        capsule.height,
-      ].every(Number.isFinite) &&
-      capsule.width > 0 &&
-      capsule.height > 0 &&
-      capsule.left >= 0 &&
-      capsule.right <= dimensions.width + 1 &&
-      position.left < capsule.right + 8 &&
-      position.left + menuWidth > capsule.left - 8 &&
-      position.top < capsule.bottom + 8 &&
-      position.top + height > capsule.top - 8
-    )
-      bounds.top = Math.max(bounds.top, capsule.bottom + 8);
-  }
   return (
     <>
       <Pressable
@@ -143,13 +101,7 @@ export function InfoActionsMenu({ item }: { item: BangumiItem }) {
         collapsable={false}
         accessibilityRole="button"
         accessibilityLabel="更多操作"
-        onPress={() =>
-          anchor
-            ? setAnchor(null)
-            : ref.current?.measureInWindow((x, y, width, height) =>
-                setAnchor({ x, y, width, height }),
-              )
-        }
+        onPress={toggle}
         style={({ pressed }) => ({
           width: 48,
           height: 48,
@@ -167,8 +119,7 @@ export function InfoActionsMenu({ item }: { item: BangumiItem }) {
             anchor={anchor}
             width={menuWidth}
             screenPadding={0}
-            viewportBounds={bounds}
-            onClose={() => setAnchor(null)}
+            onClose={close}
             items={[
               { label: labels[0], disabled: busy, onPress: () => void save() },
               {

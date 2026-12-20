@@ -16,12 +16,12 @@ export type SourceIconMaterialBounds = {
  * precedence even for an externally supplied disabled+pressed state set. */
 export function sourceStandardIconButtonState(
   states: SourceIconButtonStates,
-  palette: { text: string; textSecondary: string; primary: string },
+  palette: { text: string; textSecondary: string; primary: string; onSecondaryContainer?: string },
+  foregroundRole: keyof typeof palette = states.selected
+    ? 'primary'
+    : 'textSecondary',
 ) {
-  const rgb = (states.selected ? palette.primary : palette.textSecondary).slice(
-    0,
-    7,
-  );
+  const rgb = (palette[foregroundRole] ?? palette.textSecondary).slice(0, 7);
   const alpha = states.pressed
     ? 26
     : states.hovered

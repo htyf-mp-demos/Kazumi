@@ -37,6 +37,7 @@ import {
   apiEditorDraft,
   buildEditorRule,
   ruleEditorErrorText,
+  ruleModeSummary,
 } from '@/utils/rule-editor';
 const modes = [
   { label: 'XPath', value: 'xpath' as const },
@@ -117,7 +118,7 @@ function JsonRuleEditor() {
       | 'captchaScript',
     label: string,
     placeholder: string,
-    helper: string,
+    helper?: string,
     maxLines = 1,
   ) => (
     <FormField
@@ -217,7 +218,7 @@ function JsonRuleEditor() {
               variant="bodyMedium"
               style={{ marginTop: 8, color: colors.onPrimaryContainer }}
             >
-              从站点信息到搜索与选集，逐步配置你的番剧来源。
+              {ruleModeSummary(draft.searchMode, draft.chapterMode)}
             </FlutterText>
           </View>
           <View style={{ height: 20 }} />
@@ -248,7 +249,6 @@ function JsonRuleEditor() {
           {section === 0 ? (
             <FormSection
               title="基本信息"
-              description="规则的名称、版本与站点地址"
               icon="info"
             >
               <View style={{ gap: 20 }}>
@@ -260,7 +260,6 @@ function JsonRuleEditor() {
           ) : section === 3 ? (
             <FormSection
               title="高级选项"
-              description="行为、网络与反反爬虫配置"
               icon="tune"
             >
               <EditorSubheader label="行为设置" />
@@ -355,13 +354,11 @@ function JsonRuleEditor() {
                               'captchaImage',
                               '验证码图片（XPath）',
                               '//img[@class="captcha"]',
-                              '填写验证码图片元素的 XPath。',
                             )}
                             {antiField(
                               'captchaInput',
                               '验证码输入框（XPath）',
                               '//input[@name="captcha"]',
-                              '填写验证码输入框元素的 XPath。',
                             )}
                           </>
                         ) : null}
@@ -379,9 +376,6 @@ function JsonRuleEditor() {
                                 ? '验证提交按钮（XPath）'
                                 : '验证按钮（XPath）',
                               '//button[@type="submit"]',
-                              anti.captchaType === CaptchaType.imageCaptcha
-                                ? '填写提交验证码按钮元素的 XPath。'
-                                : '填写验证按钮元素的 XPath，检测到后将自动点击。',
                             )}
                       </View>
                     ) : (
@@ -394,11 +388,6 @@ function JsonRuleEditor() {
           ) : (
             <FormSection
               title={searchSection ? '搜索规则' : '选集规则'}
-              description={
-                searchSection
-                  ? '定义如何在站点内检索条目'
-                  : '定义如何获取播放线路与剧集列表'
-              }
               icon={searchSection ? 'search' : 'videoLibraryOutline'}
             >
               <View style={{ gap: 20 }}>

@@ -23,6 +23,8 @@ import { SourceDialogNavigation } from '@/services/source-dialog-navigation';
 import {
   sourceDialogCardStyle,
   sourcePageCardStyle,
+  adaptiveSheetOptions,
+  playerPageOptions,
 } from '@/navigation/source-stack-adapter';
 import { TabNavigator } from '@/navigation/TabNavigator';
 import type { RootStackParamList } from '@/navigation/types';
@@ -165,11 +167,7 @@ export function RootNavigator({
         <Stack.Screen
           name="Character"
           component={CharacterScreen}
-          options={{
-            cardStyle: { backgroundColor: 'transparent' },
-            detachPreviousScreen: false,
-            animation: 'none',
-          }}
+          options={adaptiveSheetOptions}
         />
         <Stack.Screen name="ImageSearch" component={ImageSearchScreen} />
         <Stack.Screen name="ImagePreview" component={ImagePreviewScreen} />
@@ -193,11 +191,7 @@ export function RootNavigator({
         <Stack.Screen
           name="SourcePicker"
           component={SourcePickerScreen}
-          options={{
-            cardStyle: { backgroundColor: 'transparent' },
-            detachPreviousScreen: false,
-            animation: 'none',
-          }}
+          options={adaptiveSheetOptions}
         />
         <Stack.Screen name="PluginShop" component={SettingsNavigator} />
         <Stack.Screen name="PluginManage" component={SettingsNavigator} />
@@ -207,7 +201,7 @@ export function RootNavigator({
         <Stack.Screen
           name="Player"
           component={PlayerScreen}
-          options={{ gestureEnabled: false }}
+          options={({ route }) => playerPageOptions(route.params.openedFromSourcePicker)}
         />
       </Stack.Navigator>
       <SourceToastHost mainShell={mainShell} />

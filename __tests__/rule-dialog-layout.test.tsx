@@ -4,6 +4,7 @@ import {
   Dimensions,
   Keyboard,
   StyleSheet,
+  TextInput,
   Text as MockText,
   View as MockView,
 } from 'react-native';
@@ -11,6 +12,12 @@ import {
   SourceRuleDialog,
   type RuleDialogAction,
 } from '@/components/SourceRuleDialog';
+import { showSourcePlayerSkipDialog, SourcePlayerSkipDialog } from '@/components/SourcePlayerSkipDialog';
+import { sourceDialogRoutes } from '@/services/source-dialog-routes';
+import { SourceTimerExpiryDialog } from '@/components/SourceTimedShutdownDialogs';
+import { colors } from '@/theme/colors';
+import { SourceThemeContext } from '@/theme/source-theme-context';
+import { sourceThemeTarget } from '@/theme/source-theme-motion';
 import { useSettingsStore } from '@/stores/settings-store';
 import { withTiming } from 'react-native-reanimated';
 const mockInsets = { top: 0, right: 0, bottom: 0, left: 0 };
@@ -187,6 +194,28 @@ it('scales padding down to8at2x while action padding and wrapped labels retain S
   expect(style('rule-dialog-action-复制链接').paddingLeft).toBe(8);
   expect(style('rule-dialog-action-复制链接').gap).toBe(4);
 });
+it('does not restore an old viewport after a newer native keyboard layout measurement', async () => {
+  dimensions(402, 874);
+  jest.mocked(Keyboard.metrics).mockReturnValue({ screenY: 500, screenX: 0, width: 402, height: 374 });
+  const pending: ((x: number, y: number, width: number, height: number) => void)[] = [];
+  await mount();
+  const root = view!.root.findAllByProps({ testID: 'source-rule-dialog-root' })
+    .find(node => jest.isMockFunction(node.instance?.measureInWindow))!;
+  root.instance.measureInWindow.mockImplementation((callback: typeof pending[number]) => {
+    pending.push(callback);
+  });
+  await Renderer.act(async () => get('source-rule-dialog-root').props.onLayout({
+    nativeEvent: { layout: { width: 402, height: 874 } },
+  }));
+  const first = pending[0];
+  await Renderer.act(async () => get('source-rule-dialog-root').props.onLayout({
+    nativeEvent: { layout: { width: 402, height: 500 } },
+  }));
+  await Renderer.act(async () => pending.at(-1)!(0, 0, 402, 500));
+  await Renderer.act(async () => first(0, 0, 402, 874));
+  expect(sample('source-rule-dialog-root').paddingBottom).toBe(24);
+});
+
 it('handles existing and moving docked keyboard against the measured root without deducting Android resize twice', async () => {
   dimensions(402, 874);
   Object.assign(mockInsets, { top: 59, bottom: 34 });
@@ -230,6 +259,26 @@ it('ignores floating keyboard and keeps disabled/busy actions and non-dismissibl
       endCoordinates: { screenY: 400, width: 250, height: 300 },
     });
   });
+  expect(sample('source-rule-dialog-root').paddingBottom).toBe(24);
+});
+
+it('keeps the default inset for a full-width keyboard frame away from the screen bottom', async () => {
+  dimensions(402, 874);
+  await mount();
+  await Renderer.act(async () => {
+    mockKeyboard.get('keyboardWillChangeFrame')?.({
+      endCoordinates: { screenY: 400, width: 402, height: 300 },
+    });
+  });
+  expect(sample('source-rule-dialog-root').paddingBottom).toBe(24);
+});
+
+it('does not reuse a keyboard frame extending beyond the rotated screen', async () => {
+  dimensions(402, 874);
+  jest.mocked(Keyboard.metrics).mockReturnValue({ screenY: 300, screenX: 0, width: 402, height: 574 });
+  await mount();
+  expect(sample('source-rule-dialog-root').paddingBottom).toBe(598);
+  await Renderer.act(async () => dimensions(874, 402));
   expect(sample('source-rule-dialog-root').paddingBottom).toBe(24);
 });
 
@@ -292,4 +341,103 @@ it('retains genuine constrained wrapping instead of forcing long large-text acti
   expect(text.props.intrinsic).toBe(false);
   expect(StyleSheet.flatten(text.props.style).width).toBe(196);
   expect(style(`rule-dialog-action-${label}`).height).toBeCloseTo(120.12);
+});
+
+test('timer expiry uses the compact Flutter alert geometry without an icon slot', async () => {
+  await Renderer.act(async () => {
+    view = Renderer.create(
+      <SourceTimerExpiryDialog repeat={press} onClose={dismiss} />,
+    );
+  });
+  const visible = get('source-rule-dialog-surface').findAllByType(MockText);
+  for (const label of ['定时关闭', '定时时间已到，视频已暂停', '重复', '关闭']) {
+    expect(visible.find(text => text.props.children === label)?.props.nativePaint).toBe(true);
+  }
+  expect(style('source-rule-dialog-surface')).toMatchObject({
+    width: 280,
+    borderRadius: 28,
+  });
+  expect(style('source-rule-dialog-root')).toMatchObject({
+    paddingLeft: 40,
+    paddingRight: 40,
+  });
+  expect(view!.root.findAllByProps({ testID: 'source-rule-dialog-icon' })).toHaveLength(0);
+  expect(style('source-rule-dialog-title-box').paddingTop).toBe(24);
+  expect(style('source-rule-dialog-content')).toMatchObject({
+    paddingTop: 16,
+    paddingBottom: 24,
+  });
+  expect(get('source-rule-dialog-barrier').props.onPress).toBeUndefined();
+});
+
+test('skip seconds uses the M3 alert geometry and commits only accepted digits', async () => {
+  await Renderer.act(async () => {
+    view = Renderer.create(
+      <SourcePlayerSkipDialog seconds={80} onClose={dismiss} />,
+    );
+  });
+  expect(style('source-rule-dialog-surface').width).toBe(280);
+  expect(view!.root.findAllByProps({ testID: 'source-rule-dialog-icon' })).toHaveLength(0);
+  expect(get('source-rule-dialog-barrier').props.onPress).toBe(dismiss);
+  const input = () => view!.root.findByType(TextInput);
+  expect(input().props.cursorColor).toBe(colors.primary);
+  expect(input().props.selectionHandleColor).toBe(colors.primary);
+  expect(sample('source-skip-seconds-underline')).toEqual({
+    height: 1, backgroundColor: colors.textSecondary,
+  });
+  await Renderer.act(async () => input().props.onFocus());
+  expect(withTiming).toHaveBeenCalledWith(2, expect.objectContaining({ duration: 167 }));
+  expect(sample('source-skip-seconds-underline')).toEqual({
+    height: 2, backgroundColor: colors.primary,
+  });
+  await Renderer.act(async () => input().props.onBlur());
+  expect(sample('source-skip-seconds-underline').height).toBe(1);
+  await Renderer.act(async () => input().props.onChangeText('a1.2秒'));
+  expect(input().props.value).toBe('12');
+  await Renderer.act(async () => get('rule-dialog-button-取消').props.onPress());
+  expect(dismiss).toHaveBeenCalledTimes(1);
+  expect(dismiss).toHaveBeenCalledWith();
+  await Renderer.act(async () => {
+    input().props.onChangeText('4a5');
+    get('rule-dialog-button-确定').props.onPress();
+  });
+  expect(dismiss).toHaveBeenLastCalledWith(45);
+});
+
+test('skip seconds confirm returns to the owning HUD before applying the value', async () => {
+  showSourcePlayerSkipDialog(17, press, () => !sourceDialogRoutes.current);
+  const dialog = sourceDialogRoutes.current!;
+  try {
+    await Renderer.act(async () => {
+      view = Renderer.create(<>{dialog.content}</>);
+    });
+    await Renderer.act(async () => {
+      view!.root.findByType(TextInput).props.onChangeText('2');
+      get('rule-dialog-button-确定').props.onPress();
+    });
+    expect(press).toHaveBeenCalledTimes(1);
+    expect(press).toHaveBeenCalledWith(2);
+  } finally {
+    const entry = sourceDialogRoutes.getSnapshot().find(e => e.id === dialog.id);
+    if (entry) sourceDialogRoutes.complete(entry.id, entry.revision, true);
+  }
+});
+
+it('measures custom timer actions in the inherited system font at large text sizes', async () => {
+  dimensions(350, 874, 2);
+  useSettingsStore.getState().set('useSystemFont', false);
+  await Renderer.act(async () => {
+    view = Renderer.create(
+      <SourceThemeContext.Provider value={{ palette: colors, raw: sourceThemeTarget(colors, false, true) }}>
+        <SourceRuleDialog variant="customTimer" title="自定义定时" actions={actions} onClose={dismiss}>
+          <MockView />
+        </SourceRuleDialog>
+      </SourceThemeContext.Provider>,
+    );
+  });
+  const probes = view!.root.findAllByType(MockText).filter(node =>
+    node.props.children === '取消' && typeof node.props.onTextLayout === 'function',
+  );
+  expect(probes.length).toBeGreaterThan(0);
+  expect(probes[0].props.style).toMatchObject({ fontFamily: undefined, fontSize: 28 });
 });

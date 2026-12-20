@@ -6,25 +6,20 @@ import {
   useWindowDimensions,
   type GestureResponderEvent,
 } from 'react-native';
-import Motion, {
-  cancelAnimation,
-  useAnimatedStyle,
-  useSharedValue,
-  withTiming,
-} from 'react-native-reanimated';
+import Motion from 'react-native-reanimated';
 import { FlutterText } from './FlutterText';
 import { AppIcon, type AppIconName } from './AppIcon';
 import { useSourceInkRipple } from './SourceInkRipple';
 import { useSourceTileHighlight } from './SourceRuleOption';
-import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { SOURCE_SPLIT_ROW_OUTER, SOURCE_SPLIT_ROW_GAP } from '@/utils/source-split-row';
+import { useSourceSplitRow } from '@/hooks/useSourceSplitRow';
 import { useKeyboardAppearance } from '@/hooks/useKeyboardAppearance';
 import { useSourceSystemFont } from '@/hooks/useSourceSystemFont';
 import { useThemeColors } from '@/theme/colors';
-import { cubic } from '@/theme/source-motion';
 import { sourceListTileLayout } from '@/utils/source-list-tile';
 import { measureRuleFieldText } from '@/services/source-rule-field-text';
 
-/** SplitListRow's24/4corners and250ms shape,with the existing Source ink owner.
+/** SplitListRow spring shape and source geometry,with the existing Source ink owner.
  * Actual native glyph/layout/raster/focus/timing remains separately unaccepted. */
 export function DanmakuSourceRow({
   title,
@@ -53,7 +48,6 @@ export function DanmakuSourceRow({
     system = useSourceSystemFont(),
     { fontScale } = useWindowDimensions();
   const dark = useKeyboardAppearance() === 'dark',
-    reduced = useReducedMotion(),
     ink = useSourceInkRipple();
   const [pressed, setPressed] = useState(false),
     [hover, setHover] = useState(false),
@@ -65,7 +59,7 @@ export function DanmakuSourceRow({
   }>({ key: '' });
   const size = useRef<readonly [number, number]>([
       width,
-      episode ? 60 : subtitle ? 80 : 64,
+      episode ? 64 - SOURCE_SPLIT_ROW_GAP : subtitle ? 80 : 64,
     ]),
     pointer = useRef(false);
   const cancel = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -129,30 +123,14 @@ export function DanmakuSourceRow({
     subtitleHeight: subMetric?.height,
     subtitleBaseline: subMetric?.baseline,
   });
-  const height = episode ? 60 : layout.size[1] + 8;
-  const top = useSharedValue(first ? 24 : 4),
-    bottom = useSharedValue(last ? 24 : 4);
-  useEffect(() => {
-    const config = {
-      duration: reduced ? 0 : 250,
-      easing: (t: number) => {
-        'worklet';
-        return cubic(t, 0.645, 0.045, 0.355, 1);
-      },
-    };
-    top.value = withTiming(pressed || first ? 24 : 4, config);
-    bottom.value = withTiming(pressed || last ? 24 : 4, config);
-    return () => {
-      cancelAnimation(top);
-      cancelAnimation(bottom);
-    };
-  }, [top, bottom, pressed, first, last, reduced]);
-  const shape = useAnimatedStyle(() => ({
-    borderTopLeftRadius: top.value,
-    borderTopRightRadius: top.value,
-    borderBottomLeftRadius: bottom.value,
-    borderBottomRightRadius: bottom.value,
-  }));
+  const height = episode ? 64 - SOURCE_SPLIT_ROW_GAP : layout.size[1] + 8;
+  const { surface } = useSourceSplitRow({
+    topRadius: first ? SOURCE_SPLIT_ROW_OUTER : 4,
+    bottomRadius: last ? SOURCE_SPLIT_ROW_OUTER : 4,
+    pressed,
+    hovered: hover,
+    focused: focus,
+  });
   const highlight = useSourceTileHighlight(
     pressed,
     dark ? 64 : 102,
@@ -184,13 +162,15 @@ export function DanmakuSourceRow({
       dark ? 64 : 102,
     );
   };
+  const titleLines = episode ? 1 : 2;
   const record = (
     which: 'title' | 'subtitle',
     lines: { y: number; height: number; ascender: number }[],
   ) => {
     if (!lines.length) return;
+    const visibleLines = which === 'title' ? lines.slice(0, titleLines) : lines;
     const value = {
-      height: Math.max(...lines.map(line => line.y + line.height)),
+      height: Math.max(...visibleLines.map(line => line.y + line.height)),
       baseline: lines[0].y + lines[0].ascender,
     };
     setNative(old =>
@@ -202,13 +182,14 @@ export function DanmakuSourceRow({
     );
   };
   return (
-    <View style={episode ? { height: 64, paddingVertical: 2 } : undefined}>
-      <Motion.View
-        style={[
-          { overflow: 'hidden', backgroundColor: palette.surface, height },
-          shape,
-        ]}
-      >
+    <View
+      style={
+        episode
+          ? { height: 64, paddingVertical: SOURCE_SPLIT_ROW_GAP / 2 }
+          : undefined
+      }
+    >
+      <Motion.View style={[{ overflow: 'hidden', height }, surface]}>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={title}
@@ -288,7 +269,8 @@ export function DanmakuSourceRow({
             <FlutterText
               variant="bodyLarge"
               sourceSystemFont={system}
-              numberOfLines={episode ? 1 : 2}
+              numberOfLines={titleLines}
+              ellipsizeMode="tail"
               onTextLayout={event => record('title', event.nativeEvent.lines)}
               style={{ color: palette.text }}
             >

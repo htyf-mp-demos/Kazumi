@@ -1,3 +1,5 @@
+import { SOURCE_SPLIT_ROW_OUTER } from '@/utils/source-split-row';
+import { useSourceSplitRow } from '@/hooks/useSourceSplitRow';
 import { useState } from 'react';
 import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 import Motion from 'react-native-reanimated';
@@ -30,6 +32,13 @@ export function CollectSyncSetupRow({
   const [down, setDown] = useState(false),
     [hover, setHover] = useState(false),
     [focus, setFocus] = useState(false);
+  const { surface } = useSourceSplitRow({
+    topRadius: first ? SOURCE_SPLIT_ROW_OUTER : 4,
+    bottomRadius: first ? 4 : SOURCE_SPLIT_ROW_OUTER,
+    pressed: down,
+    hovered: hover,
+    focused: focus,
+  });
   const pressed = useSourceTileHighlight(
       down,
       dark ? 64 : 102,
@@ -106,96 +115,94 @@ export function CollectSyncSetupRow({
     );
   };
   return (
-    <Pressable
-      testID={`collect-sync-setup-${destination}`}
-      accessibilityRole="button"
-      accessibilityLabel={`${title}，${subtitle}`}
-      onPress={onPress}
-      onPressIn={() => setDown(true)}
-      onPressOut={() => setDown(false)}
-      onHoverIn={() => setHover(true)}
-      onHoverOut={() => setHover(false)}
-      onFocus={() => setFocus(true)}
-      onBlur={() => setFocus(false)}
-      onLayout={e => setWidth(e.nativeEvent.layout.width)}
-      style={{
-        height: layout.size[1] + 16,
-        borderTopLeftRadius: first ? 20 : 4,
-        borderTopRightRadius: first ? 20 : 4,
-        borderBottomLeftRadius: first ? 4 : 20,
-        borderBottomRightRadius: first ? 4 : 20,
-        overflow: 'hidden',
-        backgroundColor: palette.surface,
-      }}
-    >
-      <Motion.View
-        pointerEvents="none"
-        style={[StyleSheet.absoluteFill, hovering]}
-      />
-      <Motion.View
-        pointerEvents="none"
-        style={[StyleSheet.absoluteFill, focusing]}
-      />
-      <Motion.View
-        pointerEvents="none"
-        style={[StyleSheet.absoluteFill, pressed]}
-      />
-      <View
-        testID="collect-sync-setup-leading"
-        style={{
-          position: 'absolute',
-          left: 16 + layout.leading!.offset[0],
-          top: 8 + layout.leading!.offset[1],
-        }}
+    <Motion.View style={[{ overflow: 'hidden' }, surface]}>
+      <Pressable
+        testID={`collect-sync-setup-${destination}`}
+        accessibilityRole="button"
+        accessibilityLabel={`${title}，${subtitle}`}
+        onPress={onPress}
+        onPressIn={() => setDown(true)}
+        onPressOut={() => setDown(false)}
+        onHoverIn={() => setHover(true)}
+        onHoverOut={() => setHover(false)}
+        onFocus={() => setFocus(true)}
+        onBlur={() => setFocus(false)}
+        onLayout={e => setWidth(e.nativeEvent.layout.width)}
+        style={{ height: layout.size[1] + 16 }}
       >
-        <AppIcon
-          name={first ? 'cloud' : 'bookmarksRounded'}
-          size={24}
-          color={palette.primary}
+        <Motion.View
+          pointerEvents="none"
+          style={[StyleSheet.absoluteFill, hovering]}
         />
-      </View>
-      <FlutterText
-        testID="collect-sync-setup-title"
-        variant="titleSmall"
-        style={{
-          position: 'absolute',
-          left: 16 + layout.title.offset[0],
-          top: 8 + layout.title.offset[1],
-          width: layout.textWidth,
-          color: palette.text,
-        }}
-        onTextLayout={e => {
-          if (!th?.baseline) record('title', e.nativeEvent.lines);
-        }}
-      >
-        {title}
-      </FlutterText>
-      <FlutterText
-        testID="collect-sync-setup-subtitle"
-        variant="bodyMedium"
-        style={{
-          position: 'absolute',
-          left: 16 + layout.subtitle!.offset[0],
-          top: 8 + layout.subtitle!.offset[1],
-          width: layout.textWidth,
-          color: palette.textSecondary,
-        }}
-        onTextLayout={e => {
-          if (!sh?.baseline) record('subtitle', e.nativeEvent.lines);
-        }}
-      >
-        {subtitle}
-      </FlutterText>
-      <View
-        testID="collect-sync-setup-trailing"
-        style={{
-          position: 'absolute',
-          left: 16 + layout.trailing!.offset[0],
-          top: 8 + layout.trailing!.offset[1],
-        }}
-      >
-        <AppIcon name="chevronRight" size={24} color={palette.textSecondary} />
-      </View>
-    </Pressable>
+        <Motion.View
+          pointerEvents="none"
+          style={[StyleSheet.absoluteFill, focusing]}
+        />
+        <Motion.View
+          pointerEvents="none"
+          style={[StyleSheet.absoluteFill, pressed]}
+        />
+        <View
+          testID="collect-sync-setup-leading"
+          style={{
+            position: 'absolute',
+            left: 16 + layout.leading!.offset[0],
+            top: 8 + layout.leading!.offset[1],
+          }}
+        >
+          <AppIcon
+            name={first ? 'cloud' : 'bookmarksRounded'}
+            size={24}
+            color={palette.primary}
+          />
+        </View>
+        <FlutterText
+          testID="collect-sync-setup-title"
+          variant="titleSmall"
+          style={{
+            position: 'absolute',
+            left: 16 + layout.title.offset[0],
+            top: 8 + layout.title.offset[1],
+            width: layout.textWidth,
+            color: palette.text,
+          }}
+          onTextLayout={e => {
+            if (!th?.baseline) record('title', e.nativeEvent.lines);
+          }}
+        >
+          {title}
+        </FlutterText>
+        <FlutterText
+          testID="collect-sync-setup-subtitle"
+          variant="bodyMedium"
+          style={{
+            position: 'absolute',
+            left: 16 + layout.subtitle!.offset[0],
+            top: 8 + layout.subtitle!.offset[1],
+            width: layout.textWidth,
+            color: palette.textSecondary,
+          }}
+          onTextLayout={e => {
+            if (!sh?.baseline) record('subtitle', e.nativeEvent.lines);
+          }}
+        >
+          {subtitle}
+        </FlutterText>
+        <View
+          testID="collect-sync-setup-trailing"
+          style={{
+            position: 'absolute',
+            left: 16 + layout.trailing!.offset[0],
+            top: 8 + layout.trailing!.offset[1],
+          }}
+        >
+          <AppIcon
+            name="chevronRight"
+            size={24}
+            color={palette.textSecondary}
+          />
+        </View>
+      </Pressable>
+    </Motion.View>
   );
 }
