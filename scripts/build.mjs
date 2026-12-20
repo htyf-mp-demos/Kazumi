@@ -36,7 +36,7 @@ function calculateInputHash() {
     'assets',
     'app.json',
     'package.json',
-    'package-lock.json',
+    'pnpm-lock.yaml',
     'webpack.config.mjs',
     'babel.config.js',
     'react-native.config.js',

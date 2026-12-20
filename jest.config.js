@@ -1,3 +1,7 @@
+// React Native's AnimatedProps checks NODE_ENV before resolving native view tags.
+// Jest preserves an inherited development value unless the test process resets it.
+process.env.NODE_ENV = 'test';
+
 module.exports = {
   preset: '@react-native/jest-preset',
   watchman: false,
