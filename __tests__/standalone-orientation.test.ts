@@ -1,4 +1,4 @@
-import { Dimensions, NativeModules } from 'react-native';
+import { DeviceEventEmitter, Dimensions, NativeModules } from 'react-native';
 import jssdk from '@htyf-mp/js-sdk';
 import {
   lockPlayerLandscape,
@@ -274,4 +274,68 @@ it('continues processing direction changes after a bridge failure', async () => 
   await expect(entering).rejects.toBe(failure);
   await expect(exiting).resolves.toBeUndefined();
   expect(unlock).toHaveBeenCalledTimes(1);
+});
+
+it('keeps watching for portrait while the native lock request is in flight', async () => {
+  jest.useFakeTimers();
+  try {
+    const landscape = { width: 844, height: 390, scale: 1, fontScale: 1 };
+    const portrait = { ...landscape, width: 390, height: 844 };
+    jest.spyOn(Dimensions, 'get').mockReturnValue(landscape);
+    let resize!: (event: { window: typeof portrait; screen: typeof portrait }) => void;
+    const subscribe = Dimensions.addEventListener.bind(Dimensions);
+    jest.spyOn(Dimensions, 'addEventListener').mockImplementation((type, listener) => {
+      resize = listener;
+      return subscribe(type, listener);
+    });
+    let completeLock!: () => void;
+    const bridge = {
+      lockToPortrait: jest.fn(() => new Promise<void>(resolve => { completeLock = resolve; })),
+      unlockAllOrientations: jest.fn(),
+    };
+    NativeModules.Orientation = bridge;
+    const exit = restorePlayerPortrait();
+    await jest.advanceTimersByTimeAsync(0);
+    resize({ window: portrait, screen: portrait });
+    await jest.advanceTimersByTimeAsync(100);
+    resize({ window: landscape, screen: landscape });
+    completeLock();
+    await jest.advanceTimersByTimeAsync(100);
+    expect(bridge.unlockAllOrientations).not.toHaveBeenCalled();
+    resize({ window: portrait, screen: portrait });
+    await jest.advanceTimersByTimeAsync(100);
+    await exit;
+    expect(bridge.unlockAllOrientations).toHaveBeenCalledTimes(1);
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
+it('keeps the fullscreen exit in portrait until the device itself turns upright', async () => {
+  jest.useFakeTimers();
+  try {
+    jest.spyOn(Dimensions, 'get')
+      .mockReturnValue({ width: 390, height: 844, scale: 1, fontScale: 1 });
+    const bridge = {
+      lockToPortrait: jest.fn(),
+      addListener: jest.fn(),
+      removeListeners: jest.fn(),
+      unlockAllOrientations: jest.fn(),
+      getDeviceOrientation: (callback: (direction: string) => void) =>
+        callback('LANDSCAPE-LEFT'),
+    };
+    NativeModules.Orientation = bridge;
+    const exiting = restorePlayerPortrait();
+    await jest.advanceTimersByTimeAsync(100);
+    await exiting;
+    expect(bridge.unlockAllOrientations).not.toHaveBeenCalled();
+
+    DeviceEventEmitter.emit('deviceOrientationDidChange', { deviceOrientation: 'PORTRAIT' });
+    await jest.advanceTimersByTimeAsync(0);
+    expect(bridge.removeListeners).toHaveBeenCalledTimes(1);
+    expect(bridge.unlockAllOrientations).toHaveBeenCalledTimes(1);
+  } finally {
+    await unlockPlayerOrientations();
+    jest.useRealTimers();
+  }
 });

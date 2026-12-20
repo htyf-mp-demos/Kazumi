@@ -6,13 +6,19 @@ import { addNativeVolumeListener, getNativeVolume, setNativeVolume, retainNative
 
 /** App-scoped screen brightness and system volume, matching the mobile source.
  * No system-brightness permission or global Android setting is requested. */
-export function usePlayerAdjustments(onError: (message: string) => void) {
+export function usePlayerAdjustments(
+  onError: (message: string) => void,
+  onExternalVolume?: () => void,
+) {
   const [volumePercent, setVolumePercent] = useState(-1),
     [brightness, setBrightness] = useState(0);
   const failure = useRef(onError);
   failure.current = onError;
+  const external = useRef(onExternalVolume);
+  external.current = onExternalVolume;
   const revision = useRef({ volume: 0, brightness: 0 });
   const pendingBrightness = useRef(Promise.resolve());
+  const brightnessSamples = useRef({ issued: 0, accepted: 0 });
   const pendingVolume = useRef(Promise.resolve());
   const active = useRef(true);
   const volumeValue = useRef(-1);
@@ -37,6 +43,7 @@ export function usePlayerAdjustments(onError: (message: string) => void) {
   );
   useEffect(() => {
     active.current = true;
+    let subscribed = true;
     volumeGesture.activate();
     // Source hides the system HUD during playback and restores it on exit.
     // On Android the shared module also replaces the Activity's key listener,
@@ -48,7 +55,7 @@ export function usePlayerAdjustments(onError: (message: string) => void) {
       .then(value => {
         originalBrightness = value;
         if (
-          active.current &&
+          subscribed &&
           revision.current.brightness === brightnessRevision
         )
           setBrightness(value);
@@ -57,22 +64,22 @@ export function usePlayerAdjustments(onError: (message: string) => void) {
     const volumeRevision = revision.current.volume;
     void getNativeVolume()
       .then(value => {
-        if (active.current && revision.current.volume === volumeRevision) {
+        if (subscribed && revision.current.volume === volumeRevision) {
           volumeValue.current = value * 100;
           setVolumePercent(value * 100);
         }
       })
       .catch(() => undefined);
     const off = addNativeVolumeListener(value => {
-      if (volumeGesture.isSeeking) return;
+      if (!subscribed || volumeGesture.isSeeking) return;
       revision.current.volume++;
       volumeGesture.externalChanged();
-      if (active.current) {
-        volumeValue.current = value * 100;
-        setVolumePercent(value * 100);
-      }
+      volumeValue.current = value * 100;
+      setVolumePercent(value * 100);
+      external.current?.();
     });
     return () => {
+      subscribed = false;
       active.current = false;
       volumeGesture.dispose();
       off();
@@ -103,7 +110,18 @@ export function usePlayerAdjustments(onError: (message: string) => void) {
   }, []);
   // Source's periodic read updates the panel only; it is not a new brightness
   // command and does not revise/reorder in-flight gesture writes.
-  const readBrightness = useCallback(() => Brightness.getBrightnessAsync(), []);
+  const readBrightness = useCallback(async () => {
+    const request = revision.current.brightness;
+    await pendingBrightness.current;
+    if (!active.current || request !== revision.current.brightness) return;
+    const samples = brightnessSamples.current;
+    const sample = ++samples.issued;
+    const value = await Brightness.getBrightnessAsync();
+    if (!active.current || request !== revision.current.brightness ||
+        sample <= samples.accepted) return;
+    samples.accepted = sample;
+    return value;
+  }, []);
   const applyReadBrightness = useCallback((value: number) => {
     if (active.current) setBrightness(value);
   }, []);

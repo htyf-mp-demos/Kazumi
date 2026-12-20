@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useRef, type PropsWithChildren } from 'react';
+import { sourceSheetRouteBounds } from '@/utils/source-sheet-motion';
+import { useCallback, useEffect, useLayoutEffect, useRef, type PropsWithChildren } from 'react';
 import {
   BackHandler,
   Pressable,
@@ -16,16 +17,17 @@ import Animated, {
   cancelAnimation,
   Easing,
   interpolate,
+  ReduceMotion,
   useAnimatedStyle,
   useSharedValue,
   withSpring,
   type SharedValue,
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { AppIcon } from '@/components/AppIcon';
+import { SourceIconButton } from '@/components/SourceIconButton';
 import { FlutterText } from '@/components/FlutterText';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import { colors, useThemeColors } from '@/theme/colors';
+import { useThemeColors } from '@/theme/colors';
 
 /** Source route 250/200ms and its separate 200pt entrance spring are independent. */
 export function SourcePickerSheet(
@@ -45,19 +47,7 @@ export function SourcePickerSheet(
     />
   );
 }
-export function sourceSheetSize(
-  width: number,
-  height: number,
-  factor = 0.75,
-  compactLandscapeFactor = 0.9,
-) {
-  return {
-    width: width < 600 && width <= height ? width : Math.min(width * 0.72, 640),
-    height:
-      height *
-      (width > height && height < 600 ? compactLandscapeFactor : factor),
-  };
-}
+export { sourceSheetSize } from '@/utils/source-sheet-motion';
 export function SourceAdaptiveSheet({
   visible,
   active = visible,
@@ -87,7 +77,7 @@ export function SourceAdaptiveSheet({
   onClosing?: () => void;
   onClose: () => void;
 }>) {
-  useThemeColors();
+  const colors = useThemeColors();
   const reduced = useReducedMotion();
   const closingRef = useRef(onClosing),
     reducedRef = useRef(reduced);
@@ -103,17 +93,30 @@ export function SourceAdaptiveSheet({
   const entrance = useSharedValue(0),
     currentSnap = useSharedValue(initialSnap),
     settled = useSharedValue(false),
-    visibleRef = useRef(visible);
+    mounted = useRef(false),
+    visibleRef = useRef(visible),
+    activeRef = useRef(active);
   visibleRef.current = visible;
-  const { width, height } = sourceSheetSize(
-    dimensions.width,
-    dimensions.height,
+  activeRef.current = active;
+  useLayoutEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
+  const { width, left, maxHeight } = sourceSheetRouteBounds(
+    dimensions,
+    safe,
     heightFactor,
   );
-  const close = useCallback(() => {
-    const firstRequest = !closeRequested.current;
+  const requestClosing = useCallback(() => {
+    if (closeRequested.current) return;
     closeRequested.current = true;
-    if (firstRequest && visibleRef.current) closingRef.current?.();
+    if (visibleRef.current) closingRef.current?.();
+  }, []);
+  const close = useCallback(() => {
+    if (!mounted.current) return;
+    requestClosing();
     if (closingNative.current) return;
     if (!nativeStarted.current) return;
     closingNative.current = true;
@@ -121,7 +124,10 @@ export function SourceAdaptiveSheet({
       duration: reducedRef.current ? 0 : 200,
       easing: Easing.bezier(0, 0, 0.2, 1),
     });
-  }, []);
+  }, [requestClosing]);
+  const closeFromInteraction = useCallback(() => {
+    if (activeRef.current && visibleRef.current) close();
+  }, [close]);
   useEffect(() => {
     if (visible) {
       closingNative.current = false;
@@ -132,30 +138,52 @@ export function SourceAdaptiveSheet({
     } else if (presented.current) close();
   }, [visible, close]);
   useEffect(() => {
-    if (!active) return;
+    if (!visible || !active) return;
     const subscription = BackHandler.addEventListener(
       'hardwareBackPress',
       () => {
-        close();
+        closeFromInteraction();
         return true;
       },
     );
     return () => subscription.remove();
-  }, [active, close]);
+  }, [active, closeFromInteraction, visible]);
   const backdrop = useCallback(
-    (props: BottomSheetBackdropProps) => (
-      <BottomSheetBackdrop
-        {...props}
-        opacity={0.54}
-        appearsOnIndex={0}
-        disappearsOnIndex={-1}
-        pressBehavior="close"
-        onPress={close}
-        accessibilityLabel="纱罩"
-        accessibilityHint="关闭"
-      />
-    ),
-    [close],
+    (props: BottomSheetBackdropProps) => {
+      const scrim = (
+        <BottomSheetBackdrop
+          {...props}
+          opacity={0.54}
+          appearsOnIndex={0}
+          disappearsOnIndex={-1}
+          accessible={false}
+          pressBehavior="none"
+        >
+          {active ? (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="纱罩"
+              accessibilityHint="关闭"
+              onPress={closeFromInteraction}
+              style={StyleSheet.absoluteFill}
+            />
+          ) : null}
+        </BottomSheetBackdrop>
+      );
+      // The library's backdrop remains touchable at an open snap even when
+      // pressBehavior is "none". Keep it drawn under the covering route.
+      return active ? scrim : (
+        <View
+          style={StyleSheet.absoluteFill}
+          pointerEvents="none"
+          accessibilityElementsHidden
+          importantForAccessibility="no-hide-descendants"
+        >
+          {scrim}
+        </View>
+      );
+    },
+    [active, closeFromInteraction],
   );
   const background = useCallback(
     (props: BottomSheetBackgroundProps) => (
@@ -164,46 +192,52 @@ export function SourceAdaptiveSheet({
     [entrance],
   );
   const handle = useCallback(
-    () => <SourceSheetHandle entrance={entrance} onClose={close} />,
-    [entrance, close],
+    () => (
+      <SourceSheetHandle
+        active={active}
+        entrance={entrance}
+        onClose={closeFromInteraction}
+      />
+    ),
+    [active, closeFromInteraction, entrance],
   );
   return (
     <BottomSheetModal
       ref={sheet}
       accessible={false}
-      snapPoints={snapHeights ?? [height]}
+      snapPoints={snapHeights ?? [maxHeight]}
       index={initialSnap}
       animatedIndex={currentSnap}
       onChange={index => {
+        if (!mounted.current) return;
         if (index >= 0) {
           nativeStarted.current = true;
           settled.value = true;
           // present() mounts on a later frame. A dismissal requested before
           // that mount must be delivered once the native surface exists.
-          if (closeRequested.current) {
-            closingNative.current = false;
-            close();
-          }
+          if (closeRequested.current) close();
         }
       }}
       onAnimate={(_fromIndex, toIndex) => {
+        if (!mounted.current) return;
         nativeStarted.current = true;
         if (toIndex === -1) {
-          closeRequested.current = true;
-          if (!closingNative.current) {
-            closingNative.current = true;
-            if (visibleRef.current) closingRef.current?.();
-          }
-        } else if (closeRequested.current) {
-          closingNative.current = false;
-          close();
-        }
+          closingNative.current = true;
+          requestClosing();
+        } else if (closeRequested.current) close();
       }}
       enableDynamicSizing={false}
-      enablePanDownToClose
+      enablePanDownToClose={active}
+      enableHandlePanningGesture={active}
+      enableContentPanningGesture={active}
+      activeOffsetY={[-18, 18]}
+      failOffsetX={[-18, 18]}
       enableOverDrag={false}
       topInset={safe.top}
-      containerStyle={{ marginHorizontal: (dimensions.width - width) / 2 }}
+      containerStyle={{
+        marginLeft: left,
+        marginRight: dimensions.width - left - width,
+      }}
       animationConfigs={{
         duration: reduced ? 0 : 250,
         easing: Easing.bezier(0, 0, 0.2, 1),
@@ -212,6 +246,7 @@ export function SourceAdaptiveSheet({
       backgroundComponent={background}
       handleComponent={handle}
       onDismiss={() => {
+        if (!mounted.current || !presented.current) return;
         presented.current = false;
         closingNative.current = false;
         closeRequested.current = false;
@@ -222,7 +257,10 @@ export function SourceAdaptiveSheet({
       }}
     >
       <SourceSheetContent
+        active={active}
+        onClose={closeFromInteraction}
         entrance={entrance}
+        reduced={reduced}
         snapHeights={snapHeights}
         currentSnap={currentSnap}
         initialSnap={initialSnap}
@@ -243,22 +281,14 @@ export function SourceAdaptiveSheet({
               >
                 {title}
               </FlutterText>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="关闭"
-                onPress={close}
-                style={({ pressed }) => ({
-                  width: 48,
-                  height: 48,
-                  marginLeft: 12,
-                  borderRadius: 24,
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  backgroundColor: pressed ? colors.text + '14' : 'transparent',
-                })}
-              >
-                <AppIcon name="close" size={24} />
-              </Pressable>
+              <View style={{ marginLeft: 12 }}>
+                <SourceIconButton
+                  label="关闭"
+                  icon="close"
+                  onPress={closeFromInteraction}
+                  disabled={!active}
+                />
+              </View>
             </View>
             {description !== undefined ? (
               <FlutterText
@@ -282,21 +312,27 @@ function useEntranceStyle(entrance: SharedValue<number>) {
   }));
 }
 function SourceSheetContent({
+  active,
+  onClose,
   entrance,
+  reduced,
   snapHeights,
   currentSnap,
   initialSnap = 0,
   settled,
   children,
 }: PropsWithChildren<{
+  active: boolean;
+  onClose: () => void;
   entrance: SharedValue<number>;
+  reduced: boolean;
   snapHeights?: number[];
   currentSnap: SharedValue<number>;
   initialSnap?: number;
   settled: SharedValue<boolean>;
 }>) {
-  const reduced = useReducedMotion(),
-    motion = useEntranceStyle(entrance);
+  const motion = useEntranceStyle(entrance);
+  const entranceStarted = useRef(false);
   const contentSize = useAnimatedStyle(() => {
     if (!snapHeights?.length) return {};
     const height = !settled.value
@@ -309,18 +345,25 @@ function SourceSheetContent({
             snapHeights,
             'clamp',
           );
-    return { flex: 0, height: Math.max(0, height - 36) };
+    return { flex: 0, height: Math.max(0, height - 48) };
   });
   useEffect(() => {
-    entrance.value = reduced ? 1 : 0;
+    if (reduced) {
+      entranceStarted.current = true;
+      entrance.value = 1;
+      return;
+    }
+    if (entranceStarted.current) return;
+    entrance.value = 0;
     const frame = requestAnimationFrame(() => {
-      if (!reduced)
-        entrance.value = withSpring(1, {
-          mass: 1,
-          stiffness: 380,
-          damping: 2 * 0.8 * Math.sqrt(380),
-          overshootClamping: false,
-        });
+      entranceStarted.current = true;
+      entrance.value = withSpring(1, {
+        mass: 1,
+        stiffness: 380,
+        damping: 2 * 0.8 * Math.sqrt(380),
+        overshootClamping: false,
+        reduceMotion: ReduceMotion.Never,
+      });
     });
     return () => {
       cancelAnimationFrame(frame);
@@ -328,7 +371,13 @@ function SourceSheetContent({
     };
   }, [entrance, reduced]);
   return (
-    <Animated.View style={[{ flex: 1 }, motion, contentSize]}>
+    <Animated.View
+      pointerEvents={active ? 'auto' : 'none'}
+      onAccessibilityEscape={active ? onClose : undefined}
+      accessibilityElementsHidden={!active}
+      importantForAccessibility={active ? 'auto' : 'no-hide-descendants'}
+      style={[{ flex: 1 }, motion, contentSize]}
+    >
       {children}
     </Animated.View>
   );
@@ -337,7 +386,7 @@ function SourceSheetBackground({
   style,
   entrance,
 }: BottomSheetBackgroundProps & { entrance: SharedValue<number> }) {
-  useThemeColors();
+  const colors = useThemeColors();
   const motion = useEntranceStyle(entrance);
   return (
     <View pointerEvents="none" accessible={false} style={style}>
@@ -366,21 +415,29 @@ function SourceSheetBackground({
   );
 }
 function SourceSheetHandle({
+  active,
   entrance,
   onClose,
 }: {
+  active: boolean;
   entrance: SharedValue<number>;
   onClose: () => void;
 }) {
-  useThemeColors();
+  const colors = useThemeColors();
   const motion = useEntranceStyle(entrance);
   return (
     <Animated.View
-      accessible
+      accessible={active}
+      accessibilityElementsHidden={!active}
+      importantForAccessibility={active ? 'auto' : 'no-hide-descendants'}
       accessibilityLabel="关闭"
+      accessibilityActions={active ? [{ name: 'dismiss', label: '关闭' }] : []}
+      onAccessibilityAction={event => {
+        if (event.nativeEvent.actionName === 'dismiss') onClose();
+      }}
       onAccessibilityEscape={onClose}
       style={[
-        { height: 36, paddingVertical: 16, alignItems: 'center' },
+        { height: 48, paddingVertical: 22, alignItems: 'center' },
         motion,
       ]}
     >
@@ -389,7 +446,7 @@ function SourceSheetHandle({
           width: 32,
           height: 4,
           borderRadius: 2,
-          backgroundColor: colors.textSecondary + '66',
+          backgroundColor: colors.textSecondary,
         }}
       />
     </Animated.View>

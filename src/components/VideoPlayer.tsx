@@ -5,19 +5,21 @@ import { SourcePlayerDebug } from '@/services/source-player-debug';
 import { SourceResolverConsole } from '@/utils/source-player-details';
 import { FlutterLoadingIndicator } from './FlutterLoadingIndicator';
 import { FlutterText } from './FlutterText';
+import { materialText } from '@/theme/material-text';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import type { GestureResponderEvent } from 'react-native';
-import jssdk from '@htyf-mp/js-sdk';
+import { saveLocalPhotoToAlbum } from '@/services/local-photo-album';
 import { saveSourcePlayerScreenshot } from '@/services/source-player-screenshot';
 import { SourceScreenshotFeedback } from './SourceScreenshotFeedback';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import type { SourceSkipSeconds } from '@/utils/source-player-panel';
+import { sourceSkipTargetSeconds, type SourceSkipSeconds } from '@/utils/source-player-panel';
 import { showSourceToast, showSourceMessage } from '@/services/source-toast';
 /** TODO(htyf-native): PiP、锁屏后台媒体会话与方向恢复需要宿主双平台验收，见 docs/htyf-migration-gaps.md。 */
 import { useThemeColors } from '@/theme/colors';
 import { AppText as Text } from '@/components/AppText';
 import {
   forwardRef,
+  memo,
   useCallback,
   useEffect,
   useImperativeHandle,
@@ -33,7 +35,7 @@ import {
   Platform,
   Pressable,
   StyleSheet,
-  ScrollView,
+  FlatList,
   View,
   useWindowDimensions,
 } from 'react-native';
@@ -48,9 +50,10 @@ import {
   PlayerIconButton,
   PlayerVideoControls,
 } from '@/components/PlayerVideoControls';
-import { captureVideoFrame } from '@/services/video-frame';
-import { CapsuleRow } from '@/components/CapsuleRow';
-import { AppIcon } from '@/components/AppIcon';
+import { captureVideoFrame, releaseVideoFrame } from '@/services/video-frame';
+import { CapsuleRow, type PortraitEdge } from '@/components/CapsuleRow';
+import { PlayerHudLayer } from './PlayerHudLayer';
+import { SourceMediaError } from './SourceMediaError';
 import type { CollectTypeValue } from '@/types/bangumi';
 import { DanmakuLayer } from '@/components/DanmakuLayer';
 import {
@@ -58,7 +61,6 @@ import {
   sourceAspectResizeMode,
   type SourceAspectMode,
   type PlayerMenuDestination,
-  type SourceSuperResolutionMode,
 } from '@/utils/source-player-menu';
 import { PlayerDanmakuCanvas } from '@/services/player-danmaku-canvas';
 import type { DanmakuEntry } from '@/services/danmaku';
@@ -85,7 +87,6 @@ export type PlayerHandle = {
   pause: () => void;
   resume: () => void;
   pictureInPicture: () => void;
-  capture: () => Promise<string>;
   openDanmakuSettings?: () => void;
 };
 export type VideoPlayerProps = {
@@ -115,6 +116,8 @@ export type VideoPlayerProps = {
   onLoad?: (data: OnLoadData) => void;
   fullscreen?: boolean;
   fillsWindow?: boolean;
+  playerWidth?: number;
+  playerOrigin?: { x: number; y: number };
   isPip?: boolean;
   onPictureInPictureChange?: (active: boolean) => void;
   disableAnimations?: boolean;
@@ -122,8 +125,9 @@ export type VideoPlayerProps = {
   isPageCurrent?: () => boolean;
   onFullscreen?: () => void;
   onTools?: () => void;
+  onTimerExpired?: () => void;
+  isTimerOwnerCurrent?: () => boolean;
   onMoreAction?: (action: PlayerMenuDestination) => void;
-  onSuperResolutionChange?: (mode: SourceSuperResolutionMode) => void;
   onRateChange?: (rate: number) => void;
   onBack?: () => void;
   onNext?: () => void;
@@ -138,9 +142,14 @@ export type VideoPlayerProps = {
   textTrack?: SelectedTrack;
   danmaku?: DanmakuEntry[];
   danmakuEnabled?: boolean;
+  danmakuLoading?: boolean;
   canvasClearGeneration?: number;
 };
 /** 播放器只在应用树内切换全屏。时长/seek 单位秒，历史回调单位毫秒。 */
+const PlayerSeekHud = memo(SourcePlayerSeekHud);
+const PlayerSpeedHud = memo(SourcePlayerSpeedHud);
+const PlayerAdjustmentHud = memo(SourcePlayerAdjustmentHud);
+
 export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
   function VideoPlayer(
     {
@@ -167,6 +176,8 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       onLoad,
       fullscreen,
       fillsWindow = Boolean(fullscreen),
+      playerOrigin,
+      playerWidth,
       isPip = false,
       onPictureInPictureChange,
       disableAnimations,
@@ -175,7 +186,8 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       onFullscreen,
       onTools,
       onMoreAction,
-      onSuperResolutionChange,
+      onTimerExpired,
+      isTimerOwnerCurrent,
       onRateChange,
       onBack,
       onNext,
@@ -190,6 +202,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       textTrack,
       danmaku = [],
       danmakuEnabled,
+      danmakuLoading,
       canvasClearGeneration = 0,
     },
     ref,
@@ -204,9 +217,11 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       consoleModel.getSnapshot,
     );
     useLayoutEffect(() => {
-      debug.setUrl(uri);
+      debug.beginPlayback(uri);
+    }, [debug, uri, playbackSession]);
+    useLayoutEffect(() => {
       if (!resolverConsole) localConsole.begin();
-    }, [debug, uri, playbackSession, localConsole, resolverConsole]);
+    }, [uri, playbackSession, localConsole, resolverConsole]);
     const settings = useSettingsStore(s => s.settings);
     const itemOwner = useMemo(
       () => Symbol(`PlayerItem:${playbackSession}:${uri}`),
@@ -279,6 +294,12 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
         activeOwner.current === itemOwner &&
         (currentSession.current?.() ?? true),
       [itemOwner],
+    );
+    const pageCurrent = useRef(isPageCurrent);
+    pageCurrent.current = isPageCurrent;
+    const isInteractivePage = useCallback(
+      () => !sourceDialogRoutes.current && (pageCurrent.current?.() ?? true),
+      [],
     );
     const finishItemInitialization = () => {
       if (!ownsNativeEvent()) return false;
@@ -369,18 +390,57 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
     const [duration, setDuration] = useState(0);
     const [buffered, setBuffered] = useState(0);
     const [controlMenuOpen, setControlMenuOpen] = useState(false);
+    const panelHeld = useRef(false);
+    const toggleControls = () => {
+      if (!panelHeld.current && isInteractivePage()) setVisible(value => !value);
+    };
     const [seekGeneration, setSeekGeneration] = useState(0);
     const danmakuGeneration = useRef(0);
+    // Loading and error controls replace the HUD but share its host capsule.
+    const portraitEdge = useRef<PortraitEdge | null>(null);
     const [size, setSize] = useState({ width: 0, height: 0 });
     const [held, setHeld] = useState(false);
     const lastHeldRate = useRef<number | null>(null);
     const pendingPanAxis = useRef<boolean | null>(null);
+    const panStartedInside = useRef<boolean | null>(null);
     const longPressRate =
       slot.gestures?.rate ?? settings.defaultShortcutForwardPlaySpeed;
     const brightnessVolumeGesture =
       slot.gestures?.enabled ?? settings.brightnessVolumeGesture;
     const hideMs =
       slot.gestures?.hideMs ?? settings.playerControllerLayerDisappearTime;
+    const [adjustment, setAdjustment] = useState<{
+      visible: boolean;
+      type: 'brightness' | 'volume';
+    }>({ visible: false, type: 'brightness' });
+    const adjustmentTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const cancelAdjustmentHide = useCallback(() => {
+      if (adjustmentTimer.current !== null)
+        clearTimeout(adjustmentTimer.current);
+      adjustmentTimer.current = null;
+    }, []);
+    const showAdjustment = useCallback(
+      (type: 'brightness' | 'volume') => {
+        cancelAdjustmentHide();
+        setAdjustment({ visible: true, type });
+      },
+      [cancelAdjustmentHide],
+    );
+    const scheduleAdjustmentHide = useCallback(
+      (delay: number) => {
+        cancelAdjustmentHide();
+        adjustmentTimer.current = setTimeout(() => {
+          adjustmentTimer.current = null;
+          if (ownsNativeEvent()) setAdjustment(value => ({ ...value, visible: false }));
+        }, delay);
+      },
+      [cancelAdjustmentHide, ownsNativeEvent],
+    );
+    const onExternalVolume = () => {
+      if (Platform.OS === 'android' || !slot.loaded || !ownsNativeEvent()) return;
+      showAdjustment('volume');
+      scheduleAdjustmentHide(1000);
+    };
     const {
       volume,
       volumePercent,
@@ -389,7 +449,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       volumeGesture,
       readBrightness,
       applyReadBrightness,
-    } = usePlayerAdjustments(showSourceMessage);
+    } = usePlayerAdjustments(showSourceMessage, onExternalVolume);
     const viewport = useWindowDimensions();
     const [nativePosition, setNativePosition] = useState(0);
     const nativeState = useRef({ buffering: false, buffered: 0 });
@@ -405,15 +465,11 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       direction: 0,
       cancelPending: false,
     });
-    const [adjustment, setAdjustment] = useState<{
-      visible: boolean;
-      type: 'brightness' | 'volume';
-    }>({ visible: false, type: 'brightness' });
-    const adjustmentTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
     const seekToken = useRef(0);
     const latest = useRef({ time, duration, volume, brightness, paused });
     latest.current = { time, duration, volume, brightness, paused };
     const gesture = useRef({
+      active: false,
       time: 0,
       volume: 0,
       brightness: 0,
@@ -422,26 +478,51 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       lastDx: 0,
       lastDy: 0,
       token: 0,
-      right: false,
       volumeSeeking: false,
       brightnessSeeking: false,
     });
-    const lastTap = useRef(0);
+    const tapDown = useRef<{
+      x: number;
+      y: number;
+      at: number;
+      nativeDown?: number;
+      nativeUp?: number;
+      second: boolean;
+      invalid: boolean;
+    } | null>(null);
+    const lastTap = useRef<typeof tapDown.current>(null);
     const tapTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-    useEffect(
-      () => () => {
-        if (tapTimer.current) clearTimeout(tapTimer.current);
-      },
-      [],
-    );
+    const tapCancelTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const cancelPendingTap = useCallback(() => {
+      if (tapTimer.current !== null) clearTimeout(tapTimer.current);
+      if (tapCancelTimer.current !== null) clearTimeout(tapCancelTimer.current);
+      tapTimer.current = null;
+      tapCancelTimer.current = null;
+      lastTap.current = null;
+      tapDown.current = null;
+    }, []);
+    const changePanelHold = useCallback((open: boolean) => {
+      if (open !== panelHeld.current) cancelPendingTap();
+      panelHeld.current = open;
+      setControlMenuOpen(open);
+      if (open) setVisible(true);
+    }, [cancelPendingTap]);
+    const rejectActiveTap = () => {
+      const down = tapDown.current;
+      if (!down || down.invalid || !ownsNativeEvent()) return;
+      if (down.second) {
+        cancelPendingTap();
+        toggleControls();
+      }
+      tapDown.current = { ...down, second: false, invalid: true };
+    };
     useLayoutEffect(
       () => () => {
-        if (tapTimer.current) clearTimeout(tapTimer.current);
-        tapTimer.current = null;
-        lastTap.current = 0;
+        cancelPendingTap();
         pendingPanAxis.current = null;
+        panStartedInside.current = null;
       },
-      [itemOwner],
+      [cancelPendingTap, lockToken],
     );
     const hideTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
     const bridge = useMemo(() => {
@@ -520,12 +601,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
         bridge.dispose();
       };
     }, [seeking, bridge]);
-    useEffect(
-      () => () => {
-        if (adjustmentTimer.current) clearTimeout(adjustmentTimer.current);
-      },
-      [],
-    );
+    useEffect(() => cancelAdjustmentHide, [cancelAdjustmentHide]);
     const seek = useCallback(
       (seconds: number) => {
         if (!ownsNativeEvent()) return;
@@ -554,10 +630,14 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       if (paused) resume();
       else setPaused(true);
     }, [paused, resume]);
-    useLayoutEffect(
-      () => () => volumeGesture.cancelPendingSync(),
-      [slot, volumeGesture],
-    );
+    useLayoutEffect(() => {
+      // A clip can be replaced before the recognizer reports release or cancel.
+      // Reset both sides before the new item's periodic reads start.
+      gesture.current.active = false;
+      gesture.current.brightnessSeeking = false;
+      gesture.current.volumeSeeking = false;
+      return () => volumeGesture.cancelPendingSync();
+    }, [slot, volumeGesture]);
     const beginSeek = useCallback(() => {
       if (!ownsNativeEvent()) return -1;
       pausePlayerTimer();
@@ -600,24 +680,45 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
         gesture.current.volumeSeeking = false;
         void volumeGesture.finish();
       }
-      if (adjustmentTimer.current) clearTimeout(adjustmentTimer.current);
-      adjustmentTimer.current = setTimeout(() => {
-        if (ownsNativeEvent()) setAdjustment(v => ({ ...v, visible: false }));
-        adjustmentTimer.current = null;
-      }, 650);
-    }, [ownsNativeEvent, volumeGesture]);
+      scheduleAdjustmentHide(650);
+    }, [scheduleAdjustmentHide, volumeGesture]);
+    const finishPan = useCallback(
+      (cancelled: boolean) => {
+        if (!ownsNativeEvent() || !gesture.current.active) return;
+        const current = gesture.current;
+        current.active = false;
+        if (current.horizontal) {
+          void finishSeek(cancelled || current.cancelled, current.token);
+          setSeekHud({ visible: false, direction: 0, cancelPending: false });
+        } else if (brightnessVolumeGesture) {
+          finishAdjustment();
+        }
+      },
+      [brightnessVolumeGesture, finishAdjustment, finishSeek, ownsNativeEvent],
+    );
     const finishHeld = useCallback(() => {
-      if (
-        lockedRef.current ||
-        !ownsNativeEvent() ||
-        lastHeldRate.current === null
-      )
-        return;
+      if (lockedRef.current || !ownsNativeEvent() || lastHeldRate.current === null) return;
       const previous = lastHeldRate.current;
       lastHeldRate.current = null;
       setHeld(false);
       onRateChange?.(previous);
     }, [ownsNativeEvent, onRateChange]);
+    const interruptGesture = useCallback(() => {
+      if (!ownsNativeEvent()) return;
+      panStartedInside.current = false;
+      pendingPanAxis.current = null;
+      cancelPendingTap();
+      finishPan(true);
+      finishHeld();
+    }, [cancelPendingTap, finishHeld, finishPan, ownsNativeEvent]);
+    useLayoutEffect(() => sourceDialogRoutes.subscribeToOpen(interruptGesture), [interruptGesture]);
+    const landscapeViewport = viewport.width > viewport.height;
+    const previousLandscape = useRef(landscapeViewport);
+    useLayoutEffect(() => {
+      if (previousLandscape.current === landscapeViewport) return;
+      previousLandscape.current = landscapeViewport;
+      interruptGesture();
+    }, [interruptGesture, landscapeViewport]);
     const timerCallbacks = useRef({
       onHistoryTick,
       canRecordHistory,
@@ -646,7 +747,6 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
         },
         // TODO(htyf-native N7/N1): PiP action slots,AudioService queue/session
         // and Syncplay position transport have no complete host port yet.
-        emitDanmaku: () => danmakuCanvas.emitPeriodic(),
         read: () => ({
           desktop: false,
           volumeSeeking: gesture.current.volumeSeeking,
@@ -737,13 +837,8 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             void showPlayerDanmakuSettings(slot.canvas);
           }
         },
-        capture: async () => {
-          setPaused(true);
-          setVisible(false);
-          return captureVideoFrame(uri, latest.current.time, headers);
-        },
       }),
-      [seek, resume, uri, headers, slot],
+      [seek, resume, slot],
     );
     useEffect(() => {
       setReady(false);
@@ -759,56 +854,80 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       setTimerRunning(true);
       setSeekHud({ visible: false, direction: 0, cancelPending: false });
       setAdjustment({ visible: false, type: 'brightness' });
+      cancelAdjustmentHide();
       setHeld(false);
       lastHeldRate.current = null;
-      if (adjustmentTimer.current) clearTimeout(adjustmentTimer.current);
-    }, [itemOwner, slot]);
+    }, [itemOwner, slot, cancelAdjustmentHide]);
     const explicitFullscreen = Boolean(fullscreen);
     useEffect(() => {
       if (hideTimer.current) {
         clearTimeout(hideTimer.current);
       }
       if (visible && ready && !error && !controlMenuOpen) {
-        hideTimer.current = setTimeout(() => setVisible(false), hideMs);
+        hideTimer.current = setTimeout(() => {
+          if (!panelHeld.current) setVisible(false);
+        }, hideMs);
       }
       return () => {
         if (hideTimer.current) {
           clearTimeout(hideTimer.current);
         }
       };
-    }, [visible, paused, ready, error, hideMs, controlMenuOpen, explicitFullscreen]);
+    }, [visible, ready, error, hideMs, controlMenuOpen, explicitFullscreen]);
     useEffect(() => {
       const subscription = AppState.addEventListener('change', state => {
+        if (state === 'active' || !ownsNativeEvent()) return;
         if (state === 'background' && !settings.backgroundPlayback) {
+          seeking.preventInteractiveResume();
+          latest.current.paused = true;
           setPaused(true);
         }
+        interruptGesture();
       });
       return () => subscription.remove();
-    }, [settings.backgroundPlayback]);
+    }, [interruptGesture, ownsNativeEvent, seeking, settings.backgroundPlayback]);
     const pan = useMemo(
-      () =>
-        PanResponder.create({
+      () => {
+        const gestureInsetLeft = 16;
+        const gestureInsetTop = 25;
+        // Flutter's hit test includes the leading edges; its active drag
+        // cancellation treats contact with either edge as outside.
+        const hitsGestureRegion = (x: number, y: number) =>
+          x >= gestureInsetLeft && y >= gestureInsetTop &&
+          x < size.width - 15 && y < size.height - 15;
+        const isAtEdge = (x: number, y: number) =>
+          !hitsGestureRegion(x, y) || x === gestureInsetLeft || y === gestureInsetTop;
+        return PanResponder.create({
+          onStartShouldSetPanResponderCapture: event => {
+            const { locationX, locationY } = event.nativeEvent;
+            panStartedInside.current = hitsGestureRegion(locationX, locationY);
+            pendingPanAxis.current = null;
+            return false;
+          },
           onMoveShouldSetPanResponderCapture: (e, g) => {
             if (
               lockedRef.current ||
               lastHeldRate.current !== null ||
-              !ownsNativeEvent()
+              !ownsNativeEvent() ||
+              !isInteractivePage()
             )
               return false;
+            const { locationX, locationY } = e.nativeEvent;
             const accepted =
-              e.nativeEvent.locationX > 16 &&
-              e.nativeEvent.locationY > 25 &&
-              e.nativeEvent.locationX < size.width - 15 &&
-              e.nativeEvent.locationY < size.height - 15 &&
-              (Math.abs(g.dx) > 18 ||
-                (brightnessVolumeGesture && Math.abs(g.dy) > 18));
+              (panStartedInside.current ?? hitsGestureRegion(locationX, locationY)) &&
+              Math.max(Math.abs(g.dx), Math.abs(g.dy)) > 18;
             if (accepted)
               pendingPanAxis.current = Math.abs(g.dx) > Math.abs(g.dy);
             return accepted;
           },
           onPanResponderGrant: (event, g) => {
-            if (lockedRef.current || !ownsNativeEvent()) return;
+            if (
+              panStartedInside.current === false || lockedRef.current ||
+              lastHeldRate.current !== null ||
+              !ownsNativeEvent() || !isInteractivePage()
+            ) return;
             gesture.current = {
+              active: true,
               time: latest.current.time,
               volume: latest.current.volume,
               brightness: latest.current.brightness,
@@ -820,7 +939,6 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
               lastDx: g.dx,
               lastDy: g.dy,
               token: -1,
-              right: event.nativeEvent.locationX > viewport.width / 2,
               volumeSeeking: false,
               brightnessSeeking: false,
             };
@@ -828,30 +946,29 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             if (!ownsNativeEvent()) return;
             if (gesture.current.horizontal) {
               gesture.current.token = beginSeek();
-              gesture.current.cancelled =
-                event.nativeEvent.locationX <= 16 ||
-                event.nativeEvent.locationY <= 25 ||
-                event.nativeEvent.locationX >= size.width - 15 ||
-                event.nativeEvent.locationY >= size.height - 15;
+              gesture.current.cancelled = isAtEdge(
+                event.nativeEvent.locationX,
+                event.nativeEvent.locationY,
+              );
               setSeekHud({
                 visible: false,
                 direction: 0,
                 cancelPending: false,
               });
             }
-            if (tapTimer.current) clearTimeout(tapTimer.current);
-            setHeld(false);
+            cancelPendingTap();
           },
           onPanResponderMove: (event, g) => {
             if (lockedRef.current || !ownsNativeEvent()) return;
             const current = gesture.current;
+            if (!current.active) return;
+            if (!isInteractivePage()) {
+              finishPan(true);
+              return;
+            }
             if (current.horizontal) {
               const { locationX: x, locationY: y } = event.nativeEvent;
-              const cancelled =
-                x <= 16 ||
-                y <= 25 ||
-                x >= size.width - 15 ||
-                y >= size.height - 15;
+              const cancelled = isAtEdge(x, y);
               const delta =
                 cancelled || current.cancelled ? 0 : g.dx - current.lastDx;
               if (delta !== 0) {
@@ -873,15 +990,14 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             } else if (brightnessVolumeGesture) {
               const dy = g.dy - current.lastDy;
               current.lastDy = g.dy;
-              if (event.nativeEvent.locationX - 16 >= viewport.width / 2) {
+              // Flutter measures localPosition inside the inset recognizer.
+              if (event.nativeEvent.locationX - gestureInsetLeft >= viewport.width / 2) {
                 if (!current.volumeSeeking) {
                   current.volumeSeeking = true;
                   volumeGesture.begin();
                 }
                 volumeGesture.update(dy, viewport.height);
-                if (adjustmentTimer.current)
-                  clearTimeout(adjustmentTimer.current);
-                setAdjustment({ visible: true, type: 'volume' });
+                showAdjustment('volume');
               } else {
                 current.brightnessSeeking = true;
                 const value = Math.max(
@@ -894,36 +1010,20 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
                 );
                 latest.current.brightness = value;
                 changeBrightness(value);
-                if (adjustmentTimer.current)
-                  clearTimeout(adjustmentTimer.current);
-                setAdjustment({ visible: true, type: 'brightness' });
+                showAdjustment('brightness');
               }
             }
           },
-          onPanResponderRelease: () => {
-            if (!ownsNativeEvent()) return;
-            if (gesture.current.horizontal) {
-              void finishSeek(gesture.current.cancelled, gesture.current.token);
-              setSeekHud({
-                visible: false,
-                direction: 0,
-                cancelPending: false,
-              });
-            } else if (brightnessVolumeGesture) finishAdjustment();
-          },
+          onPanResponderRelease: () => finishPan(!isInteractivePage()),
           onPanResponderTerminate: () => {
             if (!ownsNativeEvent()) return;
-            if (gesture.current.horizontal) {
-              void finishSeek(true, gesture.current.token);
-              setSeekHud({
-                visible: false,
-                direction: 0,
-                cancelPending: false,
-              });
-            } else if (brightnessVolumeGesture) finishAdjustment();
-            setHeld(false);
+            panStartedInside.current = false;
+            pendingPanAxis.current = null;
+            finishPan(true);
+            finishHeld();
           },
-        }),
+        });
+      },
       [
         size.width,
         size.height,
@@ -933,16 +1033,25 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
         volumeGesture,
         changeBrightness,
         beginSeek,
-        finishSeek,
+        cancelPendingTap,
         updateSeek,
-        finishAdjustment,
+        finishPan,
+        finishHeld,
+        showAdjustment,
         ownsNativeEvent,
+        isInteractivePage,
       ],
     );
     useEffect(() => {
       onPlayingChange?.(!paused && ready && !error && !resolving);
     }, [paused, ready, error, resolving, onPlayingChange]);
     const loading = resolving || (Boolean(uri) && !ready);
+    // A terminal error takes focus once. Keep the attempt's lines available for inspection.
+    useLayoutEffect(() => {
+      if (error && consoleModel.getSnapshot().visible) consoleModel.toggle();
+    }, [consoleModel, error]);
+    const logUnavailable = Boolean(error) && resolver.lines.length === 0;
+    const showResolverLog = (loading || Boolean(error)) && !logUnavailable && resolver.visible;
     const source = useMemo(
       () => ({
         uri: uri.trim(),
@@ -955,6 +1064,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
     );
     const captureCurrentImage = () =>
       saveSourcePlayerScreenshot({
+        release: releaseVideoFrame,
         isCurrent: ownsNativeEvent,
         feedback: () => {
           if (!pageDisableAnimations && !reduced)
@@ -966,16 +1076,30 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
         capture: async () => {
           const player = video.current;
           let position = nativeTime.current;
+          let positionTimeout: ReturnType<typeof setTimeout> | undefined;
           try {
-            const current = await player?.getCurrentPosition?.();
-            if (current !== undefined && Number.isFinite(current))
-              position = current;
-          } catch {}
+            if (player?.getCurrentPosition) {
+              const current = await Promise.race([
+                player.getCurrentPosition(),
+                // Some host views never settle this native lookup. Keep the
+                // progress sample taken at the time of the screenshot tap.
+                new Promise<undefined>(resolve => {
+                  positionTimeout = setTimeout(resolve, 250);
+                }),
+              ]);
+              if (current !== undefined && Number.isFinite(current))
+                position = current;
+            }
+          } catch {
+            // A failed lookup also uses the captured progress sample.
+          } finally {
+            if (positionTimeout !== undefined) clearTimeout(positionTimeout);
+          }
+          if (!ownsNativeEvent() || video.current !== player) return null;
           return captureVideoFrame(uri, position, headers);
         },
         save: async image => ({
-          isSuccess: await jssdk.saveImageToAlbum(image),
-          // The SDK exposes only a boolean; preserve Source's null error text.
+          isSuccess: await saveLocalPhotoToAlbum(image, ownsNativeEvent),
         }),
         toast: showSourceMessage,
       });
@@ -993,6 +1117,41 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
       );
       if (notice.message) showSourceToast(notice);
       onError?.(message);
+    };
+    const hud = (
+      <PlayerHudLayer
+        origin={playerOrigin}
+        width={playerWidth ?? size.width}
+        height={size.height}
+      >
+        <PlayerSeekHud
+          disableAnimations={pageDisableAnimations}
+          visible={seekHud.visible}
+          current={seekHud.visible ? time * 1000 : 0}
+          player={seekHud.visible ? nativePosition * 1000 : 0}
+          duration={seekHud.visible ? duration * 1000 : 0}
+          direction={seekHud.direction}
+          cancelPending={seekHud.cancelPending}
+        />
+        <PlayerSpeedHud
+          disableAnimations={pageDisableAnimations}
+          visible={held}
+          speed={held ? longPressRate : rate}
+        />
+        <PlayerAdjustmentHud
+          disableAnimations={pageDisableAnimations}
+          visible={adjustment.visible}
+          type={adjustment.type}
+          value={adjustment.type === 'volume' ? volumePercent : brightness}
+        />
+      </PlayerHudLayer>
+    );
+    const cancelSurfaceGesture = () => {
+      panStartedInside.current = false;
+      pendingPanAxis.current = null;
+      rejectActiveTap();
+      finishPan(true);
+      finishHeld();
     };
     return (
       <View
@@ -1132,6 +1291,13 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
                 slot.directSeeks === 0 &&
                 !seeking.hasActiveInteractiveSeek;
               nativeState.current.buffered = event.playableDuration ?? 0;
+              const playbackRate = lastHeldRate.current === null ? rate : longPressRate;
+              danmakuCanvas?.updatePosition(
+                event.currentTime,
+                playbackRate,
+                polling && !latest.current.paused && !nativeState.current.buffering,
+                !polling,
+              );
               if (polling)
                 onProgressMs?.(event.currentTime * 1000, duration * 1000);
             }}
@@ -1140,6 +1306,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
                 if (Number.isFinite(event.currentTime)) {
                   nativeTime.current = event.currentTime;
                   setNativePosition(event.currentTime);
+                  danmakuCanvas?.updatePosition(event.currentTime, rate, false, true);
                 }
                 bridge.acknowledge(event.seekTime);
               }
@@ -1150,7 +1317,6 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
               setReady(true);
               setBuffering(false);
               setPaused(true);
-              setVisible(true);
               onEnd?.();
             }}
             onError={event =>
@@ -1201,10 +1367,51 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
           {...pan.panHandlers}
           testID="player-gesture-surface"
           style={StyleSheet.absoluteFill}
+          onTouchStart={({ nativeEvent }) => {
+            const { pageX: x, pageY: y } = nativeEvent;
+            if (!ownsNativeEvent() || !isInteractivePage() ||
+                !Number.isFinite(x) || !Number.isFinite(y)) {
+              tapDown.current = null;
+              return;
+            }
+            const previous = lastTap.current;
+            const at = Date.now();
+            // Native events can arrive together after a busy JS frame. Flutter
+            // measures the minimum from down and the timeout from release.
+            const nativeDown = Number.isFinite(nativeEvent.timestamp)
+              ? nativeEvent.timestamp : undefined;
+            const spacing = previous && previous.nativeDown !== undefined &&
+              nativeDown !== undefined && nativeDown >= previous.nativeDown
+              ? nativeDown - previous.nativeDown
+              : previous ? at - previous.at : 0;
+            if (previous?.nativeUp !== undefined && nativeDown !== undefined &&
+                nativeDown - previous.nativeUp >= 300 && tapTimer.current !== null) {
+              cancelPendingTap();
+              toggleControls();
+            }
+            const second =
+              tapTimer.current !== null &&
+              previous !== null &&
+              spacing >= 40 &&
+              Math.hypot(x - previous.x, y - previous.y) <= 100;
+            if (second && tapTimer.current !== null) {
+              clearTimeout(tapTimer.current);
+              tapTimer.current = null;
+            }
+            tapDown.current = { x, y, at, nativeDown, second, invalid: false };
+          }}
+          onTouchMove={({ nativeEvent }) => {
+            const down = tapDown.current;
+            if (!down || down.invalid || !ownsNativeEvent()) return;
+            const { pageX: x, pageY: y } = nativeEvent;
+            if (Math.hypot(x - down.x, y - down.y) <= 18) return;
+            rejectActiveTap();
+          }}
           onTouchEnd={event => {
             if (event.nativeEvent.touches.length === 0) finishHeld();
           }}
-          onTouchCancel={finishHeld}
+          onTouchCancel={cancelSurfaceGesture}
+          onPointerCancel={cancelSurfaceGesture}
         >
           <Pressable
             testID="player-tap-surface"
@@ -1214,44 +1421,87 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             cancelable={!held}
             style={StyleSheet.absoluteFill}
             onLongPress={() => {
+              const down = tapDown.current;
               if (
+                !down || down.invalid ||
                 lockedRef.current ||
+                gesture.current.active ||
                 !ownsNativeEvent() ||
+                !isInteractivePage() ||
                 lastHeldRate.current !== null
               )
                 return;
+              cancelPendingTap();
+              panStartedInside.current = false;
+              pendingPanAxis.current = null;
               lastHeldRate.current = rate;
               setHeld(true);
               onRateChange?.(longPressRate);
             }}
             delayLongPress={500}
             onPressOut={() => {
-              // Pressability also sends PressOut when leaving its press rect.
-              // Source accepted long presses have no post-accept movement limit;
-              // only the outer native touch end/cancel releases the held speed.
+              // Pressability dispatches PressOut before Press on a valid release.
+              // Wait for Press before resolving the first tap on cancellation.
+              const currentTap = tapDown.current;
+              if (!currentTap?.second || tapCancelTimer.current !== null) return;
+              tapCancelTimer.current = setTimeout(() => {
+                tapCancelTimer.current = null;
+                if (tapDown.current !== currentTap) return;
+                cancelPendingTap();
+                if (ownsNativeEvent()) toggleControls();
+              }, 0);
             }}
-            onPress={() => {
+            onPress={event => {
               if (!ownsNativeEvent()) return;
-              if (lockedRef.current) {
-                if (tapTimer.current) clearTimeout(tapTimer.current);
-                tapTimer.current = null;
-                lastTap.current = 0;
-                setVisible(value => !value);
+              if (!isInteractivePage()) {
+                cancelPendingTap();
                 return;
               }
-              const now = Date.now();
-              if (tapTimer.current && now - lastTap.current < 300) {
-                clearTimeout(tapTimer.current);
-                tapTimer.current = null;
-                togglePlayPause();
-                lastTap.current = 0;
-              } else {
-                lastTap.current = now;
-                tapTimer.current = setTimeout(() => {
-                  tapTimer.current = null;
-                  setVisible(v => !v);
-                }, 300);
+              // Native accessibility clicks do not start a touch gesture.
+              const accessibilityClick =
+                event && !Number.isFinite(event.nativeEvent.pageX);
+              const currentTap = tapDown.current;
+              tapDown.current = null;
+              // A dialog or rotation may invalidate the touch before
+              // Pressability delivers its final press.
+              if (currentTap?.invalid || (event && !accessibilityClick && !currentTap))
+                return;
+              if (lockedRef.current || accessibilityClick) {
+                cancelPendingTap();
+                toggleControls();
+                return;
               }
+              if (currentTap?.second) {
+                cancelPendingTap();
+                togglePlayPause();
+                return;
+              }
+              const previous = lastTap.current;
+              if (tapTimer.current !== null) {
+                if (previous && currentTap) {
+                  const distance = Math.hypot(
+                    currentTap.x - previous.x,
+                    currentTap.y - previous.y,
+                  );
+                  if (distance > 100) {
+                    // Flutter excludes this pointer from the pending double tap.
+                    toggleControls();
+                    return;
+                  }
+                }
+                cancelPendingTap();
+                toggleControls();
+              }
+              const nativeUp = event?.nativeEvent.timestamp;
+              if (currentTap && currentTap.nativeDown !== undefined &&
+                  Number.isFinite(nativeUp) && nativeUp >= currentTap.nativeDown)
+                currentTap.nativeUp = nativeUp;
+              lastTap.current = currentTap;
+              tapTimer.current = setTimeout(() => {
+                tapTimer.current = null;
+                lastTap.current = null;
+                if (ownsNativeEvent()) toggleControls();
+              }, 300);
             }}
           />
         </View>
@@ -1259,8 +1509,15 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
           <PlayerVideoControls
             key={`controls:${playbackSession}:${uri}`}
             visible={visible}
+            hud={hud}
             locked={locked}
             skipSeconds={slot.skipSeconds}
+            onSkipForward={() => {
+              // seekTo updates the position synchronously, before React paints
+              // the next HUD frame or the native player acknowledges the seek.
+              if (ownsNativeEvent())
+                seek(sourceSkipTargetSeconds(latest.current.time, slot.skipSeconds));
+            }}
             onSkipSecondsChange={(value: SourceSkipSeconds) => {
               if (!ownsNativeEvent()) return;
               slot.skipSeconds = value;
@@ -1270,6 +1527,12 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             onToggleLock={() => {
               if (!ownsNativeEvent() || currentLockToken.current !== lockToken)
                 return;
+              cancelPendingTap();
+              if (!lockedRef.current) {
+                panStartedInside.current = false;
+                pendingPanAxis.current = null;
+                finishPan(true);
+              }
               setLockState(previous => ({
                 token: lockToken,
                 locked: previous?.token === lockToken ? !previous.locked : true,
@@ -1285,8 +1548,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
                 if (ownsNativeEvent()) resume();
               },
               hasData: () => danmaku.length > 0,
-              routeCurrent: () =>
-                !sourceDialogRoutes.current && (isPageCurrent?.() ?? true),
+              routeCurrent: isInteractivePage,
               // TODO(htyf-native): real Syncplay TCP/STARTTLS session is N1 in
               // docs/htyf-migration-gaps.md; no room or transport is fabricated.
               hasSession: () => syncplay?.getSnapshot().hasSession ?? false,
@@ -1315,6 +1577,8 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             title={title}
             fullscreen={fullscreen}
             fillsWindow={fillsWindow}
+            portraitEdge={portraitEdge}
+            playerOrigin={playerOrigin}
             isPip={isPip}
             onPictureInPicture={() => {
               if (ownsNativeEvent()) video.current?.enterPictureInPicture();
@@ -1322,6 +1586,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             disableAnimations={pageDisableAnimations}
             onToggleSidePanel={onToggleSidePanel}
             danmakuEnabled={danmakuEnabled}
+            danmakuLoading={danmakuLoading}
             collectType={collectType}
             onSeek={seek}
             onSeekStart={beginSeek}
@@ -1332,7 +1597,7 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             onNext={onNext}
             onFullscreen={onFullscreen}
             onTools={onTools}
-            viewportWidth={size.width || undefined}
+            viewportWidth={playerWidth ?? (size.width || undefined)}
             aspectMode={aspectMode}
             rate={held ? longPressRate : rate}
             onAspectChange={value => {
@@ -1341,9 +1606,6 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
             }}
             onRateChange={value => {
               if (ownsNativeEvent()) onRateChange?.(value);
-            }}
-            onSuperResolutionChange={mode => {
-              if (ownsNativeEvent()) onSuperResolutionChange?.(mode);
             }}
             onMoreAction={action => {
               if (!ownsNativeEvent()) return;
@@ -1360,19 +1622,18 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
               } else if (onMoreAction) onMoreAction(action);
               else onTools?.();
             }}
-            onTimerExpired={() => {
-              if (pageAlive.current) setPaused(true);
-            }}
-            isCurrent={ownsNativeEvent}
-            isTimerOwnerCurrent={() => pageAlive.current}
+            onTimerExpired={
+              onTimerExpired ?? (() => {
+                if (pageAlive.current) setPaused(true);
+              })
+            }
+            isCurrent={() => ownsNativeEvent() && isInteractivePage()}
+            isTimerOwnerCurrent={isTimerOwnerCurrent ?? (() => pageAlive.current)}
             onToggleDanmaku={onToggleDanmaku}
             onCollect={onCollect}
-            onMenuVisibleChange={open => {
-              setControlMenuOpen(open);
-              if (open) setVisible(true);
-            }}
+            onMenuVisibleChange={changePanelHold}
           />
-        ) : null}
+        ) : hud}
         {loading || error ? (
           <View
             style={{
@@ -1381,10 +1642,14 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
               left: 0,
               right: 0,
               zIndex: 10,
+              // Keep the scrolling viewport below the actual capsule row at every text scale.
+              ...(showResolverLog || error ? { bottom: 0, backgroundColor: '#000' } : {}),
             }}
           >
             <CapsuleRow
-              fullscreen={fullscreen}
+              fullscreen={fillsWindow}
+              portraitEdge={portraitEdge}
+              playerOrigin={playerOrigin}
               style={{ flexDirection: 'row' }}
             >
               <PlayerIconButton
@@ -1407,133 +1672,44 @@ export const VideoPlayer = forwardRef<PlayerHandle, VideoPlayerProps>(
               ) : null}
               <PlayerIconButton
                 label="解析日志"
-                icon={resolver.visible ? 'bugPlain' : 'bugOutlined'}
+                disabled={logUnavailable}
+                icon={showResolverLog ? 'bugPlain' : 'bugOutlined'}
                 onPress={() => consoleModel.toggle()}
               />
             </CapsuleRow>
+            {showResolverLog ? (
+              <FlatList
+                testID="source-resolver-console"
+                data={resolver.lines}
+                style={{ flex: 1 }}
+                contentContainerStyle={{ flexGrow: 1, justifyContent: 'center' }}
+                contentInsetAdjustmentBehavior="never"
+                keyExtractor={(_, index) => String(index)}
+                renderItem={renderResolverLine}
+              />
+            ) : error ? <SourceMediaError message={error} /> : null}
           </View>
         ) : null}
-        {loading && !error ? (
-          <View style={[styles.mask, { gap: 0 }]}>
+        {loading && !error && !showResolverLog ? (
+          <View style={styles.mask}>
             <FlutterLoadingIndicator color={palette.tertiaryContainer} />
-            <Text style={[styles.white, { marginTop: 10 }]}>
+            <Text style={[materialText.bodyMedium, styles.loadingText]}>
               {resolving ? '视频资源解析中' : '视频资源解析成功, 播放器加载中'}
             </Text>
           </View>
         ) : null}
-        {error ? (
-          <View style={styles.mask}>
-            <Text style={[styles.white, { fontSize: 18, fontWeight: '600' }]}>
-              暂时无法播放
-            </Text>
-            <Text style={styles.white} numberOfLines={4}>
-              {error}
-            </Text>
-            {onRetry ? (
-              <PlayerButton label="重新解析" onPress={onRetry} />
-            ) : null}
-          </View>
-        ) : null}
-        {loading && resolver.visible ? (
-          <View
-            testID="source-resolver-console"
-            style={[
-              StyleSheet.absoluteFill,
-              { backgroundColor: '#000', justifyContent: 'center' },
-            ]}
-          >
-            <ScrollView
-              style={{ flexGrow: 0 }}
-              contentContainerStyle={{ flexGrow: 1, justifyContent: 'center' }}
-            >
-              {resolver.lines.map((line, index) => (
-                <FlutterText
-                  key={index}
-                  variant="bodyMedium"
-                  style={{ color: '#fff', textAlign: 'center' }}
-                >
-                  {line}
-                </FlutterText>
-              ))}
-            </ScrollView>
-          </View>
-        ) : null}
-        <View
-          pointerEvents="none"
-          style={{
-            position: 'absolute',
-            top: 25,
-            left: 0,
-            right: 0,
-            alignItems: 'center',
-          }}
-        >
-          <View style={{ position: 'absolute' }}>
-            <SourcePlayerSeekHud
-              disableAnimations={pageDisableAnimations}
-              visible={seekHud.visible}
-              current={time * 1000}
-              player={nativePosition * 1000}
-              duration={duration * 1000}
-              direction={seekHud.direction}
-              cancelPending={seekHud.cancelPending}
-            />
-          </View>
-          <View style={{ position: 'absolute' }}>
-            <SourcePlayerSpeedHud
-              disableAnimations={pageDisableAnimations}
-              visible={held}
-              speed={held ? longPressRate : rate}
-            />
-          </View>
-          <View style={{ position: 'absolute' }}>
-            <SourcePlayerAdjustmentHud
-              disableAnimations={pageDisableAnimations}
-              visible={adjustment.visible}
-              type={adjustment.type}
-              value={adjustment.type === 'volume' ? volumePercent : brightness}
-            />
-          </View>
-        </View>
       </View>
     );
   },
 );
-/** 播放器按钮始终至少 44 点，白色不随深色/浅色 onPrimary 变化。 */
-function PlayerButton({
-  label,
-  icon,
-  onPress,
-}: {
-  label: string;
-  icon?: 'play' | 'pause' | 'rewind' | 'forward' | 'fullscreen';
-  onPress: () => void;
-}) {
-  useThemeColors();
-  const styles = useStyles();
+function renderResolverLine({ item }: { item: string }) {
   return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      onPress={onPress}
-      style={({ pressed }) => ({
-        minWidth: 44,
-        minHeight: 44,
-        justifyContent: 'center',
-        alignItems: 'center',
-        paddingHorizontal: 12,
-        borderRadius: 24,
-        backgroundColor: pressed ? 'rgba(255,255,255,.3)' : 'rgba(0,0,0,.35)',
-      })}
-    >
-      {icon ? (
-        <AppIcon name={icon} color="#ffffff" size={24} />
-      ) : (
-        <Text style={styles.white}>{label}</Text>
-      )}
-    </Pressable>
+    <FlutterText showWhileMeasuring variant="bodyMedium" style={{ color: '#fff', textAlign: 'center' }}>
+      {item}
+    </FlutterText>
   );
 }
+
 const useStyles = () =>
   StyleSheet.create({
     container: {
@@ -1561,7 +1737,7 @@ const useStyles = () =>
       alignItems: 'center',
       justifyContent: 'space-between',
     },
-    white: { color: '#fff', fontSize: 13, lineHeight: 20 },
+    loadingText: { color: '#fff', textAlign: 'center', marginTop: 10 },
     track: {
       height: 4,
       backgroundColor: 'rgba(255,255,255,.4)',
@@ -1573,8 +1749,6 @@ const useStyles = () =>
       backgroundColor: '#000',
       alignItems: 'center',
       justifyContent: 'center',
-      padding: 24,
-      gap: 12,
     },
     hud: {
       position: 'absolute',

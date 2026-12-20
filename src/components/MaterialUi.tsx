@@ -1,8 +1,10 @@
 import { FlutterLabel } from '@/components/FlutterLabel';
 import { FlutterLoadingIndicator as ActivityIndicator } from '@/components/FlutterLoadingIndicator';
 import {
+  useCallback,
   useEffect,
   useRef,
+  useState,
   type PropsWithChildren,
   type ReactNode,
 } from 'react';
@@ -19,6 +21,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { FlutterText as Text } from '@/components/FlutterText';
 import { AppIcon, type AppIconName } from '@/components/AppIcon';
+import { useSourceInkRipple } from '@/components/SourceInkRipple';
 import { colors, useThemeColors } from '@/theme/colors';
 import { showSourceToast } from '@/services/source-toast';
 
@@ -46,7 +49,32 @@ export function MaterialButton({
   foregroundColor?: string;
 }) {
   useThemeColors();
-  const inactive = disabled || busy;
+  const inactive = Boolean(disabled || busy);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const ink = useSourceInkRipple();
+  const inkSize = useRef<[number, number]>([0, 0]);
+  const inkPressed = useRef(false);
+  const inkCancelTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const stopInkTimer = useCallback(() => {
+    if (inkCancelTimer.current !== null) clearTimeout(inkCancelTimer.current);
+    inkCancelTimer.current = null;
+  }, []);
+  const cancelInk = () => {
+    stopInkTimer();
+    if (!inkPressed.current) return;
+    inkPressed.current = false;
+    ink.cancel();
+  };
+  useEffect(() => stopInkTimer, [stopInkTimer]);
+  useEffect(() => {
+    if (inactive) cancelInk();
+  });
+  useEffect(() => {
+    if (!inactive) return;
+    setHovered(false);
+    setFocused(false);
+  }, [inactive]);
   const foreground = inactive
     ? colors.text + '61'
     : (foregroundColor ??
@@ -63,15 +91,57 @@ export function MaterialButton({
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
-      accessibilityState={{ disabled: disabled || busy, busy }}
-      disabled={disabled || busy}
+      accessibilityState={{ disabled: inactive, busy }}
+      disabled={inactive}
       hitSlop={
         minimumHeight < 48
           ? { top: (48 - minimumHeight) / 2, bottom: (48 - minimumHeight) / 2 }
           : undefined
       }
-      onPress={onPress}
-      style={({ pressed }) => ({
+      focusable={!inactive}
+      onLayout={({ nativeEvent: { layout } }) => {
+        inkSize.current = [layout.width, layout.height];
+        ink.resize(inkSize.current);
+      }}
+      onPressIn={({ nativeEvent }) => {
+        if (inactive) return;
+        cancelInk();
+        const [width, height] = inkSize.current;
+        if (width <= 0 || height <= 0) return;
+        inkPressed.current = true;
+        ink.begin(
+          [nativeEvent.locationX ?? width / 2, nativeEvent.locationY ?? height / 2],
+          inkSize.current,
+          foreground,
+        );
+      }}
+      onPressOut={() => {
+        if (!inkPressed.current) return;
+        stopInkTimer();
+        // Pressability emits PressOut before Press for a successful release.
+        inkCancelTimer.current = setTimeout(cancelInk, 0);
+      }}
+      onTouchCancel={cancelInk}
+      onPointerCancel={cancelInk}
+      onHoverIn={() => {
+        if (!inactive) setHovered(true);
+      }}
+      onHoverOut={() => setHovered(false)}
+      onFocus={() => {
+        if (!inactive) setFocused(true);
+      }}
+      onBlur={() => setFocused(false)}
+      onPress={() => {
+        if (inactive) return;
+        stopInkTimer();
+        const [width, height] = inkSize.current;
+        if (!inkPressed.current && width > 0 && height > 0)
+          ink.begin([width / 2, height / 2], inkSize.current, foreground);
+        inkPressed.current = false;
+        ink.confirm();
+        onPress();
+      }}
+      style={{
         minHeight: minimumHeight,
         minWidth: 64,
         paddingLeft: kind === 'text' ? 12 : icon ? 16 : 24,
@@ -90,92 +160,63 @@ export function MaterialButton({
                 : colors.primary
               : kind === 'tonal'
                 ? colors.secondaryContainer
-                : pressed
-                  ? colors.surfaceMuted
-                  : 'transparent',
-        opacity: 1,
-      })}
+                : 'transparent',
+      }}
     >
-      {busy ? (
-        <ActivityIndicator size="small" color={foreground} />
-      ) : icon ? (
-        <AppIcon name={icon} size={iconSize} color={foreground} />
-      ) : null}
-      <FlutterLabel
-        variant="labelLarge"
-        style={{
-          fontSize: 14,
-          lineHeight: 20,
-          fontWeight: '500',
-          color: foreground,
-        }}
-      >
-        {label}
-      </FlutterLabel>
+      {({ pressed }) => {
+        const opacity = inactive
+          ? 0
+          : pressed
+            ? 0.1
+            : hovered
+              ? 0.08
+              : focused
+                ? 0.1
+                : 0;
+        return (
+          <>
+            {opacity > 0 ? (
+              <View
+                pointerEvents="none"
+                style={[
+                  StyleSheet.absoluteFill,
+                  { backgroundColor: foreground, borderRadius: 24, opacity },
+                ]}
+              />
+            ) : null}
+            <View
+              pointerEvents="none"
+              style={[
+                StyleSheet.absoluteFill,
+                { borderRadius: 24, overflow: 'hidden' },
+              ]}
+            >
+              {ink.layer}
+            </View>
+            {busy ? (
+              <ActivityIndicator size="small" color={foreground} />
+            ) : icon ? (
+              <AppIcon name={icon} size={iconSize} color={foreground} />
+            ) : null}
+            <FlutterLabel
+              variant="labelLarge"
+              style={{
+                fontSize: 14,
+                lineHeight: 20,
+                fontWeight: '500',
+                color: foreground,
+              }}
+            >
+              {label}
+            </FlutterLabel>
+          </>
+        );
+      }}
     </Pressable>
   );
 }
-/** Source M3 FilterChip: 38pt visual at default scale, 48pt touch target. */
-export function MaterialChip({
-  label,
-  selected,
-  onPress,
-  disabled = false,
-}: {
-  label: string;
-  selected: boolean;
-  onPress: () => void;
-  disabled?: boolean;
-}) {
-  useThemeColors();
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      accessibilityState={{ selected, disabled }}
-      disabled={disabled}
-      onPress={onPress}
-      style={{ minHeight: 48, justifyContent: 'center' }}
-    >
-      <View
-        style={{
-          minHeight: 38,
-          padding: 8,
-          borderRadius: 8,
-          borderWidth: 1,
-          borderColor: selected ? 'transparent' : colors.border,
-          backgroundColor: selected ? colors.secondaryContainer : 'transparent',
-          flexDirection: 'row',
-          alignItems: 'center',
-        }}
-      >
-        {selected ? (
-          <View style={{ width: 20, alignItems: 'center' }}>
-            <AppIcon
-              name="check"
-              size={18}
-              color={colors.onSecondaryContainer}
-            />
-          </View>
-        ) : null}
-        <FlutterLabel
-          variant="labelLarge"
-          style={{
-            marginHorizontal: 8,
-            fontSize: 14,
-            lineHeight: 20,
-            fontWeight: '500',
-            color: selected
-              ? colors.onSecondaryContainer
-              : colors.textSecondary,
-          }}
-        >
-          {label}
-        </FlutterLabel>
-      </View>
-    </Pressable>
-  );
-}
+export { MaterialChip } from './MaterialChip';
+
 export function RulePageIntro({
   title,
   description,
@@ -300,6 +341,7 @@ export function TreeDialog({
         },
       ]}
       accessibilityViewIsModal
+      onAccessibilityEscape={onClose}
     >
       <View
         style={{

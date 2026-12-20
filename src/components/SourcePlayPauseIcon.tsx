@@ -3,6 +3,7 @@ import Motion, {
   cancelAnimation,
   Easing,
   ReduceMotion,
+  runOnUI,
   useAnimatedProps,
   useSharedValue,
   withTiming,
@@ -38,18 +39,15 @@ export function SourcePlayPauseIcon({ playing }: { playing: boolean }) {
   useEffect(() => {
     if (previous.current === playing) return;
     previous.current = playing;
-    cancelAnimation(value);
-    const target = playing ? 1 : 0;
-    value.value = withTiming(target, {
-      duration: sourcePlayerAnimationDuration(
-        300,
-        value.value,
-        target,
-        reduced,
-      ),
-      easing: Easing.linear,
-      reduceMotion: ReduceMotion.Never,
-    });
+    runOnUI((target: number, reduce: boolean) => {
+      'worklet';
+      cancelAnimation(value);
+      value.value = withTiming(target, {
+        duration: sourcePlayerAnimationDuration(300, value.value, target, reduce),
+        easing: Easing.linear,
+        reduceMotion: ReduceMotion.Never,
+      });
+    })(playing ? 1 : 0, reduced);
   }, [playing, value, reduced]);
   useEffect(() => () => cancelAnimation(value), [value]);
   return (

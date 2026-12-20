@@ -1,6 +1,5 @@
-import { useEffect, useRef, useState, type PropsWithChildren } from 'react';
+import { useRef, useState, type PropsWithChildren } from 'react';
 import {
-  AccessibilityInfo,
   Animated,
   Easing,
   Pressable,
@@ -8,6 +7,8 @@ import {
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
+
 /** Flutter _ExpressiveAction：按下 150ms 缩到 .97 / 圆角16，松开300ms回弹。 */
 export function ExpressiveAction({
   children,
@@ -30,21 +31,7 @@ export function ExpressiveAction({
   const progress = useRef(new Animated.Value(0)).current;
   const shape = useRef(new Animated.Value(0)).current;
   const [pressed, setPressed] = useState(false);
-  const [reduced, setReduced] = useState(false);
-  useEffect(() => {
-    let live = true;
-    void AccessibilityInfo.isReduceMotionEnabled().then(value => {
-      if (live) setReduced(value);
-    });
-    const sub = AccessibilityInfo.addEventListener(
-      'reduceMotionChanged',
-      setReduced,
-    );
-    return () => {
-      live = false;
-      sub.remove();
-    };
-  }, []);
+  const reduced = useReducedMotion();
   const change = (pressed: boolean) => {
     setPressed(pressed);
     progress.stopAnimation();

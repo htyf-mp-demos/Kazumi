@@ -5,13 +5,15 @@ export async function saveSourcePlayerScreenshot(ports: {
   isCurrent: () => boolean;
   feedback: () => void;
   capture: () => Promise<string | null>;
+  release?: (uri: string) => Promise<void>;
   save: (uri: string) => Promise<{ isSuccess: boolean; errorMessage?: string }>;
   toast: (message: string) => void;
 }) {
   if (!ports.isCurrent()) return;
   ports.feedback();
+  let image: string | null = null;
   try {
-    const image = await ports.capture();
+    image = await ports.capture();
     if (!ports.isCurrent()) return;
     if (!image) {
       ports.toast('截图失败：未获取到图像');
@@ -22,5 +24,7 @@ export async function saveSourcePlayerScreenshot(ports: {
       ports.toast(`截图保存失败：${result.errorMessage ?? 'null'}`);
   } catch (error) {
     if (ports.isCurrent()) ports.toast(`截图失败：${String(error)}`);
+  } finally {
+    if (image) await ports.release?.(image);
   }
 }

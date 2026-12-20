@@ -56,3 +56,15 @@ it.each(['', 'file:///private/control'])(
   expect(request).toHaveBeenCalledTimes(1);
   },
 );
+
+it('sends the episode title as escaped DIDL-Lite metadata', async () => {
+  const url = 'http://192.168.1.20/device.xml';
+  const request = jest.fn()
+    .mockResolvedValueOnce({ ok: true, url, text: async () => description('/control') })
+    .mockResolvedValue({ ok: true });
+  globalThis.fetch = request;
+  await castToDevice(url, 'https://media.test/video.mp4', 'A & B · 第 1 集');
+  expect(request.mock.calls[1][1].body).toContain(
+    '&lt;dc:title&gt;A &amp;amp; B · 第 1 集&lt;/dc:title&gt;',
+  );
+});

@@ -1,4 +1,3 @@
-import { View } from 'react-native';
 import type { PluginRule } from '@/collector';
 import { SourceRuleDialog } from '@/components/SourceRuleDialog';
 import { SourceRuleOption } from '@/components/SourceRuleOption';
@@ -9,7 +8,6 @@ import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import { useThemeColors } from '@/theme/colors';
 export type RuleAddSource = 'catalog' | 'clipboard' | 'file' | 'folder' | 'create';
 function AddDialog({ select }: { select: (source?: RuleAddSource) => void }) {
-  const palette = useThemeColors();
   return (
     <SourceRuleDialog
       title="添加规则"
@@ -17,10 +15,6 @@ function AddDialog({ select }: { select: (source?: RuleAddSource) => void }) {
       onClose={() => select()}
       actions={[{ kind: 'text', label: '取消', onPress: () => select() }]}
     >
-      <FlutterText variant="bodyMedium" style={{ color: palette.text }}>
-        选择一种方式，添加新的番剧来源。
-      </FlutterText>
-      <View style={{ height: 20 }} />
       <SourceRuleOption
         highlight
         icon="repository"
@@ -111,12 +105,6 @@ function DeleteDialog({
     >
       <FlutterText variant="titleMedium" style={{ color: palette.text }}>
         {names.slice(0, 5).join('、') + (names.length > 5 ? ' 等' : '')}
-      </FlutterText>
-      <FlutterText
-        variant="bodyMedium"
-        style={{ marginTop: 12, color: palette.text }}
-      >
-        删除后将不再使用这些来源搜索番剧。你可以稍后重新导入规则。
       </FlutterText>
     </SourceRuleDialog>
   );

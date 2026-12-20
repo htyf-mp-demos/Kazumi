@@ -7,8 +7,8 @@
     "manage": 480
   },
   "sourceFiles": {
-    "../lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
-    "../lib/pages/plugin_editor/plugin_view_page.dart": "815ae337aae2fd2b2744b1d02301b7a960dc5b7ec6036617ef317ad77dd1680f"
+    "../../../github/Kazumi/lib/pages/plugin_editor/plugin_catalog_view.dart": "a7106d441087c35b51ec3b4c363fc8a8d0ea735ec3c5f1daed88134a9ca2ad3e",
+    "../../../github/Kazumi/lib/pages/plugin_editor/plugin_view_page.dart": "815ae337aae2fd2b2744b1d02301b7a960dc5b7ec6036617ef317ad77dd1680f"
   },
   "copies": {
     "probe.dart": "102dbaddb9702f3d96922497151120d8fbeedf82504c000d05010eae3fdd71de",

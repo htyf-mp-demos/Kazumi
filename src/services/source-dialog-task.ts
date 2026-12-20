@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import {
   SourceDialogHandle,
   type SourceDialogRoutes,
+  type SourceDialogAnimationStyle,
 } from '@/services/source-dialog-routes';
 
 export type SourceTaskLoading = {
@@ -211,8 +212,10 @@ export class SourceDialogTask<C = never> {
   }
   async show<T extends NonNullable<unknown>>({
     builder,
+    animationStyle,
     clickMaskDismiss = true,
   }: {
+    animationStyle?: SourceDialogAnimationStyle;
     builder: (
       handle: SourceDialogHandle<T>,
       clickMaskDismiss: boolean,
@@ -227,6 +230,8 @@ export class SourceDialogTask<C = never> {
         this.owner.environment.show(
           () => builder(dialog, clickMaskDismiss),
           dialog,
+          undefined,
+          animationStyle,
         ),
       );
       if (result == null) {

@@ -8,7 +8,7 @@ test.each(cases)('actual original compound string escape: $id', c => {
   expect(targetOperation(c)).toEqual(expected);
 });
 test('retains the seven actual original escape-condition counterexamples', () => {
-  const before = require('../.htyf-migration/evidence/provider173/superseded-expression-before/comparison.json');
+  const before = require('../test-support/reference-results/provider173/superseded-expression-before/comparison.json');
   expect(before.differences).toHaveLength(7);
   expect(
     before.records.find((r: any) => r.id === 'vertical-tab').source.nodes,

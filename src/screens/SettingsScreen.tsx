@@ -1,3 +1,4 @@
+import { modes, shaders } from '@/utils/resolution-options';
 import { DanmakuSettings } from '@/components/DanmakuSettings';
 import { DanmakuShieldEditor } from '@/components/DanmakuShieldEditor';
 import { PlayerSettings } from '@/components/PlayerSettings';
@@ -8,7 +9,7 @@ import { DownloadSettings } from '@/components/DownloadSettings';
 /** TODO(htyf-native): mpv/GLSL 超分、硬件快捷键、ECH/应用代理依赖缺失的宿主接口；见 docs/htyf-migration-gaps.md。 */
 import { useThemeColors } from '@/theme/colors';
 import { AppText as Text } from '@/components/AppText';
-import { Pressable, ScrollView, View } from 'react-native';
+import { Platform, Pressable, ScrollView, View } from 'react-native';
 import {
   useNavigation,
   useRoute,
@@ -376,14 +377,33 @@ export function SettingsDetailScreen({
           <Body>当前宿主尚未提供屏幕显示模式与刷新率切换接口。</Body>
         </Section>
       ) : null}
-      {category === 'decoder' || category === 'super-resolution' ? (
-        <Section title={category === 'decoder' ? '解码与渲染' : '超分辨率'}>
-          <Body>
-            {category === 'decoder'
-              ? '采用系统媒体播放器的硬件解码、音频与渲染策略。源版的 mpv 解码器、OpenSLES 和自定义渲染器不能直接应用。'
-              : '当前宿主播放器没有可调用的 Anime4K / GLSL 超分辨率接口。视频按原画质播放。'}
-          </Body>
+      {category === 'decoder' ? (
+        <Section title="解码与渲染">
+          <Body>采用系统媒体播放器的硬件解码、音频与渲染策略。源版的 mpv 解码器、OpenSLES 和自定义渲染器不能直接应用。</Body>
         </Section>
+      ) : null}
+      {category === 'super-resolution' ? (
+        <>
+          <SettingsGroup title="档位">
+            {modes.map(option => (
+              <SettingsItem key={option.value} radio title={option.label}
+                description={option.description} checked={s.defaultSuperResolutionMode === option.value}
+                value={<ResolutionRadio selected={s.defaultSuperResolutionMode === option.value} />}
+                onPress={() => set('defaultSuperResolutionMode', option.value)} />
+            ))}
+          </SettingsGroup>
+          {Platform.OS === 'android' ? (
+            <SettingsGroup title="着色器">
+              {shaders.map(option => (
+                <SettingsItem key={option.value} radio title={option.label}
+                  description={option.description} checked={s.superResolutionShader === option.value}
+                  value={<ResolutionRadio selected={s.superResolutionShader === option.value} />}
+                  onPress={() => set('superResolutionShader', option.value)} />
+              ))}
+            </SettingsGroup>
+          ) : null}
+          <Body>当前宿主播放器没有可调用的 Anime4K / GLSL 超分辨率接口。仅保存偏好，视频按原画质播放。</Body>
+        </>
       ) : null}
       {task.error || task.message ? (
         <Section title={task.error ? '操作失败' : '操作结果'}>
@@ -399,5 +419,18 @@ export function SettingsDetailScreen({
         </Section>
       ) : null}
     </Page>
+  );
+}
+
+function ResolutionRadio({ selected }: { selected: boolean }) {
+  const palette = useThemeColors();
+  return (
+    <View style={{ width: 48, height: 48, alignItems: 'center', justifyContent: 'center' }}>
+      <View style={{ width: 20, height: 20, borderRadius: 10, borderWidth: 2,
+        borderColor: selected ? palette.primary : palette.textSecondary,
+        alignItems: 'center', justifyContent: 'center' }}>
+        {selected ? <View style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: palette.primary }} /> : null}
+      </View>
+    </View>
   );
 }

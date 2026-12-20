@@ -114,10 +114,16 @@ it('restarts completed playback from the HUD, double tap and imperative resume w
     tree.root.findByProps({
       testID: 'player-tap-surface',
     }).props;
+  const tap = () => {
+    tree.root.findByProps({ testID: 'player-gesture-surface' }).props
+      .onTouchStart({ nativeEvent: { pageX: 200, pageY: 100 } });
+    surface().onPressOut();
+    surface().onPress();
+  };
   await Renderer.act(async () => {
-    surface().onPress();
+    tap();
     jest.advanceTimersByTime(100);
-    surface().onPress();
+    tap();
   });
   expect(mockSeek).toHaveBeenLastCalledWith(0);
   expect(hud().paused).toBe(false);

@@ -36,6 +36,8 @@ export type SourceSnackBarProps = {
   message: string;
   duration?: number;
   bottomOffset?: number;
+  /** Width of a centered sheet hosting a local ScaffoldMessenger. */
+  containerWidth?: number;
   hiding?: boolean;
   actionDisabled?: boolean;
   actionLabel?: string;
@@ -54,12 +56,17 @@ export function SourceSnackBarSurface(props: SourceSnackBarProps) {
     message,
     duration = 2000,
     bottomOffset = 0,
+    containerWidth,
     actionLabel,
     actionDisabled = false,
   } = props;
   const palette = useThemeColors();
   const insets = useSafeAreaInsets();
   const { width, height, fontScale } = useWindowDimensions();
+  const containerLeft =
+    containerWidth === undefined ? 0 : Math.max(0, (width - containerWidth) / 2);
+  const explicitLocalWidth = containerWidth !== undefined && width > 840;
+  const horizontalMargin = explicitLocalWidth ? 0 : 15;
   const reduced = useReducedMotion();
   const accessible = useAccessibleNavigation();
   const systemFont = useSettingsStore(s => s.settings.useSystemFont);
@@ -153,7 +160,7 @@ export function SourceSnackBarSurface(props: SourceSnackBarProps) {
       ? measureFlutterTextWidth(actionLabel, 14, 500, 0.1)
       : undefined;
   const layout = sourceToastActionLayout(
-    width,
+    containerWidth ?? width,
     labelWidth ?? (nativeMetric.key === metricKey ? nativeMetric.width : 0),
     !!actionLabel,
     fontScale,
@@ -321,8 +328,8 @@ export function SourceSnackBarSurface(props: SourceSnackBarProps) {
             insets.bottom + bottomOffset,
             keyboardTop === null ? 0 : height - keyboardTop,
           ),
-          left: insets.left + 15,
-          right: insets.right + 15,
+          left: Math.max(0, insets.left - containerLeft) + horizontalMargin,
+          right: Math.max(0, insets.right - containerLeft) + horizontalMargin,
           zIndex: 9500,
           elevation: 9500,
           overflow: 'hidden',

@@ -14,6 +14,8 @@ const mockRule = {
   searchList: '//li',
 };
 jest.mock('@react-navigation/native', () => ({
+  NavigationContext: require('react').createContext(undefined),
+  NavigationRouteContext: require('react').createContext(undefined),
   useNavigation: () => ({ navigate: mockNavigate, goBack: mockBack }),
   useRoute: () => ({ params: { rule: mockRule } }),
 }));
@@ -196,3 +198,5 @@ it('retains an unsaved script draft when storage fails and rejects an empty scri
     expect(usePluginStore.getState().installedRules[0].scriptSource?.code).toBe('updated source');
   } finally { delete rule.scriptSource; }
 });
+
+jest.mock('react-native-reanimated', () => require('../test-support/image-field-native-mock.cjs'));

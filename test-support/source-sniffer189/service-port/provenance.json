@@ -2,17 +2,17 @@
   "test-support/source-sniffer189/service-port/kazumi/lib/services/video_source/webview_video_source_service.dart": {
     "sha256": "f29c9e39369298c73683371279026af55a8dc983dd1bda6c7478a5ba98d55157",
     "role": "byte-exact Source",
-    "originalSource": "../lib/services/video_source/webview_video_source_service.dart"
+    "originalSource": "../../../github/Kazumi/lib/services/video_source/webview_video_source_service.dart"
   },
   "test-support/source-sniffer189/service-port/kazumi/lib/services/video_source/video_source_format.dart": {
     "sha256": "dc618a4814b5fd9ac0a325e458622227f1802c9723b7fab5d40b45409fd82436",
     "role": "byte-exact Source",
-    "originalSource": "../lib/services/video_source/video_source_format.dart"
+    "originalSource": "../../../github/Kazumi/lib/services/video_source/video_source_format.dart"
   },
   "test-support/source-sniffer189/service-port/kazumi/lib/services/video_source/video_source_service.dart": {
     "sha256": "6c603097f8fdd9d104a5430825363ad19256bff969792e6a025b092af5fdf474",
     "role": "byte-exact Source",
-    "originalSource": "../lib/services/video_source/video_source_service.dart"
+    "originalSource": "../../../github/Kazumi/lib/services/video_source/video_source_service.dart"
   },
   "test-support/source-sniffer189/service-port/kazumi/lib/webview/video/video_webview_controller.dart": {
     "sha256": "229bce7ee191c1e1d5abe36e15b0ae9f42227d8f0cdb018bf479d5d48c70d045",

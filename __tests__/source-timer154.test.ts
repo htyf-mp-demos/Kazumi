@@ -88,3 +88,84 @@ test.each(cases.timer)(
     jest.useRealTimers();
   },
 );
+
+test('an expired dialog cannot restart or extend a replacement countdown', () => {
+  jest.useFakeTimers();
+  let repeat: () => void = () => { throw Error('Expected an expiry dialog'); };
+  const toast = jest.fn();
+  const service = new SourceTimedShutdownService({
+    showExpiry: (handle, action, onDismiss) => {
+      handle.attach({ isActive: () => true, dismiss: onDismiss });
+      repeat = action;
+    },
+    toast,
+    error: jest.fn(),
+  });
+  try {
+    service.start(1);
+    jest.advanceTimersByTime(60_000);
+    service.start(15);
+    jest.advanceTimersByTime(3000);
+    repeat();
+    expect(service.getSnapshot()).toMatchObject({ minutes: 15, remaining: 897 });
+    expect(toast).not.toHaveBeenCalled();
+  } finally {
+    service.cancel();
+    jest.useRealTimers();
+  }
+});
+
+test.each(['cancel', 'replace'])('an obsolete tick after %s cannot affect the player', action => {
+  jest.useFakeTimers();
+  const intervals = jest.spyOn(globalThis, 'setInterval');
+  const showExpiry = jest.fn();
+  const pause = jest.fn();
+  const service = new SourceTimedShutdownService({ showExpiry, toast: jest.fn(), error: jest.fn() });
+  try {
+    service.start(1, pause);
+    const oldTick = intervals.mock.calls.at(-1)![0] as () => void;
+    jest.advanceTimersByTime(59_000);
+    if (action === 'cancel') service.cancel();
+    else service.start(15, pause);
+    const snapshot = service.getSnapshot();
+    oldTick();
+    expect(service.getSnapshot()).toEqual(snapshot);
+    expect(showExpiry).not.toHaveBeenCalled();
+    expect(pause).not.toHaveBeenCalled();
+    if (action === 'replace') {
+      jest.advanceTimersByTime(1000);
+      expect(service.getSnapshot().remaining).toBe(899);
+    }
+  } finally {
+    service.cancel();
+    intervals.mockRestore();
+    jest.useRealTimers();
+  }
+});
+
+test.each(['expiry callback', 'tick subscriber'])('a restart from the %s retires the previous expiry dialog', source => {
+  jest.useFakeTimers();
+  const showExpiry = jest.fn();
+  const pauseNext = jest.fn();
+  const service = new SourceTimedShutdownService({ showExpiry, error: jest.fn(), toast: jest.fn() });
+  let restarted = false;
+  const restart = () => {
+    if (restarted) return;
+    restarted = true;
+    service.start(15, pauseNext);
+  };
+  const unsubscribe = service.subscribe(() => {
+    if (source === 'tick subscriber' && service.getSnapshot().ticks === 1) restart();
+  });
+  try {
+    service.start(1, source === 'expiry callback' ? restart : undefined);
+    jest.advanceTimersByTime(60_000);
+    expect(service.getSnapshot()).toMatchObject({ active: true, minutes: 15, remaining: 900 });
+    expect(pauseNext).not.toHaveBeenCalled();
+    expect(showExpiry).not.toHaveBeenCalled();
+  } finally {
+    unsubscribe();
+    service.cancel();
+    jest.useRealTimers();
+  }
+});

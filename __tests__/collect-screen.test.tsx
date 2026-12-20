@@ -33,7 +33,10 @@ jest.mock('react-native-reanimated', () => ({
   ...require('../test-support/image-field-native-mock.cjs'),
   runOnJS: (fn: Function) => fn,
 }));
-jest.mock('@react-navigation/native', () => ({ useNavigation: () => mockNav }));
+jest.mock('@react-navigation/native', () => ({
+  NavigationContext: require('react').createContext(undefined),
+  NavigationRouteContext: require('react').createContext(undefined),
+  useNavigation: () => mockNav }));
 jest.mock('react-native-safe-area-context', () => ({
   useSafeAreaInsets: () => ({ top: 62, bottom: 34, left: 0, right: 0 }),
 }));

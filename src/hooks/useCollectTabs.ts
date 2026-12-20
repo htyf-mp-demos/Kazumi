@@ -211,8 +211,9 @@ export function useCollectTabs(
         const value = e.nativeEvent.contentOffset.x / Math.max(1, width);
         lastPage.current = value;
         page.setValue(value);
-        if (Math.abs(value - current.current) > 1) {
-          const index = Math.max(0, Math.min(5, Math.round(value)));
+        // A swipe selects its dominant page immediately, including on reversal.
+        const index = Math.max(0, Math.min(5, Math.round(value)));
+        if (index !== current.current) {
           controller.current.previousIndex = current.current;
           controller.current.index = index;
           current.current = index;

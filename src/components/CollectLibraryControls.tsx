@@ -1,6 +1,6 @@
+import { SourceConnectedButtons } from '@/components/SourceConnectedButtons';
 import {
   memo,
-  useEffect,
   useLayoutEffect,
   useRef,
   useState,
@@ -8,13 +8,11 @@ import {
 } from 'react';
 import {
   Animated,
-  Easing,
   Pressable,
   ScrollView,
   TextInput,
   View,
   useWindowDimensions,
-  type TextStyle,
 } from 'react-native';
 import { FlutterLabel } from '@/components/FlutterLabel';
 import { FlutterText as Text } from '@/components/FlutterText';
@@ -24,7 +22,6 @@ import { MaterialMenu } from '@/components/MaterialMenu';
 import type { MenuAnchor } from '@/components/RuleCard';
 import { useSourceTabStrip } from '@/hooks/useSourceTabStrip';
 import { useKeyboardAppearance } from '@/hooks/useKeyboardAppearance';
-import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { useSettingsStore } from '@/stores/settings-store';
 import { measureFlutterTextWidth } from '@/services/flutter-font';
 import { useThemeColors } from '@/theme/colors';
@@ -152,7 +149,7 @@ export function CollectCategories({
                 accessibilityState={{ selected: tabs.selected === index }}
                 accessibilityLabel={`${label}，${count(type)} 部`}
                 onPress={() => tabs.select(index)}
-                style={({ pressed }) => ({
+                style={{
                   width: tabWidth,
                   height: 50,
                   paddingHorizontal: 18,
@@ -160,10 +157,7 @@ export function CollectCategories({
                   alignItems: 'center',
                   justifyContent: 'center',
                   borderRadius: 24,
-                  backgroundColor: pressed
-                    ? palette.primary + '14'
-                    : 'transparent',
-                })}
+                }}
               >
                 <CollectCategoryLabel tabs={tabs} index={index} label={label} />
               </Pressable>
@@ -201,12 +195,7 @@ const CollectCategoryLabel = memo(function CollectCategoryLabel({
           palette.onPrimaryContainer,
           weight,
         ),
-        fontWeight: String(
-          Math.max(
-            100,
-            Math.min(900, Math.round((500 + 200 * weight) / 100) * 100),
-          ),
-        ) as TextStyle['fontWeight'],
+        fontWeight: index === tabs.selected ? '700' : '500',
         textAlign: 'center',
       }}
     >
@@ -359,93 +348,14 @@ export function CollectLayoutSwitch({
   onChange: (v: CollectLayout) => void;
 }) {
   return (
-    <View style={{ flexDirection: 'row', gap: 2 }}>
-      {(['cards', 'list'] as const).map(v => (
-        <CollectLayoutButton
-          key={v}
-          value={v}
-          selected={v === value}
-          onPress={() => onChange(v)}
-        />
-      ))}
-    </View>
-  );
-}
-function CollectLayoutButton({
-  value,
-  selected,
-  onPress,
-}: {
-  value: CollectLayout;
-  selected: boolean;
-  onPress: () => void;
-}) {
-  const palette = useThemeColors(),
-    reduced = useReducedMotion(),
-    [pressed, setPressed] = useState(false),
-    left = useRef(
-      new Animated.Value(selected || value === 'cards' ? 24 : 8),
-    ).current,
-    right = useRef(
-      new Animated.Value(selected || value === 'list' ? 24 : 8),
-    ).current;
-  useEffect(() => {
-    const animate = (v: Animated.Value, toValue: number) =>
-      Animated.timing(v, {
-        toValue,
-        duration: reduced ? 0 : 200,
-        easing: Easing.bezier(0.4, 0, 0.2, 1),
-        useNativeDriver: false,
-      });
-    Animated.parallel([
-      animate(left, pressed ? 12 : selected || value === 'cards' ? 24 : 8),
-      animate(right, pressed ? 12 : selected || value === 'list' ? 24 : 8),
-    ]).start();
-    return () => {
-      left.stopAnimation();
-      right.stopAnimation();
-    };
-  }, [selected, pressed, value, reduced, left, right]);
-  return (
-    <Animated.View
-      style={{
-        borderTopLeftRadius: left,
-        borderBottomLeftRadius: left,
-        borderTopRightRadius: right,
-        borderBottomRightRadius: right,
-        overflow: 'hidden',
-        backgroundColor: selected
-          ? palette.secondaryContainer
-          : palette.surface,
-      }}
-    >
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={value === 'cards' ? '卡片布局' : '列表布局'}
-        accessibilityState={{ selected }}
-        onPress={onPress}
-        onPressIn={() => setPressed(true)}
-        onPressOut={() => setPressed(false)}
-        style={{
-          width: 48,
-          height: 48,
-          alignItems: 'center',
-          justifyContent: 'center',
-          backgroundColor: pressed
-            ? (selected
-                ? palette.onSecondaryContainer
-                : palette.textSecondary) + '1a'
-            : 'transparent',
-        }}
-      >
-        <AppIcon
-          name={value === 'cards' ? 'gridViewRounded' : 'viewListRounded'}
-          size={24}
-          color={
-            selected ? palette.onSecondaryContainer : palette.textSecondary
-          }
-        />
-      </Pressable>
-    </Animated.View>
+    <SourceConnectedButtons<CollectLayout>
+      segments={[
+        { value: 'cards', tooltip: '卡片布局', icon: 'gridViewRounded' },
+        { value: 'list', tooltip: '列表布局', icon: 'viewListRounded' },
+      ]}
+      selected={value}
+      onSelected={onChange}
+      expanded={false}
+    />
   );
 }

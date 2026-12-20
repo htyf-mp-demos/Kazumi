@@ -27,7 +27,7 @@ test('resolver is last100 FIFO, each attempt clears and hides, stale/disposed ta
     lines: ['current'],
   });
 });
-test('actual player log is unbounded and retained across source replacement, no invented params', () => {
+test('player logs remain unbounded within a playback and reset on player replacement', () => {
   const debug = new SourcePlayerDebug();
   expect(debug.getSnapshot()).toMatchObject({
     width: 0,
@@ -42,12 +42,14 @@ test('actual player log is unbounded and retained across source replacement, no 
     logs: [],
   });
   for (let i = 0; i < 501; i++) debug.appendNativeLog(`raw ${i}`);
-  debug.setUrl('next');
   expect(debug.getSnapshot().logs.length).toBe(501);
   expect(debug.getSnapshot().logs[0]).toBe('raw 0');
+  debug.beginPlayback('next');
+  expect(debug.getSnapshot()).toMatchObject({ url: 'next', logs: [] });
+  debug.appendNativeLog('new player');
   debug.dispose();
   debug.appendNativeLog('late');
-  expect(debug.getSnapshot().logs).toHaveLength(501);
+  expect(debug.getSnapshot().logs).toEqual(['new player']);
 });
 test('Source detail sheet is .86 portrait/tablet and .95 only compact landscape; existing defaults preserved', () => {
   expect(sourceSheetSize(393, 852, 0.86, 0.95)).toEqual({

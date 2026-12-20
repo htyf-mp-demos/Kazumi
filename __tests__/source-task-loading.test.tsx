@@ -190,3 +190,33 @@ it('owns live tasks after development effect replay and permanently rejects a st
   expect(action).not.toHaveBeenCalled();
   expect(stale.isRunning).toBe(false);
 });
+
+it('keeps a covered task running and restores cancellation when it is current again', async () => {
+  const handle = new SourceDialogHandle();
+  const cancel = jest.fn(() => handle.dismiss());
+  await Renderer.act(async () => {
+    sourceDialogRoutes.show(
+      () => <SourcePlaylistLoading onCancel={cancel} maskDismiss />,
+      handle,
+    );
+    view = Renderer.create(<SourceDialogRouteHost />);
+  });
+  const barrier = get('source-task-loading-barrier');
+  const press = barrier.props.onPress;
+  const escape = view!.root.findAllByProps({ accessibilityViewIsModal: true })
+    .find(node => typeof node.props.onAccessibilityEscape === 'function')
+    ?.props.onAccessibilityEscape;
+  await Renderer.act(async () => {
+    sourceDialogRoutes.show(() => <MockView />);
+    press();
+  });
+  expect(cancel).not.toHaveBeenCalled();
+  expect(barrier.props.accessible).toBe(false);
+  await Renderer.act(async () => { escape(); });
+  expect(cancel).not.toHaveBeenCalled();
+  await Renderer.act(async () => { sourceDialogRoutes.back(); });
+  await Renderer.act(async () => { escape(); press(); });
+  expect(cancel).not.toHaveBeenCalled();
+  await Renderer.act(async () => { get('source-task-loading-barrier').props.onPress(); });
+  expect(cancel).toHaveBeenCalledTimes(1);
+});

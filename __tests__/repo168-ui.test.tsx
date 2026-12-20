@@ -108,7 +108,8 @@ test('real rule shop mounts,loads,retains stale data on failure,retries and inst
     view = Renderer.create(<PluginCatalog />);
   });
   expect(instances).toHaveLength(1);
-  expect(control('刷新规则列表').props.accessibilityState.disabled).toBe(true);
+  expect(control('正在加载规则列表').props.accessibilityState)
+    .toMatchObject({ disabled: true, busy: true });
   await respond(JSON.stringify([null, meta]));
   expect(text()).toContain('A');
   expect(control('安装 A')).toBeDefined();

@@ -1,4 +1,10 @@
+jest.mock('@/components/SourceIconButton', () =>
+  require('../test-support/search175-icon-session-boundary.cjs'),
+);
 import React from 'react';
+import { I18nManager, ScrollView } from 'react-native';
+import { usePanGesture } from 'react-native-gesture-handler';
+import Svg from 'react-native-svg';
 import Renderer from 'react-test-renderer';
 import {
   PlayerDanmakuSettingsSheet,
@@ -13,7 +19,9 @@ import {
 } from '@/components/SettingsControls';
 import { MaterialChip } from '@/components/MaterialUi';
 import { SourceRouteBottomSheet } from '@/components/SourceRouteBottomSheet';
+import { SourceDialogRouteContext } from '@/components/SourceDialogRouteContext';
 import { SourceSheetPager } from '@/components/SourceSheetPager';
+import { SourceIconButton } from '@/components/SourceIconButton';
 import { PlayerDanmakuCanvas } from '@/services/player-danmaku-canvas';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import { useSettingsStore } from '@/stores/settings-store';
@@ -37,7 +45,7 @@ jest.mock('react-native-safe-area-context', () => ({
 jest.mock('react-native-gesture-handler', () => ({
   ScrollView: require('react-native').ScrollView,
   GestureDetector: ({ children }: { children: React.ReactNode }) => children,
-  usePanGesture: (options: unknown) => options,
+  usePanGesture: jest.fn((options: unknown) => options),
 }));
 let tree: Renderer.ReactTestRenderer | undefined;
 const store = () => useSettingsStore.getState();
@@ -54,6 +62,82 @@ const slider = (title: string) =>
   tree!.root
     .findAllByType(SettingsSliderTile)
     .find(n => n.props.title === title)!;
+
+test.each([false, true])('the M3 slider follows painted endpoint direction, RTL %s', async rtl => {
+  const onChange = jest.fn();
+  const previousDirection = I18nManager.isRTL;
+  I18nManager.isRTL = rtl;
+  try {
+    await render(
+      <MaterialSlider label="校准" min={0} max={100} value={50} onChange={onChange} />,
+    );
+    const target = tree!.root.findAllByProps({ accessibilityLabel: '校准' })
+      .find(node => typeof node.props.onAccessibilityAction === 'function')!;
+    await Renderer.act(async () =>
+      target.props.onLayout({ nativeEvent: { layout: { width: 100 } } }),
+    );
+    expect(tree!.root.findByType(Svg).props.style).toEqual(
+      rtl ? { transform: [{ scaleX: -1 }] } : undefined,
+    );
+    await Renderer.act(async () => {
+      target.props.onPress({ nativeEvent: { locationX: 8 } });
+      target.props.onPress({ nativeEvent: { locationX: 92 } });
+      target.props.onAccessibilityAction({ nativeEvent: { actionName: 'activate' } });
+      target.props.onAccessibilityAction({ nativeEvent: { actionName: 'increment' } });
+    });
+    expect(onChange.mock.calls).toEqual(
+      rtl ? [[100], [0], [51]] : [[0], [100], [51]],
+    );
+  } finally {
+    I18nManager.isRTL = previousDirection;
+  }
+});
+test('a terminated settings slider drag cannot submit more changes', async () => {
+  const onChange = jest.fn();
+  await render(<MaterialSlider label="校准" min={0} max={100} value={50} onChange={onChange} />);
+  const target = tree!.root.findAllByProps({ accessibilityLabel: '校准' })
+    .find(node => typeof node.props.onLayout === 'function')!;
+  await Renderer.act(async () =>
+    target.props.onLayout({ nativeEvent: { layout: { width: 100 } } }),
+  );
+  const pan = jest.mocked(usePanGesture).mock.calls.at(-1)![0]!;
+  await Renderer.act(async () => {
+    pan.onActivate?.({ x: 50 } as never);
+    pan.onDeactivate?.({ x: 70, canceled: true } as never);
+    if (typeof pan.onUpdate === 'function') pan.onUpdate({ x: 70 } as never);
+    pan.onDeactivate?.({ x: 70, canceled: false } as never);
+  });
+  expect(onChange).not.toHaveBeenCalled();
+  await Renderer.act(async () => {
+    pan.onActivate?.({ x: 50 } as never);
+    pan.onDeactivate?.({ x: 92, canceled: false } as never);
+  });
+  expect(onChange.mock.calls).toEqual([[100]]);
+});
+
+test('a slider releases horizontal paging after touch end or when its page becomes inactive', async () => {
+  const view = (active: boolean) => (
+    <SourceSheetPager labels={['外观', '播放']} width={400} active={active}>
+      {index => index === 0 ? (
+        <MaterialSlider label="校准" min={0} max={100} value={50} onChange={jest.fn()} />
+      ) : null}
+    </SourceSheetPager>
+  );
+  await render(view(true));
+  const pager = tree!.root.findAllByType(ScrollView).find(node => node.props.horizontal)!;
+  const target = tree!.root.findAllByProps({ accessibilityLabel: '校准' })
+    .find(node => typeof node.props.onTouchStart === 'function')!;
+  expect(pager.props.scrollEnabled).toBe(true);
+  await Renderer.act(async () => target.props.onTouchStart({ nativeEvent: { locationX: 50 } }));
+  expect(pager.props.scrollEnabled).toBe(false);
+  await Renderer.act(async () => target.props.onTouchEnd());
+  expect(pager.props.scrollEnabled).toBe(true);
+  await Renderer.act(async () => target.props.onTouchStart({ nativeEvent: { locationX: 50 } }));
+  await Renderer.act(async () => tree!.update(view(false)));
+  await Renderer.act(async () => tree!.update(view(true)));
+  expect(pager.props.scrollEnabled).toBe(true);
+});
+
 beforeEach(() => {
   jest.useFakeTimers();
   store().reset();
@@ -167,8 +251,9 @@ test.each(cases.offset)(
 test('uses source connected pages and default 75% route height', async () => {
   initialize();
   const canvas = new PlayerDanmakuCanvas(store().settings);
+  const close = jest.fn();
   await render(
-    <PlayerDanmakuSettingsSheet canvas={canvas} onClose={() => {}} />,
+    <PlayerDanmakuSettingsSheet canvas={canvas} onClose={close} />,
   );
   expect(tree!.root.findByType(SourceSheetPager).props.labels).toEqual([
     '外观',
@@ -177,6 +262,10 @@ test('uses source connected pages and default 75% route height', async () => {
   expect(tree!.root.findByType(SourceRouteBottomSheet).props.heightFactor).toBe(
     0.75,
   );
+  const dismiss = tree!.root.findByType(SourceIconButton);
+  expect(dismiss.props).toMatchObject({ label: '关闭', icon: 'close' });
+  await Renderer.act(async () => dismiss.props.onPress());
+  expect(close).toHaveBeenCalledTimes(1);
 });
 test('dismissed player owner cannot persist or apply old sheet controls', async () => {
   initialize();
@@ -250,6 +339,35 @@ test('offset callback retained by an obsolete owner cannot change storage', asyn
   expect(store().settings.danmakuTimeOffset).toBe(0);
   expect(canvas.getSnapshot().generation).toBe(0);
 });
+test('covered danmaku settings retire queued appearance and calibration changes after returning', async () => {
+  initialize();
+  const canvas = new PlayerDanmakuCanvas(store().settings);
+  void sourceDialogRoutes.show(() => null);
+  const id = sourceDialogRoutes.current!.id;
+  type Route = NonNullable<React.ContextType<typeof SourceDialogRouteContext>>;
+  const progress = { value: 1 } as Route['progress'];
+  for (const mode of ['appearance', 'offset'] as const) {
+    const surface = (isCurrent: boolean) => (
+      <SourceDialogRouteContext.Provider value={{ id, progress, isCurrent, reversing: false }}>
+        {mode === 'appearance'
+          ? <PlayerDanmakuSettingsSheet canvas={canvas} onClose={() => {}} />
+          : <DanmakuTimeOffsetSheet canvas={canvas} onClose={() => {}} />}
+      </SourceDialogRouteContext.Provider>
+    );
+    if (!tree) await render(surface(true));
+    else await Renderer.act(async () => tree!.update(surface(true)));
+    const change = () => tree!.root.findAllByType(MaterialSlider)[0].props.onChange;
+    const stale = change();
+    const current = store().settings;
+    const value = mode === 'appearance' ? 28 : 60;
+    await Renderer.act(async () => tree!.update(surface(false)));
+    await Renderer.act(async () => tree!.update(surface(true)));
+    await Renderer.act(async () => stale(value));
+    expect(store().settings).toBe(current);
+    await Renderer.act(async () => change()(value));
+    expect(store().settings).not.toBe(current);
+  }
+});
 test('revoked owner prevents opening a destination after settings pop', async () => {
   initialize();
   const canvas = new PlayerDanmakuCanvas(store().settings);
@@ -290,4 +408,20 @@ test('nested shield cannot start an add from a disposed player owner', async () 
     await add();
   });
   expect(store().settings.danmakuShield).not.toContain('owned-rule');
+});
+
+test('page width follows the sheet inside asymmetric side insets', async () => {
+  const dimensions = jest.spyOn(require('react-native'), 'useWindowDimensions')
+    .mockReturnValue({ width: 402, height: 874, scale: 3, fontScale: 1 });
+  const safe = jest.spyOn(require('react-native-safe-area-context'), 'useSafeAreaInsets')
+    .mockReturnValue({ top: 62, bottom: 34, left: 14, right: 6 });
+  try {
+    initialize();
+    const canvas = new PlayerDanmakuCanvas(store().settings);
+    await render(<PlayerDanmakuSettingsSheet canvas={canvas} onClose={jest.fn()} />);
+    expect(tree!.root.findByType(SourceSheetPager).props.width).toBe(382);
+  } finally {
+    safe.mockRestore();
+    dimensions.mockRestore();
+  }
 });

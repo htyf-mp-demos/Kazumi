@@ -29,6 +29,7 @@ jest.mock('@gorhom/bottom-sheet', () => ({}));
 jest.mock('react-native-reanimated', () => ({
   ...require('../test-support/catalog-action139-native-mock.cjs'),
   withSpring: () => 1,
+  Easing: { linear: (value: number) => value, bezier: () => (value: number) => value },
   ReduceMotion: { Never: 'never' },
   runOnUI: (fn: Function) => fn,
 }));

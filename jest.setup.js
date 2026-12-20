@@ -1,4 +1,6 @@
 /* eslint-env jest */
+require('react-native-gesture-handler/jestSetup');
+
 jest.mock('expo-crypto', () => ({
   CryptoDigestAlgorithm: { MD5: 'MD5', SHA256: 'SHA-256' },
   digestStringAsync: jest.fn(async (algorithm, text) =>

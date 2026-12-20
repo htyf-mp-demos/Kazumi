@@ -5,7 +5,7 @@ import {
   useSyncExternalStore,
 } from 'react';
 import { View, type ActivityIndicatorProps } from 'react-native';
-import Svg, { G, Path } from 'react-native-svg';
+import Svg, { Path } from 'react-native-svg';
 import Animated, {
   cancelAnimation,
   Easing,
@@ -24,11 +24,16 @@ import {
   SourceTickerVisibility,
   sourceLocalTickerCurrent,
 } from '@/navigation/source-ticker-visibility';
-import { loadingShapePath, LOADING_CYCLE_MS } from '@/components/loading-shape';
+import {
+  loadingShapeMotion,
+  loadingShapePath,
+  LOADING_CLOCK_MS,
+} from '@/components/loading-shape';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { colors, useThemeColors } from '@/theme/colors';
 const AnimatedPath = Animated.createAnimatedComponent(Path);
-/** Source seven-shape morph, diagonal fit and one rotation per 4550ms cycle. */
+const initialPath = loadingShapePath(0);
+/** Source Material 3 Expressive loading painter, retaining elapsed time while hidden. */
 export function FlutterLoadingIndicator({
   size = 48,
   color,
@@ -65,27 +70,35 @@ export function FlutterLoadingIndicator({
       ? ticker.enabled &&
         sourceLocalTickerCurrent(navigation, route?.key, ticker.rootKey)
       : nativeFocused;
-  const phase = useSharedValue(0);
+  const elapsed = useSharedValue(0);
   useEffect(() => {
     if (!reduced && focused && animating) {
-      const remainder = (1 - phase.value) * LOADING_CYCLE_MS;
-      phase.value = withSequence(
-        withTiming(1, { duration: remainder, easing: Easing.linear }),
+      const remainder = LOADING_CLOCK_MS - elapsed.value;
+      elapsed.value = withSequence(
+        withTiming(LOADING_CLOCK_MS, {
+          duration: remainder,
+          easing: Easing.linear,
+        }),
         withTiming(0, { duration: 0 }),
         withRepeat(
-          withTiming(1, { duration: LOADING_CYCLE_MS, easing: Easing.linear }),
+          withTiming(LOADING_CLOCK_MS, {
+            duration: LOADING_CLOCK_MS,
+            easing: Easing.linear,
+          }),
           -1,
           false,
         ),
       );
     }
-    return () => cancelAnimation(phase);
-  }, [phase, reduced, focused, animating]);
+    return () => cancelAnimation(elapsed);
+  }, [elapsed, reduced, focused, animating]);
   const animatedProps = useAnimatedProps(() => ({
-    d: loadingShapePath(phase.value),
+    d: loadingShapePath(elapsed.value),
   }));
   const rotation = useAnimatedStyle(() => ({
-    transform: [{ rotate: `${phase.value * 360}deg` }],
+    transform: [
+      { rotate: `${loadingShapeMotion(elapsed.value).degrees % 360}deg` },
+    ],
   }));
   if (!animating && hidesWhenStopped) return null;
   return (
@@ -97,13 +110,11 @@ export function FlutterLoadingIndicator({
     >
       <Animated.View style={[{ width: side, height: side }, rotation]}>
         <Svg width={side} height={side} viewBox="0 0 1 1" accessible={false}>
-          <G transform="translate(0.1464466094067262 0.1464466094067262) scale(0.7071067811865475)">
-            <AnimatedPath
-              d={loadingShapePath(0)}
-              animatedProps={animatedProps}
-              fill={color ?? colors.primary}
-            />
-          </G>
+          <AnimatedPath
+            d={initialPath}
+            animatedProps={animatedProps}
+            fill={color ?? colors.primary}
+          />
         </Svg>
       </Animated.View>
     </View>

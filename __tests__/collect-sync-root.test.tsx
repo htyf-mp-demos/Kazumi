@@ -118,7 +118,7 @@ it('uses the Source collect AlertDialog overrides, complete-card root fade and m
     paddingHorizontal: 24,
   });
   expect(style('source-rule-dialog-content')).toMatchObject({
-    paddingTop: 12,
+    paddingTop: 20,
     paddingBottom: 24,
   });
   expect(style('source-rule-dialog-actions')).toMatchObject({
@@ -137,11 +137,14 @@ it('uses the Source collect AlertDialog overrides, complete-card root fade and m
       nativeEvent: { layout: { width: 301 } },
     }),
   );
-  const row = get('collect-sync-setup-WebdavSync'),
-    s = row.props.style;
-  expect(s).toMatchObject({
-    height: 88,
-    borderTopLeftRadius: 20,
+  const row = get('collect-sync-setup-WebdavSync');
+  expect(row.props.style).toMatchObject({ height: 88 });
+  let rowSurface = row.parent;
+  while (rowSurface && !StyleSheet.flatten(rowSurface.props.style)?.sample) {
+    rowSurface = rowSurface.parent;
+  }
+  expect(StyleSheet.flatten(rowSurface?.props.style)?.sample()).toMatchObject({
+    borderTopLeftRadius: 16,
     borderBottomLeftRadius: 4,
   });
   const title = get('collect-sync-setup-title');
@@ -252,24 +255,28 @@ it('retains outgoing switcher children until their own200ms reverse ends and use
   expect(mockAnimations.some(a => a.to === 1 && a.duration === 0)).toBe(true);
   expect(mockAnimations.some(a => a.to === 0 && a.duration === 200)).toBe(true);
 });
-it('keeps explicit StateAction48height,24x12padding and animates its Source28to16pressed shape', async () => {
+it('keeps explicit the 48 pt StateAction with 16 × 12 padding and an 8 pt pressed radius', async () => {
   await mount({ webDav: true, bangumi: false });
   const body = () => style('rule-dialog-action-开始同步');
   expect(body()).toMatchObject({
     height: 48,
-    paddingLeft: 24,
-    paddingRight: 24,
+    paddingLeft: 16,
+    paddingRight: 16,
     paddingTop: 12,
     paddingBottom: 12,
   });
-  expect(body().sample()).toEqual({ borderRadius: 28 });
+  expect(body().sample()).toEqual({ borderRadius: 24 });
   await Renderer.act(async () =>
     get('rule-dialog-button-开始同步').props.onPressIn(),
   );
-  expect(body().sample()).toEqual({ borderRadius: 16 });
+  expect(body().sample()).toEqual({ borderRadius: 8 });
   expect(
     jest
       .mocked(Motion.withTiming)
-      .mock.calls.some(c => c[0] === 16 && c[1]?.duration === 200),
+      .mock.calls.some(c => c[0] === 8 && c[1]?.duration === 200),
   ).toBe(true);
+  await Renderer.act(async () => {
+    get('rule-dialog-button-开始同步').props.onTouchCancel();
+  });
+  expect(body().sample()).toEqual({ borderRadius: 24 });
 });

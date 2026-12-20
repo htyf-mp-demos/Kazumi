@@ -543,7 +543,7 @@ it('re-resolves an expired media URL after HTTP 403 and downloads with refreshed
   });
 });
 
-it('re-resolves a stale URL without transient headers without re-requesting danmaku', async () => {
+it('re-resolves a stale URL without transient headers and requests danmaku only after success', async () => {
   const resolve = jest.fn()
     .mockResolvedValueOnce({ url: 'https://cdn.test/expired.mp4', offset: 0, type: 'online' })
     .mockResolvedValueOnce({ url: 'https://cdn.test/fresh.mp4', offset: 0, type: 'online' });
@@ -554,7 +554,7 @@ it('re-resolves a stale URL without transient headers without re-requesting danm
   })) as unknown as typeof fetch;
   const id = enqueueEpisodeDownload({ ...input, episodePageUrl: 'https://example.com/episode' });
   await until(() => useDownloadStore.getState().tasks[0]?.state === 'failed');
-  await until(() => jest.mocked(matchDanmaku).mock.calls.length === 1);
+  expect(matchDanmaku).not.toHaveBeenCalled();
   resumeDownload(id);
   await until(() => ['complete', 'failed'].includes(useDownloadStore.getState().tasks[0]?.state ?? ''));
   expect(useDownloadStore.getState().tasks[0].state).toBe('complete');
@@ -1175,7 +1175,7 @@ it('finishes media while comments are pending and writes them after completion e
     '{"danDanBangumiID":77,"danmakus":[{"m":"late","p":"2.0,1,16777215,0"}]}',
   );
 });
-it('uses the setting after resolution and does not fetch before a pending resolver succeeds', async () => {
+it('uses the setting at completion and does not fetch before a pending resolver succeeds', async () => {
   let release!: (source: {
     url: string;
     type: 'online';
@@ -1200,7 +1200,7 @@ it('uses the setting after resolution and does not fetch before a pending resolv
   );
   await until(() => useDownloadStore.getState().tasks[0]?.state === 'complete');
 });
-it('skips download comments when disabled at resolution without copying a stale player cache', async () => {
+it('skips download comments when disabled at completion without copying a stale player cache', async () => {
   useSettingsStore.getState().set('downloadDanmaku', false);
   storage.set('download151-old', '[{"m":"stale","p":"0,1,16777215,0"}]');
   enqueueDownload({ ...input, danmakuKey: 'download151-old' });
@@ -1238,15 +1238,12 @@ it('waits for a persisted original directory instead of guessing readiness from 
     useDownloadStore.getState().tasks[0].downloadDirectory,
   ).toBeUndefined();
   release();
-  await jest.advanceTimersByTimeAsync(2999);
+  expect(matchDanmaku).not.toHaveBeenCalled();
+  await jest.advanceTimersByTimeAsync(0);
   expect(useDownloadStore.getState().tasks[0]).toMatchObject({
     state: 'complete',
     downloadDirectory: '/docs/kazumi-htyf/downloads/42%3Arule%3A0',
   });
-  expect([...mockFiles.keys()].some(p => p.endsWith('/danmaku.json'))).toBe(
-    false,
-  );
-  await jest.advanceTimersByTimeAsync(1);
   expect([...mockFiles.values()]).toContain(
     '{"danDanBangumiID":9007199254740993,"danmakus":[{"m":"","p":"1.9,9,1,0"}]}',
   );
@@ -1329,7 +1326,7 @@ it('deletes the literal raw legacy localUri directory without decoding percent s
   await deleteDownload('42:rule:0');
   expect(mockFiles.has(`${directory}/video.mp4`)).toBe(false);
 });
-it('does not resample the comment setting or refetch on resume of an already resolved media URL', async () => {
+it('uses the current comment setting after a paused transfer resumes and completes', async () => {
   useSettingsStore.getState().set('downloadDanmaku', false);
   mockGate = () => {};
   const id = enqueueDownload(input);
@@ -1341,11 +1338,8 @@ it('does not resample the comment setting or refetch on resume of an already res
   mockGate = null;
   release();
   await until(() => useDownloadStore.getState().tasks[0]?.state === 'complete');
-  await new Promise(resolve => setTimeout(resolve, 0));
-  expect(matchDanmaku).not.toHaveBeenCalled();
-  expect([...mockFiles.keys()].some(p => p.endsWith('/danmaku.json'))).toBe(
-    false,
-  );
+  await until(() => [...mockFiles.keys()].some(p => p.endsWith('/danmaku.json')));
+  expect(matchDanmaku).toHaveBeenCalledTimes(1);
 });
 it('does not fetch comments when a resolver returns an empty media URL', async () => {
   configureDownloadResolver(async () => ({

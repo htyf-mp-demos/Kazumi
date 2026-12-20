@@ -6,6 +6,7 @@ import {
   useEffect,
   useId,
   useLayoutEffect,
+  useMemo,
   useRef,
   useState,
   useSyncExternalStore,
@@ -232,7 +233,11 @@ function Bubble({
 /** Gesture/animation adapter around the original controller contract. Native
  * gesture-arena/multi-device IDs, transforms during route motion, screen-reader
  * event equivalence and feedback channels still require acceptance. */
-export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
+export function useSourceTooltip(
+  message: string,
+  anchor: AnimatedRef<View>,
+  dismissWhenCovered = false,
+) {
   const center = useAnimatedRef<View>(),
     right = useAnimatedRef<View>(),
     bottom = useAnimatedRef<View>();
@@ -265,6 +270,9 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
       ? ticker.enabled &&
         sourceLocalTickerCurrent(nav, route?.key, ticker.rootKey)
       : focused;
+  const hasMessage = Boolean(message) && (!dismissWhenCovered || enabled);
+  const session = useMemo(() => ({ active: hasMessage }), [hasMessage]);
+  const currentSession = useRef(session);
   const visible = useSharedValue(enabled),
     motion = useSharedValue({
       clock: sourceInkClock(),
@@ -322,6 +330,10 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
     })(to, epoch, reduce.current);
   };
   useLayoutEffect(() => {
+    currentSession.current = session;
+    if (!hasMessage) return;
+    long.current = false;
+    released.current = false;
     status.current = 'dismissed';
     motion.value = {
       clock: sourceInkClock(),
@@ -365,11 +377,12 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
       if (owner.current === controller) owner.current = null;
       layer?.drop(id);
       if (reset.current !== null) clearTimeout(reset.current);
+      reset.current = null;
     };
     // Event ports read mutable refs; register only committed owners, including
     // StrictMode cleanup/replay, rather than leaking owners from aborted renders.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [layer, id]);
+  }, [hasMessage, layer, id, session]);
   useEffect(() => {
     visible.value = enabled;
   }, [enabled, visible]);
@@ -386,7 +399,7 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
     cubic(motion.value.clock.value, 0.4, 0, 0.2, 1),
   );
   useLayoutEffect(() => {
-    if (layer && showing && message)
+    if (layer && showing && hasMessage)
       layer.put(
         id,
         <Bubble
@@ -402,6 +415,7 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
     else layer?.drop(id);
   }, [
     showing,
+    hasMessage,
     message,
     layer,
     id,
@@ -461,7 +475,7 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
   return {
     /** Render as direct children of the referenced anchor, without layout space. */
     anchorProbe:
-      layer && showing && message ? (
+      layer && showing && hasMessage ? (
         <>
           <PaintPoint
             pointRef={center}
@@ -480,7 +494,8 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
     pointerDown,
     release,
     longPress() {
-      if (!message || primaryKind.current === 'mouse' || !owner.current)
+      if (session !== currentSession.current || !session.active ||
+          primaryKind.current === 'mouse' || !owner.current)
         return false;
       long.current = true;
       owner.current.longPress();
@@ -500,10 +515,9 @@ export function useSourceTooltip(message: string, anchor: AnimatedRef<View>) {
     },
     cancel() {
       const controller = owner.current;
-      if (controller) {
-        if (!long.current) controller.cancel();
-        controller.primaryPointer = null;
-      }
+      if (!controller) return;
+      if (!long.current) controller.cancel();
+      controller.primaryPointer = null;
       clearReset();
       reset.current = setTimeout(() => {
         reset.current = null;

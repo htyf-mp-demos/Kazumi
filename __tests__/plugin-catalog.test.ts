@@ -10,6 +10,7 @@ import {
   installCatalogRule,
   remoteRuleIsNewer,
   sourcePluginController,
+  setRuleRepository,
   usePluginCatalog,
 } from '@/stores/plugin-catalog-store';
 jest.mock('@/collector/plugins/fetch-plugin-rule', () => ({
@@ -186,4 +187,25 @@ it('rejects an API switch whose search request has no URL', async () => {
   });
   expect(await installCatalogRule('A')).toBe('failed');
   expect(usePluginStore.getState().installedRules[0].version).toBe('1.0');
+});
+
+it('discards stale catalog results and fetches rules from the selected repository', async () => {
+  const old = parseKazumiPluginList([item]);
+  let resolveOld!: (items: typeof old) => void;
+  fetchList.mockImplementationOnce(() => new Promise(resolve => { resolveOld = resolve; }));
+  fetchList.mockResolvedValueOnce([{ ...old[0], name: 'B' }]);
+  fetchRule.mockResolvedValueOnce(rule('B', '2.0'));
+  const stale = ensurePluginCatalog();
+  try {
+    setRuleRepository('https://rules.test/custom/index.json');
+    await ensurePluginCatalog();
+    resolveOld(old);
+    await stale;
+    expect(usePluginCatalog.getState().items.map(row => row.name)).toEqual(['B']);
+    expect(fetchList).toHaveBeenLastCalledWith('https://rules.test/custom/index.json');
+    expect(await installCatalogRule('B')).toBe('updated');
+    expect(fetchRule).toHaveBeenLastCalledWith('B', undefined, 'https://rules.test/custom/');
+  } finally {
+    setRuleRepository('');
+  }
 });

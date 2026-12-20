@@ -62,6 +62,7 @@ export function PopularScreen() {
     width: 144,
     height: 44,
   });
+  const [actionsStart, setActionsStart] = useState<number | null>(null);
   const offset = useRef(0),
     scrollOffset = useRef(0),
     busy = useRef(false),
@@ -285,6 +286,7 @@ export function PopularScreen() {
       >
         <ScreenHeader
           title=""
+          onActionsStartChange={setActionsStart}
           right={
             <>
               {dimensions.height >= dimensions.width ? (
@@ -322,6 +324,7 @@ export function PopularScreen() {
             left: 16,
             top: insets.top + (barHeight - 44) / 2,
             height: 44,
+            maxWidth: Math.max(0, (actionsStart ?? viewport) - 24),
             borderRadius: 8,
             flexDirection: 'row',
             alignItems: 'center',
@@ -330,7 +333,11 @@ export function PopularScreen() {
           })}
         >
           <Text
+            numberOfLines={1}
+            ellipsizeMode="tail"
             style={{
+              flexShrink: 1,
+              minWidth: 0,
               fontSize: titleSize,
               lineHeight: (titleSize * 36) / 28,
               fontWeight: fraction < 0.5 ? '700' : '500',

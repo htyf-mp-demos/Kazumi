@@ -1,26 +1,26 @@
 # Kazumi · HTYF
 
-按现有 Kazumi Flutter 工作树迁移的红糖云服 React Native 小程序。保留原有 appid，最近完成双平台构建版本 **1.1.193**（194 改动未打包）。完整性、替代方案和验收证据见 [迁移状态](MIGRATION_STATUS.md)。
+Kazumi Flutter 2.4.4 的红糖云服 React Native 移植项目。当前 iOS 构建 **1.1.423**，本轮的功能覆盖和 1:1 差距见 [迁移状态](MIGRATION_STATUS.md)。
 
-A React Native mini-app for 红糖云服, migrated against the current Kazumi Flutter working tree. The original app ID is retained; the latest completed dual-platform build is **1.1.193** (194 changes not packaged). See the [migration report](MIGRATION_STATUS.md) for coverage, adaptations, and evidence.
+A React Native port of Kazumi Flutter 2.4.4 for 红糖云服. The current iOS build is **1.1.423**. See the [migration status](MIGRATION_STATUS.md) for coverage and open parity work.
 
 ## 预览、分享与使用 / Preview, Share and Use
 
-[打开预览/分享页（当前验证包未发布）][htyf-share] · [Open preview/share page (validation package not deployed)][htyf-share] · [复制完整分享地址 / Copy full share URL](docs/assets/share-url.txt)
+[打开 iOS 预览／分享页][htyf-share] · [Open iOS preview/share page][htyf-share] · [复制完整分享地址 / Copy full share URL](docs/assets/share-url.txt)
 
-![Kazumi 1.1.193 分享二维码 / Share QR](docs/assets/htyf-share-qr.png)
+![Kazumi 1.1.423 分享二维码 / Share QR](docs/assets/htyf-share-qr.png)
 
-**可用性：**分享入口需要红糖云服App，没有H5运行预览。2026-11-02核对公开配置仍为**1.1.189**，未发布本地**1.1.193**；扫描公开二维码不能验证搜索修复。二维码身份／版本／地址已解码核对，真机扫码／添加／打开待验收。详见[远端包身份](.htyf-migration/evidence/remote-release192.json)。
+**可用性**　iOS **1.1.423** 已发布到 demo 仓库。分享页需要红糖云服 App。已核对远端提交和二维码的 appid、版本及地址，真机扫码待验收。
 
-**Availability:** This share entry requires the App and has no runnable H5 preview. Fresh remote configuration remains**1.1.189**;local**1.1.193**was not deployed. The public QR cannot validate the local search repair. QR payload matches;physical scan/add/open remains pending. See[remote identity](.htyf-migration/evidence/remote-release192.json).
+**Availability**　The demo repository contains the iOS **1.1.423** release. The share page requires the 红糖云服 App. The remote commit and QR app ID, version, and URLs were verified. Scanning on a physical device remains pending.
 
 1. 访问 [红糖云服官网](https://mp.dagouzhi.com)，通过官网下载入口安装或打开 App。
-2. 新版部署后，在 App 的“已添加 → 扫一扫”入口扫描此二维码；系统请求时允许相机权限，等待 Kazumi 添加并加载。扫码流程仍待真机验收；独立模拟器已验证“已添加 → 添加应用源 → 同步”加载本地包。
+2. 在 App 的“已添加 → 扫一扫”入口扫描此二维码；系统请求时允许相机权限，等待 Kazumi 添加并加载。扫码流程仍待真机验收；独立模拟器已验证“已添加 → 添加应用源 → 同步”加载本地包。
 3. 完成首次引导，依次尝试“推荐 → 番组详情 → 开始观看 → 选择来源/线路 → 播放”。再试“搜索”的条件/图片搜索，以及“我的”的追番、历史、下载、设置和同步。
 4. 将分享链接或二维码图片发送给其他用户，他们安装 App 后可重复上述步骤。未验证同设备从相册识码或链接直接拉起能力。
 
 1. Visit the [official 红糖云服 website](https://mp.dagouzhi.com) and use its download entry to install/open the App.
-2. After deploying this release, use 已添加 → 扫一扫 in the App, scan this QR, allow camera access if requested, and wait for Kazumi to load. Physical-device QR scanning remains pending; 已添加 → 添加应用源 → 同步 has loaded local packages in the independent simulator.
+2. Use 已添加 → 扫一扫 in the App, scan this QR, allow camera access if requested, and wait for Kazumi to load. Physical-device QR scanning remains pending; 已添加 → 添加应用源 → 同步 has loaded local packages in the independent simulator.
 3. Complete onboarding, then try Recommendations → Subject details → Start watching → Source/road selection → Playback. Also try Search filters/image search, then My → Collections, History, Downloads, Settings, and Sync.
 4. Share the link or QR image with another person so they can follow the same steps. Same-device image scanning and link launching have not been verified.
 
@@ -29,19 +29,19 @@ A React Native mini-app for 红糖云服, migrated against the current Kazumi Fl
 | 名称 / Name | Kazumi |
 | 类型 / Type | app |
 | appid | `htyfappfdee60c7512d0b292a63f252e8e64f16` |
-| 已构建版本 / Built version | `1.1.193` |
+| iOS 构建 / iOS build | `1.1.423` |
 | 宿主协议 / Host protocol | `engines: 2.0.0`（CLI 生成 / CLI generated） |
-| 配置 / Configuration | [app.json](https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_kazumi/latest/app.json) |
-| 资源 / Resources | [dist.dgz](https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_kazumi/latest/dist.dgz) |
+| 配置 / Configuration | [app.json](https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_kazumi/latest/app.json) |
+| 资源 / Resources | [dist.dgz](https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_kazumi/latest/dist.dgz) |
 
-**发布步骤：**打包不等于发布。需要将选定平台的 `artifacts/ios/app.json` + `artifacts/ios/dist.dgz`，或 `artifacts/android/app.json` + `artifacts/android/dist.dgz` 上传到上述配置/资源地址。两平台的 bundle 不同，目前仅配置了一个资源 URL；需由发布方确定平台分发方案并分别验收，不能将两个不同压缩包同时覆盖到同一路径。此任务没有上传或修改远端。
+**发布方式**　demo 的 `v2/plugin_kazumi/latest/` 沿用 iOS 包。将 `artifacts/ios/` 中的 `app.json`、`dist.dgz`、`manifest.json` 和 `qrcode.png` 一并更新。Android 使用单独构建的包，当前 demo 入口指向 iOS。
 
-**Deployment:** Building does not publish. Upload the selected platform's `app.json` and `dist.dgz` from `artifacts/ios/` or `artifacts/android/` to the configured URLs. The bundles differ by platform, while the current configuration provides one resource URL; the publisher must establish platform distribution and validate each platform. Two different archives cannot coexist at the same path. This task did not modify the remote release.
+**Deployment**　The demo's `v2/plugin_kazumi/latest/` directory uses the iOS package. Update `app.json`, `dist.dgz`, `manifest.json`, and `qrcode.png` together from `artifacts/ios/`. Android uses a separate build. The current demo entry points to iOS.
 
 **本地真机调试 / Local device debugging**（需要兼容宿主、同一局域网、网络权限与开放端口；服务仅临时有效 / requires a compatible host, same LAN, network permission and reachable ports; URLs are temporary）：
 
 ```bash
-cd /Users/dgz/code/github/Kazumi/htyf
+cd ~/code/htyf-miniapps/apps/Kazumi
 node node_modules/@htyf-mp/cli/src/index.mjs debug --non-interactive --project "$PWD" --platform ios
 # Android: replace ios with android
 ```
@@ -56,9 +56,9 @@ Use the temporary debug QR printed by the CLI, distinct from the release QR embe
 KAZUMI_DEBUG_PORT=8788 node scripts/serve-simulator.mjs
 ```
 
-在“已添加 → 添加应用源”填写临时地址 `http://127.0.0.1:8788/source.json`。服务提供1.1.193，归档哈希已核对；193原生加载/播放/UI尚未验收。历史187版本、2+2结果和39集目录以及186实际播放证据单独保留。临时环回服务只在本机有效。
+本机 iOS 模拟器可用脚本输出的调试链接打开 **1.1.204**。已观察到热门番组首页及“我的 → 规则设置 → 规则仓库 → 规则仓库地址”弹窗。也可用脚本提供的临时应用源 `http://127.0.0.1:8788/source.json`。环回服务仅在本机可用。
 
-Use temporary source `http://127.0.0.1:8788/source.json`, serving 193 with verified archive identity. Native 193 load/media/UI acceptance remains pending. Prior187version/provider/chapter and186playback evidence is historical. Loopback is temporary and Mac-local.
+The script prints a local debug link for **1.1.204**. The dedicated iOS simulator displayed Popular Titles and the URL editor under My → Rules → Rule Repository. The script also serves the temporary source at `http://127.0.0.1:8788/source.json`. Loopback is local to this Mac.
 
 ## JavaScript 播放页解析与独立 iOS 调试：1.1.194
 
@@ -558,4 +558,4 @@ All key-value data uses the dedicated MMKV instance `kazumi.htyfappfdee60c7512d0
 
 源项目 / Source: [Predidit/Kazumi](https://github.com/Predidit/Kazumi). 原版字体、图标、免责声明与既有开源许可继续适用 / Original font, images, disclaimer, and existing open-source licenses remain applicable. 这是现有 HTYF 目标的增量补全，不是新建独立原生宿主 / This incrementally completes the existing HTYF target; it does not create a new native host.
 
-[htyf-share]: https://mp.dagouzhi.com/share?data=%7B%22type%22%3A%22app%22%2C%22entry%22%3A%22.%2Fsrc%2Findex.tsx%22%2C%22version%22%3A%221.1.192%22%2C%22name%22%3A%22Kazumi%22%2C%22appid%22%3A%22htyfappfdee60c7512d0b292a63f252e8e64f16%22%2C%22rotate%22%3A%22auto%22%2C%22appUrlConfig%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhtyf-mp-community%2Fdemo%2Fmain%2Fv2%2Fplugin_kazumi%2Flatest%2Fapp.json%22%2C%22zipUrl%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhtyf-mp-community%2Fdemo%2Fmain%2Fv2%2Fplugin_kazumi%2Flatest%2Fdist.dgz%22%2C%22projectname%22%3A%22%E5%B0%8F%E7%A8%8B%E5%BA%8F%22%2C%22engines%22%3A%222.0.0%22%7D
+[htyf-share]: https://mp.dagouzhi.com/share?data=%7B%22type%22%3A%22app%22%2C%22entry%22%3A%22.%2Fsrc%2Findex.tsx%22%2C%22version%22%3A%221.1.423%22%2C%22name%22%3A%22Kazumi%22%2C%22appid%22%3A%22htyfappfdee60c7512d0b292a63f252e8e64f16%22%2C%22rotate%22%3A%22auto%22%2C%22appUrlConfig%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhtyf-mp-demos%2Fdemo%2Fmain%2Fv2%2Fplugin_kazumi%2Flatest%2Fapp.json%22%2C%22zipUrl%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fhtyf-mp-demos%2Fdemo%2Fmain%2Fv2%2Fplugin_kazumi%2Flatest%2Fdist.dgz%22%2C%22projectname%22%3A%22%E5%B0%8F%E7%A8%8B%E5%BA%8F%22%2C%22engines%22%3A%222.0.0%22%7D

@@ -5,6 +5,7 @@ import {
   gateSourceDialogClose,
   registerSourceDialogProgress,
   sourcePageCardStyle,
+  sourcePickerPlayerCardStyle,
 } from '@/navigation/source-stack-adapter';
 import {
   SourceDialogHandle,
@@ -124,6 +125,20 @@ it('keeps popup cards stationary when a page interpolation is applied to them, w
   expect(
     TransitionPresets.DefaultTransition.cardStyleInterpolator,
   ).toHaveBeenCalledTimes(2);
+});
+it('keeps the source drawer stationary throughout the player page transition', () => {
+  const props = require('../test-support/source-navigation-stack/cases.json')[0]
+    .props;
+  const player = { ...props, current: { progress: {} }, next: undefined };
+  expect(sourcePickerPlayerCardStyle(player)).toEqual({
+    cardStyle: { opacity: 0.73 },
+  });
+  const picker = { ...player, next: { progress: {} } };
+  expect(sourcePickerPlayerCardStyle(picker)).toEqual({
+    cardStyle: { opacity: 1 },
+  });
+  expect(TransitionPresets.DefaultTransition.cardStyleInterpolator)
+    .toHaveBeenCalledTimes(1);
 });
 it('gates native close cleanup on Source exit while leaving regular page callbacks synchronous', async () => {
   const handle = new SourceDialogHandle();

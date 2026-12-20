@@ -52,6 +52,7 @@ jest.mock('@react-navigation/native', () => ({
   useIsFocused: () => true,
 }));
 jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaFrameContext: require('react').createContext(null),
   SafeAreaInsetsContext: require('react').createContext({
     top: 62,
     bottom: 34,
@@ -128,7 +129,7 @@ afterEach(async () => {
     sourceDialogRoutes.nativeDismissed(entry.id);
   jest.useRealTimers();
 });
-test('timer expiry pauses and opens the original repeat/close dialog', async () => {
+test('timer survives an episode change, pauses playback and opens the expiry dialog', async () => {
   await Renderer.act(async () => {
     tree = Renderer.create(<PlayerScreen />);
   });
@@ -139,10 +140,29 @@ test('timer expiry pauses and opens the original repeat/close dialog', async () 
     .findAllByType(Choices)
     .find(n => n.props.options.some((v: { value: number }) => v.value === 15))!;
   await Renderer.act(async () => timer.props.onChange(15));
+  const previous = tree.root.findByType(VideoPlayer).props;
+  await Renderer.act(async () => previous.onNext());
+  const current = tree.root.findByType(VideoPlayer).props;
+  expect(current.uri).toBe('https://fixture.test/two.mp4');
+  expect(current.onTimerExpired).toBe(previous.onTimerExpired);
   await Renderer.act(async () => jest.advanceTimersByTime(15 * 60000));
+  expect(mockPause).toHaveBeenCalledTimes(1);
   expect(sourceDialogRoutes.getSnapshot().length).toBeGreaterThan(0);
 });
 
+test('the playback panel uses the page timer owner and cannot pause it after disposal', async () => {
+  await Renderer.act(async () => {
+    tree = Renderer.create(<PlayerScreen />);
+  });
+  const { onTimerExpired, isTimerOwnerCurrent } = tree.root.findByType(VideoPlayer).props;
+  expect(isTimerOwnerCurrent()).toBe(true);
+  await Renderer.act(async () => onTimerExpired());
+  expect(mockPause).toHaveBeenCalledTimes(1);
+  await Renderer.act(async () => tree.unmount());
+  expect(isTimerOwnerCurrent()).toBe(false);
+  onTimerExpired();
+  expect(mockPause).toHaveBeenCalledTimes(1);
+});
 test('disposing the playback page cancels the timer and its expiry ownership', async () => {
   await Renderer.act(async () => {
     tree = Renderer.create(<PlayerScreen />);
@@ -184,18 +204,19 @@ test('remote menu action pauses until its own sheet closes, then resumes origina
   expect(mockResume).toHaveBeenCalledTimes(1);
 });
 
-test('video-info compatibility retains healthy playback tools until their Source HUD ports are complete', async () => {
+test('settings retains its own tools while capture stays on the player panel', async () => {
   await Renderer.act(async () => {
     tree = Renderer.create(<PlayerScreen />);
   });
   await Renderer.act(async () =>
-    tree.root.findByType(VideoPlayer).props.onMoreAction('info'),
+    tree.root.findByType(VideoPlayer).props.onMoreAction('settings'),
   );
   const { Action } = require('@/components/Ui');
   const labels = tree.root.findAllByType(Action).map(n => n.props.label);
   expect(labels).toEqual(
-    expect.arrayContaining(['画中画', '截图', '下载管理', '弹幕设置']),
+    expect.arrayContaining(['画中画', '下载管理', '弹幕设置']),
   );
+  expect(labels).not.toContain('截图');
   await Renderer.act(async () =>
     tree.root
       .findAllByType(Action)
@@ -204,3 +225,28 @@ test('video-info compatibility retains healthy playback tools until their Source
   );
   expect(mockPip).toHaveBeenCalledTimes(1);
 });
+
+test.each(['apply-first', 'advance-first', 'same-turn'])(
+  'resolution dialog is owned by the episode that opened it (%s)',
+  async order => {
+    await Renderer.act(async () => { tree = Renderer.create(<PlayerScreen />); });
+    const player = tree.root.findByType(VideoPlayer).props;
+    await Renderer.act(async () => player.onMoreAction('super'));
+    const dialog = sourceDialogRoutes.current!.content as React.ReactElement<{
+      onClose: (choice: {mode: number; shader: number}) => void;
+    }>;
+    const apply = () => dialog.props.onClose({mode:3, shader:1});
+    if (order === 'same-turn') {
+      await Renderer.act(async () => { apply(); player.onAutoNext(); });
+    } else if (order === 'advance-first') {
+      await Renderer.act(async () => player.onAutoNext());
+      await Renderer.act(async () => apply());
+    } else {
+      await Renderer.act(async () => apply());
+      await Renderer.act(async () => player.onAutoNext());
+    }
+    expect(tree.root.findByType(VideoPlayer).props.uri).toBe('https://fixture.test/two.mp4');
+    expect(useSettingsStore.getState().settings.defaultSuperResolutionMode)
+      .toBe(order === 'apply-first' ? 3 : 1);
+  },
+);

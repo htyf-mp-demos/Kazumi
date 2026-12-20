@@ -11,6 +11,7 @@ import {
   BackHandler,
   Dimensions,
   Keyboard,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -39,8 +40,9 @@ import {
   sourceDialogBarrierAlpha,
 } from '@/utils/source-dialog-transition';
 import { measureRuleDialogText } from '@/services/source-rule-dialog-text';
-import { useSettingsStore } from '@/stores/settings-store';
+import { useSourceSystemFont } from '@/hooks/useSourceSystemFont';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { isSourceDockedKeyboard } from '@/utils/source-keyboard-inset';
 import { useThemeColors } from '@/theme/colors';
 import {
   sourceDialogOverflow,
@@ -62,7 +64,7 @@ export type RuleDialogAction = {
   backgroundColor?: string;
   minimumWidth?: number;
   minimumHeight?: number;
-  /** Source StateActionButton explicit20icon/24x12padding/48minimum/28→16shape. */
+  /** Source StateActionButton styling at the default 64 × 48 size. */
   stateAction?: boolean;
 };
 type Metric = { width: number; height: number };
@@ -84,14 +86,20 @@ function RuleDialogSurface({
   variant = 'rule',
   iconContent,
   pluginName,
+  onBodyScroll,
+  nativePaint,
+  contentPaddingTop,
 }: PropsWithChildren<{
   visible?: boolean;
   title: string;
   icon?: AppIconName;
   /** Original collect-sync AlertDialog overrides; default keeps rule geometry. */
-  variant?: 'rule' | 'collectSync' | 'verify';
+  variant?: 'rule' | 'collectSync' | 'verify' | 'customTimer' | 'alert' | 'resolution';
   /** Source verification frame's labelLarge provider row above its title. */
   pluginName?: string;
+  onBodyScroll?: () => void;
+  nativePaint?: boolean;
+  contentPaddingTop?: number;
   iconContent?: ReactNode;
   actions: RuleDialogAction[];
   onClose: () => void;
@@ -105,6 +113,13 @@ function RuleDialogSurface({
   const route = useSourceDialogRoute();
   const routeId = route?.id,
     routeProgress = route?.progress;
+  const active = route?.isCurrent ?? visible;
+  const canDismissFromBarrier = maskDismiss && active;
+  const requestClose = routeId === undefined
+    ? onClose
+    : () => {
+        if (sourceDialogRoutes.current?.id === routeId) onClose();
+      };
   useLayoutEffect(
     () =>
       routeId === undefined
@@ -120,35 +135,28 @@ function RuleDialogSurface({
   const barrierFade = useAnimatedStyle(() => ({
     backgroundColor: `#000000${(routeProgress ? sourceDialogBarrierAlpha(routeProgress.value) : 138).toString(16).padStart(2, '0')}`,
   }));
-  const collect = variant === 'collectSync',
+  const resolution = variant === 'resolution',
+    compactResolution = resolution && window.height < 480,
+    wideResolution = compactResolution && window.width >= 600 && Platform.OS === 'android',
+    collect = variant === 'collectSync' || resolution,
     verify = variant === 'verify',
+    timer = variant === 'customTimer',
+    alert = variant === 'alert',
     titleWeight = collect ? 600 : 400,
-    contentWidth = verify ? 372 : collect ? 392 : 480,
+    contentWidth = alert ? 0 : timer ? 216 : verify ? 372 : wideResolution ? 512 : collect ? 392 : 480,
     iconWidth = iconContent ? 64 : 32,
-    actionTop = verify ? 16 : collect ? 0 : 8,
-    actionBottom = verify ? 16 : 24;
-  const system = useSettingsStore(s => s.settings.useSystemFont);
+    actionTop = timer ? 12 : verify ? 16 : collect || alert ? 0 : 8,
+    actionBottom = timer ? 12 : verify ? 16 : 24;
+  const system = useSourceSystemFont();
   const root = useRef<View>(null);
   const [viewport, setViewport] = useState({
     width: window.width,
     height: window.height,
     y: 0,
   });
-  const [keyboard, setKeyboard] = useState<{
-    top: number;
-    docked: boolean;
-  } | null>(() => {
-    const c = Keyboard.metrics?.();
-    return c
-      ? {
-          top: c.screenY,
-          docked:
-            c.height > 0 &&
-            c.screenY < Dimensions.get('screen').height &&
-            c.width >= window.width,
-        }
-      : null;
-  });
+  const [keyboard, setKeyboard] = useState<KeyboardEvent['endCoordinates'] | null>(
+    () => Keyboard.metrics?.() ?? null,
+  );
   const [bodyHeight, setBodyHeight] = useState<number | null>(null);
   const [native, setNative] = useState<Record<string, Metric>>({});
   const metricKey = `${system}:${window.fontScale}:${titleWeight}`;
@@ -184,29 +192,32 @@ function RuleDialogSurface({
       labelWidth: label?.width ?? 0,
       labelHeight: label?.height ?? 20.02 * window.fontScale,
       fontScale: window.fontScale,
-      minWidth: a.minimumWidth,
+      minWidth: a.minimumWidth ?? (a.stateAction ? 64 : undefined),
       minHeight: a.minimumHeight ?? (a.stateAction ? 48 : undefined),
-      paddingOverride: a.stateAction ? [24, 12, 24, 12] : undefined,
+      paddingOverride: a.stateAction ? [16, 12, 16, 12] : undefined,
     });
   });
   const scale = sourceDialogPaddingScale(window.fontScale),
-    padding = 24 * scale;
+    padding = timer ? 12 : 24 * scale,
+    actionInset = timer ? 12 : 24,
+    horizontalInset = alert ? 40 : 24;
   const intrinsic = Math.max(
+    alert ? 280 : 0,
     contentWidth + padding * 2,
-    (titleMetric?.width ?? 0) + padding * 2,
+    timer ? 0 : (titleMetric?.width ?? 0) + padding * 2,
     iconWidth + padding * 2,
     natural.reduce((sum, a) => sum + a.width, 0) +
       Math.max(0, actions.length - 1) * 8 +
-      48,
+      actionInset * 2,
   );
   const width = sourceDialogIntrinsicWidth(
     Math.min(
-      verify ? 420 : collect ? 440 : 560,
-      Math.max(0, viewport.width - safe.left - safe.right - 48),
+      verify ? 420 : wideResolution ? 560 : collect ? 440 : 560,
+      Math.max(0, viewport.width - safe.left - safe.right - horizontalInset * 2),
     ),
     intrinsic,
   );
-  const actionWidth = Math.max(0, width - 48);
+  const actionWidth = Math.max(0, width - actionInset * 2);
   const sizes = actions.map((a, i) => {
     const label = measure(a.label, 100000, 'action');
     const first = sourceRuleActionMetrics({
@@ -216,9 +227,9 @@ function RuleDialogSurface({
       labelHeight: 20.02 * window.fontScale,
       fontScale: window.fontScale,
       available: actionWidth,
-      minWidth: a.minimumWidth,
+      minWidth: a.minimumWidth ?? (a.stateAction ? 64 : undefined),
       minHeight: a.minimumHeight ?? (a.stateAction ? 48 : undefined),
-      paddingOverride: a.stateAction ? [24, 12, 24, 12] : undefined,
+      paddingOverride: a.stateAction ? [16, 12, 16, 12] : undefined,
     });
     // Source lays an unconstrained Text at its shaped advance. The host floors
     // a fractional paragraph width, which incorrectly wraps even “取消”. Keep
@@ -238,9 +249,9 @@ function RuleDialogSurface({
           natural[i].bodyHeight - first.padding[1] - first.padding[3],
         fontScale: window.fontScale,
         available: actionWidth,
-        minWidth: a.minimumWidth,
+        minWidth: a.minimumWidth ?? (a.stateAction ? 64 : undefined),
         minHeight: a.minimumHeight ?? (a.stateAction ? 48 : undefined),
-        paddingOverride: a.stateAction ? [24, 12, 24, 12] : undefined,
+        paddingOverride: a.stateAction ? [16, 12, 16, 12] : undefined,
       }),
       unwrapped,
     };
@@ -259,10 +270,17 @@ function RuleDialogSurface({
   const actionHeight = actions.length
     ? bar.size[1] + actionTop + actionBottom
     : 0;
-  const overlap = keyboard?.docked
-    ? Math.max(0, viewport.y + viewport.height - keyboard.top)
+  const screenHeight = Dimensions.get('screen').height;
+  const docked = isSourceDockedKeyboard(
+    keyboard,
+    { width: viewport.width, height: screenHeight },
+    screenHeight,
+    Platform.OS === 'ios',
+  );
+  const overlap = docked && keyboard
+    ? Math.max(0, viewport.y + viewport.height - keyboard.screenY)
     : 0;
-  const targetBottom = 24 + (keyboard?.docked ? overlap : safe.bottom),
+  const targetBottom = 24 + (docked ? overlap : safe.bottom),
     top = 24 + safe.top;
   const bottom = useSharedValue(targetBottom);
   useEffect(() => {
@@ -277,21 +295,23 @@ function RuleDialogSurface({
   const scrollStyle = useAnimatedStyle(() => ({
     height: Math.min(
       bodyHeight ?? Infinity,
-      Math.max(0, viewport.height - top - bottom.value - actionHeight),
+      Math.max(0, viewport.height - top - bottom.value - (timer ? 0 : actionHeight)),
     ),
   }));
-  const sampleRoot = useCallback(
-    () =>
-      root.current?.measureInWindow((_x, y, w, h) => {
-        if (w > 0 && h > 0)
-          setViewport(old =>
-            old.width === w && old.height === h && old.y === y
-              ? old
-              : { width: w, height: h, y },
-          );
-      }),
-    [],
-  );
+  const rootMeasure = useRef(0);
+  const sampleRoot = useCallback(() => {
+    const node = root.current;
+    const request = ++rootMeasure.current;
+    node?.measureInWindow((_x, y, w, h) => {
+      if (root.current !== node || request !== rootMeasure.current || w <= 0 || h <= 0)
+        return;
+      setViewport(old =>
+        old.width === w && old.height === h && old.y === y
+          ? old
+          : { width: w, height: h, y },
+      );
+    });
+  }, []);
   useEffect(() => {
     if (!visible) return;
     const back =
@@ -302,14 +322,7 @@ function RuleDialogSurface({
           })
         : undefined;
     const update = (event: KeyboardEvent) => {
-      const c = event.endCoordinates;
-      setKeyboard({
-        top: c.screenY,
-        docked:
-          c.height > 0 &&
-          c.screenY < Dimensions.get('screen').height &&
-          c.width >= viewport.width,
-      });
+      setKeyboard(event.endCoordinates);
       sampleRoot();
     };
     const show = Keyboard.addListener('keyboardDidShow', update),
@@ -325,7 +338,7 @@ function RuleDialogSurface({
       hide.remove();
       willHide.remove();
     };
-  }, [visible, onClose, viewport.width, sampleRoot, routeId]);
+  }, [visible, onClose, sampleRoot, routeId]);
   useEffect(() => {
     if (!visible) return;
     sampleRoot();
@@ -337,11 +350,37 @@ function RuleDialogSurface({
         : { ...old, [key]: metric },
     );
   if (!visible) return null;
+  const actionPanel = actions.length ? (
+    <View
+      testID="source-rule-dialog-actions"
+      style={{
+        height: actionHeight,
+        paddingLeft: actionInset,
+        paddingRight: actionInset,
+        paddingTop: actionTop,
+        paddingBottom: actionBottom,
+      }}
+    >
+      <View style={{ width: actionWidth, height: bar.size[1] }}>
+        {actions.map((a, i) => (
+          <RuleDialogButton
+            key={i}
+            nativePaint={nativePaint}
+            action={a}
+            metric={sizes[i]}
+            position={bar.positions[i]}
+            textDirection={textDirection}
+          />
+        ))}
+      </View>
+    </View>
+  ) : null;
   const surface = (
     <Motion.View
       ref={root}
       testID="source-rule-dialog-root"
-      accessibilityViewIsModal
+      accessibilityViewIsModal={active}
+      onAccessibilityEscape={active ? requestClose : undefined}
       onLayout={e => {
         const { width: w, height: h } = e.nativeEvent.layout;
         setViewport(old => ({ ...old, width: w, height: h }));
@@ -351,8 +390,8 @@ function RuleDialogSurface({
         StyleSheet.absoluteFill,
         {
           zIndex: 9000,
-          paddingLeft: 24 + safe.left,
-          paddingRight: 24 + safe.right,
+          paddingLeft: horizontalInset + safe.left,
+          paddingRight: horizontalInset + safe.right,
           paddingTop: top,
           justifyContent: 'center',
         },
@@ -361,10 +400,10 @@ function RuleDialogSurface({
     >
       <Pressable
         testID="source-rule-dialog-barrier"
-        accessible={maskDismiss}
+        accessible={canDismissFromBarrier}
         accessibilityRole="button"
         accessibilityLabel="关闭"
-        onPress={maskDismiss ? onClose : undefined}
+        onPress={canDismissFromBarrier ? requestClose : undefined}
         style={StyleSheet.absoluteFill}
       >
         <Motion.View
@@ -380,15 +419,19 @@ function RuleDialogSurface({
             width,
             alignSelf: 'center',
             borderRadius: 28,
-            backgroundColor: palette.surfaceElevated,
+            backgroundColor: timer ? palette.surfaceContainer : palette.surfaceElevated,
             flexShrink: 1,
-            overflow: collect ? 'hidden' : undefined,
+            overflow: collect || timer || alert ? 'hidden' : undefined,
           },
           contentFade,
         ]}
       >
-        <Motion.View style={scrollStyle}>
+        <Motion.View
+          style={scrollStyle}
+          accessibilityLabel={timer ? title : undefined}
+        >
           <ScrollView
+            onScroll={onBodyScroll}
             testID="source-rule-dialog-scroll"
             keyboardShouldPersistTaps="always"
             keyboardDismissMode="none"
@@ -397,7 +440,7 @@ function RuleDialogSurface({
             }
             style={{ flexGrow: 0, flexShrink: 1 }}
           >
-            {!verify ? (
+            {!verify && !timer && !alert && !compactResolution ? (
               <View
                 testID="source-rule-dialog-icon"
                 style={{
@@ -413,87 +456,72 @@ function RuleDialogSurface({
                   ) : null)}
               </View>
             ) : null}
-            <View
-              testID="source-rule-dialog-title-box"
-              style={{
-                paddingHorizontal: padding,
-                paddingTop: verify ? padding : collect ? 16 : 0,
-              }}
-            >
-              {verify ? (
-                <View
-                  style={{
-                    flexDirection: 'row',
-                    alignItems: 'center',
-                    marginBottom: 16,
-                  }}
-                >
-                  <AppIcon
-                    name="verifiedUser"
-                    size={20}
-                    color={palette.textSecondary}
-                  />
-                  <FlutterText
-                    variant="labelLarge"
-                    style={{
-                      flex: 1,
-                      marginLeft: 8,
-                      color: palette.textSecondary,
-                    }}
-                  >
-                    {pluginName ?? ''}
-                  </FlutterText>
-                </View>
-              ) : null}
-              <FlutterText
-                variant="headlineSmall"
-                accessibilityRole="header"
-                accessibilityLiveRegion={collect ? 'polite' : undefined}
+            {!timer ? (
+              <View
+                testID="source-rule-dialog-title-box"
                 style={{
-                  color: palette.text,
-                  textAlign: verify ? 'left' : 'center',
-                  fontWeight: collect ? '600' : undefined,
+                  paddingHorizontal: padding,
+                  paddingTop: verify || alert || compactResolution ? padding : collect ? 16 : 0,
                 }}
               >
-                {title}
-              </FlutterText>
-            </View>
+                {verify ? (
+                  <View
+                    style={{
+                      flexDirection: 'row',
+                      alignItems: 'center',
+                      marginBottom: 16,
+                    }}
+                  >
+                    <AppIcon
+                      name="verifiedUser"
+                      size={20}
+                      color={palette.textSecondary}
+                    />
+                    <FlutterText
+                      showWhileMeasuring
+                      variant="labelLarge"
+                      style={{
+                        flex: 1,
+                        marginLeft: 8,
+                        color: palette.textSecondary,
+                      }}
+                    >
+                      {pluginName ?? ''}
+                    </FlutterText>
+                  </View>
+                ) : null}
+                <FlutterText
+                  showWhileMeasuring
+                  nativePaint={nativePaint}
+                  variant="headlineSmall"
+                  accessibilityRole="header"
+                  accessibilityLiveRegion={collect ? 'polite' : undefined}
+                  style={{
+                    color: palette.text,
+                    textAlign: verify || alert || compactResolution ? 'left' : 'center',
+                    fontWeight: collect ? '600' : undefined,
+                  }}
+                >
+                  {title}
+                </FlutterText>
+              </View>
+            ) : null}
             <View
               testID="source-rule-dialog-content"
               style={{
                 paddingHorizontal: padding,
-                paddingTop: verify ? 12 * scale : collect ? 12 : 16,
-                paddingBottom: verify ? 0 : 24,
+                paddingTop: verify
+                  ? (contentPaddingTop ?? 12) * scale
+                  : (contentPaddingTop ?? (timer || collect ? 12 : 16)),
+                paddingBottom: timer || verify ? 0 : 24,
               }}
             >
               {children}
             </View>
+            {timer ? actionPanel : null}
           </ScrollView>
         </Motion.View>
-        {actions.length ? (
-          <View
-            testID="source-rule-dialog-actions"
-            style={{
-              height: actionHeight,
-              paddingLeft: 24,
-              paddingRight: 24,
-              paddingTop: actionTop,
-              paddingBottom: actionBottom,
-            }}
-          >
-            <View style={{ width: actionWidth, height: bar.size[1] }}>
-              {actions.map((a, i) => (
-                <RuleDialogButton
-                  key={i}
-                  action={a}
-                  metric={sizes[i]}
-                  position={bar.positions[i]}
-                  textDirection={textDirection}
-                />
-              ))}
-            </View>
-          </View>
-        ) : null}
+        {!timer ? actionPanel : null}
       </Motion.View>
       <View
         pointerEvents="none"
@@ -558,11 +586,13 @@ function RuleDialogSurface({
   return route ? surface : <PageOverlay>{surface}</PageOverlay>;
 }
 export function RuleDialogButton({
+  nativePaint,
   action: a,
   metric: m,
   position: [x, y],
   textDirection,
 }: {
+  nativePaint?: boolean;
   action: RuleDialogAction;
   metric: ReturnType<typeof sourceRuleActionMetrics> & { unwrapped: boolean };
   position: DialogSize;
@@ -570,16 +600,27 @@ export function RuleDialogButton({
 }) {
   const palette = useThemeColors(),
     reduced = useReducedMotion();
-  const radius = useSharedValue(a.stateAction ? 28 : m.bodyHeight / 2);
+  const routeId = useSourceDialogRoute()?.id;
+  const liveAction = useRef<RuleDialogAction | null>(null);
+  useLayoutEffect(() => {
+    liveAction.current = a;
+    return () => {
+      liveAction.current = null;
+    };
+  }, [a]);
+  const restRadius = m.bodyHeight / 2;
+  const radius = useSharedValue(restRadius);
   const shape = useAnimatedStyle(() => ({ borderRadius: radius.value }));
   const [down, setDown] = useState(false),
     [hover, setHover] = useState(false),
     [focus, setFocus] = useState(false);
+  const disabled = Boolean(a.disabled || a.busy);
   useEffect(() => {
+    if (disabled && down) setDown(false);
     radius.value = withTiming(
-      a.stateAction ? (down ? 16 : 28) : m.bodyHeight / 2,
+      a.stateAction && down && !disabled ? 8 : restRadius,
       {
-        duration: a.stateAction && !reduced ? 200 : 0,
+        duration: a.stateAction && !reduced && !disabled ? 200 : 0,
         easing:
           a.stateAction && !reduced
             ? Easing.bezier(0.4, 0, 0.2, 1)
@@ -587,10 +628,9 @@ export function RuleDialogButton({
         reduceMotion: ReduceMotion.Never,
       },
     );
-  }, [a.stateAction, down, m.bodyHeight, radius, reduced]);
+  }, [a.stateAction, disabled, down, radius, reduced, restRadius]);
   useEffect(() => () => cancelAnimation(radius), [radius]);
-  const disabled = Boolean(a.disabled || a.busy),
-    text = a.kind === 'text';
+  const text = a.kind === 'text';
   const foreground = disabled
     ? palette.text + '61'
     : (a.foregroundColor ??
@@ -618,9 +658,18 @@ export function RuleDialogButton({
       accessibilityLabel={a.label}
       accessibilityState={{ disabled, busy: a.busy }}
       disabled={disabled}
-      onPress={a.onPress}
-      onPressIn={() => setDown(true)}
+      onPress={() => {
+        const current = liveAction.current;
+        if (!current || current.label !== a.label || current.disabled || current.busy) return;
+        if (routeId !== undefined && sourceDialogRoutes.current?.id !== routeId) return;
+        current.onPress();
+      }}
+      onPressIn={() => {
+        if (!disabled) setDown(true);
+      }}
       onPressOut={() => setDown(false)}
+      onTouchCancel={() => setDown(false)}
+      onPointerCancel={() => setDown(false)}
       onHoverIn={() => setHover(true)}
       onHoverOut={() => setHover(false)}
       onFocus={() => setFocus(true)}
@@ -671,7 +720,9 @@ export function RuleDialogButton({
           />
         ) : null}
         <FlutterText
+          showWhileMeasuring
           variant="labelLarge"
+          nativePaint={nativePaint}
           intrinsic={m.unwrapped}
           style={{
             // Only the glyph layout gets the host's whole-point reserve. The

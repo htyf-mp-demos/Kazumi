@@ -11,6 +11,11 @@ import React from 'react';
 import Renderer from 'react-test-renderer';
 import { DanmakuDestinationSheet } from '@/components/DanmakuDestinationSheet';
 import { DanmakuSourceRow } from '@/components/DanmakuSourceRow';
+import { SourceIconButton } from '@/components/SourceIconButton';
+import { SourceDialogRouteContext } from '@/components/SourceDialogRouteContext';
+jest.mock('@/components/SourceIconButton', () =>
+  require('../test-support/search175-icon-session-boundary.cjs'),
+);
 jest.mock('react-native-reanimated', () => ({
   ...require('../test-support/catalog-action139-native-mock.cjs'),
   withSpring: jest.fn(() => 1),
@@ -59,8 +64,32 @@ test('destination uses exact original copy and leading glyphs with no invented t
       trailing: false,
     },
   ]);
+  const dismiss = tree.root.findByType(SourceIconButton);
+  expect(dismiss.props).toMatchObject({ label: '关闭', icon: 'close' });
+  await Renderer.act(async () => dismiss.props.onPress());
+  expect(close).toHaveBeenLastCalledWith();
   await Renderer.act(async () => rows[0].props.onPress());
   expect(close).toHaveBeenLastCalledWith('chatRoom');
   await Renderer.act(async () => rows[1].props.onPress());
   expect(close).toHaveBeenLastCalledWith('remoteDanmaku');
+});
+
+test('a queued destination choice expires when another route covers its sheet', async () => {
+  const close = jest.fn();
+  type Route = NonNullable<React.ContextType<typeof SourceDialogRouteContext>>;
+  const progress = { value: 1 } as Route['progress'];
+  const render = (isCurrent: boolean) => (
+    <SourceDialogRouteContext.Provider value={{ id: 99, progress, isCurrent, reversing: false }}>
+      <DanmakuDestinationSheet onClose={close} />
+    </SourceDialogRouteContext.Provider>
+  );
+  await Renderer.act(async () => { tree = Renderer.create(render(true)); });
+  const old = tree.root.findAllByType(DanmakuSourceRow)[1].props.onPress;
+  await Renderer.act(async () => tree.update(render(false)));
+  await Renderer.act(async () => old());
+  await Renderer.act(async () => tree.update(render(true)));
+  await Renderer.act(async () => old());
+  expect(close).not.toHaveBeenCalled();
+  await Renderer.act(async () => tree.root.findAllByType(DanmakuSourceRow)[1].props.onPress());
+  expect(close).toHaveBeenCalledWith('remoteDanmaku');
 });

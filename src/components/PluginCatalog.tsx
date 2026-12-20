@@ -1,9 +1,10 @@
 import { updatePluginWithFeedback } from '@/services/source-plugin-actions';
 import { FlutterLoadingIndicator as ActivityIndicator } from '@/components/FlutterLoadingIndicator';
 import { useEffect, useRef, useState } from 'react';
-import { Pressable, TextInput, View, useWindowDimensions } from 'react-native';
+import { TextInput, View, useWindowDimensions } from 'react-native';
 import { AppIcon } from '@/components/AppIcon';
 import { FlutterText as Text } from '@/components/FlutterText';
+import { SourceIconButton } from '@/components/SourceIconButton';
 import { HeaderAction } from '@/components/HeaderAction';
 import {
   MaterialButton,
@@ -50,6 +51,7 @@ export function PluginCatalog({
   const loadingRef = useRef(loading);
   const installedRules = usePluginStore(state => state.installedRules);
   const rulesMirror = useSettingsStore(state => state.settings.rulesMirror);
+  const repository = useSettingsStore(state => state.settings.ruleRepositoryUrl);
   const [searchFocused, setSearchFocused] = useState(false);
   const [query, setQuery] = useState(''),
     [filter, setFilter] = useState('all');
@@ -132,7 +134,11 @@ export function PluginCatalog({
           <>
             <RulePageIntro
               title="发现更多来源"
-              description="浏览社区规则，为你的番剧搜索添加更多选择。"
+              description={
+                repository
+                  ? `自定义仓库（${repository}）`
+                  : `默认仓库（${accelerationLabel('rulesMirror')}）`
+              }
               icon="repository"
             />
             <View style={{ height: 20 }} />
@@ -240,61 +246,16 @@ export function PluginCatalog({
               <View style={{ flex: 1 }} />
             </>
           )}
-          <Pressable
+          <SourceIconButton
+            label={loading ? '正在加载规则列表' : '刷新规则列表'}
+            icon="refresh"
+            iconSize={20}
+            tonal
+            loading={loading}
             disabled={loading}
-            accessibilityRole="button"
-            accessibilityLabel="刷新规则列表"
-            accessibilityState={{ disabled: loading }}
             onPress={refresh}
-            style={({ pressed }) => ({
-              width: 48,
-              height: 48,
-              borderRadius: 20,
-              alignItems: 'center',
-              justifyContent: 'center',
-              opacity: pressed ? 0.8 : 1,
-            })}
-          >
-            <View
-              style={{
-                width: 40,
-                height: 40,
-                borderRadius: 20,
-                backgroundColor: loading
-                  ? colors.text + '1f'
-                  : colors.secondaryContainer,
-                alignItems: 'center',
-                justifyContent: 'center',
-              }}
-            >
-              <AppIcon
-                name="refresh"
-                size={24}
-                color={
-                  loading ? colors.text + '61' : colors.onSecondaryContainer
-                }
-              />
-            </View>
-          </Pressable>
+          />
         </View>
-        {loading && items.length ? (
-          <View
-            accessibilityRole="progressbar"
-            style={{
-              height: 4,
-              marginVertical: 8,
-              backgroundColor: colors.primarySoft,
-            }}
-          >
-            <View
-              style={{
-                width: '40%',
-                height: 4,
-                backgroundColor: colors.primary,
-              }}
-            />
-          </View>
-        ) : null}
         {failed && items.length ? (
           <Text
             variant="bodySmall"

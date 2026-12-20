@@ -20,10 +20,10 @@ type Ports = {
    * available. N7 PiP/audio and N1 Syncplay are not simulated by this timer. */
   updateAndroidPIPActions?: () => unknown;
   syncAudioServiceState?: () => void;
-  emitDanmaku: () => void;
+  emitDanmaku?: () => void;
   read: () => SourcePlayerTickState;
   applyExternalVolume?: () => void;
-  readBrightness: () => Promise<number>;
+  readBrightness: () => Promise<number | undefined>;
   applyBrightness: (value: number) => void;
   updateHistory: (positionMs: number, durationMs: number) => void;
   restartFromBeginning: () => unknown;
@@ -57,14 +57,15 @@ export class SourcePlayerPeriodic {
     p.syncPlaybackState();
     void p.updateAndroidPIPActions?.();
     p.syncAudioServiceState?.();
-    p.emitDanmaku();
+    p.emitDanmaku?.();
     let s = p.read();
     if (!s.volumeSeeking && s.desktop) p.applyExternalVolume?.();
     if (!s.desktop && !s.brightnessSeeking) {
       void p
         .readBrightness()
         .then(value => {
-          if (!this.disposed && p.isCurrent()) p.applyBrightness(value);
+          if (value !== undefined && !this.disposed && p.isCurrent())
+            p.applyBrightness(value);
         })
         .catch(error => p.onAsyncError?.(error));
     }

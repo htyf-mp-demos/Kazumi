@@ -49,7 +49,7 @@ class XmlDocument {XmlDocument(this.root);final XmlElement root;factory XmlDocum
 `,
 );
 const webdavSource = fs.readFileSync(
-  '../lib/services/sync/webdav.dart',
+  '../../../github/Kazumi/lib/services/sync/webdav.dart',
   'utf8',
 );
 const pattern = webdavSource.match(
@@ -251,8 +251,8 @@ fs.writeFileSync(
       generatedAt: new Date().toISOString(),
       cases: cases.length,
       sourceFiles: {
-        '../lib/services/sync/webdav.dart': sha(
-          '../lib/services/sync/webdav.dart',
+        '../../../github/Kazumi/lib/services/sync/webdav.dart': sha(
+          '../../../github/Kazumi/lib/services/sync/webdav.dart',
         ),
         [vendor + 'xml.dart']: sha(vendor + 'xml.dart'),
         [vendor + 'file.dart']: sha(vendor + 'file.dart'),

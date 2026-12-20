@@ -29,6 +29,7 @@ const nativeDialogs: DialogPort = {
  * wall-clock deadline; the playback page owns cancellation on disposal. */
 export class SourceTimedShutdownService {
   private timer: ReturnType<typeof setInterval> | undefined;
+  private generation = 0;
   private remaining = 0;
   private lastMinutes = 0;
   private onExpired: (() => void) | undefined;
@@ -60,21 +61,28 @@ export class SourceTimedShutdownService {
   start(minutes: number, onExpired?: () => void) {
     this.cancel();
     if (minutes <= 0) return;
+    const generation = this.generation;
     this.lastMinutes = minutes;
     this.remaining = minutes * 60;
     this.set('remaining', this.remaining);
+    if (generation !== this.generation) return;
     this.set('minutes', minutes);
+    if (generation !== this.generation) return;
     this.onExpired = onExpired;
-    this.timer = setInterval(() => {
+    const interval = setInterval(() => {
+      // A queued tick belongs only to the countdown that scheduled it.
+      if (generation !== this.generation || this.timer !== interval) return;
       if (this.remaining > 0) {
         this.remaining--;
         this.set('remaining', this.remaining);
       }
-      if (this.remaining <= 0) {
-        clearInterval(this.timer);
+      if (this.remaining <= 0 && generation === this.generation) {
+        clearInterval(interval);
         this.timer = undefined;
         this.set('minutes', 0);
+        if (generation !== this.generation) return;
         this.set('ticks', this.state.ticks + 1);
+        if (generation !== this.generation) return;
         try {
           this.onExpired?.();
         } catch (error) {
@@ -83,15 +91,17 @@ export class SourceTimedShutdownService {
             error,
           );
         }
-        this.showExpired();
+        if (generation === this.generation) this.showExpired();
       }
     }, 1000);
+    this.timer = interval;
     // Source isActive is a derived Timer getter. Publish the completed start as
     // well as notifier changes so React subscribers observe that derived value.
     this.state = { ...this.state, active: true };
     this.listeners.forEach(listener => listener());
   }
   cancel() {
+    this.generation++;
     if (this.timer !== undefined) clearInterval(this.timer);
     this.timer = undefined;
     this.remaining = 0;
@@ -108,6 +118,7 @@ export class SourceTimedShutdownService {
     this.dialogs.showExpiry(
       handle,
       () => {
+        if (this.expiry !== handle || !handle.isActive) return;
         const callback = this.onExpired;
         this.start(this.lastMinutes, callback);
         this.dialogs.toast(`已重新开始 ${this.lastMinutes} 分钟定时`);

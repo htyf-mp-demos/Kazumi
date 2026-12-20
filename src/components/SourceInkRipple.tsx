@@ -38,10 +38,9 @@ import {
   tickSourceInkSparkle,
   type SourceInkSparkle,
 } from '@/utils/source-ink-sparkle';
-import {
-  SourceInkSparklePaint,
-  initializeSourceInkSparkle,
-} from './SourceInkSparkle';
+function androidInk() {
+  return require('./SourceInkSparkle') as typeof import('./SourceInkSparkle');
+}
 type SourceInk = SourceInkRipple | SourceInkSparkle;
 const AnimatedCircle = Motion.createAnimatedComponent(Circle);
 function Ripple({ id, ink }: { id: number; ink: SharedValue<SourceInk[]> }) {
@@ -139,7 +138,7 @@ export function useSourceInkRipple() {
     const id = ++next.current;
     const sparkle = Platform.OS === 'android',
       seed = sparkle ? (__DEV__ ? 1337 : Math.random() * 1000) : 0;
-    if (sparkle) initializeSourceInkSparkle();
+    if (sparkle) androidInk().initializeSourceInkSparkle();
     setIds(old => [...old, { id, sparkle }]);
     runOnUI(
       (
@@ -227,9 +226,10 @@ export function useSourceInkRipple() {
         </Svg>
         {ids
           .filter(v => v.sparkle)
-          .map(({ id }) => (
-            <SourceInkSparklePaint key={id} id={id} ink={ink} />
-          ))}
+          .map(({ id }) => {
+            const { SourceInkSparklePaint } = androidInk();
+            return <SourceInkSparklePaint key={id} id={id} ink={ink} />;
+          })}
       </View>
     ),
   };

@@ -12,6 +12,11 @@ const tree = (items: MaterialMenuItem[]): object[] =>
       ? { label: v.label, children: tree(v.children) }
       : { label: v.label, selected: v.selected ?? null },
   );
+// Old snapshot predates Flutter's replacement of the shader submenu with a dialog.
+const currentMenu = (items: { label: string }[]) =>
+  items.map(item =>
+    item.label === '超分辨率' ? { label: item.label, selected: null } : item,
+  );
 const inputs = cases.menu.filter(c =>
   ['compact-1.0', 'wide-1.0', 'compact-1.75', 'wide-1.75'].includes(c.id),
 );
@@ -20,20 +25,18 @@ test.each(inputs)('original menu topology and selected speed: $id', c => {
     compact: c.compact,
     aspect: 1,
     rate: c.rate ?? 1,
-    superResolution: 1,
     timer: { active: false, minutes: 0, remaining: 0 },
   };
   const noop = () => {};
   const actions: SourcePlayerMenuActions = {
     aspect: noop,
     rate: noop,
-    superResolution: noop,
     destination: noop,
     timer: noop,
     customTimer: noop,
   };
   expect(tree(sourcePlayerMenuItems(state, actions))).toEqual(
-    reference.menu.find(v => v.id === c.id)!.snapshots[0].items,
+    currentMenu(reference.menu.find(v => v.id === c.id)!.snapshots[0].items),
   );
 });
 test('source choice requests update current selection and retain engine mode until actually applied', () => {
@@ -41,10 +44,9 @@ test('source choice requests update current selection and retain engine mode unt
       compact: true,
       aspect: 1,
       rate: 1,
-      superResolution: 1,
       timer: { active: false, minutes: 0, remaining: 0 },
     },
-    requested: number[] = [];
+    requested: string[] = [];
   const actions: SourcePlayerMenuActions = {
     aspect: v => {
       state.aspect = v;
@@ -52,10 +54,7 @@ test('source choice requests update current selection and retain engine mode unt
     rate: v => {
       state.rate = v;
     },
-    superResolution: v => {
-      requested.push(v);
-    },
-    destination: () => {},
+    destination: value => requested.push(value),
     timer: () => {},
     customTimer: () => {},
   };
@@ -63,17 +62,21 @@ test('source choice requests update current selection and retain engine mode unt
   for (const [i, labels] of [
     ['视频比例', '4:3'],
     ['倍速', '1.75x'],
-    ['超分辨率', '质量档'],
   ].entries()) {
     const items = sourcePlayerMenuItems(state, actions);
     items
       .find(v => v.label === labels[0])!
       .children!.find(v => v.label === labels[1])!.onPress!();
     expect(tree(sourcePlayerMenuItems(state, actions))).toEqual(
-      expected.snapshots[i + 1].items,
+      currentMenu(expected.snapshots[i + 1].items),
     );
   }
-  expect(requested).toEqual([3]);
+  const dialog = sourcePlayerMenuItems(state, actions).find(
+    v => v.label === '超分辨率',
+  )!;
+  expect(dialog.children).toBeUndefined();
+  dialog.onPress!();
+  expect(requested).toEqual(['super']);
 });
 test('every original destination has its own request instead of mutating playback choices', () => {
   const destinations: string[] = [],
@@ -81,14 +84,12 @@ test('every original destination has its own request instead of mutating playbac
       compact: true,
       aspect: 1,
       rate: 1,
-      superResolution: 1,
       timer: { active: false, minutes: 0, remaining: 0 },
     };
   const noop = () => {},
     actions: SourcePlayerMenuActions = {
       aspect: noop,
       rate: noop,
-      superResolution: noop,
       destination: v => destinations.push(v),
       timer: noop,
       customTimer: noop,

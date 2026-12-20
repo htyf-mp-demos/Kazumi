@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import {
   StyleSheet,
   View,
@@ -20,6 +20,7 @@ export function FlutterLabel({
 }: Omit<TextProps, 'children'> & {
   children: string | number;
   variant?: MaterialTextRole;
+  nativePaint?: boolean;
 }) {
   const { fontScale } = useWindowDimensions();
   const system = useSettingsStore(state => state.settings.useSystemFont);
@@ -42,7 +43,7 @@ export function FlutterLabel({
     tabular = flat.fontVariant?.includes('tabular-nums') ?? false;
   const width = useMemo(
     () =>
-      system
+      system || props.nativePaint
         ? undefined
         : measureFlutterTextWidth(
             String(children),
@@ -51,9 +52,10 @@ export function FlutterLabel({
             spacing,
             tabular,
           ),
-    [children, system, size, weight, spacing, tabular],
+    [children, system, props.nativePaint, size, weight, spacing, tabular],
   );
   const {
+    flexShrink,
     margin,
     marginHorizontal,
     marginVertical,
@@ -63,10 +65,22 @@ export function FlutterLabel({
     marginLeft,
     ...textStyle
   } = flat;
+  // A Flexible label shares its row with icons and adjacent segments.
+  // Yoga allocates space to this wrapper, not the inner text node.
+  const [available, setAvailable] = useState<number>();
+  if (props.nativePaint) {
+    return <FlutterText {...props} variant={variant} style={style}>{children}</FlutterText>;
+  }
+  const flexible = !!flexShrink && props.numberOfLines === 1 && width !== undefined;
+  const constrained = flexible && available !== undefined && available > 0 &&
+    available + 0.5 < width;
   return (
     <View
+      onLayout={flexible ? event => setAvailable(event.nativeEvent.layout.width) : undefined}
       style={{
         width,
+        flexShrink,
+        overflow: flexible ? 'hidden' : undefined,
         margin,
         marginHorizontal,
         marginVertical,
@@ -76,7 +90,13 @@ export function FlutterLabel({
         marginLeft,
       }}
     >
-      <FlutterText {...props} variant={variant} intrinsic style={textStyle}>
+      <FlutterText
+        {...props}
+        variant={variant}
+        intrinsic={!constrained}
+        measuredAdvance={constrained ? available : width}
+        style={textStyle}
+      >
         {children}
       </FlutterText>
     </View>

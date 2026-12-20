@@ -40,10 +40,22 @@ export function useSourcePlayerPanelMotion(
     [requests],
   );
   useEffect(() => {
+    jsAlive.current = true;
+    alive.value = true;
+    return () => {
+      jsAlive.current = false;
+      requests.id++;
+      alive.value = false;
+      epoch.value++;
+      cancelAnimation(progress);
+    };
+  }, [alive, epoch, progress, requests]);
+  useEffect(() => {
     const target = visible ? 1 : 0,
       request = ++requests.id;
     runOnUI((to: number, off: boolean, reduced: boolean, id: number) => {
       'worklet';
+      if (!alive.value || id <= epoch.value) return;
       epoch.value = id;
       cancelAnimation(progress);
       if (off) {
@@ -69,17 +81,6 @@ export function useSourcePlayerPanelMotion(
       );
     })(target, disabled, reduce, request);
   }, [visible, disabled, reduce, progress, epoch, alive, finish, requests]);
-  useEffect(() => {
-    jsAlive.current = true;
-    alive.value = true;
-    return () => {
-      jsAlive.current = false;
-      requests.id++;
-      alive.value = false;
-      epoch.value++;
-      cancelAnimation(progress);
-    };
-  }, [alive, epoch, progress, requests]);
   return { progress, revision };
 }
 /** SlideTransition uses its own laid-out extent, including safe/capsule padding. */

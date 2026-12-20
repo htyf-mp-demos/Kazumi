@@ -1,4 +1,4 @@
-const fs=require('fs');const root='/Users/dgz/code/github/Kazumi/htyf';const out='/private/tmp/tooltip191-native-review';const ts=require(root+'/node_modules/typescript');
+const fs=require('fs');const root='~/code/htyf-miniapps/apps/Kazumi';const out='/private/tmp/tooltip191-native-review';const ts=require(root+'/node_modules/typescript');
 const code=ts.transpileModule(fs.readFileSync(root+'/src/utils/source-tooltip.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText;const exportsPort={};new Function('exports',code)(exportsPort);
 const expected=JSON.parse(fs.readFileSync(root+'/test-support/source-tooltip191/source-results.json'));const cases=JSON.parse(fs.readFileSync(root+'/test-support/source-tooltip191/cases.json'));
 const localRoot=[[0,0],[402,0],[402,800],[0,800]],localAnchor=[[24,24],[48,24],[24,48]];

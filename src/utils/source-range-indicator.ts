@@ -27,11 +27,11 @@ export type RangeIndicatorLayout = {
 
 /** Source paint uses a4pt inset on rounded discrete tracks. Touch conversion
  * deliberately retains the unpadded track; they are different coordinates. */
-export function sourceRangeThumbCenter(value: number, width: number) {
+export function sourceRangeThumbCenter(value: number, width: number, rtl = false) {
   'worklet';
   const left = Math.min(24, width - 24),
     right = Math.max(24, width - 24);
-  return Math.max(left, Math.min(right, left + value * (right - left - 4) + 2));
+  return Math.max(left, Math.min(right, left + (rtl ? 1 - value : value) * (right - left - 4) + 2));
 }
 
 /** Installed Source path geometry before canvas translation/scaling. The

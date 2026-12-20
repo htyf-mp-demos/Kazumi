@@ -1,14 +1,18 @@
-import { useCallback, useEffect, useLayoutEffect, useRef } from 'react';
+import { isSourceDockedKeyboard } from '@/utils/source-keyboard-inset';
+import { SOURCE_SPLIT_ROW_GAP } from '@/utils/source-split-row';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
   Dimensions,
   FlatList,
   Keyboard,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
   TextInput,
   View,
   useWindowDimensions,
+  type KeyboardEvent,
   type TextInputProps,
 } from 'react-native';
 import {
@@ -25,14 +29,16 @@ import Motion, {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { sourceSheetSize } from './SourcePickerSheet';
 import { FlutterText } from './FlutterText';
+import { FlutterLabel } from './FlutterLabel';
 import { FlutterLoadingIndicator } from './FlutterLoadingIndicator';
 import { AppIcon, type AppIconName } from './AppIcon';
+import { SourceIconButton } from './SourceIconButton';
 import { SourceState } from './SourceState';
 import { SourceStateAction } from './SourceStateAction';
 import { MaterialButton } from './MaterialUi';
 import { SourceRouteBottomSheet } from './SourceRouteBottomSheet';
 import { DanmakuSourceRow } from './DanmakuSourceRow';
-import { useSourceDialogRoute } from './SourceDialogRouteContext';
+import { useSourceDialogAction, useSourceDialogRoute } from './SourceDialogRouteContext';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import { useDanmakuSourceSheet } from '@/hooks/useDanmakuSourceSheet';
 import { useSourceSystemFont } from '@/hooks/useSourceSystemFont';
@@ -42,7 +48,7 @@ import { useThemeColors } from '@/theme/colors';
 import { cubic } from '@/theme/source-motion';
 import { sourceDialogBarrierAlpha } from '@/utils/source-dialog-transition';
 import { sourceTrim } from '@/utils/source-string';
-import type { DanmakuEpisode } from '@/services/danmaku';
+import type { DanmakuAnime, DanmakuEpisode } from '@/services/danmaku';
 
 type Options = Parameters<typeof useDanmakuSourceSheet>[0];
 /** A root KazumiDialog route,with the root adaptive surface owning its
@@ -79,43 +85,51 @@ export function DanmakuSourceSheet({
     safe = useSafeAreaInsets(),
     route = useSourceDialogRoute();
   const routeId = route?.id;
+  const dismiss = useSourceDialogAction(options.onClose);
   const Scroll = presentation === 'portrait' ? GestureScrollView : ScrollView;
+  const AnimeList = presentation === 'portrait'
+    ? GestureFlatList<DanmakuAnime>
+    : FlatList<DanmakuAnime>;
   useLayoutEffect(
     () =>
       routeId === undefined
         ? undefined
-        : sourceDialogRoutes.setClose(routeId, options.onClose),
-    [routeId, options.onClose],
+        : sourceDialogRoutes.setClose(routeId, dismiss),
+    [routeId, dismiss],
   );
   const width =
     presentation === 'landscape'
       ? Math.min(440, window.width * 0.46)
       : sourceSheetSize(window.width, window.height, 0.88).width;
   const intrinsic = state.step === 'anime' && !state.loading && !state.error;
-  const keyboard = useSharedValue(0);
+  const [keyboardFrame, setKeyboardFrame] = useState(() => Keyboard.metrics?.() ?? null);
+  const docked = isSourceDockedKeyboard(
+    keyboardFrame, window, Dimensions.get('screen').height, Platform.OS === 'ios',
+  );
+  const keyboardInset = docked && keyboardFrame
+    ? Math.max(0, window.height - keyboardFrame.screenY)
+    : 0;
+  const keyboard = useSharedValue(keyboardInset);
+  const compactSearch =
+    presentation === 'landscape' &&
+    state.step === 'search' &&
+    !state.loading &&
+    keyboardInset > 0;
   useEffect(() => {
-    const show = Keyboard.addListener('keyboardWillChangeFrame', event => {
-      keyboard.value = withTiming(
-        Math.max(0, window.height - event.endCoordinates.screenY),
-        { duration: 180, easing: Easing.linear },
-      );
-    });
-    const android = Keyboard.addListener('keyboardDidShow', event => {
-      keyboard.value = withTiming(
-        Math.max(0, window.height - event.endCoordinates.screenY),
-        { duration: 180, easing: Easing.linear },
-      );
-    });
-    const hide = Keyboard.addListener('keyboardDidHide', () => {
-      keyboard.value = withTiming(0, { duration: 180, easing: Easing.linear });
-    });
-    return () => {
-      show.remove();
-      android.remove();
-      hide.remove();
-      cancelAnimation(keyboard);
-    };
-  }, [keyboard, window.height]);
+    const show = (event: KeyboardEvent) => setKeyboardFrame(event.endCoordinates);
+    const hide = () => setKeyboardFrame(null);
+    const subscriptions = [
+      Keyboard.addListener('keyboardWillChangeFrame', show),
+      Keyboard.addListener('keyboardDidShow', show),
+      Keyboard.addListener('keyboardWillHide', hide),
+      Keyboard.addListener('keyboardDidHide', hide),
+    ];
+    return () => subscriptions.forEach(subscription => subscription.remove());
+  }, []);
+  useEffect(() => {
+    keyboard.value = withTiming(keyboardInset, { duration: 180, easing: Easing.linear });
+    return () => cancelAnimation(keyboard);
+  }, [keyboard, keyboardInset]);
   const keyboardStyle = useAnimatedStyle(() => ({
     paddingBottom: keyboard.value,
   }));
@@ -138,19 +152,22 @@ export function DanmakuSourceSheet({
     >
       <View
         testID="danmaku-sheet-header"
-        style={{ paddingTop: 14, paddingBottom: 8 }}
+        style={{
+          paddingTop: compactSearch ? 4 : 14,
+          paddingBottom: compactSearch ? 4 : 8,
+        }}
       >
         <View
           style={{
             paddingHorizontal: 24,
-            paddingBottom: 8,
+            paddingBottom: compactSearch ? 0 : 8,
             flexDirection: 'row',
             alignItems: 'center',
           }}
         >
           {state.step !== 'search' && !state.loading ? (
             <View style={{ marginRight: 12 }}>
-              <SheetIcon label="返回" icon="back" onPress={state.goBack} />
+              <SourceIconButton label="返回" icon="back" onPress={state.goBack} />
             </View>
           ) : null}
           <FlutterText
@@ -166,7 +183,7 @@ export function DanmakuSourceSheet({
                 : '选择分集'}
           </FlutterText>
           <View style={{ marginLeft: 12 }}>
-            <SheetIcon label="关闭" icon="close" onPress={options.onClose} />
+            <SourceIconButton label="关闭" icon="close" onPress={dismiss} />
           </View>
         </View>
         {state.step !== 'search' ? (
@@ -174,7 +191,7 @@ export function DanmakuSourceSheet({
             sourceSystemFont={system}
             variant="bodySmall"
             numberOfLines={1}
-            style={{ marginHorizontal: 24, color: palette.textSecondary }}
+            style={{ marginHorizontal: 24, color: palette.text }}
           >
             {state.step === 'anime'
               ? sourceTrim(state.keyword)
@@ -286,12 +303,13 @@ export function DanmakuSourceSheet({
             ) : null}
           </Scroll>
           <View
+            testID="danmaku-sheet-search-actions"
             style={{
               borderTopWidth: 1,
               borderTopColor: palette.border,
               paddingHorizontal: 20,
-              paddingTop: 12,
-              paddingBottom: 18,
+              paddingTop: compactSearch ? 4 : 12,
+              paddingBottom: compactSearch ? 4 : 18,
               flexDirection: 'row',
               justifyContent: 'flex-end',
               gap: 10,
@@ -300,7 +318,7 @@ export function DanmakuSourceSheet({
             <MaterialButton
               kind="text"
               label="取消"
-              onPress={options.onClose}
+              onPress={dismiss}
             />
             <SourceStateAction
               label="搜索"
@@ -348,20 +366,20 @@ export function DanmakuSourceSheet({
               仅显示部分结果
             </FlutterText>
           ) : null}
-          <Scroll
+          <AnimeList
             testID="danmaku-anime-list"
+            data={state.animes}
+            keyExtractor={anime => String(anime.animeId)}
             keyboardShouldPersistTaps="handled"
             style={{ flexShrink: 1 }}
             contentContainerStyle={{
               paddingHorizontal: 20,
               paddingTop: 4,
               paddingBottom: 20,
-              gap: 4,
             }}
-          >
-            {state.animes.map((anime, index) => (
+            ItemSeparatorComponent={AnimeResultSeparator}
+            renderItem={({ item: anime, index }) => (
               <DanmakuSourceRow
-                key={anime.animeId}
                 width={width - 40}
                 title={anime.animeTitle}
                 subtitle={anime.typeDescription || undefined}
@@ -369,8 +387,8 @@ export function DanmakuSourceSheet({
                 last={index === state.animes.length - 1}
                 onPress={() => void state.selectAnime(anime)}
               />
-            ))}
-          </Scroll>
+            )}
+          />
         </>
       ) : (
         <>
@@ -381,6 +399,7 @@ export function DanmakuSourceSheet({
             />
           ) : null}
           <EpisodeList
+            key={state.episodeRestore.revision}
             state={state}
             width={width - 40}
             portrait={presentation === 'portrait'}
@@ -391,7 +410,7 @@ export function DanmakuSourceSheet({
   );
   if (presentation === 'portrait')
     return (
-      <SourceRouteBottomSheet expanded={!intrinsic} onClose={options.onClose}>
+      <SourceRouteBottomSheet expanded={!intrinsic} onClose={dismiss}>
         {body}
       </SourceRouteBottomSheet>
     );
@@ -403,7 +422,7 @@ export function DanmakuSourceSheet({
       <Pressable
         accessibilityRole="button"
         accessibilityLabel="关闭弹幕源面板"
-        onPress={options.onClose}
+        onPress={dismiss}
         style={StyleSheet.absoluteFill}
       />
       <Motion.View
@@ -442,40 +461,6 @@ function StepMarker({ color }: { color: string }) {
     <Motion.View style={[{ flex: 1, height: 4, borderRadius: 2 }, style]} />
   );
 }
-function SheetIcon({
-  label,
-  icon,
-  onPress,
-  small = false,
-}: {
-  label: string;
-  icon: AppIconName;
-  onPress: () => void;
-  small?: boolean;
-}) {
-  const palette = useThemeColors();
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      onPress={onPress}
-      style={({ pressed }) => ({
-        width: 48,
-        height: 48,
-        borderRadius: 24,
-        alignItems: 'center',
-        justifyContent: 'center',
-        backgroundColor: pressed ? palette.text + '14' : 'transparent',
-      })}
-    >
-      <AppIcon
-        name={icon}
-        size={small ? 18 : 24}
-        color={palette.textSecondary}
-      />
-    </Pressable>
-  );
-}
 function SheetField({
   search = false,
   dense = false,
@@ -488,7 +473,8 @@ function SheetField({
   return (
     <View
       style={{
-        minHeight: dense ? 46 : 56,
+        height: dense ? 46 : undefined,
+        minHeight: dense ? undefined : 56,
         borderRadius: 16,
         backgroundColor: palette.surfaceHighest,
         flexDirection: 'row',
@@ -531,10 +517,15 @@ function SheetField({
         submitBehavior="blurAndSubmit"
       />
       {jump ? (
-        <SheetIcon small label="跳转" icon="arrowForwardPlain" onPress={jump} />
+        <SourceIconButton
+          label="跳转"
+          icon="arrowForwardPlain"
+          iconSize={18}
+          onPress={jump}
+        />
       ) : props.value ? (
-        <SheetIcon
-          small
+        <SourceIconButton
+          iconSize={18}
           label="清空"
           icon="closePlain"
           onPress={() => props.onChangeText?.('')}
@@ -547,7 +538,7 @@ function SheetField({
 }
 function SheetChip({
   label,
-  selected = false,
+  selected,
   icon,
   onPress,
 }: {
@@ -556,46 +547,70 @@ function SheetChip({
   icon?: AppIconName;
   onPress: () => void;
 }) {
-  const palette = useThemeColors(),
-    system = useSourceSystemFont();
+  const palette = useThemeColors();
+  const { fontScale } = useWindowDimensions();
+  const isSegment = selected !== undefined;
+  const labelPadding = 8 - 4 * Math.max(0, Math.min(1, fontScale - 1));
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const foreground = selected ? palette.onSecondaryContainer : palette.textSecondary;
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
       accessibilityState={{ selected }}
       onPress={onPress}
-      style={({ pressed }) => ({
-        minHeight: 32,
-        borderRadius: 8,
-        borderWidth: selected ? 0 : 1,
-        borderColor: palette.border,
-        backgroundColor: selected
-          ? palette.secondaryContainer
-          : pressed
-            ? palette.text + '14'
-            : 'transparent',
-        paddingHorizontal: 8,
-        paddingVertical: 6,
-        flexDirection: 'row',
-        alignItems: 'center',
-        gap: 8,
-      })}
+      onHoverIn={() => setHovered(true)}
+      onHoverOut={() => setHovered(false)}
+      onFocus={() => setFocused(true)}
+      onBlur={() => setFocused(false)}
+      style={{ minHeight: isSegment ? 32 : 48, maxWidth: '100%', justifyContent: 'center' }}
     >
-      {icon ? (
-        <AppIcon name={icon} size={16} color={palette.textSecondary} />
-      ) : null}
-      <FlutterText
-        sourceSystemFont={system}
-        variant="labelLarge"
-        style={{
-          marginHorizontal: icon ? 0 : 4,
-          color: selected
-            ? palette.onSecondaryContainer
-            : palette.textSecondary,
-        }}
-      >
-        {label}
-      </FlutterText>
+      {({ pressed }) => (
+        <View style={{
+          minHeight: isSegment ? 32 : 38,
+          borderRadius: 8,
+          overflow: 'hidden',
+          backgroundColor: selected ? palette.secondaryContainer : 'transparent',
+          paddingHorizontal: 8,
+          paddingVertical: isSegment ? 0 : 8,
+          flexDirection: 'row',
+          alignItems: 'center',
+        }}>
+          {!selected || pressed || focused || hovered ? (
+            <View
+              pointerEvents="none"
+              style={[
+                StyleSheet.absoluteFill,
+                {
+                  borderRadius: 8,
+                  borderWidth: selected ? 0 : 1,
+                  borderColor: palette.border,
+                  backgroundColor: pressed || focused
+                    ? foreground + '1a'
+                    : hovered
+                      ? foreground + '14'
+                      : undefined,
+                },
+              ]}
+            />
+          ) : null}
+          {icon ? (
+            <AppIcon name={icon} size={16} color={palette.textSecondary} />
+          ) : null}
+          <FlutterLabel
+            numberOfLines={1}
+            variant="labelLarge"
+            style={{
+              marginHorizontal: labelPadding,
+              flexShrink: 1,
+              color: foreground,
+            }}
+          >
+            {label}
+          </FlutterLabel>
+        </View>
+      )}
     </Pressable>
   );
 }
@@ -662,6 +677,7 @@ function EpisodeTools({
           </FlutterText>
           <Scroll
             horizontal
+            keyboardShouldPersistTaps="handled"
             showsHorizontalScrollIndicator={false}
             contentContainerStyle={{ gap: 8 }}
           >
@@ -687,7 +703,7 @@ function EpisodeTools({
       <FlutterText
         sourceSystemFont={system}
         variant="bodySmall"
-        style={{ marginTop: 8, color: palette.textSecondary }}
+        style={{ marginTop: 8, color: palette.text }}
       >
         {state.visibleEpisodes.length === state.episodes.length
           ? `共 ${state.episodes.length} 集`
@@ -696,6 +712,10 @@ function EpisodeTools({
     </View>
   );
 }
+function AnimeResultSeparator() {
+  return <View style={{ height: SOURCE_SPLIT_ROW_GAP }} />;
+}
+
 function EpisodeList({
   state,
   width,
@@ -712,21 +732,37 @@ function EpisodeList({
   const list = useRef<Pick<FlatList<DanmakuEpisode>, 'scrollToOffset'> | null>(
       null,
     ),
-    extent = useRef({ content: 0, viewport: 0, offset: 0 });
+    extent = useRef({ offset: state.episodeRestore.offset });
+  const [viewport, setViewport] = useState<{
+    owner: NonNullable<typeof list.current>;
+    height: number;
+  } | null>(null);
+  const contentHeight = state.visibleEpisodes.length * 64 + 28;
+  const initialOffset = useRef({ x: 0, y: state.episodeRestore.offset }).current;
   const bindList = useCallback((node: FlatList<DanmakuEpisode> | null) => {
+    if (node && node !== list.current) extent.current.offset = initialOffset.y;
     list.current = node;
-  }, []);
+  }, [initialOffset]);
   const animationFrame = useRef<number | undefined>(undefined);
-  useEffect(() => {
-    if (!state.scrollRequest) return;
+  const handledRequest = useRef<number | undefined>(undefined);
+  useLayoutEffect(() => {
+    if (
+      !state.scrollRequest ||
+      state.scrollRequest.id === handledRequest.current ||
+      !viewport ||
+      viewport.owner !== list.current ||
+      viewport.height <= 0
+    ) return;
     let frame: number | undefined, start: number | undefined;
+    let active = true;
+    const maxOffset = Math.max(0, contentHeight - viewport.height);
     const request = state.scrollRequest,
-      from = extent.current.offset;
+      targetList = viewport.owner,
+      from = Math.max(0, Math.min(extent.current.offset, maxOffset)),
+      target = Math.min(request.offset, maxOffset);
     const tick = (timestamp: number) => {
-      const target = Math.min(
-        request.offset,
-        Math.max(0, extent.current.content - extent.current.viewport),
-      );
+      if (!active || handledRequest.current === request.id || list.current !== targetList)
+        return;
       start ??= timestamp;
       const progress = request.animated
         ? Math.min(1, (timestamp - start) / 300)
@@ -734,15 +770,17 @@ function EpisodeList({
       const offset =
         from + (target - from) * cubic(progress, 0.215, 0.61, 0.355, 1);
       extent.current.offset = offset;
-      list.current?.scrollToOffset({ offset, animated: false });
+      targetList.scrollToOffset({ offset, animated: false });
       if (progress < 1)
         animationFrame.current = frame = requestAnimationFrame(tick);
+      else handledRequest.current = request.id;
     };
     animationFrame.current = frame = requestAnimationFrame(tick);
     return () => {
+      active = false;
       if (frame !== undefined) cancelAnimationFrame(frame);
     };
-  }, [state.scrollRequest]);
+  }, [state.scrollRequest, contentHeight, viewport]);
   if (!state.visibleEpisodes.length)
     return (
       <Scroll contentContainerStyle={{ flexGrow: 1, justifyContent: 'center' }}>
@@ -753,16 +791,25 @@ function EpisodeList({
     <List
       ref={bindList}
       data={state.visibleEpisodes}
+      contentOffset={initialOffset.y > 0 ? initialOffset : undefined}
+      initialScrollIndex={initialOffset.y > 0
+        ? Math.min(state.visibleEpisodes.length - 1, Math.floor(initialOffset.y / 64))
+        : undefined}
       keyboardShouldPersistTaps="handled"
       onScrollBeginDrag={() => {
+        handledRequest.current = state.scrollRequest?.id;
         if (animationFrame.current !== undefined)
           cancelAnimationFrame(animationFrame.current);
       }}
       onLayout={event => {
-        extent.current.viewport = event.nativeEvent.layout.height;
-      }}
-      onContentSizeChange={(_w, h) => {
-        extent.current.content = h;
+        const owner = list.current;
+        const { height } = event.nativeEvent.layout;
+        if (!owner) return;
+        setViewport(previous =>
+          previous?.owner === owner && previous.height === height
+            ? previous
+            : { owner, height },
+        );
       }}
       onScroll={event => {
         extent.current.offset = event.nativeEvent.contentOffset.y;
@@ -786,7 +833,7 @@ function EpisodeList({
           first={index === 0}
           last={index === state.visibleEpisodes.length - 1}
           title={item.episodeTitle}
-          onPress={() => void state.selectEpisode(item)}
+          onPress={() => void state.selectEpisode(item, extent.current.offset)}
         />
       )}
     />

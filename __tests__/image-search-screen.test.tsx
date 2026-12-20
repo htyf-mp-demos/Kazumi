@@ -27,6 +27,8 @@ const mockNav = { navigate: jest.fn(), popTo: jest.fn(), goBack: jest.fn() };
 const mockRoute = { params: { returnToSearch: true } };
 const mockScroll = jest.fn();
 jest.mock('@react-navigation/native', () => ({
+  NavigationContext: require('react').createContext(undefined),
+  NavigationRouteContext: require('react').createContext(undefined),
   useNavigation: () => mockNav,
   useRoute: () => mockRoute,
 }));
@@ -223,7 +225,10 @@ test('URL preview waits 500ms, paste reports Source errors, Return submits once 
       .findAllByType(ImageSearchButton)
       .find(n => n.props.label === '正在识别')?.props.disabled,
   ).toBe(true);
-  await press('本地图片');
+  const sourceControl = t.root.findAllByProps({ accessibilityLabel: '本地图片' })
+    .find(node => node.props.accessibilityState?.disabled);
+  expect(sourceControl?.props.accessibilityState.disabled).toBe(true);
+  expect(sourceControl?.props.onPress).toBeUndefined();
   expect(t.root.findByType(TextInput)).toBe(input);
   await Renderer.act(async () => complete({ results: [], error: '' }));
   expect(t.root.findByType(TextInput).props.readOnly).toBe(false);

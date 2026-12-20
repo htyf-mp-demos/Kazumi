@@ -14,6 +14,7 @@ type Session = {
   pauseCompleted: Promise<void>;
   initialPosition: number;
   wasPlaying: boolean;
+  preventResume?: boolean;
   player: SourceSeekPlayer | null;
   target: number;
   completion?: Promise<boolean>;
@@ -101,6 +102,10 @@ export class SourcePlayerSeekController {
     if (s === null) return Promise.resolve(false);
     return (s.completion ??= this.finish(s, cancelled));
   }
+  // Background pause takes precedence over a pending native seek acknowledgement.
+  preventInteractiveResume() {
+    if (this.interactive) this.interactive.preventResume = true;
+  }
   invalidateInteractiveSeek() {
     this.interactive = null;
   }
@@ -119,7 +124,7 @@ export class SourcePlayerSeekController {
         await this.seekTo(s.target);
         if (!this.isCurrent(s)) return false;
       }
-      if (!cancelled || s.wasPlaying) await this.ports.play(false);
+      if (!s.preventResume && (!cancelled || s.wasPlaying)) await this.ports.play(false);
       return this.isCurrent(s);
     } finally {
       if (this.interactive === s) this.interactive = null;

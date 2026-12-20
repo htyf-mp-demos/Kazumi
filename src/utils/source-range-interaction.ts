@@ -204,30 +204,41 @@ export class SourceRangeGesture {
     private width: () => number,
   ) {}
   private value(x: number) {
-    return (x - 24) / Math.max(1, this.width() - 48);
+    return (x - 24) / (this.width() - 48);
+  }
+  private hasTrack() {
+    const width = this.width();
+    return Number.isFinite(width) && width > 48;
+  }
+  layoutChanged() {
+    if (this.hasTrack() || this.owner === 'none') return;
+    this.clear();
+    this.owner = 'none';
+    this.interaction.end();
   }
   private clear() {
     if (this.timer !== null) clearTimeout(this.timer);
     this.timer = null;
   }
   down(x: number) {
-    if (this.owner !== 'none') return;
+    if (this.owner !== 'none' || !this.hasTrack()) return;
     this.owner = 'possible';
     this.downX = this.lastX = x;
     this.timer = setTimeout(() => {
       this.timer = null;
-      if (this.owner === 'possible')
+      if (this.owner === 'possible' && this.hasTrack())
         this.interaction.start(this.value(this.downX));
     }, 100);
   }
   panStart(x: number) {
+    if (!this.hasTrack()) return;
     this.clear();
     this.owner = 'pan';
     this.lastX = x;
     this.interaction.start(this.value(x));
   }
   panUpdate(x: number, delta?: number) {
-    if (this.owner !== 'pan') return;
+    if (this.owner !== 'pan' || !this.hasTrack()) return;
     const dx = delta ?? x - this.lastX;
     this.lastX = x;
     this.interaction.update(this.value(x), dx);
@@ -241,7 +252,7 @@ export class SourceRangeGesture {
   tapEnd(success: boolean) {
     if (this.owner !== 'possible') return;
     this.clear();
-    if (success) this.interaction.start(this.value(this.downX));
+    if (success && this.hasTrack()) this.interaction.start(this.value(this.downX));
     this.owner = 'none';
     this.interaction.end();
   }

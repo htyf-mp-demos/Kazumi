@@ -2,12 +2,12 @@
   "recordedAt": "2026-10-29T18:09:03.296145+00:00",
   "scope": "Complete original pure decodeVideoSource; complete identical Apple/Android addJavaScriptHandlers under recording ports; complete original WebViewVideoSourceService/interface/format under native-controller port. Not full Flutter controllers, native WebView, clock/network or media execution.",
   "sourceFiles": {
-    "../lib/utils/media.dart": "298cf96eb1579f4f57102b45ee85a26dfc4ed847c99625d34a8683f42977099a",
-    "../lib/webview/video/impl/video_webview_apple_impl.dart": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
-    "../lib/webview/video/impl/video_webview_android_impl.dart": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a",
-    "../lib/services/video_source/webview_video_source_service.dart": "f29c9e39369298c73683371279026af55a8dc983dd1bda6c7478a5ba98d55157",
-    "../lib/services/video_source/video_source_service.dart": "6c603097f8fdd9d104a5430825363ad19256bff969792e6a025b092af5fdf474",
-    "../lib/services/video_source/video_source_format.dart": "dc618a4814b5fd9ac0a325e458622227f1802c9723b7fab5d40b45409fd82436"
+    "../../../github/Kazumi/lib/utils/media.dart": "298cf96eb1579f4f57102b45ee85a26dfc4ed847c99625d34a8683f42977099a",
+    "../../../github/Kazumi/lib/webview/video/impl/video_webview_apple_impl.dart": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
+    "../../../github/Kazumi/lib/webview/video/impl/video_webview_android_impl.dart": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a",
+    "../../../github/Kazumi/lib/services/video_source/webview_video_source_service.dart": "f29c9e39369298c73683371279026af55a8dc983dd1bda6c7478a5ba98d55157",
+    "../../../github/Kazumi/lib/services/video_source/video_source_service.dart": "6c603097f8fdd9d104a5430825363ad19256bff969792e6a025b092af5fdf474",
+    "../../../github/Kazumi/lib/services/video_source/video_source_format.dart": "dc618a4814b5fd9ac0a325e458622227f1802c9723b7fab5d40b45409fd82436"
   },
   "sdkVersion": "3.13.7",
   "sdkFiles": {

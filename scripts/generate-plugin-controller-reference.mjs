@@ -37,20 +37,20 @@ controller = controller.replace(
 write('source-controller.dart', controller);
 write(
   'source-catalog-item.dart',
-  read('../lib/modules/plugin/plugin_http_module.dart'),
+  read('../../../github/Kazumi/lib/modules/plugin/plugin_http_module.dart'),
 );
 write(
   'source-version.dart',
-  read('../lib/utils/version.dart').replace(/^import .*;\n/gm, ''),
+  read('../../../github/Kazumi/lib/utils/version.dart').replace(/^import .*;\n/gm, ''),
 );
 for (const [n, f] of [
   ['source-queue.dart', 'async_serial_queue'],
   ['source-single-flight.dart', 'async_single_flight'],
 ])
-  write(n, read('../lib/utils/' + f + '.dart').replace(/^import .*;\n/gm, ''));
+  write(n, read('../../../github/Kazumi/lib/utils/' + f + '.dart').replace(/^import .*;\n/gm, ''));
 write(
   'source-feedback.dart',
-  read('../lib/pages/plugin_editor/plugin_update_actions.dart').replace(
+  read('../../../github/Kazumi/lib/pages/plugin_editor/plugin_update_actions.dart').replace(
     /^import .*;\n/gm,
     '',
   ),

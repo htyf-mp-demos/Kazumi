@@ -6,6 +6,7 @@ import {
   isSourceRuleMap,
   SourceRuleFormatError,
 } from '../parse/source-rule-values';
+import { configuredRuleUrl } from './rules-repository-config';
 import { parsePluginRule } from '../models/plugin-rule';
 
 /** PluginCatalogApi.getPlugin concatenates the catalog name before Dio parses
@@ -25,9 +26,12 @@ export function sourceCatalogRuleUrl(name: string): string {
 export async function fetchSourceCatalogRule(
   name: string,
   signal?: AbortSignal,
+  repository?: string,
 ) {
   const raw = await requestSourceRulesRepoText(
-    sourceCatalogRuleUrl(name),
+    repository === undefined
+      ? sourceCatalogRuleUrl(name)
+      : rulesRepoUrl(configuredRuleUrl(repository, name)),
     signal,
   );
   const json = decodeSourceRuleJson(raw);

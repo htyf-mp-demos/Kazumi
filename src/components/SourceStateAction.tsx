@@ -1,11 +1,11 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable } from 'react-native';
 import { FlutterLabel } from '@/components/FlutterLabel';
 import { AppIcon, type AppIconName } from '@/components/AppIcon';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { colors, useThemeColors } from '@/theme/colors';
 
-/** Source StateActionButton: 24/12 padding, 20pt icon, 48pt minimum and 28→16 corners. */
+/** Material Expressive action with stadium rest shape and source 48 pt dimensions. */
 export function SourceStateAction({
   label,
   icon,
@@ -22,10 +22,26 @@ export function SourceStateAction({
   accessibilityLabel?: string;
 }) {
   useThemeColors();
+  const [height, setHeight] = useState(0);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
   const reduced = useReducedMotion(),
     pressed = useRef(new Animated.Value(0)).current;
+  const target = useRef(0);
   useEffect(() => () => pressed.stopAnimation(), [pressed]);
+  useLayoutEffect(() => {
+    if (disabled) {
+      target.current = 0;
+      setHovered(false);
+      setFocused(false);
+    }
+    if (!disabled && !reduced) return;
+    pressed.stopAnimation();
+    pressed.setValue(target.current);
+  }, [disabled, pressed, reduced]);
   const animate = (value: number) => {
+    if (disabled || target.current === value) return;
+    target.current = value;
     pressed.stopAnimation();
     if (reduced) pressed.setValue(value);
     else
@@ -43,10 +59,11 @@ export function SourceStateAction({
       : colors.onPrimary;
   return (
     <Animated.View
+      onLayout={event => setHeight(event.nativeEvent.layout.height)}
       style={{
         borderRadius: pressed.interpolate({
           inputRange: [0, 1],
-          outputRange: [28, 16],
+          outputRange: [Math.max(48, height) / 2, 8],
         }),
         overflow: 'hidden',
         backgroundColor: disabled
@@ -64,17 +81,31 @@ export function SourceStateAction({
         onPress={onPress}
         onPressIn={() => animate(1)}
         onPressOut={() => animate(0)}
+        onTouchCancel={() => animate(0)}
+        onPointerCancel={() => animate(0)}
+        onHoverIn={disabled ? undefined : () => setHovered(true)}
+        onHoverOut={() => setHovered(false)}
+        onFocus={disabled ? undefined : () => setFocused(true)}
+        onBlur={() => {
+          setFocused(false);
+          animate(0);
+        }}
         style={({ pressed: down }) => ({
           minWidth: 64,
           minHeight: 48,
-          paddingHorizontal: 24,
+          paddingHorizontal: 16,
           paddingVertical: 12,
           flexDirection: 'row',
           alignItems: 'center',
           justifyContent: 'center',
           gap: 8,
-          backgroundColor:
-            down && !disabled ? foreground + '1a' : 'transparent',
+          backgroundColor: disabled
+            ? 'transparent'
+            : down || focused
+              ? foreground + '1a'
+              : hovered
+                ? foreground + '14'
+                : 'transparent',
         })}
       >
         {icon ? <AppIcon name={icon} size={20} color={foreground} /> : null}

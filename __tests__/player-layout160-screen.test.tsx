@@ -13,6 +13,7 @@ import { configureDownloadRuleProvider } from '@/services/download-rule-policy';
 import { Action, Body, Choices } from '@/components/Ui';
 import { offlinePlaybackParams } from '@/services/history-playback';
 import * as downloadManager from '@/services/download-manager';
+import * as playerOrientation from '@/services/player-orientation';
 const mockItem = parseBangumiItem({ id: 42, name: '状态测试' }),
   mockParams = {
     bangumi: mockItem,
@@ -49,6 +50,9 @@ const mockEngine = {
       };
     },
     goBack: jest.fn(),
+    dispatch: jest.fn(),
+    getState: () => ({ key: 'root-stack' }),
+    isFocused: () => mockFocused,
     navigate: jest.fn(),
   };
 // Native file and preparation boundaries;Source FileIO runs separately in Dart.
@@ -59,10 +63,11 @@ jest.mock('@dr.pogodin/react-native-fs', () => ({
 }));
 jest.mock('@react-navigation/native', () => ({
   useNavigation: () => mockNav,
-  useRoute: () => ({ params: mockParams }),
+  useRoute: () => ({ key: 'player-route', params: mockParams }),
   useIsFocused: () => mockFocused,
 }));
 jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaFrameContext: require('react').createContext(null),
   SafeAreaInsetsContext: require('react').createContext({
     top: 62,
     bottom: 34,
@@ -169,7 +174,11 @@ test('landscape uses original filled window with a closed episode overlay instea
   expect(typeof player.onToggleSidePanel).toBe('function');
   expect(tree.root.findAllByType(PlayerContentTabs)).toHaveLength(0);
   await Renderer.act(async () => player.onToggleSidePanel());
-  expect(tree.root.findAllByType(PlayerContentTabs)).toHaveLength(1);
+  const header = tree.root.findByType(PlayerContentTabs);
+  expect(typeof header.props.onClose).toBe('function');
+  await Renderer.act(async () => header.props.onClose());
+  expect(tree.root.findAllByType(PlayerContentTabs)).toHaveLength(0);
+  expect(tree.root.findByType(VideoPlayer).props.fillsWindow).toBe(true);
 });
 test('large portrait windows retain the original16:9 player and ordinary tabs', async () => {
   jest
@@ -181,6 +190,7 @@ test('large portrait windows retain the original16:9 player and ordinary tabs', 
   const player = tree.root.findByType(VideoPlayer).props;
   expect(player.fillsWindow).toBe(false);
   expect(player.onToggleSidePanel).toBeUndefined();
+  expect(tree.root.findByType(PlayerContentTabs).props.onClose).toBeUndefined();
   expect(tree.root.findAllByType(PlayerContentTabs)).toHaveLength(1);
 });
 
@@ -197,6 +207,66 @@ test('natural landscape hides the status bar and portrait restores it without re
   expect(tree.root.findAllByType(StatusBar)).toHaveLength(0);
   expect(mockEngine.resolveVideo).toHaveBeenCalledTimes(1);
   expect(mockPlayerUnmounts).not.toHaveBeenCalled();
+});
+
+test('leaving after fullscreen exit leaves portrait restoration in charge of the host lock', async () => {
+  const lock = jest.spyOn(playerOrientation, 'lockPlayerLandscape').mockResolvedValue(undefined);
+  const restore = jest.spyOn(playerOrientation, 'restorePlayerPortrait').mockResolvedValue(undefined);
+  const unlock = jest.spyOn(playerOrientation, 'unlockPlayerOrientations').mockResolvedValue(undefined);
+  await Renderer.act(async () => { tree = Renderer.create(<PlayerScreen />); });
+  await Renderer.act(async () => tree.root.findByType(VideoPlayer).props.onFullscreen());
+  expect(lock).toHaveBeenCalledTimes(1);
+  await Renderer.act(async () => tree.root.findByType(VideoPlayer).props.onBack());
+  expect(restore).toHaveBeenCalledTimes(1);
+  await Renderer.act(async () => tree.root.findByType(VideoPlayer).props.onBack());
+  expect(mockNav.dispatch).toHaveBeenCalledWith({
+    type: 'GO_BACK', source: 'player-route', target: 'root-stack',
+  });
+  await Renderer.act(async () => tree.unmount());
+  expect(unlock).not.toHaveBeenCalled();
+});
+
+test('a return callback queued by the covered player cannot pop the source drawer', async () => {
+  await Renderer.act(async () => { tree = Renderer.create(<PlayerScreen />); });
+  const back = tree.root.findByType(VideoPlayer).props.onBack;
+  mockFocused = false;
+  await Renderer.act(async () => back());
+  expect(mockNav.goBack).not.toHaveBeenCalled();
+  expect(mockNav.dispatch).not.toHaveBeenCalled();
+});
+
+test('leaving while still in fullscreen releases the landscape lock', async () => {
+  jest.spyOn(playerOrientation, 'lockPlayerLandscape').mockResolvedValue(undefined);
+  const unlock = jest.spyOn(playerOrientation, 'unlockPlayerOrientations').mockResolvedValue(undefined);
+  await Renderer.act(async () => { tree = Renderer.create(<PlayerScreen />); });
+  await Renderer.act(async () => tree.root.findByType(VideoPlayer).props.onFullscreen());
+  await Renderer.act(async () => tree.unmount());
+  expect(unlock).toHaveBeenCalledTimes(1);
+});
+
+test('a back action during portrait restoration waits before revealing the source drawer', async () => {
+  jest.spyOn(playerOrientation, 'lockPlayerLandscape').mockResolvedValue(undefined);
+  let finishPortrait!: () => void;
+  jest.spyOn(playerOrientation, 'restorePlayerPortrait').mockImplementation(
+    () => new Promise<void>(resolve => { finishPortrait = resolve; }),
+  );
+  await Renderer.act(async () => { tree = Renderer.create(<PlayerScreen />); });
+  await Renderer.act(async () => tree.root.findByType(VideoPlayer).props.onFullscreen());
+  await Renderer.act(async () => tree.root.findByType(VideoPlayer).props.onBack());
+  const action = { type: 'GO_BACK' };
+  const preventDefault = jest.fn();
+  await Renderer.act(async () => {
+    const listener = mockNavListeners.get('beforeRemove');
+    listener?.({ data: { action }, preventDefault });
+    listener?.({ data: { action }, preventDefault });
+  });
+  expect(preventDefault).toHaveBeenCalledTimes(2);
+  expect(mockNav.dispatch).not.toHaveBeenCalled();
+  await Renderer.act(async () => finishPortrait());
+  expect(mockNav.dispatch).toHaveBeenCalledTimes(1);
+  expect(mockNav.dispatch).toHaveBeenCalledWith({
+    ...action, source: 'player-route', target: 'root-stack',
+  });
 });
 
 test('picture-in-picture retains the previous status-bar preference until focus or normal metrics return', async () => {
@@ -410,6 +480,7 @@ test('exiting fullscreen requests portrait through the native module without res
 });
 
 test.each(['GO_BACK', 'POP'])('navigation %s first exits fullscreen without leaving the player', async action => {
+  jest.spyOn(playerOrientation, 'restorePlayerPortrait').mockResolvedValue(undefined);
   mockParams.videoUrl = '';
   await Renderer.act(async () => {
     tree = Renderer.create(<PlayerScreen />);
@@ -417,14 +488,11 @@ test.each(['GO_BACK', 'POP'])('navigation %s first exits fullscreen without leav
   await Renderer.act(async () => tree.root.findByType(VideoPlayer).props.onFullscreen());
   expect(tree.root.findByType(VideoPlayer).props.fullscreen).toBe(true);
   const preventDefault = jest.fn();
-  const immediateSecondPrevent = jest.fn();
   await Renderer.act(async () => {
     const listener = mockNavListeners.get('beforeRemove');
     listener?.({ data: { action: { type: action } }, preventDefault });
-    listener?.({ data: { action: { type: action } }, preventDefault: immediateSecondPrevent });
   });
   expect(preventDefault).toHaveBeenCalledTimes(1);
-  expect(immediateSecondPrevent).not.toHaveBeenCalled();
   expect(tree.root.findByType(VideoPlayer).props.fullscreen).toBe(false);
   expect(mockEngine.resolveVideo).toHaveBeenCalledTimes(1);
   expect(mockPlayerUnmounts).not.toHaveBeenCalled();

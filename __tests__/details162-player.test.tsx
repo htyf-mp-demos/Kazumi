@@ -7,7 +7,7 @@ import {
   PlayerIconButton,
 } from '@/components/PlayerVideoControls';
 import { useSettingsStore } from '@/stores/settings-store';
-import { PanResponder } from 'react-native';
+import { FlatList, PanResponder, StyleSheet, Text } from 'react-native';
 import { SourceResolverConsole } from '@/utils/source-player-details';
 import { showPlayerVideoDetails } from '@/components/PlayerVideoDetailsSheet';
 jest.mock('@/components/PlayerVideoDetailsSheet', () => ({
@@ -129,9 +129,14 @@ test('info opens own live controller; native telemetry is guarded and unknown MP
   });
   expect(debug.getSnapshot()).toMatchObject({
     url: 'file:///owned/new.mp4',
-    width: 1280,
-    logs: ['raw native failure'],
+    width: 0,
+    height: 0,
+    logs: [],
   });
+  await Renderer.act(async () =>
+    native().onAspectRatio({ width: 640, height: 360 }),
+  );
+  expect(debug.getSnapshot()).toMatchObject({ width: 640, height: 360 });
 });
 test('loading debug control toggles actual resolver overlay and loading success hides it', async () => {
   const consoleModel = new SourceResolverConsole(),
@@ -150,12 +155,28 @@ test('loading debug control toggles actual resolver overlay and loading success 
     tree.root
       .findAllByType(PlayerIconButton)
       .find(n => n.props.label === '解析日志')!;
+  const status = tree.root.findAllByType(Text)
+    .find(node => node.props.children === '视频资源解析中')!;
+  expect(StyleSheet.flatten(status.props.style)).toMatchObject({
+    fontSize: 14, lineHeight: 20.02, letterSpacing: 0.25, marginTop: 10,
+  });
   expect(control().props.icon).toBe('bugOutlined');
   await Renderer.act(async () => control().props.onPress());
   expect(control().props.icon).toBe('bugPlain');
   expect(
     tree.root.findAll(n => n.props.testID === 'source-resolver-console').length,
   ).toBeGreaterThan(0);
+  const list = () => tree.root.findByType(FlatList);
+  expect(list().props.data).toEqual(['actual resolver log']);
+  expect(list().props.style).toEqual({ flex: 1 });
+  expect(list().parent?.props.style).toMatchObject({ bottom: 0, backgroundColor: '#000' });
+  expect(tree.root.findAllByType(Text).some(node => node.props.children === '视频资源解析中')).toBe(false);
+  await Renderer.act(async () => {
+    for (let n = 0; n < 100; n++) append(String(n));
+  });
+  expect(list().props.data).toHaveLength(100);
+  expect(list().props.data[0]).toBe('0');
+  expect(list().props.data[99]).toBe('99');
   expect(tools).not.toHaveBeenCalled();
   await render({ resolving: false });
   await Renderer.act(async () =>
@@ -164,4 +185,24 @@ test('loading debug control toggles actual resolver overlay and loading success 
   expect(
     tree.root.findAll(n => n.props.testID === 'source-resolver-console'),
   ).toHaveLength(0);
+});
+
+test('a failed resolution reveals its error below the toolbar and keeps the last log available', async () => {
+  const model = new SourceResolverConsole();
+  model.begin()('last resolver line');
+  model.toggle();
+  await render({ uri: '', resolving: true, resolverConsole: model });
+  const toggle = () => tree.root.findAllByType(PlayerIconButton)
+    .find(n => n.props.label === '解析日志')!;
+  const errorPanel = () => tree.root.findAllByProps({ testID: 'source-media-error' });
+  await render({ resolving: false, error: '视频解析失败' });
+  expect(toggle().props.icon).toBe('bugOutlined');
+  expect(StyleSheet.flatten(errorPanel()[0].props.style)).toMatchObject({ flex: 1 });
+  await Renderer.act(async () => toggle().props.onPress());
+  expect(tree.root.findByType(FlatList).props.data).toEqual(['last resolver line']);
+  expect(errorPanel()).toHaveLength(0);
+  await Renderer.act(async () => toggle().props.onPress());
+  expect(errorPanel().length).toBeGreaterThan(0);
+  await Renderer.act(async () => { model.begin(); });
+  expect(toggle().props.disabled).toBe(true);
 });

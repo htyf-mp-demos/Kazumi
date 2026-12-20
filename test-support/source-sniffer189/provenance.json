@@ -3,25 +3,25 @@
   "sourceCommit": "8830e82f63dfeccaedac04c5ad46115ef450ff3a",
   "dartSdk": "3.13.7 (existing target-local SDK)",
   "references": {
-    "../lib/webview/video/impl/video_webview_apple_impl.dart": {
+    "../../../github/Kazumi/lib/webview/video/impl/video_webview_apple_impl.dart": {
       "sha256": "d6ae5b53afbadfcffc8ee9816011ba7c57007ee07e40d1edda403382a80cc621",
       "completeMethodsSha256": "da3c84b48e94bd9f5268c4f413d73402108630229077c2dd918fc3907d8ed4b6"
     },
-    "../lib/webview/video/impl/video_webview_android_impl.dart": {
+    "../../../github/Kazumi/lib/webview/video/impl/video_webview_android_impl.dart": {
       "sha256": "6d9433b5bc7137d01df37ac1f625879b5210daf461511a05803fb2336a6e2b9a",
       "completeMethodsSha256": "864cdc8dedb9e545a246090463789b69c73f5311a7d246fb7a68d1430a62f26f"
     },
-    "../lib/plugins/plugins.dart": {
+    "../../../github/Kazumi/lib/plugins/plugins.dart": {
       "sha256": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
       "completeMethodSha256": "1d017e2b5ac8c07b0198b87f33aa47df0bcfd291728352f5f8c2f7e7001a605f"
     },
-    "../lib/utils/http_headers.dart": {
+    "../../../github/Kazumi/lib/utils/http_headers.dart": {
       "sha256": "9131cfee0b9c9a2228383b7952a7dbded99ed39c00530c49008d12078fc10063"
     },
-    "../lib/utils/constants.dart": {
+    "../../../github/Kazumi/lib/utils/constants.dart": {
       "sha256": "60c9c1a1d784fce63cef276c3a3f4f7bf6b20973f0e415612bb8f9af1f59b507"
     },
-    "../lib/services/video_source/webview_video_source_service.dart": {
+    "../../../github/Kazumi/lib/services/video_source/webview_video_source_service.dart": {
       "sha256": "f29c9e39369298c73683371279026af55a8dc983dd1bda6c7478a5ba98d55157"
     }
   },

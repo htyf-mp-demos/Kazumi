@@ -142,8 +142,8 @@ test.each(cases)('complete actual Source engine contract: $id', async c => {
   ).toEqual(expected.logs);
 });
 test('retains historical171wire proof and its two then-unresolved XPath discrepancies separately from current regressions', () => {
-  const main = require('../.htyf-migration/evidence/engine171-real-comparison.json'),
-    extra = require('../.htyf-migration/evidence/engine171-extra-real-comparison.json');
+  const main = require('../test-support/reference-results/engine171-real-comparison.json'),
+    extra = require('../test-support/reference-results/engine171-extra-real-comparison.json');
   expect(main.sourceCases).toBe(55);
   expect(extra.sourceCases).toBe(12);
   for (const mode of ['fetch', 'xhr-js']) {

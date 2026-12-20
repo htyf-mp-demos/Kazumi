@@ -9,7 +9,7 @@ afterEach(() => {
   useSettingsStore.getState().reset();
   usePluginStore.setState({ installedRules: [], activeRule: null });
 });
-test('actual catalog install keeps original getPlugin nested filename instead of encoding its slash', async () => {
+test('actual catalog install encodes the rule name as one path segment', async () => {
   globalThis.XMLHttpRequest = FixtureXhr;
   instances.length = 0;
   useSettingsStore.getState().set('rulesMirror', 'direct');
@@ -27,7 +27,7 @@ test('actual catalog install keeps original getPlugin nested filename instead of
   );
   expect(await pending).toBe('updated');
   expect(x.url).toBe(
-    'https://raw.githubusercontent.com/Predidit/KazumiRules/main/dir/child.json',
+    'https://raw.githubusercontent.com/Predidit/KazumiRules/main/dir%2Fchild.json',
   );
   expect(usePluginStore.getState().installedRules[0].name).toBe('dir/child');
 });

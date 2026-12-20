@@ -78,6 +78,15 @@ export class SourceDialogRoutes {
       this.listeners.delete(listener);
     };
   };
+  subscribeToOpen(listener: () => void) {
+    let lastDialogId = this.entries.at(-1)?.id ?? 0;
+    return this.subscribe(() => {
+      const id = this.entries.at(-1)?.id ?? 0;
+      if (id <= lastDialogId) return;
+      lastDialogId = id;
+      listener();
+    });
+  }
   private notify() {
     for (const listener of this.listeners) listener();
   }

@@ -18,7 +18,7 @@ for (const group of groups) {
   });
 }
 test('keeps historical XPath failures and discarded compiler attempts separate from current parity', () => {
-  const old = require('../.htyf-migration/evidence/xpath172-comparison-before.json');
+  const old = require('../test-support/reference-results/xpath172-comparison-before.json');
   expect(old.mode).toBe('legacy171-archived-parser');
   expect(old.differences).toHaveLength(94);
   for (const group of [
@@ -30,7 +30,7 @@ test('keeps historical XPath failures and discarded compiler attempts separate f
     'xpath172-document',
   ]) {
     const proof = require(
-      `../.htyf-migration/evidence/${group}-comparison.json`,
+      `../test-support/reference-results/${group}-comparison.json`,
     );
     expect(proof.differences).toEqual([]);
     expect(proof.nativeAccepted).toBe(false);

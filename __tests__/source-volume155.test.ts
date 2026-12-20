@@ -97,3 +97,24 @@ test('disposal cancels pending writes and React lifetime replay can reactivate t
   expect(sync).toHaveBeenCalledWith(70);
   model.dispose();
 });
+
+test('a canceled adjustment cannot commit a stale fraction on the next release', async () => {
+  let volume = 40;
+  const sync = jest.fn(async (_value: number) => {});
+  const model = new SourceVolumeGesture({
+    getVolume: () => volume,
+    setVolume: value => { volume = value; },
+    sync,
+  });
+  model.begin();
+  model.setDuringGesture(40.75);
+  model.cancelPendingSync();
+  volume = 65;
+  model.externalChanged();
+  model.begin();
+  await model.finish();
+  jest.advanceTimersByTime(100);
+  expect(volume).toBe(65);
+  expect(sync).toHaveBeenCalledTimes(1);
+  expect(sync).toHaveBeenCalledWith(65);
+});

@@ -207,7 +207,7 @@ export function SyncScreen() {
       <SyncPageIntro
         icon="sync"
         title="让追番保持同步"
-        description="选择需要的服务，也可以同时使用。"
+        description="Bangumi 与 WebDAV 可单独或同时启用"
       />
       <View
         testID="sync-service-cards"

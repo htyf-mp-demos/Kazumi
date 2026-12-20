@@ -12,6 +12,9 @@ import {
 import * as manager from '@/services/download-manager';
 import { parseBangumiItem } from '@/types/bangumi';
 import { groupDownloads } from '@/utils/downloads';
+jest.mock('@/components/SourceInkRipple', () =>
+  require('../test-support/material-button-ink-native-mock.cjs'),
+);
 const mockNav = {
   navigate: jest.fn(),
   addListener: jest.fn(() => () => {}),

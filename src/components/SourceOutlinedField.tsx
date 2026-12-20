@@ -68,6 +68,8 @@ export function SourceOutlinedField({
   fieldId = 'image-search-url',
   keyboardType,
   returnKeyType,
+  submitBehavior,
+  onFocusChange,
   errorMaxLines = 5,
   floatingAlways = false,
   filled = true,
@@ -92,6 +94,8 @@ export function SourceOutlinedField({
   onSuffixPress?: () => void;
   keyboardType?: TextInputProps['keyboardType'];
   returnKeyType?: TextInputProps['returnKeyType'];
+  submitBehavior?: TextInputProps['submitBehavior'];
+  onFocusChange?: (focused: boolean) => void;
   errorMaxLines?: number;
   /** Source captcha TextField overrides the shared filled URL-field defaults. */
   floatingAlways?: boolean;
@@ -349,6 +353,7 @@ export function SourceOutlinedField({
           keyboardAppearance={keyboardAppearance}
           keyboardType={keyboardType ?? (hintText ? 'url' : 'default')}
           returnKeyType={returnKeyType ?? (hintText ? 'search' : 'done')}
+          submitBehavior={submitBehavior}
           autoCapitalize="none"
           autoCorrect={false}
           spellCheck={false}
@@ -358,8 +363,14 @@ export function SourceOutlinedField({
           allowFontScaling={false}
           onChangeText={onChange}
           onSubmitEditing={onSubmit}
-          onFocus={() => setFocused(true)}
-          onBlur={() => setFocused(false)}
+          onFocus={() => {
+            setFocused(true);
+            onFocusChange?.(true);
+          }}
+          onBlur={() => {
+            setFocused(false);
+            onFocusChange?.(false);
+          }}
           style={{
             ...baseText,
             position: 'absolute',

@@ -9,6 +9,7 @@ import {
   type Ref,
 } from 'react';
 import {
+  I18nManager,
   Platform,
   Pressable,
   useWindowDimensions,
@@ -37,6 +38,8 @@ type ScreenHeaderProps = {
   showBack?: boolean;
   onBack?: () => void;
   right?: ReactNode;
+  /** Leading edge of the trailing actions, in header-local logical points. */
+  onActionsStartChange?: (x: number) => void;
   titleContent?: ReactNode;
   /** Opt-in custom middle, sized in logical points and clamped like Flutter's
    * NavigationToolbar; its own controls remain interactive. */
@@ -62,7 +65,7 @@ type ScreenHeaderProps = {
   /** Trailing action inset in logical points; Source AppBar uses0 plus any action-owned padding. */
   actionInset?: number;
 };
-/** SDK 已返回逻辑点；只在标题/按钮这一局部行与胶囊的两轴相交时约束右边界。 */
+/** Reserve the intersecting row at the capsule's measured physical edge. */
 export function getCapsuleHeaderLayout(
   screenWidth: number,
   safeAreaTop: number,
@@ -70,6 +73,7 @@ export function getCapsuleHeaderLayout(
   _pixelRatio = 1,
   rowHeight = 44,
   rightInset = 16,
+  leftInset = 16,
 ) {
   const paddingTop = safeAreaTop + spacing.xxs;
   const rowBottom = paddingTop + rowHeight;
@@ -85,10 +89,11 @@ export function getCapsuleHeaderLayout(
     ].every(Number.isFinite) &&
     capsule.width > 0 &&
     capsule.height > 0 &&
-    capsule.left >= 0 &&
     capsule.right > capsule.left &&
+    capsule.right > 0 &&
     capsule.left < screenWidth &&
-    capsule.right <= screenWidth + 1 &&
+    ((capsule.left >= 0 && capsule.right <= screenWidth + 1) ||
+      Math.abs(capsule.right - capsule.left - capsule.width) <= 1) &&
     capsule.bottom > capsule.top;
   const overlaps =
     valid &&
@@ -96,12 +101,17 @@ export function getCapsuleHeaderLayout(
     capsule.top - 8 < rowBottom &&
     capsule.right + 8 > spacing.md &&
     capsule.left - 8 < screenWidth - spacing.md;
-  const collisionPaddingRight = overlaps
+  const onLeft = overlaps && capsule.left + capsule.right < screenWidth;
+  const collisionPaddingLeft = onLeft
+    ? Math.max(0, capsule.right + 8 - leftInset)
+    : 0;
+  const collisionPaddingRight = overlaps && !onLeft
     ? Math.max(0, screenWidth - capsule.left + 8 - rightInset)
     : 0;
   return {
     paddingTop,
     collisionMinHeight: 44,
+    collisionPaddingLeft,
     collisionPaddingRight,
     collisionRightEdge: screenWidth - rightInset - collisionPaddingRight,
     fullWidthRightEdge: screenWidth - rightInset,
@@ -114,6 +124,7 @@ export function ScreenHeader({
   showBack,
   onBack,
   right,
+  onActionsStartChange,
   titleContent,
   centerTitleContent = false,
   titleContentWidth,
@@ -162,9 +173,12 @@ export function ScreenHeader({
   const frame = pane?.bounds ?? origin;
   const [rowHeight, setRowHeight] = useState(44);
   const [rightWidth, setRightWidth] = useState(right ? 44 : 0);
+  const measurementRevision = useRef(0);
   const measure = useCallback(
-    () =>
+    () => {
+      const request = ++measurementRevision.current;
       root.current?.measureInWindow((x, y, width) => {
+        if (request !== measurementRevision.current) return;
         // measureInWindow includes the stack transition's transform. Retain the
         // last settled origin while the incoming page is outside the viewport.
         if (width > 0 && x >= -1 && x + width <= dimensions.width + 1) {
@@ -174,44 +188,63 @@ export function ScreenHeader({
               : { x, y, width },
           );
         }
-      }),
+      });
+    },
     [dimensions.width],
   );
-  // 栈动画中页面可能仍在屏幕右侧；动画结束后重测，避免保留入场前的原点。
-  useEffect(
-    () => navigation?.addListener('transitionEnd', measure),
-    [navigation, measure],
-  );
   useEffect(() => {
-    let live = true;
-    measure();
+    let generation = 0;
+    let timers: ReturnType<typeof setTimeout>[] = [];
+    const clearRetries = () => timers.forEach(clearTimeout);
     const update = () => {
-      measure();
-      setCapsule(jssdk.getMenuButtonBoundingClientRect());
-      void jssdk
-        .getMenuButtonBoundingClientRectAsync()
-        .then(rect => {
-          if (live) {
+      clearRetries();
+      const current = ++generation;
+      let issued = 0;
+      let accepted = 0;
+      const refresh = () => {
+        measure();
+        const request = ++issued;
+        void jssdk
+          .getMenuButtonBoundingClientRectAsync()
+          .then(rect => {
+            if (current !== generation || request <= accepted) return;
+            if (
+              rect.windowWidth !== undefined &&
+              Math.abs(rect.windowWidth - dimensions.width) > 1
+            ) return;
+            accepted = request;
             setCapsule(rect);
             measure();
-          }
-        })
-        .catch(() => undefined);
+          })
+          .catch(() => undefined);
+      };
+      refresh();
+      // The underlying details screen can be reattached before the host
+      // publishes its portrait capsule.
+      timers = [32, 125, 350, 750, 1500].map(delay => setTimeout(refresh, delay));
     };
     update();
     const unsubscribe = jssdk.addOrientationListener(update);
+    const unsubscribeTransition = navigation?.addListener('transitionEnd', update);
     return () => {
-      live = false;
+      generation++;
+      clearRetries();
       unsubscribe?.();
+      unsubscribeTransition?.();
     };
   }, [
     measure,
+    navigation,
     dimensions.width,
     dimensions.height,
     insets.top,
+    insets.left,
+    insets.right,
     layoutRevision,
   ]);
-  const local = capsule
+  const local = capsule &&
+    (capsule.windowWidth === undefined ||
+      Math.abs(capsule.windowWidth - dimensions.width) <= 1)
     ? {
         ...capsule,
         left: capsule.left - frame.x,
@@ -222,13 +255,17 @@ export function ScreenHeader({
     : null;
   const rightInset = right ? actionInset : 16;
   const leftInset = pane?.embedded && !showBack ? 24 : 16;
+  const rtl = I18nManager.isRTL;
+  const safeStart = rtl ? safeRight : safeLeft;
+  const safeEnd = rtl ? safeLeft : safeRight;
   const layout = getCapsuleHeaderLayout(
     frame.width,
     (includeSafeArea ? insets.top : 0) - spacing.xxs,
     local,
     1,
     rowHeight,
-    rightInset,
+    rtl ? leftInset : rightInset,
+    rtl ? rightInset : leftInset,
   );
   const resolvedTitleSize =
     titleSize ?? (large ? typography.largeTitle : typography.title);
@@ -255,19 +292,28 @@ export function ScreenHeader({
     large,
   ]);
   const viewportWidth = frame.width - safeLeft - safeRight;
-  const rowEnd =
-    viewportWidth -
-    rightInset -
-    Math.max(0, layout.collisionPaddingRight - safeRight);
-  // The capsule is a virtual trailing item only on the intersecting row. Keep
-  // Flutter's full-toolbar center, then clamp against actual trailing controls;
-  // a title that cannot stay at the exact center must not jump to start alignment.
+  const startClearance = Math.max(
+    0,
+    (rtl ? layout.collisionPaddingRight : layout.collisionPaddingLeft) - safeStart,
+  );
+  const endClearance = Math.max(
+    0,
+    (rtl ? layout.collisionPaddingLeft : layout.collisionPaddingRight) - safeEnd,
+  );
+  // The back button normally extends 12pt into the start gutter.
+  const rowStartPadding = startClearance + (showBack && startClearance > 0 ? 12 : 0);
+  const rowEnd = viewportWidth - rightInset - endClearance;
+  const actionsStart = safeStart + rowEnd - rightWidth;
+  useEffect(() => {
+    if (right) onActionsStartChange?.(actionsStart);
+  }, [actionsStart, onActionsStartChange, right]);
+  // Keep Flutter's full-toolbar center and clamp against the occupied edges.
   const middle = layoutNavigationToolbarMiddle({
     width: viewportWidth,
-    leading: showBack ? leftInset + 40 : 0,
+    leading: rowStartPadding + (showBack ? leftInset + 40 : 0),
     trailing: right
       ? viewportWidth - rowEnd + rightWidth
-      : layout.collisionPaddingRight > 0
+      : endClearance > 0
         ? viewportWidth - rowEnd
         : 0,
     middle: titleContentWidth ?? titleWidth,
@@ -287,8 +333,8 @@ export function ScreenHeader({
         measure();
       }}
       style={{
-        paddingLeft: leftInset + safeLeft,
-        paddingRight: rightInset + safeRight,
+        paddingStart: leftInset + safeStart,
+        paddingEnd: rightInset + safeEnd,
         paddingTop: layout.paddingTop,
         paddingBottom: 0,
         backgroundColor:
@@ -302,7 +348,8 @@ export function ScreenHeader({
         onLayout={e => setRowHeight(e.nativeEvent.layout.height)}
         style={{
           minHeight: toolbarHeight,
-          paddingRight: Math.max(0, layout.collisionPaddingRight - safeRight),
+          paddingStart: rowStartPadding,
+          paddingEnd: endClearance,
           flexDirection: 'row',
           alignItems: 'center',
           gap: contentGap,
@@ -321,8 +368,8 @@ export function ScreenHeader({
               justifyContent: 'center',
               borderRadius: 24,
               backgroundColor: 'transparent',
-              marginLeft: -12,
-              marginRight: 4,
+              marginStart: -12,
+              marginEnd: 4,
             })}
           >
             {({ pressed }) => (
@@ -418,7 +465,7 @@ export function ScreenHeader({
           pointerEvents={centerTitleContent ? 'box-none' : 'none'}
           style={{
             position: 'absolute',
-            left: safeLeft + middle.left,
+            start: safeStart + middle.left,
             top:
               layout.paddingTop +
               (toolbarHeight -

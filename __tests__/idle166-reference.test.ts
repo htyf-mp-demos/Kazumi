@@ -1,6 +1,6 @@
 /** These are retained real wire results,not Native iOS/Android acceptance.
  * Final verifier also pins the exact executed source and bridge dependencies. */
-const comparison = require('../.htyf-migration/evidence/idle166-real-comparison.json');
+const comparison = require('../test-support/reference-results/idle166-real-comparison.json');
 const sourceCases = require('../test-support/source-idle166/cases.json');
 type WireRow = {
   id: string;
@@ -41,7 +41,7 @@ it('does not call the controlled-open Source reference a real target TCP phase c
   expect(comparison.nativeAccepted).toBe(false);
 });
 it('records actual loopback requests and unmodified RN class base64/progress port configuration', () => {
-  const receipt = require('../.htyf-migration/evidence/idle166-server-receipt.json');
+  const receipt = require('../test-support/reference-results/idle166-server-receipt.json');
   expect(receipt.httpRequests).toBe(63);
   expect(receipt.bridgeCalls).toHaveLength(21);
   expect(

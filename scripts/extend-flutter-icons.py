@@ -91,6 +91,7 @@ for name, entry in {
     'arrowOutwardRounded': 'arrow_outward_rounded',
     'linkRounded': 'link_rounded',
     'wifiOffRounded': 'wifi_off_rounded',
+    'altRouteRounded': 'alt_route_rounded',
     'gridViewRounded': 'grid_view_rounded',
     'viewListRounded': 'view_list_rounded',
     'bookmarksRounded': 'bookmarks_rounded',
@@ -98,6 +99,9 @@ for name, entry in {
     'syncProblemRounded': 'sync_problem_rounded',
     'doneAllRounded': 'done_all_rounded',
     'removeCircleOutlineRounded': 'remove_circle_outline_rounded',
+    'arrowUpwardRounded': 'arrow_upward_rounded',
+    'arrowDownwardRounded': 'arrow_downward_rounded',
+    'videocamOffOutlined': 'videocam_off_outlined',
 }.items():
     symbol, glyph_name = (entry, entry) if isinstance(entry, str) else entry
     codes = [code for code, glyph in cmap.items() if glyph == glyph_name]

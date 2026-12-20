@@ -80,8 +80,8 @@ test.each(cases)(
   },
 );
 test('real IO proof retains observed live network differences and scopes captured replay', () => {
-  const main = require('../.htyf-migration/evidence/provider173-replay-real-comparison.json'),
-    extra = require('../.htyf-migration/evidence/provider173-replay-extra-real-comparison.json');
+  const main = require('../test-support/reference-results/provider173-replay-real-comparison.json'),
+    extra = require('../test-support/reference-results/provider173-replay-extra-real-comparison.json');
   expect(main.sourceCases).toBe(31);
   expect(extra.sourceCases).toBe(2);
   for (const proof of [main, extra]) {
@@ -89,8 +89,8 @@ test('real IO proof retains observed live network differences and scopes capture
     expect(proof.logDifferences).toEqual({ fetch: [], 'xhr-js': [] });
     expect(proof.nativeAccepted).toBe(false);
   }
-  const target = require('../.htyf-migration/evidence/provider173/live-results.json'),
-    original = require('../.htyf-migration/evidence/provider173/source-live-corrected.json');
+  const target = require('../test-support/reference-results/provider173/live-results.json'),
+    original = require('../test-support/reference-results/provider173/source-live-corrected.json');
   expect(target.results).toHaveLength(18);
   expect(target.results.filter((r: any) => r.search.success)).toHaveLength(15);
   expect(original.results.filter((r: any) => r.search.success)).toHaveLength(

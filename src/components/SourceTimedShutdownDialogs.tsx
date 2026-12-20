@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { View } from 'react-native';
 import { FlutterText } from './FlutterText';
 import { SourceRuleDialog } from './SourceRuleDialog';
@@ -40,7 +40,8 @@ export function SourceTimerExpiryDialog({
   const p = useThemeColors();
   return (
     <SourceRuleDialog
-      variant="collectSync"
+      variant="alert"
+      nativePaint
       title="定时关闭"
       maskDismiss={false}
       onClose={onClose}
@@ -54,7 +55,9 @@ export function SourceTimerExpiryDialog({
         },
       ]}
     >
-      <FlutterText variant="bodyMedium">定时时间已到，视频已暂停</FlutterText>
+      <FlutterText nativePaint variant="bodyMedium" style={{ color: p.text }}>
+        定时时间已到，视频已暂停
+      </FlutterText>
     </SourceRuleDialog>
   );
 }
@@ -65,7 +68,7 @@ export function showSourceCustomTimerDialog(
   void sourceDialogRoutes.show(handle => (
     <SourceCustomTimerDialog
       onExpired={onExpired}
-      isCurrent={isCurrent}
+      isCurrent={() => handle.isActive && isCurrent()}
       onClose={() => handle.dismiss()}
     />
   ));
@@ -83,60 +86,104 @@ export function SourceCustomTimerDialog({
 }) {
   const p = useThemeColors(),
     [hours, setHours] = useState(0),
-    [minutes, setMinutes] = useState(0);
+    [minutes, setMinutes] = useState(0),
+    selection = useRef({ hours: 0, minutes: 0 }),
+    resolved = useRef(false),
+    mounted = useRef(true);
+  useLayoutEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
+  const cancel = () => {
+    if (!mounted.current || resolved.current) return;
+    resolved.current = true;
+    onClose();
+  };
   return (
     <SourceRuleDialog
-      variant="collectSync"
+      variant="customTimer"
+      nativePaint
       title="自定义定时"
-      onClose={onClose}
+      onClose={cancel}
       actions={[
         {
           label: '取消',
           kind: 'text',
-          onPress: onClose,
-          foregroundColor: p.outline,
+          stateAction: true,
+          onPress: cancel,
         },
         {
-          label: '确定',
-          kind: 'text',
+          label: '开始',
+          kind: 'filled',
+          stateAction: true,
+          disabled: hours === 0 && minutes === 0,
           onPress: () => {
-            if (isCurrent())
-              service.confirmCustom(hours, minutes, onExpired, onClose);
+            const { hours, minutes } = selection.current;
+            if (!mounted.current || resolved.current || (hours === 0 && minutes === 0) || !isCurrent())
+              return;
+            resolved.current = true;
+            service.confirmCustom(hours, minutes, onExpired, onClose);
           },
         },
       ]}
     >
-      <View style={{ height: 200, flexDirection: 'row', alignItems: 'center' }}>
-        <View style={{ flex: 1, height: '100%' }}>
-          <FlutterText
-            variant="bodyMedium"
-            style={{ fontSize: 14, textAlign: 'center' }}
-          >
-            时
-          </FlutterText>
-          <View style={{ height: 8 }} />
+      <View style={{ flexDirection: 'row', alignItems: 'flex-start', alignSelf: 'center' }}>
+        <View style={{ alignItems: 'center', gap: 8 }}>
           <SourceTimerWheel
-            label="时"
+            label="小时"
             count={25}
             value={hours}
-            onChange={setHours}
+            onChange={value => {
+              selection.current.hours = value;
+              setHours(value);
+            }}
           />
+          <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+            <FlutterText nativePaint variant="bodySmall" style={{ color: p.textSecondary }}>
+              小时
+            </FlutterText>
+          </View>
         </View>
-        <FlutterText style={{ fontSize: 24, fontWeight: '700' }}>:</FlutterText>
-        <View style={{ flex: 1, height: '100%' }}>
+        <View
+          pointerEvents="none"
+          accessibilityElementsHidden
+          importantForAccessibility="no-hide-descendants"
+          style={{ width: 16, height: 120, alignItems: 'center', justifyContent: 'center' }}
+        >
           <FlutterText
-            variant="bodyMedium"
-            style={{ fontSize: 14, textAlign: 'center' }}
+            nativePaint
+            maxFontSizeMultiplier={1.3}
+            numberOfLines={1}
+            style={{
+              width: 64,
+              fontSize: 57,
+              lineHeight: 64,
+              letterSpacing: -0.25,
+              color: p.text,
+              textAlign: 'center',
+              transform: [{ translateY: -4 }],
+            }}
           >
-            分
+            :
           </FlutterText>
-          <View style={{ height: 8 }} />
+        </View>
+        <View style={{ alignItems: 'center', gap: 8 }}>
           <SourceTimerWheel
-            label="分"
+            label="分钟"
             count={60}
             value={minutes}
-            onChange={setMinutes}
+            onChange={value => {
+              selection.current.minutes = value;
+              setMinutes(value);
+            }}
           />
+          <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+            <FlutterText nativePaint variant="bodySmall" style={{ color: p.textSecondary }}>
+              分钟
+            </FlutterText>
+          </View>
         </View>
       </View>
     </SourceRuleDialog>

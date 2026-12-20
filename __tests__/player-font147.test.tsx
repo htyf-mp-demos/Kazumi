@@ -123,12 +123,12 @@ test('fullscreen clears visible danmaku even when the canvas size stays fixed wi
   expect(native().source).toBe(originalSource);
 });
 
-test('fullscreen clear preserves already scheduled danmaku in the current playback item', async () => {
+test('fullscreen clears visible danmaku and later samples resume emission in the same item', async () => {
   await setFont(true);
   await render({
     fullscreen: false,
-    danmaku: ['首条弹幕', '稍后弹幕'].map(text => ({
-      text, time: 2, type: 5 as const, color: '#ffffff', source: 'BiliBili',
+    danmaku: ['首条弹幕', '稍后弹幕'].map((text, index) => ({
+      text, time: 2 + index * 0.5, type: 5 as const, color: '#ffffff', source: 'BiliBili',
     })),
   });
   await Renderer.act(async () => native().onLoad({ duration: 120 }));
@@ -137,13 +137,15 @@ test('fullscreen clear preserves already scheduled danmaku in the current playba
       nativeEvent: { layout: { width: 400, height: 240 } },
     }),
   );
-  await Renderer.act(async () => native().onProgress({ currentTime: 2, playableDuration: 10 }));
-  await Renderer.act(async () => jest.advanceTimersByTime(1001));
+  await Renderer.act(async () => {
+    native().onProgress({ currentTime: 1, playableDuration: 10 });
+    native().onProgress({ currentTime: 2.1, playableDuration: 10 });
+  });
   const texts = () => tree.root.findAllByType(Text).map(node => node.props.children);
   expect(texts()).toContain('首条弹幕');
   await render({ fullscreen: true });
   expect(texts()).not.toContain('首条弹幕');
-  await Renderer.act(async () => jest.advanceTimersByTime(500));
+  await Renderer.act(async () => native().onProgress({ currentTime: 2.6, playableDuration: 10 }));
   expect(texts()).toContain('稍后弹幕');
 });
 

@@ -1,3 +1,9 @@
+jest.mock('react-native-reanimated', () =>
+  require('../test-support/image-field-native-mock.cjs'),
+);
+jest.mock('@/components/SourceInkRipple', () =>
+  require('../test-support/material-button-ink-native-mock.cjs'),
+);
 import React from 'react';
 import Renderer from 'react-test-renderer';
 import {

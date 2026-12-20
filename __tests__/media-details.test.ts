@@ -32,9 +32,7 @@ it('exports a real frame with media headers and releases all decoder/image resou
     uri: 'https://media/movie.mp4',
     headers: { Referer: 'https://site/' },
   });
-  expect(player.generateThumbnailsAsync).toHaveBeenCalledWith(12, {
-    maxWidth: 1920,
-  });
+  expect(player.generateThumbnailsAsync).toHaveBeenCalledWith(12);
   for (const value of [image, context, frame, player])
     expect(value.release).toHaveBeenCalledTimes(1);
 });
@@ -93,4 +91,30 @@ it('keeps assigned lanes stable as earlier comments expire and avoids a faster f
     row: 1,
     text: 'b',
   });
+});
+
+it('does not send commands to a released decoder after replacement times out', async () => {
+  jest.useFakeTimers();
+  try {
+    let finishReplace!: () => void;
+    const player = {
+      replaceAsync: jest.fn(() => new Promise<void>(resolve => { finishReplace = resolve; })),
+      pause: jest.fn(),
+      generateThumbnailsAsync: jest.fn(),
+      release: jest.fn(),
+      muted: false,
+    };
+    jest.mocked(createVideoPlayer).mockReturnValue(player as any);
+    const finished = expect(captureVideoFrame('file:///movie.mp4', 9))
+      .rejects.toThrow('视频帧导出超时');
+    await jest.advanceTimersByTimeAsync(20000);
+    await finished;
+    finishReplace();
+    await Promise.resolve();
+    expect(player.pause).not.toHaveBeenCalled();
+    expect(player.generateThumbnailsAsync).not.toHaveBeenCalled();
+    expect(player.release).toHaveBeenCalledTimes(1);
+  } finally {
+    jest.useRealTimers();
+  }
 });

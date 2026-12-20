@@ -18,6 +18,7 @@ export function sourceSeekHud(
   cancel: boolean,
 ) {
   const effective = current === player ? direction : current > player ? 1 : -1;
+  const durationMs = Math.trunc(duration);
   return {
     forward: effective >= 0,
     icon: cancel ? 'close' : effective >= 0 ? 'fastForward' : 'fastRewind',
@@ -28,9 +29,9 @@ export function sourceSeekHud(
       ? '移回画面继续调整'
       : `${sourcePlayerDuration(current)} / ${sourcePlayerDuration(duration)}`,
     progress:
-      duration <= 0
+      durationMs <= 0
         ? 0
-        : Math.max(0, Math.min(1, Math.trunc(current) / Math.trunc(duration))),
+        : Math.max(0, Math.min(1, Math.trunc(current) / durationMs)),
   };
 }
 export function sourceAdjustmentHud(

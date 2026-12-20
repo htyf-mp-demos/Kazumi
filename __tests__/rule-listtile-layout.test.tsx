@@ -181,6 +181,18 @@ it('binds separate pressed200ms and hover/focus50ms Source highlights and clears
   expect(sample('rule-option-hover').backgroundColor).toBe('#00000000');
   expect(sample('rule-option-focus').backgroundColor).toBe('#00000000');
 });
+it.each(['onTouchCancel', 'onPointerCancel'])('clears a canceled press without clearing hover (%s)', async cancel => {
+  await mount();
+  const option = get('rule-option-repository');
+  await Renderer.act(async () => {
+    option.props.onHoverIn();
+    option.props.onPressIn();
+  });
+  await Renderer.act(async () => { option.props[cancel](); });
+  expect(sample('rule-option-pressed').backgroundColor).toBe('#bcbcbc00');
+  expect(sample('rule-option-hover').backgroundColor).toBe('#0000000a');
+  expect(press).not.toHaveBeenCalled();
+});
 it('reverses a partially progressed highlight proportionally while retaining its original alpha until disposed', async () => {
   await mount();
   jest.mocked(withTiming).mockImplementationOnce(() => 0.4);

@@ -32,7 +32,7 @@ it('rounds only at the paint boundary without mutating raw controller channels',
   expect(color).toBeInstanceOf(Float32Array);
 });
 it('retains the actual C++ bridge counterexamples and all corrected exact-byte outcomes', () => {
-  const cpp = require('../.htyf-migration/evidence/text142-native-result.json');
+  const cpp = require('../test-support/reference-results/text142-native-result.json');
   expect(cpp.cases).toBe(1045);
   expect(cpp.passedCases).toBe(1045);
   expect(cpp.previousCases).toBe(1043);

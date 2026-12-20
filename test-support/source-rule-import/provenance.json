@@ -15,12 +15,12 @@
     "encode": 6
   },
   "sourceFiles": {
-    "../lib/plugins/plugins.dart": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
-    "../lib/plugins/api_rule_config.dart": "f1f19510e7608db17830bb9618ca668680e9a7920e71fa1b3d5102bd1ffc34d7",
-    "../lib/plugins/anti_crawler_config.dart": "11626830fbf4567f4c25190f492740d5e015e79b10df06db1a4c729d03afd161",
-    "../lib/services/plugin/plugin_import_parser.dart": "b02e374b1271f0a0a7a02e751aa9b8b1bff19a721a7efc09c4a829f0e04f51f3",
-    "../lib/utils/encoding.dart": "8d29add4887e09b4e1ef83e8c73bdc36515fa1335a43bf2bdc1ef945c2827c6d",
-    "../lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c"
+    "../../../github/Kazumi/lib/plugins/plugins.dart": "628069708240af04f1c3872d3f5e6300e0c5c64f83380b26b7b603d772b9e04b",
+    "../../../github/Kazumi/lib/plugins/api_rule_config.dart": "f1f19510e7608db17830bb9618ca668680e9a7920e71fa1b3d5102bd1ffc34d7",
+    "../../../github/Kazumi/lib/plugins/anti_crawler_config.dart": "11626830fbf4567f4c25190f492740d5e015e79b10df06db1a4c729d03afd161",
+    "../../../github/Kazumi/lib/services/plugin/plugin_import_parser.dart": "b02e374b1271f0a0a7a02e751aa9b8b1bff19a721a7efc09c4a829f0e04f51f3",
+    "../../../github/Kazumi/lib/utils/encoding.dart": "8d29add4887e09b4e1ef83e8c73bdc36515fa1335a43bf2bdc1ef945c2827c6d",
+    "../../../github/Kazumi/lib/request/config/api_endpoints.dart": "05fd25199e512af37612a28cc189234ceaf446a14dcf60fe0aa749ce2471271c"
   },
   "copies": {
     "probe.dart": "751e9d77c5d36b7106a798ebd7bc810da651bdff93d011b7db06fbbccfa1815f",

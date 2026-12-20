@@ -358,18 +358,20 @@ export function CollectScreen() {
     </View>
   );
   const open = (item: BangumiItem) => nav.navigate('Info', { bangumi: item });
-  const renderResults = (type: CollectCategory) => {
-    const entries = sourceQuery.results(type, sort),
-      columns = layout === 'cards' ? metrics.gridColumns : metrics.listColumns;
-    const rows = Array.from(
+  const columns = layout === 'cards' ? metrics.gridColumns : metrics.listColumns;
+  const rowsByCategory = useMemo(() => new Map(collectCategories.map(type => {
+    const entries = sourceQuery.results(type, sort);
+    return [type, Array.from(
       { length: Math.ceil(entries.length / columns) },
       (_, i) => entries.slice(i * columns, (i + 1) * columns),
-    );
+    )] as const;
+  })), [sourceQuery, sort, columns]);
+  const renderResults = (type: CollectCategory) => {
     return (
       <CollectResultList
         key={`${type ?? 'all'}:${layout}:${columns}:${metrics.paged}`}
         type={type}
-        rows={rows}
+        rows={rowsByCategory.get(type)!}
         columns={columns}
         grid={layout === 'cards'}
         metrics={metrics}

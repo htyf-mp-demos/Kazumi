@@ -1,6 +1,8 @@
 import React from 'react';
 import Renderer from 'react-test-renderer';
 import { PlayerVideoControls } from '@/components/PlayerVideoControls';
+import { SourceDanmakuComposerField, type SourceComposerFieldHandle } from '@/components/SourceDanmakuComposerField';
+import type { GestureResponderEvent } from 'react-native';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import { useSettingsStore } from '@/stores/settings-store';
 jest.mock('react-native-reanimated', () => ({
@@ -72,6 +74,7 @@ test('wide mobile controls render the original inline composer and IME submit su
   expect(
     tree.root.findAllByProps({ placeholder: '发个友善的弹幕见证当下' }).length,
   ).toBeGreaterThan(0);
+  expect(input().props.autoCapitalize).toBe('none');
 });
 
 const input = () =>
@@ -150,6 +153,83 @@ test('sleep expiry during destination revokes resume and a disposed panel cannot
   await Renderer.act(async () => tree.unmount());
   await Renderer.act(async () => choose('remoteDanmaku'));
   expect(media.addCanvas).toHaveBeenCalledTimes(1);
+});
+test('send reads native text arriving in the same batch as the press', async () => {
+  mockDestination.mockResolvedValue('remoteDanmaku');
+  const media = playback();
+  await render({ danmakuEnabled: true, composerPlayback: media });
+  const send = tree.root.findAll(node =>
+    node.props.accessibilityLabel === '发送' && typeof node.props.onPress === 'function',
+  )[0];
+  await Renderer.act(async () => {
+    input().props.onChangeText('最后一字');
+    send.props.onPress();
+  });
+  expect(media.addCanvas).toHaveBeenCalledWith({ text: '最后一字', selfSend: true });
+});
+
+test('a second submit while the destination opens cannot start another sheet or release the edit pause', async () => {
+  let finish!: (destination: string | null) => void;
+  mockDestination.mockImplementation(() => new Promise(resolve => { finish = resolve; }));
+  const media = playback();
+  await render({ danmakuEnabled: true, composerPlayback: media });
+  await Renderer.act(async () => {
+    const field = input().props;
+    field.onFocus();
+    field.onChangeText('one');
+    field.onSubmitEditing({ nativeEvent: { text: 'one' } });
+    field.onSubmitEditing({ nativeEvent: { text: '' } });
+    field.onSubmitEditing({ nativeEvent: { text: 'two' } });
+  });
+  expect(mockDestination).toHaveBeenCalledTimes(1);
+  expect(media.play).not.toHaveBeenCalled();
+  await Renderer.act(async () => finish('remoteDanmaku'));
+  expect(media.play).toHaveBeenCalledTimes(1);
+  expect(media.addCanvas).toHaveBeenCalledTimes(1);
+  expect(media.addCanvas).toHaveBeenCalledWith({ text: 'one', selfSend: true });
+});
+
+test('an unavailable destination releases the edit pause and preserves the draft for retry', async () => {
+  mockDestination.mockRejectedValueOnce(new Error('route unavailable')).mockResolvedValueOnce('remoteDanmaku');
+  const media = playback();
+  await render({ danmakuEnabled: true, composerPlayback: media });
+  await Renderer.act(async () => {
+    input().props.onFocus();
+    input().props.onChangeText('draft');
+    input().props.onSubmitEditing({ nativeEvent: { text: 'draft' } });
+  });
+  expect(media.play).toHaveBeenCalledTimes(1);
+  expect(media.addCanvas).not.toHaveBeenCalled();
+  expect(input().props.value).toBe('draft');
+  await Renderer.act(async () =>
+    input().props.onSubmitEditing({ nativeEvent: { text: 'draft' } }),
+  );
+  expect(media.addCanvas).toHaveBeenCalledWith({ text: 'draft', selfSend: true });
+});
+
+test('outside taps wait for geometry belonging to the new composer layout', async () => {
+  const ref = React.createRef<SourceComposerFieldHandle>();
+  const props = { value: '', onChange: jest.fn(), onFocus: jest.fn(), onBlur: jest.fn(), onSubmit: jest.fn() };
+  const rects: ((x: number, y: number, width: number, height: number) => void)[] = [];
+  const measureInWindow = (callback: typeof rects[number]) => rects.push(callback);
+  const at = (pageX: number, pageY: number) => ({ nativeEvent: { pageX, pageY } }) as GestureResponderEvent;
+  await Renderer.act(async () => {
+    tree = Renderer.create(<SourceDanmakuComposerField {...props} ref={ref} layoutRevision={0} />);
+  });
+  const group = tree.root.findAll(node =>
+    typeof node.props.onLayout === 'function' && jest.isMockFunction(node.instance?.measureInWindow),
+  )[0];
+  group.instance.measureInWindow.mockImplementation(measureInWindow);
+  group.props.onLayout();
+  rects.at(-1)!(10, 100, 300, 33);
+  expect(ref.current!.contains(at(400, 210))).toBe(false);
+  await Renderer.act(async () =>
+    tree.update(<SourceDanmakuComposerField {...props} ref={ref} layoutRevision={1} />),
+  );
+  expect(ref.current!.contains(at(400, 210))).toBe(true);
+  rects.at(-1)!(350, 200, 200, 33);
+  expect(ref.current!.contains(at(400, 210))).toBe(true);
+  expect(ref.current!.contains(at(50, 110))).toBe(false);
 });
 test('compact removal releases focus and its panel hold while retaining the original draft', async () => {
   const media = playback(),

@@ -3,9 +3,9 @@
   "cases": 867,
   "sdk": "Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"macos_arm64\"",
   "sourceFiles": {
-    "../lib/modules/history/history_sync.dart": "f25b1bbb91e6f60a314ec9971f674bea42883439641e34d56eef2d09b0529b4e",
-    "../lib/modules/history/history_module.dart": "e383f18b3b7a1b88d560dba24ca7630b376ec28b0496093af068d61a1a023f52",
-    "../lib/modules/bangumi/bangumi_tag.dart": "ab044e79cc330746094f60ef841bf0748576eef8bcf15f4b15fef67d544a84ae"
+    "../../../github/Kazumi/lib/modules/history/history_sync.dart": "f25b1bbb91e6f60a314ec9971f674bea42883439641e34d56eef2d09b0529b4e",
+    "../../../github/Kazumi/lib/modules/history/history_module.dart": "e383f18b3b7a1b88d560dba24ca7630b376ec28b0496093af068d61a1a023f52",
+    "../../../github/Kazumi/lib/modules/bangumi/bangumi_tag.dart": "ab044e79cc330746094f60ef841bf0748576eef8bcf15f4b15fef67d544a84ae"
   },
   "itemConstructorAdapterSource": "test-support/source-hive-collect/adapters.dart",
   "copies": {

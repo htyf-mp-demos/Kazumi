@@ -1,4 +1,7 @@
+import { isSourceDockedKeyboard } from '@/utils/source-keyboard-inset';
+import { SOURCE_SPLIT_ROW_GAP } from '@/utils/source-split-row';
 import {
+  useCallback,
   useEffect,
   useLayoutEffect,
   useReducer,
@@ -11,6 +14,7 @@ import {
   Dimensions,
   I18nManager,
   Keyboard,
+  Platform,
   Pressable,
   ScrollView,
   TextInput,
@@ -21,13 +25,16 @@ import {
 } from 'react-native';
 import jssdk from '@htyf-mp/js-sdk';
 import { AppIcon, type AppIconName } from './AppIcon';
+import { SourceIconButton } from './SourceIconButton';
 import { FlutterText } from './FlutterText';
 import { FlutterLoadingIndicator } from './FlutterLoadingIndicator';
 import { SourceRouteBottomSheet } from './SourceRouteBottomSheet';
 import { SourceOutlinedField } from './SourceOutlinedField';
 import { SourceSyncplayButton } from './SourceSyncplayButton';
 import { SourceSyncplayTile } from './SourceSyncplayTile';
-import { useSourceDialogRoute } from './SourceDialogRouteContext';
+import {
+  useSourceDialogAction, useSourceDialogOwnership, useSourceDialogRoute,
+} from './SourceDialogRouteContext';
 import { useSourceInkRipple } from './SourceInkRipple';
 import { type RuleDialogAction } from './SourceRuleDialog';
 import { SourceSyncplayUiController } from '@/services/source-syncplay-ui-controller';
@@ -95,76 +102,115 @@ export async function showSourceSyncplaySheet(
  * physical focus/IME still need same-device acceptance. No hidden key listener. */
 function useSyncplayKeyboardInset() {
   const window = useWindowDimensions(),
-    [top, setTop] = useState<number | null>(() => {
-      const c = Keyboard.metrics?.();
-      return c &&
-        c.height > 0 &&
-        c.width >= window.width &&
-        c.screenY < Dimensions.get('screen').height
-        ? c.screenY
-        : null;
-    }),
+    [frame, setFrame] = useState(() => Keyboard.metrics?.() ?? null),
     root = useRef<View>(null),
-    [bottom, setBottom] = useState(window.height);
-  const sample = () =>
-    root.current?.measureInWindow((_x, y, _w, h) => setBottom(y + h));
+    measurement = useRef({ revision: 0 }).current;
+  const viewport = `${window.width}:${window.height}`;
+  const [measured, setMeasured] = useState({ viewport: '', bottom: 0 });
+  const bottom = measured.viewport === viewport ? measured.bottom : window.height;
+  const sample = useCallback(() => {
+    const revision = ++measurement.revision;
+    root.current?.measureInWindow((_x, y, _w, height) => {
+      if (revision === measurement.revision && height > 0) {
+        const bottom = y + height;
+        setMeasured(previous =>
+          previous.viewport === viewport && previous.bottom === bottom
+            ? previous
+            : { viewport, bottom },
+        );
+      }
+    });
+  }, [measurement, viewport]);
+  useLayoutEffect(() => {
+    const pending = frame ? requestAnimationFrame(sample) : undefined;
+    return () => {
+      measurement.revision++;
+      if (pending !== undefined) cancelAnimationFrame(pending);
+    };
+  }, [frame, measurement, sample]);
   useEffect(() => {
     const update = (event: KeyboardEvent) => {
-      const c = event.endCoordinates;
-      setTop(
-        c.height > 0 &&
-          c.width >= window.width &&
-          c.screenY < Dimensions.get('screen').height
-          ? c.screenY
-          : null,
-      );
-      requestAnimationFrame(sample);
+      measurement.revision++;
+      setFrame(event.endCoordinates);
+    };
+    const hide = () => {
+      measurement.revision++;
+      setFrame(null);
     };
     const subscriptions = [
       Keyboard.addListener('keyboardDidShow', update),
       Keyboard.addListener('keyboardWillChangeFrame', update),
-      Keyboard.addListener('keyboardDidHide', () => setTop(null)),
-      Keyboard.addListener('keyboardWillHide', () => setTop(null)),
+      Keyboard.addListener('keyboardDidHide', hide),
+      Keyboard.addListener('keyboardWillHide', hide),
     ];
-    return () => subscriptions.forEach(s => s.remove());
-  }, [window.width]);
-  return { root, sample, inset: top === null ? 0 : Math.max(0, bottom - top) };
+    return () => subscriptions.forEach(subscription => subscription.remove());
+  }, [measurement]);
+  const docked = isSourceDockedKeyboard(
+    frame, window, Dimensions.get('screen').height, Platform.OS === 'ios',
+  );
+  return {
+    root,
+    sample,
+    inset: docked && frame ? Math.max(0, bottom - frame.screenY) : 0,
+  };
 }
 function Sheet({
   title,
   description,
   primary,
   showCancel = false,
+  revealFocusedEnd = false,
   onClose,
   children,
 }: {
   title: string;
-  description: string;
+  description?: string;
   primary?: RuleDialogAction;
   showCancel?: boolean;
+  revealFocusedEnd?: boolean;
   onClose: () => void;
   children: (compact: boolean) => ReactNode;
 }) {
   const p = useThemeColors(),
     window = useWindowDimensions(),
     route = useSourceDialogRoute(),
+    dismiss = useSourceDialogAction(onClose),
     keyboard = useSyncplayKeyboardInset(),
+    scroll = useRef<ScrollView>(null),
     compact =
       window.width > window.height &&
       Math.min(window.width, window.height) < 600;
+  const invokePrimary = useSourceDialogAction((action: () => void) => action());
+  // Leave room for an outlined field's floating label inside the scroll clip.
+  const labelClearance = Math.ceil(8 * window.fontScale);
+  const primaryAction = primary && {
+    ...primary,
+    onPress: () => invokePrimary(primary.onPress),
+  };
   useLayoutEffect(
     () =>
       route?.id === undefined
         ? undefined
-        : sourceDialogRoutes.setClose(route.id, onClose),
-    [route?.id, onClose],
+        : sourceDialogRoutes.setClose(route.id, dismiss),
+    [route?.id, dismiss],
   );
+  const shouldRevealFocusedEnd =
+    revealFocusedEnd && keyboard.inset > 0 && (route?.isCurrent ?? true);
+  const revealEnd = useCallback(() => {
+    if (shouldRevealFocusedEnd)
+      scroll.current?.scrollToEnd({ animated: false });
+  }, [shouldRevealFocusedEnd]);
+  useEffect(() => {
+    if (!shouldRevealFocusedEnd) return;
+    const frame = requestAnimationFrame(revealEnd);
+    return () => cancelAnimationFrame(frame);
+  }, [shouldRevealFocusedEnd, revealEnd, keyboard.inset]);
   return (
     <SourceRouteBottomSheet
       expanded={false}
       heightFactor={0.8}
       compactLandscapeHeightFactor={0.95}
-      onClose={onClose}
+      onClose={dismiss}
     >
       <View
         ref={keyboard.root}
@@ -173,7 +219,10 @@ function Sheet({
         style={{ flexShrink: 1, paddingBottom: keyboard.inset }}
       >
         <View
-          style={{ paddingHorizontal: 24, paddingBottom: compact ? 8 : 16 }}
+          style={{
+            paddingHorizontal: 24,
+            paddingBottom: Math.max(0, (compact ? 8 : 16) - labelClearance),
+          }}
         >
           <View style={{ flexDirection: 'row', alignItems: 'center' }}>
             <FlutterText
@@ -191,18 +240,17 @@ function Sheet({
                 gap: 8,
               }}
             >
-              {compact && primary ? (
-                <SourceSyncplayButton action={primary} />
+              {compact && primaryAction ? (
+                <SourceSyncplayButton action={primaryAction} />
               ) : null}
-              <IconButton
+              <SourceIconButton
                 label="关闭"
                 icon="close"
-                color={p.textSecondary}
-                onPress={onClose}
+                onPress={dismiss}
               />
             </View>
           </View>
-          {!(compact && keyboard.inset > 0) ? (
+          {description && !(compact && keyboard.inset > 0) ? (
             <FlutterText
               variant="bodyMedium"
               style={{ marginTop: 4, color: p.textSecondary }}
@@ -212,15 +260,20 @@ function Sheet({
           ) : null}
         </View>
         <ScrollView
+          ref={scroll}
+          onLayout={revealEnd}
           style={{ flexShrink: 1 }}
-          contentContainerStyle={{ paddingHorizontal: 24 }}
+          contentContainerStyle={{
+            paddingHorizontal: 24,
+            paddingTop: labelClearance,
+          }}
           keyboardShouldPersistTaps="handled"
         >
           {children(compact)}
         </ScrollView>
         {compact ? (
           <View style={{ height: 12 }} />
-        ) : showCancel || primary ? (
+        ) : showCancel || primaryAction ? (
           <View
             style={{
               paddingHorizontal: 24,
@@ -232,72 +285,17 @@ function Sheet({
           >
             {showCancel ? (
               <SourceSyncplayButton
-                action={{ label: '取消', kind: 'text', onPress: onClose }}
+                action={{ label: '取消', kind: 'text', onPress: dismiss }}
               />
             ) : null}
             <View style={{ flex: 1 }} />
-            {primary ? <SourceSyncplayButton action={primary} /> : null}
+            {primaryAction ? <SourceSyncplayButton action={primaryAction} /> : null}
           </View>
         ) : (
           <View style={{ height: 24 }} />
         )}
       </View>
     </SourceRouteBottomSheet>
-  );
-}
-function IconButton({
-  label,
-  icon,
-  onPress,
-  color,
-}: {
-  label: string;
-  icon: AppIconName;
-  onPress: () => void;
-  color?: string;
-}) {
-  const p = useThemeColors(),
-    ink = useSourceInkRipple();
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      onPress={onPress}
-      onPressIn={e =>
-        ink.begin(
-          [
-            (e.nativeEvent.locationX ?? 24) - 4,
-            (e.nativeEvent.locationY ?? 24) - 4,
-          ],
-          [40, 40],
-          color ?? p.text,
-          26,
-        )
-      }
-      onPressOut={() => ink.confirm()}
-      style={{
-        width: 48,
-        height: 48,
-        alignItems: 'center',
-        justifyContent: 'center',
-        borderRadius: 24,
-        overflow: 'hidden',
-      }}
-    >
-      <View
-        style={{
-          width: 40,
-          height: 40,
-          borderRadius: 20,
-          overflow: 'hidden',
-          alignItems: 'center',
-          justifyContent: 'center',
-        }}
-      >
-        <AppIcon name={icon} size={24} color={color ?? p.text} />
-        {ink.layer}
-      </View>
-    </Pressable>
   );
 }
 function Tonal({
@@ -349,11 +347,13 @@ function CopyButton({ value }: { value: string }) {
     const owner = model.current;
     return () => owner?.dispose();
   }, []);
+  const copy = useSourceDialogAction(() => model.current?.copy());
   return (
-    <IconButton
+    <SourceIconButton
+      foregroundRole="text"
       label={model.current.copied ? '已复制' : '复制'}
       icon={model.current.copied ? 'check' : 'copyRounded'}
-      onPress={() => model.current?.copy()}
+      onPress={copy}
     />
   );
 }
@@ -367,6 +367,7 @@ export function SourceSyncplayRoomNumberCard({
   refresh?: () => void;
 }) {
   const p = useThemeColors();
+  const regenerate = useSourceDialogAction(() => refresh?.());
   return (
     <Tonal
       style={{
@@ -384,7 +385,12 @@ export function SourceSyncplayRoomNumberCard({
         <RoomNumber room={room} />
       </View>
       {refresh ? (
-        <IconButton label="重新生成" icon="refresh" onPress={refresh} />
+        <SourceIconButton
+          label="重新生成"
+          icon="refresh"
+          foregroundRole="text"
+          onPress={regenerate}
+        />
       ) : null}
       <CopyButton value={room} />
     </Tonal>
@@ -445,44 +451,45 @@ function RoomNumber({ room }: { room: string }) {
           {room}
         </FlutterText>
       </View>
-      <FlutterText
-        variant="headlineSmall"
-        accessible={false}
-        pointerEvents="none"
-        numberOfLines={1}
-        style={{
-          position: 'absolute',
-          opacity: 0,
-          width: 100000,
-          fontWeight: '700',
-          letterSpacing: 4,
-        }}
-        onTextLayout={e => {
-          const line = e.nativeEvent.lines[0];
-          if (line)
-            setNative(old =>
-              old.key === key &&
-              old.width === line.width &&
-              old.height === line.height
-                ? old
-                : { key, width: line.width, height: line.height },
-            );
-        }}
-      >
-        {room}
-      </FlutterText>
+      {/* Bundled fonts are measured without allocating a native drawing surface. */}
+      {!shaped ? (
+        <FlutterText
+          variant="headlineSmall"
+          accessible={false}
+          pointerEvents="none"
+          numberOfLines={1}
+          style={{
+            position: 'absolute',
+            opacity: 0,
+            width: 1024,
+            fontWeight: '700',
+            letterSpacing: 4,
+          }}
+          onTextLayout={e => {
+            const line = e.nativeEvent.lines[0];
+            if (line)
+              setNative(old =>
+                old.key === key &&
+                old.width === line.width &&
+                old.height === line.height
+                  ? old
+                  : { key, width: line.width, height: line.height },
+              );
+          }}
+        >
+          {room}
+        </FlutterText>
+      ) : null}
     </View>
   );
 }
 function Choice({
   icon,
   title,
-  description,
   onPress,
 }: {
   icon: AppIconName;
   title: string;
-  description: string;
   onPress: () => void;
 }) {
   const p = useThemeColors(),
@@ -549,12 +556,6 @@ function Choice({
         >
           {title}
         </FlutterText>
-        <FlutterText
-          variant="bodyMedium"
-          style={{ marginTop: 4, color: p.textSecondary }}
-        >
-          {description}
-        </FlutterText>
         <Motion.View
           pointerEvents="none"
           style={[StyleSheet.absoluteFill, pressed]}
@@ -579,6 +580,7 @@ export function SourceSyncplayHomeSheet({
   controller: SourceSyncplayUiController;
   onClose: (value?: Destination) => void;
 }) {
+  const dismiss = useSourceDialogAction(onClose);
   const p = useThemeColors(),
     state = useSyncExternalStore(controller.subscribe, controller.getSnapshot),
     endpoint = useSettingsStore(s => s.settings.syncPlayEndPoint),
@@ -599,9 +601,8 @@ export function SourceSyncplayHomeSheet({
   return (
     <Sheet
       title="一起看"
-      description="和朋友同步看番"
       primary={primary}
-      onClose={() => onClose()}
+      onClose={dismiss}
     >
       {() =>
         state.room !== '' ? (
@@ -618,12 +619,6 @@ export function SourceSyncplayHomeSheet({
               />
               <Info icon="dnsOutlined" label="同步服务器" value={endpoint} />
             </Tonal>
-            <FlutterText
-              variant="bodySmall"
-              style={{ marginTop: 12, color: p.textSecondary }}
-            >
-              分享房间号，好友即可加入
-            </FlutterText>
           </View>
         ) : connecting ? (
           <Tonal
@@ -654,19 +649,17 @@ export function SourceSyncplayHomeSheet({
         ) : (
           <View>
             <View
-              style={{ flexDirection: 'row', gap: 12, alignItems: 'stretch' }}
+              style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}
             >
               <Choice
                 icon="addCircle"
                 title="创建房间"
-                description="邀请朋友加入"
-                onPress={() => onClose('create')}
+                onPress={() => dismiss('create')}
               />
               <Choice
                 icon="loginRounded"
                 title="加入房间"
-                description="输入房间号"
-                onPress={() => onClose('join')}
+                onPress={() => dismiss('join')}
               />
             </View>
             <View style={{ marginTop: 16 }}>
@@ -675,7 +668,7 @@ export function SourceSyncplayHomeSheet({
                 subtitle={endpoint}
                 trailing="chevronRight"
                 padding={8}
-                onPress={() => onClose('server')}
+                onPress={() => dismiss('server')}
               />
             </View>
           </View>
@@ -742,11 +735,12 @@ export function SourceSyncplayRoomSheet({
     ),
     [roomTouched, setRoomTouched] = useState(false),
     [userTouched, setUserTouched] = useState(false),
+    values = useRef({ room, username, created }),
     roomRef = useRef<TextInput>(null),
     userRef = useRef<TextInput>(null),
     mounted = useRef(true),
     submitted = useRef(false),
-    route = useSourceDialogRoute();
+    ownsAction = useSourceDialogOwnership();
   useLayoutEffect(() => {
     mounted.current = true;
     return () => {
@@ -757,19 +751,21 @@ export function SourceSyncplayRoomSheet({
     if (!isCreate) roomRef.current?.focus();
   }, [isCreate]);
   const allowed = () =>
-    mounted.current && !submitted.current && (route?.isCurrent ?? true);
+    mounted.current && !submitted.current && ownsAction();
   const submit = () => {
     if (!allowed()) return;
+    // Native input and submit events can arrive before React commits a render.
+    const latest = values.current;
     setRoomTouched(true);
     setUserTouched(true);
     if (
-      (!isCreate && sourceSyncplayRoomError(room)) ||
-      sourceSyncplayUsernameError(username)
+      (!isCreate && sourceSyncplayRoomError(latest.room)) ||
+      sourceSyncplayUsernameError(latest.username)
     )
       return;
     submitted.current = true;
-    const name = sourceTrim(username),
-      number = isCreate ? created : sourceTrim(room);
+    const name = sourceTrim(latest.username),
+      number = isCreate ? latest.created : sourceTrim(latest.room);
     useSettingsStore.getState().set('syncPlayUserName', name);
     onClose();
     void controller
@@ -779,7 +775,6 @@ export function SourceSyncplayRoomSheet({
   return (
     <Sheet
       title={isCreate ? '创建房间' : '加入房间'}
-      description={isCreate ? '将房间号分享给好友' : '输入好友的房间号'}
       showCancel
       primary={{
         label: isCreate ? '创建并加入' : '加入房间',
@@ -802,7 +797,9 @@ export function SourceSyncplayRoomSheet({
                 room={created}
                 label="房间号"
                 refresh={() => {
-                  if (allowed()) setCreated(generateSourceSyncplayRoom());
+                  if (!allowed()) return;
+                  values.current.created = generateSourceSyncplayRoom();
+                  setCreated(values.current.created);
                 }}
               />
             ) : (
@@ -815,15 +812,19 @@ export function SourceSyncplayRoomSheet({
                 filled={false}
                 keyboardType="number-pad"
                 returnKeyType="next"
+                submitBehavior="submit"
                 errorText={roomTouched ? sourceSyncplayRoomError(room) : null}
                 onChange={value => {
                   if (!allowed()) return;
                   const next = filterSourceSkipDigits(value);
-                  if (next === room) return;
+                  if (next === values.current.room) return;
+                  values.current.room = next;
                   setRoom(next);
                   setRoomTouched(true);
                 }}
-                onSubmit={() => userRef.current?.focus()}
+                onSubmit={() => {
+                  if (allowed()) userRef.current?.focus();
+                }}
                 fieldId="syncplay-room"
               />
             )}
@@ -843,6 +844,7 @@ export function SourceSyncplayRoomSheet({
               }
               onChange={value => {
                 if (allowed()) {
+                  values.current.username = value;
                   setUsername(value);
                   setUserTouched(true);
                 }
@@ -861,7 +863,6 @@ export function SourceSyncplayServerSheet({
 }: {
   onClose: () => void;
 }) {
-  const p = useThemeColors();
   const [saved] = useState(
       () => useSettingsStore.getState().settings.syncPlayEndPoint,
     ),
@@ -877,8 +878,10 @@ export function SourceSyncplayServerSheet({
     ),
     [error, setError] = useState<string | null>(null),
     [focus, setFocus] = useState(false),
+    [addressFocused, setAddressFocused] = useState(false),
+    values = useRef({ selected, custom }),
     input = useRef<TextInput>(null),
-    route = useSourceDialogRoute(),
+    ownsAction = useSourceDialogOwnership(),
     mounted = useRef(true),
     submitted = useRef(false);
   useLayoutEffect(() => {
@@ -892,16 +895,14 @@ export function SourceSyncplayServerSheet({
       input.current?.focus();
   }, [selected, focus]);
   const allowed = () =>
-    mounted.current && !submitted.current && (route?.isCurrent ?? true);
+    mounted.current && !submitted.current && ownsAction();
   const save = () => {
     if (!allowed()) return;
-    const endpoint =
-      selected === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT
-        ? sourceTrim(custom)
-        : selected;
+    const latest = values.current;
+    const isCustom = latest.selected === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT;
+    const endpoint = isCustom ? sourceTrim(latest.custom) : latest.selected;
     if (
-      selected === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT &&
-      parseSourceSyncplayEndpoint(endpoint) === null
+      isCustom && parseSourceSyncplayEndpoint(endpoint) === null
     ) {
       setError('地址格式为 host:port');
       return;
@@ -919,42 +920,35 @@ export function SourceSyncplayServerSheet({
       title="同步服务器"
       description="房间成员需使用同一服务器"
       showCancel
+      revealFocusedEnd={selected === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT && addressFocused}
       primary={{ label: '保存', onPress: save }}
       onClose={onClose}
     >
       {() => (
         <View>
-          <View style={{ gap: 4 }}>
+          <View style={{ gap: SOURCE_SPLIT_ROW_GAP }}>
             {options.map((endpoint, index) => (
-              <View
+              <SourceSyncplayTile
                 key={endpoint}
-                style={{
-                  borderTopLeftRadius: index === 0 ? 24 : 4,
-                  borderTopRightRadius: index === 0 ? 24 : 4,
-                  borderBottomLeftRadius: index === options.length - 1 ? 24 : 4,
-                  borderBottomRightRadius:
-                    index === options.length - 1 ? 24 : 4,
-                  overflow: 'hidden',
-                  backgroundColor: p.surface,
+                split={{ first: index === 0, last: index === options.length - 1 }}
+                title={endpoint}
+                icon={
+                  endpoint === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT
+                    ? 'editOutline'
+                    : 'public'
+                }
+                selected={selected === endpoint}
+                trailing={selected === endpoint ? 'check' : undefined}
+                onPress={() => {
+                  if (!allowed()) return;
+                  values.current.selected = endpoint;
+                  setSelected(endpoint);
+                  setError(null);
+                  setFocus(endpoint === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT);
+                  if (endpoint !== SOURCE_SYNCPLAY_CUSTOM_ENDPOINT)
+                    setAddressFocused(false);
                 }}
-              >
-                <SourceSyncplayTile
-                  title={endpoint}
-                  icon={
-                    endpoint === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT
-                      ? 'editOutline'
-                      : 'public'
-                  }
-                  selected={selected === endpoint}
-                  trailing={selected === endpoint ? 'check' : undefined}
-                  onPress={() => {
-                    if (!allowed()) return;
-                    setSelected(endpoint);
-                    setError(null);
-                    setFocus(endpoint === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT);
-                  }}
-                />
-              </View>
+              />
             ))}
           </View>
           {selected === SOURCE_SYNCPLAY_CUSTOM_ENDPOINT ? (
@@ -967,11 +961,14 @@ export function SourceSyncplayServerSheet({
                 radius={20}
                 filled={false}
                 keyboardType="url"
+                returnKeyType="done"
+                onFocusChange={setAddressFocused}
                 errorText={error}
                 onChange={value => {
-                  if (!allowed()) return;
+                  if (!allowed() || values.current.selected !== SOURCE_SYNCPLAY_CUSTOM_ENDPOINT) return;
+                  values.current.custom = value;
                   setCustom(value);
-                  if (error !== null) setError(null);
+                  setError(null);
                 }}
                 onSubmit={() => {}}
                 fieldId="syncplay-endpoint"

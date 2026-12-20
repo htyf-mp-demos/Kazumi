@@ -2,6 +2,8 @@ import React from 'react';
 import Renderer from 'react-test-renderer';
 import {
   Keyboard,
+  Dimensions,
+  StyleSheet,
   TextInput as MockTextInput,
   Text as MockText,
   View as MockView,
@@ -200,9 +202,11 @@ test('reset keeps id/keyword, clears advanced criteria/visibility, and clear-id 
 test('date selection clears season, season selection clears custom dates, and cancelled date edits preserve draft', async () => {
   await mount('名称 season:2025Q4');
   await press('自定义日期');
+  expect(tree!.root.findByType(SourceAdaptiveSheet).props.active).toBe(false);
   await Renderer.act(async () =>
     tree!.root.findByType(SearchDateRangePicker).props.onClose(),
   );
+  expect(tree!.root.findByType(SourceAdaptiveSheet).props.active).toBe(true);
   expect(
     tree!.root
       .findAllByType(SourceDropdown)
@@ -231,6 +235,20 @@ test('date selection clears season, season selection clears custom dates, and ca
     dateRange: null,
   });
 });
+test('view results keeps the standard filled button height and scales its horizontal padding', async () => {
+  jest.spyOn(require('react-native'), 'useWindowDimensions').mockReturnValue({
+    width: 402,
+    height: 874,
+    scale: 3,
+    fontScale: 2,
+  });
+  await mount();
+  const button = tree!.root.findAllByProps({ accessibilityLabel: '查看结果' })
+    .find(node => typeof node.props.onPress === 'function')!;
+  const style = StyleSheet.flatten(button.props.style);
+  expect(style).toMatchObject({ minHeight: 56, minWidth: 48, paddingHorizontal: 12 });
+  expect(style.paddingVertical ?? 0).toBe(0);
+});
 test('short keyboard window hides header/footer while keeping editable fields reachable', async () => {
   const listeners = new Map<string, (event: any) => void>();
   const originalAddListener = Keyboard.addListener.bind(Keyboard);
@@ -239,8 +257,15 @@ test('short keyboard window hides header/footer while keeping editable fields re
     return originalAddListener(name, callback);
   });
   await mount('名称 tag:治愈');
+  const { width, height } = Dimensions.get('window');
+  const showFrame = (frameWidth: number) =>
+    listeners.get('keyboardWillChangeFrame')!({
+      endCoordinates: { width: frameWidth, height: height - 100, screenY: 100 },
+    });
+  await Renderer.act(async () => showFrame(width / 2));
+  expect(tree!.root.findByType(SourceAdaptiveSheet).props.showHeader).toBe(true);
   await Renderer.act(async () =>
-    listeners.get('keyboardDidShow')!({ endCoordinates: { height: 2000 } }),
+    showFrame(width),
   );
   expect(tree!.root.findByType(SourceAdaptiveSheet).props.showHeader).toBe(
     false,
@@ -251,7 +276,7 @@ test('short keyboard window hides header/footer while keeping editable fields re
   expect(tree!.root.findByType(MockTextInput).props.accessibilityLabel).toBe(
     '自定义标签',
   );
-  await Renderer.act(async () => listeners.get('keyboardDidHide')!({}));
+  await Renderer.act(async () => listeners.get('keyboardWillHide')!({}));
   expect(tree!.root.findByType(SourceAdaptiveSheet).props.showHeader).toBe(
     true,
   );

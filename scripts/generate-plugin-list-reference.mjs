@@ -13,8 +13,8 @@ const read = p => fs.readFileSync(p, 'utf8'),
       `${dir}/${p}`,
       typeof v === 'string' ? v : JSON.stringify(v, null, 2) + '\n',
     );
-const catalogPath = '../lib/pages/plugin_editor/plugin_catalog_view.dart',
-  managePath = '../lib/pages/plugin_editor/plugin_view_page.dart';
+const catalogPath = '../../../github/Kazumi/lib/pages/plugin_editor/plugin_catalog_view.dart',
+  managePath = '../../../github/Kazumi/lib/pages/plugin_editor/plugin_view_page.dart';
 const catalog = read(catalogPath),
   manage = read(managePath);
 const visible = catalog.slice(

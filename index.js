@@ -6,7 +6,21 @@ import 'react-native-gesture-handler';
 import 'react-native-reanimated';
 
 import { AppRegistry } from 'react-native';
+import { SDKPortal } from '@htyf-mp/rn-sdk';
 import App from './src';
 import { name as appName } from './app.json';
 
-AppRegistry.registerComponent(appName, () => App);
+function RootApp() {
+  return <>
+    <App />
+    <SDKPortal
+      isNative={false}
+      setGloabl={true}
+      currentGlobal={globalThis}
+      appid="native-appstore"
+      launchOptions={{}}
+    />
+  </>
+}
+
+AppRegistry.registerComponent(appName, () => RootApp);

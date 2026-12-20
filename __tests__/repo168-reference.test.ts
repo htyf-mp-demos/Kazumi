@@ -16,8 +16,8 @@ type Case = {
 };
 const cases: Case[] = require('../test-support/source-repo168/cases.json');
 const source: any[] = require('../test-support/source-repo168/source-results.json');
-const comparison = require('../.htyf-migration/evidence/repo168-real-comparison.json');
-const receipt = require('../.htyf-migration/evidence/repo168-server-receipt.json');
+const comparison = require('../test-support/reference-results/repo168-real-comparison.json');
+const receipt = require('../test-support/reference-results/repo168-server-receipt.json');
 afterEach(() => useSettingsStore.getState().reset());
 test.each(cases.filter(c => c.kind !== 'wire'))(
   'matches actual original Dart public parse/URL result: $id',

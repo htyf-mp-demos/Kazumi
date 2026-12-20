@@ -43,6 +43,7 @@ export function RangeValueIndicators({
   a,
   b,
   progress,
+  rtl = false,
   last,
   labels,
 }: {
@@ -50,6 +51,7 @@ export function RangeValueIndicators({
   a: SharedValue<number>;
   b: SharedValue<number>;
   progress: SharedValue<number>;
+  rtl?: boolean;
   last: RangeThumb | null;
   labels: [string, string];
 }) {
@@ -113,7 +115,7 @@ export function RangeValueIndicators({
     const x = box.pageX - viewport.pageX,
       y = box.pageY - viewport.pageY + box.height / 2;
     const first = sourceRangeIndicatorLayout(
-      x + sourceRangeThumbCenter(a.value, box.width),
+      x + sourceRangeThumbCenter(a.value, box.width, rtl),
       y,
       metrics[0],
       textScale,
@@ -121,7 +123,7 @@ export function RangeValueIndicators({
       scale,
     );
     const second = sourceRangeIndicatorLayout(
-      x + sourceRangeThumbCenter(b.value, box.width),
+      x + sourceRangeThumbCenter(b.value, box.width, rtl),
       y,
       metrics[1],
       textScale,
@@ -141,7 +143,9 @@ export function RangeValueIndicators({
         avoidRangeIndicatorCapsule(first, local, viewport.width),
         avoidRangeIndicatorCapsule(second, local, viewport.width),
       ],
-      overlap: sourceRangeIndicatorOverlap(first, second),
+      overlap: rtl
+        ? sourceRangeIndicatorOverlap(second, first)
+        : sourceRangeIndicatorOverlap(first, second),
     };
   });
   const order = last === 0 ? [1, 0] : [0, 1];

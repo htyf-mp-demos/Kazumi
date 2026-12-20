@@ -35,7 +35,7 @@ export class PlayerDanmakuCanvas {
   private listeners = new Set<() => void>();
   private disposed = false;
   private rate = 1;
-  private periodic: (() => void) | undefined;
+  private positionHandler?: (position: number, rate: number, playing: boolean, reset: boolean) => void;
   private admission: ((content: SourceCanvasContent) => void) | undefined;
   constructor(
     settings: AppSettings,
@@ -85,14 +85,14 @@ export class PlayerDanmakuCanvas {
   readPlayback() {
     return this.isCurrent() ? this.playback?.() : undefined;
   }
-  attachPeriodic(handler: () => void) {
-    this.periodic = handler;
+  attachPosition(handler: NonNullable<PlayerDanmakuCanvas['positionHandler']>) {
+    this.positionHandler = handler;
     return () => {
-      if (this.periodic === handler) this.periodic = undefined;
+      if (this.positionHandler === handler) this.positionHandler = undefined;
     };
   }
-  emitPeriodic() {
-    if (this.isCurrent()) this.periodic?.();
+  updatePosition(position: number, rate: number, playing: boolean, reset = false) {
+    if (this.isCurrent()) this.positionHandler?.(position, rate, playing, reset);
   }
   /** Current screen's immediate addDanmaku command; never enters timed data. */
   attachAdmission(handler: (content: SourceCanvasContent) => void) {
@@ -139,6 +139,6 @@ export class PlayerDanmakuCanvas {
     this.disposed = true;
     this.listeners.clear();
     this.admission = undefined;
-    this.periodic = undefined;
+    this.positionHandler = undefined;
   }
 }

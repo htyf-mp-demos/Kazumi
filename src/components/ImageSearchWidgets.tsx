@@ -1,4 +1,11 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import Motion from 'react-native-reanimated';
+import {
+  SOURCE_SPLIT_ROW_GAP,
+  SOURCE_SPLIT_ROW_OUTER,
+} from '@/utils/source-split-row';
+import { useSourceSplitRow } from '@/hooks/useSourceSplitRow';
+import { SourceConnectedButtons } from '@/components/SourceConnectedButtons';
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import {
   Animated,
   Easing,
@@ -53,6 +60,7 @@ export function ImageSearchButton({
   const reduced = useReducedMotion(),
     { fontScale } = useWindowDimensions(),
     pressed = useRef(new Animated.Value(0)).current;
+  const [height, setHeight] = useState(0);
   useEffect(() => () => pressed.stopAnimation(), [pressed]);
   const inactive = disabled || busy,
     foreground = inactive
@@ -62,6 +70,11 @@ export function ImageSearchButton({
         : text
           ? colors.primary
           : colors.onPrimary;
+  useLayoutEffect(() => {
+    if (!inactive) return;
+    pressed.stopAnimation();
+    pressed.setValue(0);
+  }, [inactive, pressed]);
   // Installed Material scaledPadding is constant below1x, then linear1→2→3.
   const paddingScale =
     fontScale <= 1
@@ -83,22 +96,28 @@ export function ImageSearchButton({
   const iconGap =
     8 - 4 * Math.max(0, Math.min(1, (primary ? 16 / 14 : 1) * fontScale - 1));
   const animate = (toValue: number) => {
+    if (inactive) return;
     pressed.stopAnimation();
     Animated.timing(pressed, {
       toValue,
-      duration: reduced ? 0 : primary ? 300 : 200,
+      duration: reduced ? 0 : 200,
       easing: Easing.bezier(0.4, 0, 0.2, 1),
       useNativeDriver: false,
     }).start();
   };
   return (
     <Animated.View
+      onLayout={
+        primary
+          ? event => setHeight(event.nativeEvent.layout.height)
+          : undefined
+      }
       style={{
         maxWidth: '100%',
         borderRadius: primary
           ? pressed.interpolate({
               inputRange: [0, 1],
-              outputRange: [28, 16],
+              outputRange: [Math.max(minimumHeight, height) / 2, 12],
             })
           : 999,
         overflow: 'hidden',
@@ -134,7 +153,7 @@ export function ImageSearchButton({
                 ? 16 - 12 * textPaddingScale
                 : textHorizontal
               : 24 * paddingScale,
-          paddingVertical: primary ? 16 : text ? 8 * (1 - textPaddingScale) : 0,
+          paddingVertical: primary ? 12 : text ? 8 * (1 - textPaddingScale) : 0,
           flexDirection: 'row',
           alignItems: 'center',
           justifyContent: 'center',
@@ -186,125 +205,21 @@ export function ImageSourceSelector({
   enabled: boolean;
   onChange: (value: boolean) => void;
 }) {
-  useThemeColors();
   return (
-    <View style={{ flexDirection: 'row', gap: 4 }}>
-      {[false, true].map(value => (
-        <SourceChoice
-          key={String(value)}
-          value={value}
-          selected={value === useUrl}
-          enabled={enabled}
-          onPress={() => onChange(value)}
-        />
-      ))}
-    </View>
-  );
-}
-function SourceChoice({
-  value,
-  selected,
-  enabled,
-  onPress,
-}: {
-  value: boolean;
-  selected: boolean;
-  enabled: boolean;
-  onPress: () => void;
-}) {
-  const reduced = useReducedMotion(),
-    leftMotion = useRef(
-      new Animated.Value(selected || !value ? 24 : 8),
-    ).current,
-    rightMotion = useRef(
-      new Animated.Value(selected || value ? 24 : 8),
-    ).current,
-    selection = useRef(new Animated.Value(selected ? 1 : 0)).current;
-  const [pressed, setPressed] = useState(false);
-  const left = selected || !value ? 24 : 8,
-    right = selected || value ? 24 : 8;
-  useEffect(() => {
-    const timing = (motion: Animated.Value, toValue: number) =>
-      Animated.timing(motion, {
-        toValue,
-        duration: reduced ? 0 : 200,
-        easing: Easing.bezier(0.4, 0, 0.2, 1),
-        useNativeDriver: false,
-      });
-    Animated.parallel([
-      timing(leftMotion, pressed ? 12 : left),
-      timing(rightMotion, pressed ? 12 : right),
-      timing(selection, selected ? 1 : 0),
-    ]).start();
-    return () => {
-      leftMotion.stopAnimation();
-      rightMotion.stopAnimation();
-      selection.stopAnimation();
-    };
-  }, [
-    pressed,
-    left,
-    right,
-    selected,
-    leftMotion,
-    rightMotion,
-    selection,
-    reduced,
-  ]);
-  const foreground = !enabled
-    ? colors.text + '61'
-    : selected
-      ? colors.onSecondaryContainer
-      : colors.textSecondary;
-  return (
-    <Animated.View
-      style={{
-        flex: 1,
-        overflow: 'hidden',
-        borderTopLeftRadius: leftMotion,
-        borderBottomLeftRadius: leftMotion,
-        borderTopRightRadius: rightMotion,
-        borderBottomRightRadius: rightMotion,
-        backgroundColor: !enabled
-          ? colors.text + '1f'
-          : selection.interpolate({
-              inputRange: [0, 1],
-              outputRange: [colors.surfaceHighest, colors.secondaryContainer],
-            }),
-      }}
-    >
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={value ? '图片链接' : '本地图片'}
-        accessibilityState={{ selected, disabled: !enabled }}
-        disabled={!enabled}
-        onPress={onPress}
-        onPressIn={() => setPressed(true)}
-        onPressOut={() => setPressed(false)}
-        style={{
-          minHeight: 48,
-          padding: 12,
-          flexDirection: 'row',
-          flexWrap: 'wrap',
-          gap: 8,
-          rowGap: 4,
-          justifyContent: 'center',
-          alignItems: 'center',
-          backgroundColor: pressed ? foreground + '1a' : 'transparent',
-        }}
-      >
-        <AppIcon
-          name={
-            selected ? 'check' : value ? 'linkRounded' : 'photoLibraryOutline'
-          }
-          size={20}
-          color={foreground}
-        />
-        <Text variant="labelLarge" style={{ color: foreground }}>
-          {value ? '图片链接' : '本地图片'}
-        </Text>
-      </Pressable>
-    </Animated.View>
+    <SourceConnectedButtons
+      segments={[false, true].map(value => ({
+        value,
+        label: value ? '图片链接' : '本地图片',
+        icon:
+          value === useUrl
+            ? 'check'
+            : value
+              ? 'linkRounded'
+              : 'photoLibraryOutline',
+      }))}
+      selected={useUrl}
+      onSelected={enabled ? onChange : undefined}
+    />
   );
 }
 
@@ -470,16 +385,6 @@ export function ImageSearchResults({
         >
           正在寻找这一幕
         </Text>
-        <Text
-          variant="bodyLarge"
-          style={{
-            marginTop: 12,
-            textAlign: 'center',
-            color: colors.textSecondary,
-          }}
-        >
-          正在比对动画画面，匹配番名、集数与时间。{'\n'}请稍等片刻。
-        </Text>
       </View>
     );
   if (!results.length)
@@ -512,12 +417,6 @@ export function ImageSearchResults({
       >
         找到 {results.length} 个相似片段
       </Text>
-      <Text
-        variant="bodyMedium"
-        style={{ marginTop: 6, color: colors.textSecondary }}
-      >
-        按画面相似度排序，先对照截图再确认。
-      </Text>
       {error ? (
         <Text
           variant="bodyMedium"
@@ -543,14 +442,13 @@ export function ImageSearchResults({
           </Text>
           <View style={{ marginTop: 12 }}>
             {results.slice(1).map((result, index) => (
-              <View key={index} style={{ marginBottom: 4 }}>
-                <OtherMatch
-                  result={result}
-                  first={index === 0}
-                  last={index === results.length - 2}
-                  onSelect={onSelect}
-                />
-              </View>
+              <OtherMatch
+                key={index}
+                result={result}
+                first={index === 0}
+                last={index === results.length - 2}
+                onSelect={onSelect}
+              />
             ))}
           </View>
         </View>
@@ -695,23 +593,36 @@ function OtherMatch({
   const [width, setWidth] = useState(0),
     { fontScale } = useWindowDimensions(),
     showImage = width >= 300 && fontScale < 1.5;
+  const [pressed, setPressed] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const { surface } = useSourceSplitRow({
+    topRadius: first ? SOURCE_SPLIT_ROW_OUTER : 4,
+    bottomRadius: last ? SOURCE_SPLIT_ROW_OUTER : 4,
+    pressed,
+    hovered,
+    focused,
+    background: colors.background,
+  });
   return (
-    <View
-      style={{
-        borderTopLeftRadius: first ? 20 : 8,
-        borderTopRightRadius: first ? 20 : 8,
-        borderBottomLeftRadius: last ? 20 : 8,
-        borderBottomRightRadius: last ? 20 : 8,
-        overflow: 'hidden',
-        backgroundColor: colors.background,
-      }}
+    <Motion.View
+      style={[
+        { overflow: 'hidden', marginBottom: SOURCE_SPLIT_ROW_GAP },
+        surface,
+      ]}
     >
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={`搜索 ${traceTitle(result)}`}
         onPress={() => onSelect(traceTitle(result))}
+        onPressIn={() => setPressed(true)}
+        onPressOut={() => setPressed(false)}
+        onHoverIn={() => setHovered(true)}
+        onHoverOut={() => setHovered(false)}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
         style={({ pressed }) => ({
-          padding: 16,
+          padding: 12,
           backgroundColor: pressed ? colors.text + '1a' : 'transparent',
         })}
       >
@@ -724,8 +635,8 @@ function OtherMatch({
             <View
               style={{
                 width: width >= 400 ? 112 : 80,
-                marginRight: 16,
-                borderRadius: 12,
+                marginRight: 12,
+                borderRadius: 8,
                 overflow: 'hidden',
               }}
             >
@@ -765,7 +676,7 @@ function OtherMatch({
           </View>
         </View>
       </Pressable>
-    </View>
+    </Motion.View>
   );
 }
 function Metadata({

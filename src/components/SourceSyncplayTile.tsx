@@ -1,3 +1,5 @@
+import { SOURCE_SPLIT_ROW_OUTER } from '@/utils/source-split-row';
+import { useSourceSplitRow } from '@/hooks/useSourceSplitRow';
 import { useMemo, useRef, useState } from 'react';
 import {
   I18nManager,
@@ -25,6 +27,7 @@ export function SourceSyncplayTile({
   trailing,
   selected = false,
   padding = 18,
+  split,
   onPress,
 }: {
   title: string;
@@ -33,6 +36,7 @@ export function SourceSyncplayTile({
   trailing?: AppIconName;
   selected?: boolean;
   padding?: number;
+  split?: { first: boolean; last: boolean };
   onPress: () => void;
 }) {
   const p = useThemeColors(),
@@ -44,6 +48,13 @@ export function SourceSyncplayTile({
     [down, setDown] = useState(false),
     [hover, setHover] = useState(false),
     [focus, setFocus] = useState(false);
+  const { surface } = useSourceSplitRow({
+    topRadius: split?.first ? SOURCE_SPLIT_ROW_OUTER : 4,
+    bottomRadius: split?.last ? SOURCE_SPLIT_ROW_OUTER : 4,
+    pressed: Boolean(split && down),
+    hovered: Boolean(split && hover),
+    focused: Boolean(split && focus),
+  });
   const size = useRef<[number, number]>([0, 0]),
     inner = Math.max(0, width - padding * 2),
     textWidth = Math.max(0, inner - (icon ? 40 : 0) - (trailing ? 40 : 0)),
@@ -137,7 +148,7 @@ export function SourceSyncplayTile({
         : { ...(old.key === key ? old : {}), key, [which]: metric },
     );
   };
-  return (
+  const tile = (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={title}
@@ -246,5 +257,10 @@ export function SourceSyncplayTile({
       />
       {ink.layer}
     </Pressable>
+  );
+  return split ? (
+    <Motion.View style={[{ overflow: 'hidden' }, surface]}>{tile}</Motion.View>
+  ) : (
+    tile
   );
 }

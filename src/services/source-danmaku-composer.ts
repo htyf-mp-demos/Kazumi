@@ -86,20 +86,21 @@ export class SourceDanmakuComposer {
     return consume;
   }
   async submit(message: string) {
-    if (!this.current) return;
+    if (!this.current || this.holdResume) return;
     this.holdResume = true;
-    this.unfocus();
-    if (sourceTrim(message).length === 0) {
-      this.ports.toast('弹幕内容为空');
+    let destination: SourceDanmakuDestination | null;
+    try {
+      this.unfocus();
+      if (sourceTrim(message).length === 0) {
+        this.ports.toast('弹幕内容为空');
+        return;
+      }
+      destination = await this.ports.chooseDestination();
+    } finally {
       this.holdResume = false;
       this.focusChanged(this.focused);
-      return;
     }
-    const destination = await this.ports.chooseDestination();
-    this.holdResume = false;
-    if (!this.current) return;
-    this.focusChanged(this.focused);
-    if (destination === null) return;
+    if (!this.current || destination === null) return;
     this.ports.focusKeyboard();
     if (!this.ports.hasData()) {
       this.ports.toast('当前剧集不支持弹幕发送的说');

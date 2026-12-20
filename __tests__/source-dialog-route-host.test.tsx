@@ -327,3 +327,85 @@ it('keeps canonical share copy and feedback attached to its root route through p
   expect(showSourceMessage).toHaveBeenCalledWith('规则链接已复制');
   expect(sourceDialogRoutes.getSnapshot()[0].phase).toBe('reverse');
 });
+
+it('ignores a barrier press delivered after another dialog covers its route', async () => {
+  const first = new SourceDialogHandle();
+  const onClose = jest.fn(() => first.dismiss());
+  await Renderer.act(async () => {
+    sourceDialogRoutes.show(
+      () => <SourceRuleDialog title="First" actions={[]} onClose={onClose} />,
+      first,
+    );
+    view = Renderer.create(<SourceDialogRouteHost />);
+  });
+  const pendingPress = get('source-rule-dialog-barrier').props.onPress;
+  await Renderer.act(async () => {
+    sourceDialogRoutes.show(() => <Content />);
+    pendingPress();
+  });
+  expect(onClose).not.toHaveBeenCalled();
+  expect(get('source-rule-dialog-root').props.accessibilityViewIsModal).toBe(false);
+  expect(get('source-rule-dialog-barrier').props.accessible).toBe(false);
+  await Renderer.act(async () => { sourceDialogRoutes.back(); });
+  await Renderer.act(async () => get('source-rule-dialog-barrier').props.onPress());
+  expect(onClose).toHaveBeenCalledTimes(1);
+  await Renderer.act(async () => pendingPress());
+  expect(onClose).toHaveBeenCalledTimes(1);
+});
+
+it('ignores action presses delivered while a dialog is covered or reversing', async () => {
+  const first = new SourceDialogHandle();
+  const action = jest.fn();
+  await Renderer.act(async () => {
+    sourceDialogRoutes.show(() => (
+      <SourceRuleDialog title="First" onClose={() => first.dismiss()}
+        actions={[{ label: '确认', kind: 'filled', onPress: action }]} />
+    ), first);
+    view = Renderer.create(<SourceDialogRouteHost />);
+  });
+  const pending = get('rule-dialog-button-确认').props.onPress;
+  await Renderer.act(async () => {
+    sourceDialogRoutes.show(() => <Content />);
+    pending();
+  });
+  expect(action).not.toHaveBeenCalled();
+  await Renderer.act(async () => { sourceDialogRoutes.back(); });
+  await Renderer.act(async () => get('rule-dialog-button-确认').props.onPress());
+  expect(action).toHaveBeenCalledTimes(1);
+  await Renderer.act(async () => {
+    first.dismiss();
+    pending();
+  });
+  expect(action).toHaveBeenCalledTimes(1);
+});
+
+it('routes accessibility escape like Back while preserving the dialog close guard', async () => {
+  const handle = new SourceDialogHandle();
+  let saving = true;
+  const onClose = jest.fn(() => {
+    if (!saving) handle.dismiss();
+  });
+  await Renderer.act(async () => {
+    sourceDialogRoutes.show(
+      () => (
+        <SourceRuleDialog
+          title="Import"
+          actions={[]}
+          maskDismiss={false}
+          onClose={onClose}
+        />
+      ),
+      handle,
+    );
+    view = Renderer.create(<SourceDialogRouteHost />);
+  });
+  expect(get('source-rule-dialog-barrier').props.onPress).toBeUndefined();
+  const escape = get('source-rule-dialog-root').props.onAccessibilityEscape;
+  await Renderer.act(async () => { escape(); });
+  expect(handle.isActive).toBe(true);
+  saving = false;
+  await Renderer.act(async () => { escape(); });
+  expect(handle.isActive).toBe(false);
+  await Renderer.act(async () => { escape(); });
+  expect(onClose).toHaveBeenCalledTimes(2);
+});

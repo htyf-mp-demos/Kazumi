@@ -23,7 +23,7 @@ import type {
   StackNavigationProp,
   StackNavigatorProps,
 } from '@react-navigation/stack';
-import { SourceStackView } from '@/navigation/source-stack-adapter';
+import { pickerBackdropDescriptors, SourceStackView } from '@/navigation/source-stack-adapter';
 import { SourceTickerScope } from '@/navigation/source-ticker-visibility';
 import { SourceTooltipLayer } from '@/components/SourceTooltipLayer';
 
@@ -99,7 +99,7 @@ function SourceStackNavigator({
         direction={direction}
         state={state}
         describe={describe}
-        descriptors={descriptors}
+        descriptors={pickerBackdropDescriptors(state.routes, descriptors)}
         navigation={navigation}
       />
     </NavigationContent>

@@ -223,3 +223,14 @@ export function sampleSourceScroll(
     done: time >= simulation.duration,
   };
 }
+
+/** Position at infinity used by Flutter's timer-wheel snap calculation. */
+export function sourceScrollDestination(simulation: SourceScrollSimulation) {
+  if (simulation.kind === 'clamping')
+    return simulation.position + simulation.distance;
+  if (simulation.kind === 'spring') return simulation.end;
+  if (simulation.kind === 'bouncing' && simulation.spring)
+    return simulation.spring.end;
+  const friction = simulation.kind === 'bouncing' ? simulation.friction! : simulation;
+  return friction.position - friction.velocity0 / Math.log(0.135);
+}

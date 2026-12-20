@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useSyncExternalStore } from 'react';
 import { useWindowDimensions } from 'react-native';
-import { MaterialMenu } from './MaterialMenu';
+import { MaterialMenu, type MaterialMenuItem } from './MaterialMenu';
 import type { MenuAnchor } from './RuleCard';
 import { sourceTimedShutdown } from '@/services/source-timed-shutdown';
 import { measureFlutterTextWidth } from '@/services/flutter-font';
@@ -10,7 +10,6 @@ import {
   type PlayerMenuKind,
   type SourcePlayerMenuActions,
   type SourceAspectMode,
-  type SourceSuperResolutionMode,
 } from '@/utils/source-player-menu';
 export function PlayerMoreMenu({
   anchor,
@@ -18,7 +17,6 @@ export function PlayerMoreMenu({
   compact,
   aspect,
   rate,
-  superResolution = 1,
   onClose,
   actions,
   onTimerExpired,
@@ -30,7 +28,6 @@ export function PlayerMoreMenu({
   compact: boolean;
   aspect: SourceAspectMode;
   rate: number;
-  superResolution?: SourceSuperResolutionMode;
   onClose: () => void;
   actions: Omit<SourcePlayerMenuActions, 'timer' | 'customTimer'>;
   onTimerExpired: () => void;
@@ -61,11 +58,10 @@ export function PlayerMoreMenu({
       if (takeAction()) fn(value);
     };
   const items = sourcePlayerMenuItems(
-    { compact, aspect, rate, superResolution, timer },
+    { compact, aspect, rate, timer },
     {
       aspect: guarded(actions.aspect),
       rate: guarded(actions.rate),
-      superResolution: guarded(actions.superResolution),
       destination: guarded(actions.destination),
       timer: minutes => {
         if (!takeAction()) return;
@@ -86,25 +82,29 @@ export function PlayerMoreMenu({
     },
     kind,
   );
-  const width = Math.max(
+  const measureMenuWidth = (entries: MaterialMenuItem[]) => Math.max(
     144,
-    ...items.map(
-      item =>
-        (measureFlutterTextWidth(item.label, 14 * window.fontScale, 500) ??
-          item.label.length * 14 * window.fontScale) +
-        32 +
-        (item.children ? 36 : 0),
-    ),
+    ...entries.map(item => {
+      const fontSize = 14 * window.fontScale;
+      const letterSpacing = 0.1 * window.fontScale;
+      const labelWidth =
+        measureFlutterTextWidth(item.label, fontSize, 500, letterSpacing) ??
+        item.label.length * fontSize;
+      // The native paragraph can truncate a fractional layout width.
+      return Math.ceil(labelWidth) + 1 + 32 + (item.children ? 36 : 0);
+    }),
   );
   return (
     <MaterialMenu
       anchor={anchor}
       items={items}
-      width={width}
+      width={measureMenuWidth(items)}
+      measureSubmenuWidth={measureMenuWidth}
       maxHeight={window.height}
       screenPadding={0}
       animated={false}
       onClose={onClose}
+      isCurrent={isCurrent}
     />
   );
 }

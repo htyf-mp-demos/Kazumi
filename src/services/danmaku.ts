@@ -25,6 +25,11 @@ export type DanmakuAnime = {
   typeDescription: string;
 };
 export type DanmakuSearchResult = { animes: DanmakuAnime[]; hasMore: boolean };
+export class DanmakuCredentialsRequired extends Error {
+  constructor() {
+    super('请在弹幕设置中配置弹弹play App ID 和 App Key');
+  }
+}
 /** 签名算法逐字段遵循源 DanmakuClient / generateDandanSignature。 */
 export function danmakuSignature(
   id: string,
@@ -37,7 +42,7 @@ export function danmakuSignature(
 async function api(path: string, query: Record<string, string> = {}) {
   const s = useSettingsStore.getState().settings;
   if (!s.dandanAppId || !s.dandanAppKey) {
-    throw new Error('请在弹幕设置中配置有效的弹弹play应用凭据，或导入本地弹幕');
+    throw new DanmakuCredentialsRequired();
   }
   const timestamp = Math.floor(Date.now() / 1000);
   const controller = new AbortController();

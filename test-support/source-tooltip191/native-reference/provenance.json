@@ -2,21 +2,21 @@
   "methods": [
     {
       "signature": "Rect Transform::applyWithCenter(",
-      "source": "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
+      "source": "~/code/htyf-miniapps/apps/Kazumi/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
       "startLine": 460,
       "sha256": "b6a7a90d4149d0997476de1977852d221b0502c0bfe762d847cc9150bcca4617",
       "byteExactInProbe": true
     },
     {
       "signature": "Vector operator*(const Transform& transform, const Vector& vector)",
-      "source": "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
+      "source": "~/code/htyf-miniapps/apps/Kazumi/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
       "startLine": 488,
       "sha256": "3543d01da1227666864b79b2ff77d6ea50066f0763bfddb598ba7254d31bbce8",
       "byteExactInProbe": true
     },
     {
       "signature": "Transform Transform::operator*(",
-      "source": "/Users/dgz/code/github/Kazumi/htyf/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
+      "source": "~/code/htyf-miniapps/apps/Kazumi/node_modules/react-native/ReactCommon/react/renderer/graphics/Transform.cpp",
       "startLine": 359,
       "sha256": "dbd1c2a95ab070c1366685c2e864fbd0017bf360ee3993bce3cb3bb5badb6e11",
       "byteExactInProbe": true

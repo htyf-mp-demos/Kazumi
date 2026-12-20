@@ -144,9 +144,12 @@ it('binds image readiness, always-floating unfilled input, validation error, acc
       />,
     );
   });
+  expect(tree!.root.findByType(SourceRuleDialog).props.actions[1].disabled).toBe(
+    true,
+  );
   expect(
-    tree!.root.findByType(SourceRuleDialog).props.actions[1].disabled,
-  ).toBe(true);
+    StyleSheet.flatten(get('source-rule-dialog-content').props.style).paddingTop,
+  ).toBe(20);
   await Renderer.act(async () => image('image'));
   expect(tree!.root.findByType(SourceOutlinedField).props).toMatchObject({
     floatingAlways: true,

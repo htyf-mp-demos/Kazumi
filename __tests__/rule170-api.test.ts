@@ -83,8 +83,8 @@ test.each(cases)(
 );
 test('real full-model wire comparison is scoped and covers both target branches', () => {
   const p = require('../test-support/source-rule170/provenance.json'),
-    c = require('../.htyf-migration/evidence/rule170-real-comparison.json'),
-    r = require('../.htyf-migration/evidence/rule170-server-receipt.json');
+    c = require('../test-support/reference-results/rule170-real-comparison.json'),
+    r = require('../test-support/reference-results/rule170-server-receipt.json');
   expect(c.differences).toEqual({ immediate: [], fetch: [], 'xhr-js': [] });
   expect(c.sourceCases).toBe(82);
   expect(r.httpRequests).toBe(39);

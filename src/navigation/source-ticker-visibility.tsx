@@ -5,6 +5,7 @@ type Layers = {
   rootKey: string;
   routes: readonly RouteLayer[];
   opening: readonly string[];
+  transparent?: ReadonlySet<string>;
   closing?: readonly string[];
 };
 export const SourceTickerLayers = createContext<Layers | null>(null);
@@ -23,6 +24,7 @@ export function sourceTickerVisible(layers: Layers, routeKey: string) {
       .some(
         route =>
           route.name !== SOURCE_DIALOG_ROUTE &&
+          !layers.transparent?.has(route.key) &&
           !layers.opening.includes(route.key) &&
           !layers.closing?.includes(route.key),
       )

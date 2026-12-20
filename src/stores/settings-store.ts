@@ -4,6 +4,7 @@ import { appStorage } from '@/services/storage';
 
 /** 源 SettingsKeys 的移动端默认值；秒/ms 单位与字段名约定一致。 */
 export const defaultSettings = {
+  ruleRepositoryUrl: '',
   themeMode: 'system' as 'system' | 'light' | 'dark',
   themeColor: '#4caf50',
   oledEnhance: false,
@@ -25,6 +26,8 @@ export const defaultSettings = {
   lowMemoryPolicy: 'auto' as 'auto' | 'always' | 'never',
   brightnessVolumeGesture: true,
   showPlayerError: false,
+  defaultSuperResolutionMode: 1 as 1 | 2 | 3,
+  superResolutionShader: 1 as 1 | 2,
   playerDisableAnimations: false,
   buttonSkipTime: 80 as number | string,
   arrowKeySkipTime: 10,
@@ -105,6 +108,8 @@ export const playerSettingKeys = [
   'lowMemoryPolicy',
   'brightnessVolumeGesture',
   'showPlayerError',
+  'defaultSuperResolutionMode',
+  'superResolutionShader',
   'playerDisableAnimations',
   'buttonSkipTime',
   'arrowKeySkipTime',

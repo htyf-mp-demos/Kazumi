@@ -43,8 +43,8 @@ export class SourcePlayerDebug {
     this.state = { ...this.state, ...value };
     this.listeners.forEach(listener => listener());
   }
-  setUrl(url: string) {
-    this.publish({ url });
+  beginPlayback(url: string) {
+    this.publish({ url, width: 0, height: 0, logs: [] });
   }
   resolution(width: number, height: number) {
     this.publish({ width, height });

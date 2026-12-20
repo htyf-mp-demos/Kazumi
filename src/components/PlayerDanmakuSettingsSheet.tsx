@@ -8,6 +8,7 @@ import {
 import { Pressable, View, useWindowDimensions } from 'react-native';
 import { ScrollView } from 'react-native-gesture-handler';
 import { AppIcon } from './AppIcon';
+import { SourceIconButton } from './SourceIconButton';
 import { FlutterText } from './FlutterText';
 import { FlutterLabel } from './FlutterLabel';
 import { MaterialButton, MaterialChip } from './MaterialUi';
@@ -20,8 +21,13 @@ import {
 import { SettingsDropdown } from './SettingsDropdown';
 import { SourceRouteBottomSheet } from './SourceRouteBottomSheet';
 import { SourceSheetPager } from './SourceSheetPager';
-import { sourceSheetSize } from './SourcePickerSheet';
-import { useSourceDialogRoute } from './SourceDialogRouteContext';
+import { sourceSheetRouteBounds } from '@/utils/source-sheet-motion';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import {
+  useSourceDialogAction,
+  useSourceDialogOwnership,
+  useSourceDialogRoute,
+} from './SourceDialogRouteContext';
 import { DanmakuShieldEditor } from './DanmakuShieldEditor';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import {
@@ -90,45 +96,34 @@ function Sheet({
 }>) {
   const palette = useThemeColors(),
     route = useSourceDialogRoute(),
+    dismiss = useSourceDialogAction(onClose),
     id = route?.id;
   useLayoutEffect(
     () =>
-      id === undefined ? undefined : sourceDialogRoutes.setClose(id, onClose),
-    [id, onClose],
+      id === undefined ? undefined : sourceDialogRoutes.setClose(id, dismiss),
+    [id, dismiss],
   );
   return (
     <SourceRouteBottomSheet
       expanded={expanded}
       heightFactor={0.75}
-      onClose={onClose}
+      onClose={dismiss}
     >
       <View style={{ paddingHorizontal: 24, paddingBottom: 16 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <FlutterText
+            showWhileMeasuring
             variant="titleLarge"
             accessibilityRole="header"
             style={{ flex: 1, fontWeight: '700', color: palette.text }}
           >
             {title}
           </FlutterText>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="关闭"
-            onPress={onClose}
-            style={({ pressed }) => ({
-              width: 48,
-              height: 48,
-              borderRadius: 24,
-              alignItems: 'center',
-              justifyContent: 'center',
-              backgroundColor: pressed ? palette.text + '14' : 'transparent',
-            })}
-          >
-            <AppIcon name="close" size={24} />
-          </Pressable>
+          <SourceIconButton label="关闭" icon="close" onPress={dismiss} />
         </View>
         {description ? (
           <FlutterText
+            showWhileMeasuring
             variant="bodyMedium"
             style={{ marginTop: 4, color: palette.textSecondary }}
           >
@@ -151,13 +146,14 @@ export function PlayerDanmakuSettingsSheet({
     s = useSettingsStore(v => v.settings),
     { option } = useSyncExternalStore(canvas.subscribe, canvas.getSnapshot),
     window = useWindowDimensions(),
-    route = useSourceDialogRoute();
+    safe = useSafeAreaInsets(),
+    route = useSourceDialogRoute(),
+    ownsAction = useSourceDialogOwnership();
   const [duration, setDuration] = useState(() => s.danmakuDuration);
   const current = () =>
     canvas.isCurrent() &&
-    (route?.isCurrent ?? true) &&
-    (route?.id === undefined || sourceDialogRoutes.current?.id === route.id) &&
-    !route?.reversing;
+    ownsAction() &&
+    (route?.id === undefined || sourceDialogRoutes.current?.id === route.id);
   const persist = <K extends keyof AppSettings>(
     key: K,
     value: AppSettings[K],
@@ -173,7 +169,7 @@ export function PlayerDanmakuSettingsSheet({
     <Sheet title="弹幕设置" onClose={() => onClose()}>
       <SourceSheetPager
         labels={['外观', '播放']}
-        width={sourceSheetSize(window.width, window.height, 0.75).width}
+        width={sourceSheetRouteBounds(window, safe, 0.75).width}
         active={route?.isCurrent ?? true}
       >
         {index =>
@@ -240,6 +236,7 @@ export function PlayerDanmakuSettingsSheet({
               </SettingsGroup>
               <View style={{ marginTop: 24, gap: 8 }}>
                 <FlutterText
+                  showWhileMeasuring
                   variant="titleSmall"
                   style={{
                     marginLeft: 16,
@@ -373,7 +370,8 @@ export function DanmakuTimeOffsetSheet({
   onClose: () => void;
 }) {
   const palette = useThemeColors(),
-    route = useSourceDialogRoute();
+    route = useSourceDialogRoute(),
+    ownsAction = useSourceDialogOwnership();
   const initial = useRef(
       useSettingsStore.getState().settings.danmakuTimeOffset,
     ),
@@ -383,9 +381,8 @@ export function DanmakuTimeOffsetSheet({
     value = useRef(offset);
   const current = () =>
     canvas.isCurrent() &&
-    (route?.isCurrent ?? true) &&
-    (route?.id === undefined || sourceDialogRoutes.current?.id === route.id) &&
-    !route?.reversing;
+    ownsAction() &&
+    (route?.id === undefined || sourceDialogRoutes.current?.id === route.id);
   useLayoutEffect(() => {
     if (offset === initial.current || !canvas.isCurrent()) return;
     useSettingsStore.getState().set('danmakuTimeOffset', offset);
@@ -444,6 +441,7 @@ export function DanmakuTimeOffsetSheet({
               minus
             />
             <FlutterText
+              showWhileMeasuring
               variant="displaySmall"
               numberOfLines={1}
               adjustsFontSizeToFit
@@ -555,10 +553,10 @@ export function DanmakuShieldSettingsSheet({
   onClose: () => void;
 }) {
   const route = useSourceDialogRoute();
+  const ownsAction = useSourceDialogOwnership();
   const canEdit = () =>
     canvas.isCurrent() &&
-    (route?.isCurrent ?? true) &&
-    !route?.reversing &&
+    ownsAction() &&
     (route?.id === undefined || sourceDialogRoutes.current?.id === route.id);
   return (
     <Sheet title="屏蔽规则" onClose={onClose}>

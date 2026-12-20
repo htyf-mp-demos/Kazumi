@@ -14,6 +14,7 @@ import { SettingsDropdown } from '@/components/SettingsDropdown';
 import { FlutterText } from '@/components/FlutterText';
 import { MaterialButton, TreeDialog } from '@/components/MaterialUi';
 import { PageOverlay } from '@/components/PageOverlay';
+import { Field } from '@/components/Ui';
 import type { AppIconName } from '@/components/AppIcon';
 import { useSettingsStore, type AppSettings } from '@/stores/settings-store';
 
@@ -29,6 +30,8 @@ export function DanmakuSettings() {
     set = useSettingsStore(state => state.set);
   const { width, height } = useWindowDimensions();
   const [reset, setReset] = useState(false);
+  const [credentials, setCredentials] = useState<{ id: string; key: string } | null>(null);
+  const dismissCredentials = () => setCredentials(null);
   const toggle = (
     key: BooleanSetting,
     title: string,
@@ -50,6 +53,12 @@ export function DanmakuSettings() {
         {toggle('danmakuBiliBiliSource', 'BiliBili', 'liveTv')}
         {toggle('danmakuGamerSource', 'Gamer', 'gamepad')}
         {toggle('danmakuDanDanSource', '弹弹play', 'forum')}
+        <SettingsItem
+          title="弹弹play 应用凭据"
+          icon="settings"
+          detail
+          onPress={() => setCredentials({ id: s.dandanAppId, key: s.dandanAppKey })}
+        />
       </SettingsGroup>
       <SettingsGroup title="弹幕屏蔽">
         <SettingsItem
@@ -184,6 +193,46 @@ export function DanmakuSettings() {
         />
       </SettingsGroup>
       <PageOverlay>
+        {credentials ? (
+          <TreeDialog
+            visible
+            title="弹弹play 应用凭据"
+            standardActions
+            onClose={dismissCredentials}
+            actions={
+              <>
+                <MaterialButton label="取消" kind="text" onPress={dismissCredentials} />
+                <MaterialButton
+                  label="保存"
+                  kind="text"
+                  disabled={Boolean(credentials.id.trim()) !== Boolean(credentials.key.trim())}
+                  onPress={() => {
+                    useSettingsStore.setState(state => ({
+                      settings: {
+                        ...state.settings,
+                        dandanAppId: credentials.id.trim(),
+                        dandanAppKey: credentials.key.trim(),
+                      },
+                    }));
+                    dismissCredentials();
+                  }}
+                />
+              </>
+            }
+          >
+            <Field
+              label="App ID"
+              value={credentials.id}
+              onChange={id => setCredentials(current => current && { ...current, id })}
+            />
+            <Field
+              label="App Key"
+              value={credentials.key}
+              secret
+              onChange={key => setCredentials(current => current && { ...current, key })}
+            />
+          </TreeDialog>
+        ) : null}
         <TreeDialog
           visible={reset}
           title="恢复默认弹幕设置"

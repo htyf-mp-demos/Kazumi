@@ -183,6 +183,8 @@ export function SourceRuleOption({
         onPress={onPress}
         onPressIn={() => setDown(true)}
         onPressOut={() => setDown(false)}
+        onTouchCancel={() => setDown(false)}
+        onPointerCancel={() => setDown(false)}
         onHoverIn={() => setHover(true)}
         onHoverOut={() => setHover(false)}
         onFocus={() => setFocus(true)}

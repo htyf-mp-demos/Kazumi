@@ -1,8 +1,11 @@
-import { useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 import Motion from 'react-native-reanimated';
-import { AppIcon } from './AppIcon';
+import { SourceIconButton } from './SourceIconButton';
 import { FlutterText } from './FlutterText';
+import { useSheetPageFocus } from './SourceSheetPager';
+import { AppText } from './AppText';
+import { materialText } from '@/theme/material-text';
 import { useSourceInkRipple } from './SourceInkRipple';
 import { useSourceTileHighlight } from './SourceRuleOption';
 import { useSourceSystemFont } from '@/hooks/useSourceSystemFont';
@@ -36,17 +39,35 @@ export function SourcePlayerDetailsTile({
     { fontScale } = useWindowDimensions();
   const hasSubtitle = value !== undefined,
     text = value || '尚未获取',
-    canCopy = value !== undefined && value !== '' && Boolean(copy),
-    action = onPress ?? (canCopy ? () => copy!(value!) : undefined);
+    canCopy = value !== undefined && value !== '' && Boolean(copy);
+  const pageFocused = useRef(false);
+  useSheetPageFocus(
+    useCallback(() => {
+      pageFocused.current = true;
+      return () => {
+        pageFocused.current = false;
+      };
+    }, []),
+  );
+  const copyValue = () => {
+    if (pageFocused.current && value) copy?.(value);
+  };
+  const action = onPress
+    ? () => {
+        if (pageFocused.current) onPress();
+      }
+    : canCopy
+      ? copyValue
+      : undefined;
   const [width, setWidth] = useState(0),
     [down, setDown] = useState(false),
     [hover, setHover] = useState(false),
     [focus, setFocus] = useState(false);
   const ink = useSourceInkRipple(),
     size = useRef<[number, number]>([0, 0]);
-  const hasTrailing = canCopy || trailing !== undefined,
+  const trailingSize = canCopy ? 48 : trailing !== undefined ? 24 : 0,
     inner = Math.max(0, width - 32),
-    textWidth = Math.max(0, inner - (hasTrailing ? 64 : 0));
+    textWidth = Math.max(0, inner - (trailingSize ? Math.max(trailingSize + 16, 32) : 0));
   type Metric = { height: number; baseline?: number };
   const key = `${label}:${text}:${textWidth}:${fontScale}:${compact}:${system}`,
     [native, setNative] = useState<{
@@ -87,8 +108,8 @@ export function SourcePlayerDetailsTile({
   const layout = sourceListTileLayout({
     width: inner,
     leading: false,
-    trailing: hasTrailing,
-    trailingSize: 48,
+    trailing: trailingSize > 0,
+    trailingSize,
     minVerticalPadding: 8,
     titleHeight: title.height,
     titleBaseline: title.baseline,
@@ -117,9 +138,10 @@ export function SourcePlayerDetailsTile({
     which: 'title' | 'subtitle',
     lines: { height: number; y: number; ascender: number }[],
   ) => {
-    if (!lines.length) return;
+    const visibleLines = which === 'subtitle' && compact ? lines.slice(0, 2) : lines;
+    if (!visibleLines.length) return;
     const metric = {
-      height: Math.max(...lines.map(line => line.y + line.height)),
+      height: Math.max(...visibleLines.map(line => line.y + line.height)),
       baseline: lines[0].y + lines[0].ascender,
     };
     setNative(old =>
@@ -130,115 +152,145 @@ export function SourcePlayerDetailsTile({
         : { ...(old.key === key ? old : {}), key, [which]: metric },
     );
   };
+  const recordHeight = (which: 'title' | 'subtitle', height: number) => {
+    if (height <= 0) return;
+    setNative(old => {
+      const measurements = old.key === key ? old : { key };
+      if (measurements[which]?.baseline !== undefined ||
+          measurements[which]?.height === height) return old;
+      return { ...measurements, [which]: { height } };
+    });
+  };
   return (
-    <Pressable
-      accessibilityRole={action ? 'button' : 'text'}
-      accessibilityLabel={label}
-      accessibilityHint={hasSubtitle ? text : undefined}
-      accessibilityState={expanded === undefined ? undefined : { expanded }}
-      onPress={action}
-      onPressIn={
-        action
-          ? event => {
-              setDown(true);
-              ink.begin(
-                [
-                  event.nativeEvent.locationX ?? size.current[0] / 2,
-                  event.nativeEvent.locationY ?? size.current[1] / 2,
-                ],
-                size.current,
-                dark ? '#cccccc' : '#c8c8c8',
-                dark ? 64 : 102,
-              );
-            }
-          : undefined
-      }
-      onPressOut={
-        action
-          ? () => {
-              setDown(false);
-              ink.confirm();
-            }
-          : undefined
-      }
-      onHoverIn={() => setHover(Boolean(action))}
-      onHoverOut={() => setHover(false)}
-      onFocus={() => setFocus(Boolean(action))}
-      onBlur={() => setFocus(false)}
+    <View
       onLayout={event => {
         const b = event.nativeEvent.layout;
         setWidth(b.width);
         size.current = [b.width, b.height];
         ink.resize(size.current);
       }}
-      style={{
-        height: layout.size[1] + 8,
-        paddingHorizontal: 16,
-        paddingVertical: 4,
-      }}
+      style={{ height: layout.size[1] + 8 }}
     >
-      <FlutterText
-        variant="bodyLarge"
-        onTextLayout={event => record('title', event.nativeEvent.lines)}
-        style={{
-          position: 'absolute',
-          left: 16 + layout.title.offset[0],
-          top: 4 + layout.title.offset[1],
-          width: layout.textWidth,
-          color: palette.text,
-        }}
+      <Pressable
+        accessibilityRole={action ? 'button' : 'text'}
+        accessibilityLabel={label}
+        accessibilityHint={hasSubtitle ? text : undefined}
+        accessibilityState={expanded === undefined ? undefined : { expanded }}
+        onPress={action}
+        onPressIn={
+          action
+            ? event => {
+                setDown(true);
+                ink.begin(
+                  [
+                    event.nativeEvent.locationX ?? size.current[0] / 2,
+                    event.nativeEvent.locationY ?? size.current[1] / 2,
+                  ],
+                  size.current,
+                  dark ? '#cccccc' : '#c8c8c8',
+                  dark ? 64 : 102,
+                );
+              }
+            : undefined
+        }
+        onPressOut={
+          action
+            ? () => {
+                setDown(false);
+                ink.confirm();
+              }
+            : undefined
+        }
+        onHoverIn={() => setHover(Boolean(action))}
+        onHoverOut={() => setHover(false)}
+        onFocus={() => setFocus(Boolean(action))}
+        onBlur={() => setFocus(false)}
+        style={StyleSheet.absoluteFill}
       >
-        {label}
-      </FlutterText>
-      {hasSubtitle && layout.subtitle ? (
         <FlutterText
-          variant="bodyMedium"
-          numberOfLines={compact ? 2 : undefined}
-          onTextLayout={event => record('subtitle', event.nativeEvent.lines)}
+          variant="bodyLarge"
           style={{
             position: 'absolute',
-            left: 16 + layout.subtitle.offset[0],
-            top: 4 + layout.subtitle.offset[1],
+            left: 16 + layout.title.offset[0],
+            top: 4 + layout.title.offset[1],
             width: layout.textWidth,
-            color: palette.textSecondary,
+            color: palette.text,
           }}
         >
-          {text}
+          {label}
         </FlutterText>
+        {hasSubtitle && layout.subtitle ? (
+          <FlutterText
+            variant="bodyMedium"
+            numberOfLines={compact ? 2 : undefined}
+            style={{
+              position: 'absolute',
+              left: 16 + layout.subtitle.offset[0],
+              top: 4 + layout.subtitle.offset[1],
+              width: layout.textWidth,
+              color: palette.textSecondary,
+            }}
+          >
+            {text}
+          </FlutterText>
+        ) : null}
+      </Pressable>
+      {textWidth > 0 && (!measured?.title || (hasSubtitle && !measured?.subtitle)) ? (
+        <View
+          pointerEvents="none"
+          accessibilityElementsHidden
+          importantForAccessibility="no-hide-descendants"
+          style={{
+            position: 'absolute',
+            opacity: 0,
+            width: textWidth,
+            // Measure native text outside the current (possibly one-line) row height.
+            height: Math.max(128, (label.length + (compact ? 2 : text.length)) * 32 * fontScale),
+          }}
+        >
+          {!measured?.title ? (
+            <AppText
+              sourceSystemFont={system}
+              style={materialText.bodyLarge}
+              onTextLayout={event => record('title', event.nativeEvent.lines)}
+              onLayout={event => recordHeight('title', event.nativeEvent.layout.height)}
+            >
+              {label}
+            </AppText>
+          ) : null}
+          {hasSubtitle && !measured?.subtitle ? (
+            <AppText
+              sourceSystemFont={system}
+              style={materialText.bodyMedium}
+              numberOfLines={compact ? 2 : undefined}
+              onTextLayout={event => record('subtitle', event.nativeEvent.lines)}
+              onLayout={event => recordHeight('subtitle', event.nativeEvent.layout.height)}
+            >
+              {text}
+            </AppText>
+          ) : null}
+        </View>
       ) : null}
       {layout.trailing ? (
         <View
+          pointerEvents={canCopy ? 'box-none' : 'none'}
           style={{
             position: 'absolute',
             right: 16,
             top: 4 + layout.trailing.offset[1],
-            width: 48,
-            height: 48,
+            width: layout.trailing.size[0],
+            height: layout.trailing.size[1],
             justifyContent: 'center',
             alignItems: 'center',
           }}
         >
           {canCopy ? (
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={`复制${label}`}
-              onPress={event => {
-                event?.stopPropagation();
-                copy!(value!);
-              }}
-              style={{
-                width: 48,
-                height: 48,
-                alignItems: 'center',
-                justifyContent: 'center',
-              }}
-            >
-              <AppIcon
-                name="copyRounded"
-                size={18}
-                color={palette.textSecondary}
-              />
-            </Pressable>
+            <SourceIconButton
+              label={`复制${label}`}
+              icon="copyRounded"
+              iconSize={18}
+              onPress={copyValue}
+            />
           ) : (
             trailing
           )}
@@ -257,6 +309,6 @@ export function SourcePlayerDetailsTile({
         style={[StyleSheet.absoluteFill, focused]}
       />
       {ink.layer}
-    </Pressable>
+    </View>
   );
 }

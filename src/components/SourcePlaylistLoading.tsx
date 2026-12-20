@@ -11,7 +11,7 @@ import Motion, { useAnimatedStyle } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { FlutterLoadingIndicator } from '@/components/FlutterLoadingIndicator';
 import { FlutterText } from '@/components/FlutterText';
-import { useSourceDialogRoute } from '@/components/SourceDialogRouteContext';
+import { useSourceDialogAction, useSourceDialogRoute } from '@/components/SourceDialogRouteContext';
 import { sourceDialogRoutes } from '@/services/source-dialog-routes';
 import {
   sourceDialogContentOpacity,
@@ -65,24 +65,30 @@ export function SourcePlaylistLoading({
     backgroundColor: `#000000${(progress ? sourceDialogBarrierAlpha(progress.value) : 138).toString(16).padStart(2, '0')}`,
   }));
   const routeId = route?.id;
+  const active = route?.isCurrent ?? true;
+  const requestCancel = useSourceDialogAction(() => {
+    if (routeId === undefined || sourceDialogRoutes.current?.id === routeId)
+      onCancel();
+  });
   useLayoutEffect(
     () =>
       routeId === undefined
         ? undefined
-        : sourceDialogRoutes.setClose(routeId, onCancel),
-    [routeId, onCancel],
+        : sourceDialogRoutes.setClose(routeId, requestCancel),
+    [routeId, requestCancel],
   );
   useEffect(() => {
     if (routeId !== undefined) return;
     const listener = BackHandler.addEventListener('hardwareBackPress', () => {
-      onCancel();
+      requestCancel();
       return true;
     });
     return () => listener.remove();
-  }, [onCancel, routeId]);
+  }, [requestCancel, routeId]);
   return (
     <View
-      accessibilityViewIsModal
+      accessibilityViewIsModal={active}
+      onAccessibilityEscape={active ? requestCancel : undefined}
       style={[
         StyleSheet.absoluteFill,
         {
@@ -97,10 +103,10 @@ export function SourcePlaylistLoading({
     >
       <Pressable
         testID="source-task-loading-barrier"
-        accessible={maskDismiss}
+        accessible={maskDismiss && active}
         accessibilityRole="button"
         accessibilityLabel="关闭"
-        onPress={maskDismiss ? onCancel : undefined}
+        onPress={maskDismiss && active ? requestCancel : undefined}
         style={StyleSheet.absoluteFill}
       >
         <Motion.View

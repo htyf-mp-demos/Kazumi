@@ -292,14 +292,6 @@ export function ImageSearchScreen() {
             ? '用截图找到番名'
             : '这一幕，\n出自哪部番？'}
       </Text>
-      {!showResults && !layout.short ? (
-        <Text
-          variant="bodyLarge"
-          style={{ marginTop: 8, color: colors.textSecondary }}
-        >
-          用一张截图，找到番名与出现的集数。
-        </Text>
-      ) : null}
       <View style={{ marginTop: layout.short ? 12 : 24 }}>
         <ImageSourceSelector
           useUrl={state.useUrl}

@@ -53,6 +53,7 @@ jest.mock('@react-navigation/native', () => ({
   useIsFocused: () => true,
 }));
 jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaFrameContext: require('react').createContext(null),
   SafeAreaInsetsContext: require('react').createContext({
     top: 62,
     bottom: 34,

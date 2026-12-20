@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Linking } from 'react-native';
 import {
   CommonActions,
+  StackActions,
   useIsFocused,
   useNavigation,
   useRoute,
@@ -41,12 +42,10 @@ import { useCollectStore } from '@/stores/collect-store';
 import { useHistoryStore } from '@/stores/history-store';
 import { log } from '@/services/logger';
 import type { RootStackParamList } from '@/navigation/types';
-import { useThemeColors } from '@/theme/colors';
 import { SourceMenu } from '@/components/SourceGroupMenu';
 
 /** Source SourceSheet: configured groups, independent searches and retained modal state. */
 export function SourcePickerScreen() {
-  useThemeColors();
   const nav = useNavigation<StackNavigationProp<RootStackParamList>>(),
     route = useRoute<RouteProp<RootStackParamList, 'SourcePicker'>>(),
     focused = useIsFocused();
@@ -56,8 +55,9 @@ export function SourcePickerScreen() {
     rulesRef = useRef(rules);
   rulesRef.current = rules;
   const [keyword] = useState(bangumi.nameCn || bangumi.name);
-  const [groups, setGroups] = useState<Record<string, SourceGroupState>>({});
-  const [display, setDisplay] = useState<Record<string, SourceDisplay>>({});
+  const currentGroups = useRef(new Map<string, SourceGroupState>());
+  const [groups, setGroups] = useState(currentGroups.current);
+  const [display, setDisplay] = useState(() => new Map<string, SourceDisplay>());
   const handledExpansion = useRef(false),
     session = useRef<SourceSearchSession | null>(null);
   const itemRef = useRef(bangumi),
@@ -67,24 +67,24 @@ export function SourcePickerScreen() {
     [aliasRule, setAliasRule] = useState<string | null>(null);
   const dialogs = useSourceDialogTasks(nav);
   const scroll = useRef<React.ComponentRef<typeof BottomSheetScrollView>>(null),
-    headers = useRef<Record<string, number>>({});
+    headers = useRef(new Map<string, number>());
   useEffect(() => {
     alive.current = true;
     const engine = getRuleEngine();
     const search = new SourceSearchSession(
       (rule, word, signal) => engine.search(rule, word, signal),
       group => {
-        setGroups(previous => ({ ...previous, [group.pluginName]: group }));
+        const next = new Map(currentGroups.current).set(group.pluginName, group);
+        currentGroups.current = next;
+        setGroups(next);
         if (
           group.status === 'success' &&
           group.response?.data.length &&
+          rulesRef.current.some(rule => rule.name === group.pluginName) &&
           !handledExpansion.current
         ) {
           handledExpansion.current = true;
-          setDisplay(previous => ({
-            ...previous,
-            [group.pluginName]: 'preview',
-          }));
+          setDisplay(previous => new Map(previous).set(group.pluginName, 'preview'));
         }
       },
     );
@@ -95,11 +95,30 @@ export function SourcePickerScreen() {
       search.dispose();
     };
   }, [getRuleEngine, keyword]);
-  const query = (name: string, value = groups[name]?.keyword ?? keyword) => {
+  useEffect(() => {
+    const names = new Set(rules.map(rule => rule.name));
+    for (const name of headers.current.keys()) {
+      if (!names.has(name)) headers.current.delete(name);
+    }
+    setDisplay(previous => {
+      const remaining = [...previous].filter(([name]) => names.has(name));
+      return remaining.length === previous.size ? previous : new Map(remaining);
+    });
+  }, [rules]);
+  const query = (name: string, value = groups.get(name)?.keyword ?? keyword) => {
     const rule = rulesRef.current.find(entry => entry.name === name),
       trimmed = sourceTrim(value);
     if (alive.current && rule && trimmed)
       void session.current?.query(rule, trimmed);
+  };
+  const canInteract = (name: string) =>
+    alive.current && nav.isFocused() &&
+    rulesRef.current.some(rule => rule.name === name);
+  const retry = (name: string) => {
+    if (canInteract(name)) query(name);
+  };
+  const editKeyword = (name: string) => {
+    if (canInteract(name)) setKeywordRule(name);
   };
   const captcha = useRef<SourceCaptchaFlow | null>(null);
   const captchaHandlers = useRef<
@@ -115,7 +134,7 @@ export function SourcePickerScreen() {
       if (
         session.current?.applyHarvested(
           rule,
-          groups[rule.name]?.keyword ?? keyword,
+          groups.get(rule.name)?.keyword ?? keyword,
           response,
         )
       ) {
@@ -162,6 +181,7 @@ export function SourcePickerScreen() {
     useCollectStore.getState().updateAliases(bangumi.id, values);
   };
   const showAliases = (name: string) => {
+    if (!canInteract(name)) return;
     if (!aliases.length) {
       showSourceMessage('无可用别名，试试修改检索关键词');
       return;
@@ -169,7 +189,8 @@ export function SourcePickerScreen() {
     setAliasRule(name);
   };
   const browser = async (rule: PluginRule) => {
-    const word = groups[rule.name]?.keyword ?? keyword;
+    if (!canInteract(rule.name)) return;
+    const word = groups.get(rule.name)?.keyword ?? keyword;
     const url =
       rule.searchMode === 'api'
         ? rule.baseUrl
@@ -184,10 +205,14 @@ export function SourcePickerScreen() {
     }
   };
   const verify = (rule: PluginRule) => {
-    void captcha.current?.start(rule, groups[rule.name]?.keyword ?? keyword);
+    if (!canInteract(rule.name)) return;
+    void captcha.current?.start(rule, groups.get(rule.name)?.keyword ?? keyword);
   };
-  const choose = async (rule: PluginRule, source: SearchItem) => {
-    if (dialogs.isRunning) return;
+  const choose = async (rule: PluginRule, group: SourceGroupState, source: SearchItem) => {
+    const ownsResult = () =>
+      alive.current && rulesRef.current.includes(rule) &&
+      currentGroups.current.get(rule.name) === group;
+    if (dialogs.isRunning || !ownsResult() || !nav.isFocused()) return;
     await dialogs.run(
       async task => {
         const control = new AbortController();
@@ -197,6 +222,7 @@ export function SourcePickerScreen() {
           action: () =>
             getRuleEngine().fetchRoads(rule, source.src, control.signal),
         });
+        if (!ownsResult()) return;
         if (!roads.length) throw Error('Empty playlist');
         const history = useHistoryStore
           .getState()
@@ -223,6 +249,7 @@ export function SourcePickerScreen() {
             bangumi: itemRef.current,
             sourceTitle: source.name,
             sourceUrl: source.src,
+            openedFromSourcePicker: true,
             rule,
             roads,
             roadIndex,
@@ -234,6 +261,7 @@ export function SourcePickerScreen() {
       },
       {
         onError: error => {
+          if (!ownsResult()) return;
           log(
             `SourceSheet: failed to query playlist ${String(error)}`,
             'warning',
@@ -243,13 +271,18 @@ export function SourcePickerScreen() {
       },
     );
   };
-  const setGroupDisplay = (name: string, value: SourceDisplay) => {
+  const setGroupDisplay = (name: string, value: SourceDisplay, anchorHeader = false) => {
+    if (!canInteract(name)) return;
+    if (anchorHeader) {
+      const y = headers.current.get(name);
+      if (y !== undefined) scroll.current?.scrollTo({ y, animated: false });
+    }
     handledExpansion.current = true;
-    setDisplay(previous => ({ ...previous, [name]: value }));
+    setDisplay(previous => new Map(previous).set(name, value));
   };
   const snapshots = rules.map(
     rule =>
-      groups[rule.name] ??
+      groups.get(rule.name) ??
       ({
         pluginName: rule.name,
         keyword,
@@ -264,8 +297,15 @@ export function SourcePickerScreen() {
       0,
     );
   const close = useCallback(() => {
-    if (nav.isFocused()) nav.goBack();
-  }, [nav]);
+    if (nav.isFocused()) {
+      nav.goBack();
+      return;
+    }
+    // A native dismissal can finish after another route covers this sheet.
+    const state = nav.getState();
+    if (state.routes.some(entry => entry.key === route.key))
+      nav.dispatch({ ...StackActions.pop(1), source: route.key, target: state.key });
+  }, [nav, route.key]);
   return (
     <BottomSheetModalProvider>
       <SourcePickerSheet
@@ -292,34 +332,28 @@ export function SourcePickerScreen() {
                 key={name}
                 group={group}
                 defaultKeyword={keyword}
-                display={display[name] ?? 'collapsed'}
+                display={display.get(name) ?? 'collapsed'}
                 onHeaderLayout={y => {
-                  headers.current[name] = y;
+                  headers.current.set(name, y);
                 }}
                 menu={
                   <SourceMenu
                     focused={focused}
                     name={name}
-                    onSearch={() => setKeywordRule(name)}
+                    onSearch={() => editKeyword(name)}
                     onAlias={() => showAliases(name)}
-                    onRetry={() => query(name)}
+                    onRetry={() => retry(name)}
                     onBrowser={() => void browser(rule)}
                   />
                 }
                 onDisplay={value => setGroupDisplay(name, value)}
-                onSearch={() => setKeywordRule(name)}
+                onSearch={() => editKeyword(name)}
                 onAlias={() => showAliases(name)}
-                onRetry={() => query(name)}
+                onRetry={() => retry(name)}
                 onVerify={() => verify(rule)}
                 onBrowser={() => void browser(rule)}
-                onPlay={source => void choose(rule, source)}
-                onCollapseFooter={() => {
-                  scroll.current?.scrollTo({
-                    y: headers.current[name] ?? 0,
-                    animated: false,
-                  });
-                  setGroupDisplay(name, 'collapsed');
-                }}
+                onPlay={source => void choose(rule, group, source)}
+                onCollapseFooter={() => setGroupDisplay(name, 'collapsed', true)}
               />
             );
           })}
@@ -330,7 +364,7 @@ export function SourcePickerScreen() {
           <SourceKeywordDialog
             key={keywordRule}
             sourceName={keywordRule}
-            initialKeyword={groups[keywordRule]?.keyword ?? keyword}
+            initialKeyword={groups.get(keywordRule)?.keyword ?? keyword}
             onClose={() => setKeywordRule(null)}
             onSubmit={word => {
               if (!aliases.includes(word)) saveAliases([...aliases, word]);

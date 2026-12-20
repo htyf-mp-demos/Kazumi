@@ -1,3 +1,4 @@
+import { episodeUrlKey } from '@/utils/episode-url-key';
 import { openSourceExternalPlayback } from '@/services/source-external-native';
 import { SourceSyncplayUiController } from '@/services/source-syncplay-ui-controller';
 import { SourceResolverConsole } from '@/utils/source-player-details';
@@ -32,11 +33,11 @@ import {
   StatusBar,
   useWindowDimensions,
 } from 'react-native';
-import { CachedImage as Image } from '@/components/CachedImage';
 import {
   useNavigation,
   useRoute,
   useIsFocused,
+  type NavigationAction,
   type RouteProp,
 } from '@react-navigation/native';
 import type { StackNavigationProp } from '@react-navigation/stack';
@@ -45,13 +46,13 @@ import {
   SelectedVideoTrackType,
   type OnLoadData,
 } from 'react-native-video';
-import jssdk from '@htyf-mp/js-sdk';
 import * as FS from '@dr.pogodin/react-native-fs';
 import { DOMParser } from '@xmldom/xmldom';
 import { useCollector } from '@/collector';
 import { getRandomUserAgent } from '@/collector/http/headers';
 import { currentDownloadRule, downloadRuleHeaders } from '@/services/download-rule-policy';
 import { VideoPlayer, type PlayerHandle } from '@/components/VideoPlayer';
+import { SourceSheetPager } from '@/components/SourceSheetPager';
 import { PlayerContentTabs, PlayerEpisodes } from '@/components/PlayerEpisodes';
 import {
   SourceVideoPageLayout,
@@ -143,6 +144,7 @@ export function PlayerScreen() {
   const [error, setError] = useState('');
   const [fullscreen, setFullscreen] = useState(false);
   const fullscreenCurrent = useRef(false);
+  const portraitExit = useRef<{ backAction?: NavigationAction } | null>(null);
   const [isPip, setIsPip] = useState(false);
   const window = useWindowDimensions();
   const retainedStatusBarHidden = useRef(false);
@@ -180,8 +182,7 @@ export function PlayerScreen() {
     complete?.();
   };
   const [tab, setTab] = useState('episodes');
-  const visitedDiscussions = useRef(false);
-  if (tab === 'comments') visitedDiscussions.current = true;
+  const [visitedDiscussions, setVisitedDiscussions] = useState(false);
   const [rate, setRate] = useState(settings.defaultPlaySpeed);
   const [quality, setQuality] = useState(-1);
   const [tracks, setTracks] = useState<OnLoadData | null>(null);
@@ -227,6 +228,7 @@ export function PlayerScreen() {
   );
   const [canvasClearGeneration, setCanvasClearGeneration] = useState(0);
   const danmakuGeneration = useRef(0);
+  const [danmakuLoadingOwner, setDanmakuLoadingOwner] = useState<number | null>(null);
   const automaticDanmaku = useRef<{
     session: number;
     generation: number;
@@ -237,20 +239,24 @@ export function PlayerScreen() {
     started: boolean;
   } | null>(null);
   const { chooseDelete, dialog: collectWarning } = useCollectDeleteChoice();
-  const [screenshot, setScreenshot] = useState('');
   const [castUrl, setCastUrl] = useState('');
+  const castMedia = useRef<{ uri: string; title: string; blocked?: string } | null>(null);
   const timerMinutes = useSyncExternalStore(
     sourceTimedShutdown.subscribe,
     () => sourceTimedShutdown.getSnapshot().minutes,
   );
-  const setTimerMinutes = (minutes: number) => {
-    if (minutes > 0)
-      sourceTimedShutdown.start(minutes, () => player.current?.pause());
-    else sourceTimedShutdown.cancel();
-  };
   const player = useRef<PlayerHandle>(null);
   const session = useRef(0);
   const playerMounted = useRef(true);
+  // The timer belongs to the page and can outlive an individual player surface.
+  const isTimerOwnerCurrent = useCallback(() => playerMounted.current, []);
+  const pauseForTimedShutdown = useCallback(() => {
+    if (playerMounted.current) player.current?.pause();
+  }, []);
+  const setTimerMinutes = (minutes: number) => {
+    if (minutes > 0) sourceTimedShutdown.start(minutes, pauseForTimedShutdown);
+    else sourceTimedShutdown.cancel();
+  };
   const offlinePreparation = useRef<AbortController | null>(null);
   const active = useRef({
     episodeIndex:
@@ -294,7 +300,7 @@ export function PlayerScreen() {
     subject: bangumi.id,
     episode: danmakuEpisodeNumber,
     selection: `${roadIndex}:${episodeIndex}:${href}`,
-    enabled: tab === 'comments',
+    enabled: visitedDiscussions,
   });
   const flush = useCallback(() => {
     const a = active.current;
@@ -323,6 +329,7 @@ export function PlayerScreen() {
       getPlayerEngine().cancelResolve();
       const generation = ++danmakuGeneration.current;
       automaticDanmaku.current = null;
+      setDanmakuLoadingOwner(null);
       // Retire the old URI in the same update as the new owner. A native
       // player must never observe the old media under a new session identity.
       setPlayback(previous => ({ ...previous, session: current, uri: '' }));
@@ -410,6 +417,13 @@ export function PlayerScreen() {
           if (rule.referer && !hasHeader('referer'))
             playbackHeaders.referer = rule.referer;
         }
+        const castEpisodeTitle = roads[ri]?.identifier[ei]?.trim() || `第 ${index + 1} 集`;
+        const seriesTitle = getDisplayName(bangumi);
+        castMedia.current = {
+          uri: result.url,
+          title: seriesTitle ? `${seriesTitle} · ${castEpisodeTitle}` : castEpisodeTitle,
+          blocked: local ? '暂不支持离线视频' : rule.referer ? '暂不支持该规则' : undefined,
+        };
         // Publish the URI only after all native source fields are prepared.
         setPlayback({
           session: current,
@@ -509,6 +523,7 @@ export function PlayerScreen() {
     )
       return;
     job.started = true;
+    setDanmakuLoadingOwner(job.generation);
     clearDanmaku();
     const current = () =>
       job.session === session.current &&
@@ -593,6 +608,9 @@ export function PlayerScreen() {
           setDanmakuEnabled(false);
           showSourceMessage('弹幕加载失败，可手动检索');
         }
+      } finally {
+        if (playerMounted.current)
+          setDanmakuLoadingOwner(owner => owner === job.generation ? null : owner);
       }
     })();
   };
@@ -602,15 +620,21 @@ export function PlayerScreen() {
       initialKeyword: params.sourceTitle || getDisplayName(bangumi),
       loadEpisode: async id => {
         if (!playerMounted.current) throw new Error('播放页面已关闭');
-        ++danmakuGeneration.current;
+        const generation = ++danmakuGeneration.current;
         automaticDanmaku.current = null;
+        setDanmakuLoadingOwner(generation);
         clearDanmaku();
-        const entries = await fetchDanmaku(id);
-        // The Source sheet holds the route's persistent player controller,
-        // including when that controller changes episode during this request.
-        if (!playerMounted.current) throw new Error('播放页面已关闭');
-        appendDanmaku(entries);
-        return entries.length > 0;
+        try {
+          const entries = await fetchDanmaku(id);
+          // The Source sheet holds the route's persistent player controller,
+          // including when that controller changes episode during this request.
+          if (!playerMounted.current) throw new Error('播放页面已关闭');
+          appendDanmaku(entries);
+          return entries.length > 0;
+        } finally {
+          if (playerMounted.current)
+            setDanmakuLoadingOwner(owner => owner === generation ? null : owner);
+        }
       },
       onApplied: enabled => {
         if (playerMounted.current) setDanmakuEnabled(enabled);
@@ -650,11 +674,25 @@ export function PlayerScreen() {
     // 页面首次入场才解析；切集事件自行解析，设置变化不会重复开始播放。
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  const dispatchPlayerBack = useCallback((action: NavigationAction) => {
+    if (!playerMounted.current || !nav.isFocused()) return;
+    // A retained player card can receive an old press while it is exiting.
+    // Scope the pop to its own route so a delayed action cannot pop the drawer.
+    nav.dispatch({ ...action, source: route.key, target: nav.getState().key });
+  }, [nav, route.key]);
   const exitFullscreen = useCallback(() => {
     fullscreenCurrent.current = false;
     setFullscreen(false);
-    void restorePlayerPortrait().catch(e => log(String(e), 'error'));
-  }, []);
+    const exit: { backAction?: NavigationAction } = {};
+    portraitExit.current = exit;
+    void restorePlayerPortrait()
+      .catch(error => log(String(error), 'error'))
+      .then(() => {
+        if (portraitExit.current !== exit) return;
+        portraitExit.current = null;
+        if (exit.backAction) dispatchPlayerBack(exit.backAction);
+      });
+  }, [dispatchPlayerBack]);
   useEffect(() => {
     const sub = AppState.addEventListener('change', state => {
       if (state !== 'active') {
@@ -667,6 +705,11 @@ export function PlayerScreen() {
         event.preventDefault();
         exitFullscreen();
         return;
+      }
+      if (portraitExit.current && (action === 'GO_BACK' || action === 'POP')) {
+        // The drawer's underlying scene must stay covered while iOS relays out.
+        event.preventDefault();
+        portraitExit.current.backAction ??= event.data.action;
       }
       flush();
     });
@@ -688,7 +731,10 @@ export function PlayerScreen() {
   }, [fullscreen, exitFullscreen]);
   useEffect(
     () => () => {
-      void unlockPlayerOrientations().catch(() => undefined);
+      // An explicit exit owns the portrait lock until the device is upright.
+      // Releasing it on unmount can rotate the underlying source sheet back.
+      if (fullscreenCurrent.current)
+        void unlockPlayerOrientations().catch(() => undefined);
     },
     [],
   );
@@ -703,16 +749,31 @@ export function PlayerScreen() {
   const onAutoNext = () => {
     if (currentRoad?.data[episodeIndex + 1]) switchEpisode(episodeIndex + 1);
   };
-  const content = (
-    <View style={{ flex: 1 }}>
-      <PlayerContentTabs
-        selected={tab === 'episodes' ? 0 : 1}
-        onChange={index => {
-          setTab(index === 0 ? 'episodes' : 'comments');
-          if (index === 0) setRevealSignal(v => v + 1);
-        }}
-      />
-      {tab === 'episodes' ? (
+  const content = (width: number, onClose?: () => void) => (
+    <SourceSheetPager
+      labels={['选集', '评论']}
+      active
+      initialIndex={tab === 'comments' ? 1 : 0}
+      width={width}
+      disableAnimations={pageDisableAnimations}
+      onSwipeStart={() => setVisitedDiscussions(true)}
+      onPageChanged={index => {
+        if (index === 1) setVisitedDiscussions(true);
+        setTab(index === 0 ? 'episodes' : 'comments');
+      }}
+      renderHeader={(selected, select) => (
+        <PlayerContentTabs
+          width={width}
+          selected={selected}
+          onClose={onClose}
+          onChange={index => {
+            select(index);
+            if (index === 0) setRevealSignal(v => v + 1);
+          }}
+        />
+      )}
+    >
+      {page => page === 0 ? (
         <PlayerEpisodes
           title={params.sourceTitle || getDisplayName(bangumi)}
           roads={roads}
@@ -737,26 +798,21 @@ export function PlayerScreen() {
               )
               .flatMap(task => {
                 const url =
-                  task.episodePageUrl ??
+                  task.episodePageUrl ||
                   roads[task.roadIndex ?? 0]?.data[task.episodeIndex];
-                return url ? [[url, task]] : [];
+                return url ? [[episodeUrlKey(url), task]] : [];
               }),
           )}
         />
-      ) : null}
-      {visitedDiscussions.current ? (
-        <View
-          style={{ flex: 1, display: tab === 'comments' ? 'flex' : 'none' }}
-        >
+      ) : visitedDiscussions ? (
           <SourceEpisodeComments
             state={discussions}
             onImage={(imageUrls, initialIndex) =>
               nav.push('ImagePreview', { imageUrls, initialIndex })
             }
           />
-        </View>
       ) : null}
-    </View>
+    </SourceSheetPager>
   );
   return (
     <View
@@ -774,11 +830,14 @@ export function PlayerScreen() {
         fullscreen={fullscreen}
         isPip={isPip}
         disableAnimations={pageDisableAnimations}
+        retainPortraitTabs={tab === 'comments'}
         tabs={content}
         onOpened={() => setRevealSignal(v => v + 1)}
-        renderPlayer={({ fillsWindow, hasSidePanel }) => (
+        renderPlayer={({ fillsWindow, hasSidePanel, playerOrigin, playerWidth }) => (
           <VideoPlayer
             fillsWindow={fillsWindow}
+            playerOrigin={playerOrigin}
+            playerWidth={playerWidth}
             isPageCurrent={() =>
               sourcePlayerRouteCurrent(
                 nav.getState(),
@@ -795,9 +854,15 @@ export function PlayerScreen() {
                 : undefined
             }
             ref={player}
+            onTimerExpired={pauseForTimedShutdown}
+            isTimerOwnerCurrent={isTimerOwnerCurrent}
             title={` ${params.sourceTitle || getDisplayName(bangumi)} [${episodeName}]`}
             onPlayingChange={setPlaying}
-            onBack={() => (fullscreenCurrent.current ? exitFullscreen() : nav.goBack())}
+            onBack={() => {
+              if (!playerMounted.current || !nav.isFocused()) return;
+              if (fullscreenCurrent.current) exitFullscreen();
+              else dispatchPlayerBack({ type: 'GO_BACK' });
+            }}
             onNext={() => {
               if (currentRoad?.data[episodeIndex + 1])
                 switchEpisode(episodeIndex + 1);
@@ -867,6 +932,7 @@ export function PlayerScreen() {
             onError={setError}
             fullscreen={fullscreen}
             onFullscreen={() => {
+              if (portraitExit.current) return;
               if (fullscreenCurrent.current) {
                 exitFullscreen();
               } else {
@@ -882,6 +948,16 @@ export function PlayerScreen() {
             }}
             onRateChange={setRate}
             onMoreAction={action => {
+              if (action === 'super') {
+                const { showSuperResolutionDialog } =
+                  require('@/components/SuperResolutionDialog') as typeof import('@/components/SuperResolutionDialog');
+                const ownSession = session.current;
+                void showSuperResolutionDialog(
+                  () => session.current === ownSession,
+                  () => playerMounted.current,
+                ).catch(error => log(String(error), 'error'));
+                return;
+              }
               if (action === 'external') {
                 void openSourceExternalPlayback(
                   uri,
@@ -903,6 +979,12 @@ export function PlayerScreen() {
                 return;
               }
               if (action === 'cast') {
+                const media = castMedia.current;
+                if (!media || media.uri !== uri) return;
+                if (media.blocked) {
+                  showSourceMessage(media.blocked);
+                  return;
+                }
                 const ownSession = session.current;
                 void runSourceRemoteMenuAction({
                   playing,
@@ -923,12 +1005,9 @@ export function PlayerScreen() {
                 setTools(true);
               }
             }}
-            onSuperResolutionChange={mode => {
-              if (mode !== 1)
-                showSourceMessage('当前宿主播放器不支持超分辨率着色器');
-            }}
             danmaku={danmaku}
             danmakuEnabled={danmakuEnabled}
+            danmakuLoading={danmakuLoadingOwner !== null}
             onItemInitialized={setDanmakuEnabled}
           />
         )}
@@ -997,44 +1076,6 @@ export function PlayerScreen() {
                   setTools(false);
                 }}
               />
-              <Action
-                label="截图"
-                disabled={!uri}
-                busy={task.busy}
-                onPress={() =>
-                  void task.run(async () => {
-                    player.current?.pause();
-                    const image = await player.current?.capture();
-                    if (!image) {
-                      throw new Error('截图失败');
-                    }
-                    setScreenshot(image);
-                    return '截图已生成，可预览并保存';
-                  })
-                }
-              />
-              {screenshot ? (
-                <>
-                  <Image
-                    source={{ uri: screenshot }}
-                    style={{ width: '100%', aspectRatio: 16 / 9 }}
-                    resizeMode="contain"
-                  />
-                  <Action
-                    label="保存截图到相册"
-                    busy={task.busy}
-                    onPress={() =>
-                      void task.run(async () => {
-                        const ok = await jssdk.saveImageToAlbum(screenshot);
-                        if (!ok) {
-                          throw new Error('图片保存失败，请检查相册权限');
-                        }
-                        return '已保存到相册';
-                      })
-                    }
-                  />
-                </>
-              ) : null}
               <Action
                 label="下载当前集"
                 disabled={!uri || uri.startsWith('file://')}
@@ -1229,8 +1270,12 @@ export function PlayerScreen() {
               busy={task.busy}
               onPress={() =>
                 void task.run(
-                  async () =>
-                    `设备已接受播放请求：${await castToDevice(castUrl, uri)}`,
+                  async () => {
+                    const media = castMedia.current;
+                    if (!media || media.uri !== uri) throw new Error('未找到视频地址');
+                    if (media.blocked) throw new Error(media.blocked);
+                    return `设备已接受播放请求：${await castToDevice(castUrl, media.uri, media.title)}`;
+                  },
                 )
               }
             />

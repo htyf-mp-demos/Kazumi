@@ -34,7 +34,7 @@ jest.mock('react-native-video', () => ({
   }),
 }));
 jest.mock('@/components/PlayerVideoControls', () => ({
-  PlayerVideoControls: () => null,
+  PlayerVideoControls: ({ hud }: { hud?: React.ReactNode }) => hud ?? null,
   PlayerIconButton: () => null,
 }));
 jest.mock('@/components/AppIcon', () => ({ AppIcon: () => null }));
@@ -240,7 +240,7 @@ test('a rejected native resume command keeps near-end restart eligibility and ne
   await advance(1000);
   expect(next).not.toHaveBeenCalled();
 });
-test('the actual VideoPlayer clock emits dataset comments at the freshly synchronized second before React commits the new props', async () => {
+test('VideoPlayer emits dataset comments as a native progress event crosses their timestamp', async () => {
   await render({
     danmaku: [
       {
@@ -258,9 +258,11 @@ test('the actual VideoPlayer clock emits dataset comments at the freshly synchro
       .props.onLayout({ nativeEvent: { layout: { width: 400, height: 300 } } }),
   );
   await Renderer.act(async () => native().onLoad({ duration: 120 }));
-  await Renderer.act(async () => native().onProgress({ currentTime: 2 }));
-  await advance(999);
+  await Renderer.act(async () => {
+    native().onProgress({ currentTime: 1 });
+    native().onProgress({ currentTime: 2 });
+  });
   expect(JSON.stringify(tree.toJSON())).not.toContain('owned native tick');
-  await advance(2);
+  await Renderer.act(async () => native().onProgress({ currentTime: 2.1 }));
   expect(JSON.stringify(tree.toJSON())).toContain('owned native tick');
 });
